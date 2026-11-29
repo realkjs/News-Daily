@@ -18,8 +18,12 @@
     "unavailable": []
   },
   "uk": {
-    "headlines": 88,
-    "unavailable": []
+    "headlines": 64,
+    "unavailable": [
+      "Channel 4 News",
+      "Reuters",
+      "The Independent"
+    ]
   },
   "fr": {
     "headlines": 64,
@@ -38,7 +42,7 @@
     "unavailable": []
   },
   "cn": {
-    "headlines": 46,
+    "headlines": 45,
     "unavailable": [
       "Global Times",
       "Caixin"
