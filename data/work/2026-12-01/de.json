@@ -1,0 +1,1478 @@
+{
+  "team": "de",
+  "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau in 100 Sekunden",
+      "title_ko": "타게스샤우 100초 뉴스",
+      "summary_ko": "100초 분량의 타게스샤우 뉴스 영상. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1692890.html",
+      "published": "2026-12-01T05:56:33+09:00",
+      "tags": [],
+      "event": "tagesschau-100s-bulletin",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau 20:00 Uhr",
+      "title_ko": "타게스샤우 20시 뉴스",
+      "summary_ko": "스페인 총선에서 국민당(PP)과 우익 민족주의 정당 복스(Vox)가 과반 확보, 연정 내 재생에너지 지원 합의 불발 정황, 두테르테 전 필리핀 대통령 ICC 재판, 이스라엘의 가자지구 국제평화유지군 주둔 첫 승인 등을 다룬 종합 뉴스.",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692860.html",
+      "published": "2026-12-01T05:34:03+09:00",
+      "tags": [],
+      "event": "tagesschau-20h-bulletin",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+      "title_ko": "폴란드 나브로츠키 대통령, 낙태법 완화 저지",
+      "summary_ko": "유럽에서 가장 엄격한 수준인 폴란드 낙태법을 투스크 정부가 의회에서 완화했으나, 나브로츠키 대통령이 거부권을 행사했다.",
+      "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+      "published": "2026-12-01T05:15:22+09:00",
+      "tags": [
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "poland-abortion-law-veto",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "IStGH wählt neue Richter in Zeiten von Sanktionsdruck",
+      "title_ko": "국제형사재판소(ICC), 제재 압박 속 새 재판관 선출",
+      "summary_ko": "ICC가 제재 압박 상황에서 새 재판관을 선출한다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692880.html",
+      "published": "2026-12-01T04:58:09+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "icc-judges-election",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Israel billigt erstmals Stationierung einer internationalen Friedenstruppe im Gazastreifen",
+      "title_ko": "이스라엘, 가자지구 국제평화유지군 주둔 처음으로 승인",
+      "summary_ko": "이스라엘이 가자지구에 국제평화유지군 주둔을 처음으로 승인했다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692854.html",
+      "published": "2026-12-01T04:27:32+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "gaza-international-force-approved",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau mit Gebärdensprache",
+      "title_ko": "수어 타게스샤우",
+      "summary_ko": "수어 통역이 포함된 타게스샤우 방송. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12404.html",
+      "published": "2026-12-01T04:27:07+09:00",
+      "tags": [],
+      "event": "tagesschau-sign-language",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Einigung zu Solarstromförderung offenbar weiterhin in der Regierungskoalition umstritten",
+      "title_ko": "태양광 발전 지원 합의, 연정 내에서 여전히 논란인 듯",
+      "summary_ko": "태양광 발전 지원에 관한 합의가 집권 연정 내에서 여전히 논란이 되고 있는 것으로 보인다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692852.html",
+      "published": "2026-12-01T04:24:55+09:00",
+      "tags": [
+        "legislation",
+        "industry"
+      ],
+      "event": "eeg-solar-subsidy-coalition-talks",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
+      "title_ko": "산체스의 패배: 스페인, '생존의 달인'을 퇴진시키다",
+      "summary_ko": "사회노동당이 스페인 총선에서 패하고 산체스 대표가 사퇴했다. 이로써 EU 주요국의 마지막 사회민주주의 정부 수반이 물러난다.",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
+      "published": "2026-12-01T04:22:09+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "spain-election-right-wins",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "So schmückt Melania Trump das Weiße Haus zu Weihnachten",
+      "title_ko": "멜라니아 트럼프의 백악관 크리스마스 장식",
+      "summary_ko": "영부인 멜라니아 트럼프가 올해도 백악관을 크리스마스 장식으로 꾸몄으며, 홀로그램 크리스마스트리가 포함됐다.",
+      "url": "https://www.zdfheute.de/panorama/melania-trump-first-lady-weisses-haus-weihnachten-dekoration-100.html",
+      "published": "2026-12-01T05:25:00+09:00",
+      "tags": [],
+      "event": "white-house-christmas-decor",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "\"Gefährdungslage\" in Trier: Polizei nimmt Mann fest",
+      "title_ko": "트리어 '위험 상황': 경찰, 남성 체포",
+      "summary_ko": "경찰이 '위험 상황'을 이유로 트리어 크리스마스 마켓을 폐쇄했고 22세 남성을 체포했다. 수사가 진행 중이다.",
+      "url": "https://www.zdfheute.de/panorama/weihnachtsmarkt-trier-gefaehrdungslage-100.html",
+      "published": "2026-12-01T05:20:00+09:00",
+      "tags": [],
+      "event": "trier-christmas-market-terror-arrest",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Wie ein Thüringer Schulleiter seine Schule voranbringt",
+      "title_ko": "튀링겐의 한 교장이 학교를 바꾸는 방법",
+      "summary_ko": "'순응하지 않던 학생'에서 교장이 된 비외른 니센이 움직임·예술·공동체를 중심으로 학교를 다르게 운영하려 한다.",
+      "url": "https://www.zdfheute.de/panorama/deutscher-lehrkraeftepreis-schule-thueringen-100.html",
+      "published": "2026-12-01T05:05:00+09:00",
+      "tags": [],
+      "event": "thuringia-school-principal",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Warum die Menschen in Georgien wütend sind",
+      "title_ko": "조지아 국민들이 분노하는 이유",
+      "summary_ko": "조지아가 EU 가입 절차를 보류한 지 2년이 지났지만 여전히 시민들이 이에 반대해 거리로 나서고 있다.",
+      "url": "https://www.zdfheute.de/politik/ausland/georgien-eu-beitritt-proteste-tiflis-opposition-100.html",
+      "published": "2026-12-01T03:51:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "georgia-eu-protests",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Ostdeutsche regiert westdeutsche Stadt: \"Leicht kann jeder\"",
+      "title_ko": "동독 출신이 서독 도시를 이끌다: \"쉬운 건 누구나 할 수 있다\"",
+      "summary_ko": "데사우 출신 안드레아 헨체가 겔젠키르헨 시장이 됐다. 정치권에서 동독 출신이 서독에서 성공하는 경우는 여전히 드물다.",
+      "url": "https://www.zdfheute.de/politik/deutschland/gelsenkirchen-oberbuergermeisterin-henze-armut-strukturwandel-100.html",
+      "published": "2026-12-01T03:51:00+09:00",
+      "tags": [],
+      "event": "east-german-mayor-gelsenkirchen",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Festnahme in Trier – Polizei gibt Entwarnung",
+      "title_ko": "트리어 체포 – 경찰, 경계 해제",
+      "summary_ko": "경찰이 월요일 위험 상황으로 트리어 크리스마스 마켓을 일시 폐쇄했고, 이후 22세 용의자를 체포했다.",
+      "url": "https://www.zdfheute.de/video/panorama-trier-weihnachtsmarkt-gefahr-festnahme-video-100.html",
+      "published": "2026-12-01T03:28:32+09:00",
+      "tags": [],
+      "event": "trier-christmas-market-terror-arrest",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Westjordanland: Siedler-Angriff auf Reporter deutscher Medien",
+      "title_ko": "요르단강 서안: 독일 언론 기자들, 정착민에게 공격당해",
+      "summary_ko": "'슈피겔'과 '한델스블라트' 특파원 2명이 주말 이스라엘 점령지 요르단강 서안에서 공격을 받아 큰 공분을 사고 있다.",
+      "url": "https://www.zdfheute.de/politik/israel-siedler-journalisten-spiegel-angriff-100.html",
+      "published": "2026-12-01T03:21:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "west-bank-settler-attack-german-reporters",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Aktuelles zum Krieg in der Ukraine",
+      "title_ko": "우크라이나 전쟁 최신 소식",
+      "summary_ko": "2022년 2월부터 이어진 러시아의 우크라이나 침공 전쟁 관련 실시간 업데이트.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "published": "2026-12-01T03:15:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-war-live",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "BSW und FDP lassen die AfD-Brandmauer weiter bröckeln - auch die CDU hat sie teilweise schon eingerissen",
+      "title_ko": "BSW와 FDP, AfD '방화벽' 계속 허물어 – CDU도 일부 무너뜨려",
+      "summary_ko": "BSW는 원래 AfD와의 접촉에 거리낌이 없었고, 이제 FDP도 '방화벽'이 실패했다고 선언했다. 이 노선 변화가 독일 정치에 어떤 의미인지 다룬다.",
+      "url": "https://www.dw.com/de/bsw-und-fdp-lassen-die-afd-brandmauer-weiter-bröckeln-auch-die-cdu-hat-sie-teilweise-schon-eingerissen/a-80098234?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-01T00:59:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-firewall-fdp-bsw",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "HIV in Afrika: Machen US-Kürzungen Jahrzehnte des Fortschritts zunichte?",
+      "title_ko": "아프리카 HIV: 미국 지원 삭감이 수십 년의 진전을 무너뜨리나",
+      "summary_ko": "12월 1일 세계 에이즈의 날을 맞아 미국의 지원 삭감으로 아프리카의 HIV 예방·검사가 급감하고 있다는 우려가 커지고 있다.",
+      "url": "https://www.dw.com/de/hiv-in-afrika-machen-us-kürzungen-jahrzehnte-des-fortschritts-zunichte/a-80074366?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-11-30T23:01:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "africa-hiv-us-aid-cuts",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Agit Kabayel: Box-Weltmeister für Deutschland und Kurdistan",
+      "title_ko": "아기트 카바엘: 독일과 쿠르디스탄을 위한 복싱 세계챔피언",
+      "summary_ko": "헤비급 복서 카바엘이 세계타이틀전에서 승리했으며, 링 밖에서는 독일 내 쿠르드 이민자의 인정을 위해 활동한다.",
+      "url": "https://www.dw.com/de/agit-kabayel-box-weltmeister-für-deutschland-und-kurdistan/a-80096797?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-11-30T22:27:00+09:00",
+      "tags": [],
+      "event": "kabayel-boxing-title",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Ulay: Vom Kunstraub zur Körperkunst",
+      "title_ko": "울라이: 미술품 절도에서 신체 예술로",
+      "summary_ko": "슈피츠베크의 '가난한 시인' 탈취 사건으로 유명해진 예술가 울라이를 베를린 신국립미술관이 회고한다.",
+      "url": "https://www.dw.com/de/ulay-vom-kunstraub-zur-körperkunst/a-80094698?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-11-30T21:13:00+09:00",
+      "tags": [],
+      "event": "ulay-exhibition-berlin",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Israel billigt internationale Friedenstruppe im Gazastreifen",
+      "title_ko": "이스라엘, 가자지구 국제평화유지군 승인",
+      "summary_ko": "안정화 병력의 임무는 하마스 무장해제가 될 예정이다. 이스라엘은 요르단강 서안의 기자 공격 의혹도 조사하겠다고 밝혔다.",
+      "url": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-11-30T20:27:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "gaza-international-force-approved",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Konservative und Ultrarechte gewinnen Wahl in Spanien",
+      "title_ko": "스페인 총선, 보수·극우 진영 승리",
+      "summary_ko": "국민당(PP)과 극우 복스가 조기 총선에서 뚜렷이 승리했다. 사회노동당 페드로 산체스 총리 시대가 끝났다.",
+      "url": "https://www.dw.com/de/konservative-und-ultrarechte-gewinnen-wahl-in-spanien/a-80094844?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-11-30T18:44:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "spain-election-right-wins",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Schlimmste Ebola-Epidemie in der DR Kongo fordert 6000 Tote",
+      "title_ko": "콩고민주공화국 최악의 에볼라 유행, 사망자 6000명",
+      "summary_ko": "콩고민주공화국의 에볼라 사망자가 6000명을 넘었다. 전문가들은 실제 규모가 더 클 것으로 우려하며, 새 백신 시험이 예정돼 있다.",
+      "url": "https://www.dw.com/de/schlimmste-ebola-epidemie-in-der-dr-kongo-fordert-6000-tote/a-80095242?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-11-30T18:42:00+09:00",
+      "tags": [],
+      "event": "drc-ebola-outbreak",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Bauchgefühl statt Beweis: Warum Populismus die Wissenschaft bedroht",
+      "title_ko": "증거 대신 직감: 포퓰리즘이 과학을 위협하는 이유",
+      "summary_ko": "트럼프 정부의 미국 대학 공격을 많은 AfD 정치인이 반기고 있으며, 과학과 포퓰리즘의 긴장 관계를 다룬다.",
+      "url": "https://www.dw.com/de/bauchgefühl-statt-beweis-warum-populismus-die-wissenschaft-bedroht/a-80033377?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-11-30T17:31:00+09:00",
+      "tags": [],
+      "event": "populism-vs-science",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Viele Top-Stars fehlen: Deutsche Basketballer beenden das Länderspieljahr mit knapper Pleite",
+      "title_ko": "주요 스타 다수 결장: 독일 농구대표팀, 근소한 패배로 A매치 시즌 마감",
+      "summary_ko": "독일 농구대표팀이 월드컵 예선에서 폴란드에 졌다. 전반 부진했고 추격은 늦었다.",
+      "url": "https://www.n-tv.de/sport/basketball/Deutsche-Basketballer-beenden-das-Laenderspieljahr-mit-knapper-Pleite-id31596131.html",
+      "published": "2026-12-01T05:52:47+09:00",
+      "tags": [],
+      "event": "germany-basketball-loss-poland",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Weltmeister rennt ins Verderben: \"Gukesh spielt einen Zug, den ich noch nie gesehen habe\"",
+      "title_ko": "세계챔피언 몰락: \"구케시가 내가 본 적 없는 수를 뒀다\"",
+      "summary_ko": "체스 세계선수권에서 신다로프가 디펜딩 챔피언 구케시를 상대로 2연승하며 6국 후 큰 리드를 잡았다.",
+      "url": "https://www.n-tv.de/sport/Gukesh-spielt-einen-Zug-den-ich-noch-nie-gesehen-habe-id31596098.html",
+      "published": "2026-12-01T05:44:00+09:00",
+      "tags": [],
+      "event": "chess-world-championship",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Porzingis muss Karriere stoppen: Der mysteriöse Absturz eines Basketball-Giganten",
+      "title_ko": "포르징기스 커리어 중단: 농구 거인의 미스터리한 추락",
+      "summary_ko": "올스타·NBA 챔피언 포르징기스가 원인 불명의 질환으로 시즌 준비를 놓치고 선수 생활을 중단하게 됐다.",
+      "url": "https://www.n-tv.de/sport/basketball/Der-mysterioese-Absturz-eines-Basketball-Giganten-id31595706.html",
+      "published": "2026-12-01T05:01:00+09:00",
+      "tags": [],
+      "event": "porzingis-career-halt",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Planung per Whatsapp: Neunjährige verabredeten sich zu Mord an Klassenkameradin",
+      "title_ko": "왓츠앱으로 계획: 9세 아이들이 같은 반 친구 살해 모의",
+      "summary_ko": "보도에 따르면 노르트라인베스트팔렌주에서 9세 아이 2명이 급우 살해를 모의했으며, 피해 아동은 다행히 화를 면했다.",
+      "url": "https://www.n-tv.de/panorama/Neunjaehrige-verabredeten-sich-zu-Mord-an-Klassenkameradin-id31596064.html",
+      "published": "2026-12-01T05:00:10+09:00",
+      "tags": [],
+      "event": "nrw-nine-year-olds-murder-plot",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Nach Wahlen in Spanien: Vox-Chef macht \"Remigration\" zur Bedingung für Koalition",
+      "title_ko": "스페인 총선 후: 복스 대표, '재이주(Remigration)'를 연정 조건으로 제시",
+      "summary_ko": "보수·우익포퓰리스트 진영이 절대과반을 확보했고, 복스 대표 아바스칼은 즉시 연정 협상을 시작하겠다며 양보할 수 없는 공약을 밝혔다.",
+      "url": "https://www.n-tv.de/politik/Vox-Chef-macht-Remigration-zur-Bedingung-fuer-Koalition-id31596085.html",
+      "published": "2026-12-01T04:59:02+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "spain-election-right-wins",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "VAR-Ärger und City-Regelbruch: England macht sich Sorgen um seine Premier League",
+      "title_ko": "VAR 논란과 맨시티 규정 위반: 프리미어리그를 걱정하는 잉글랜드",
+      "summary_ko": "아스널과 맨시티의 경기 후 비디오 판독만 화제가 되며 리그에 근본적 의문이 제기되고 있다.",
+      "url": "https://www.n-tv.de/sport/fussball/England-macht-sich-Sorgen-um-seine-Premier-League-id31595328.html",
+      "published": "2026-12-01T04:35:23+09:00",
+      "tags": [],
+      "event": "premier-league-var-row",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Gespräche steckten in Sackgasse: Eisenkot wirft Netanjahu-Partei Blockade von Regierungsbildung vor",
+      "title_ko": "협상 교착: 아이젠코트, 네타냐후 당의 정부 구성 방해 비판",
+      "summary_ko": "이스라엘 총선 후 5주가 지났지만 정부 구성 전망이 없다. 가디 아이젠코트는 리쿠드가 내용 논의 이전부터 협상을 늦추고 있다고 주장했다.",
+      "url": "https://www.n-tv.de/politik/Eisenkot-wirft-Netanjahu-Partei-Blockade-von-Regierungsbildung-vor-id31595864.html",
+      "published": "2026-12-01T04:10:30+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-government-formation-stalemate",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Reisners Blick auf die Front : “Vorgestoßene Russen sterben den Hunger- oder Kältetod”",
+      "title_ko": "라이스너의 전선 분석: \"진격한 러시아군, 굶주림·추위로 사망\"",
+      "summary_ko": "러시아의 유명 군사 블로거가 전선에서 굶주리는 병사들에 대해 전했고, 라이스너 대령이 이를 해설한다.",
+      "url": "https://www.n-tv.de/politik/Vorgestossene-Russen-sterben-den-Hunger-oder-Kaeltetod-id31594424.html",
+      "published": "2026-12-01T03:49:29+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-front-troop-supply",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Es droht nicht unmittelbar der Einmarsch der Faschisten in Deutschland“",
+      "title_ko": "\"파시스트의 독일 진입이 당장 임박한 것은 아니다\"",
+      "summary_ko": "FDP 대표 볼프강 쿠비키는 AfD가 함께 찬성할 수 있다는 이유로 결정을 포기할 수는 없다며, 표결에서 더 이상 '방화벽'을 기준으로 삼지 않겠다는 당 결정을 설명했다.",
+      "url": "https://www.welt.de/politik/deutschland/video6b0db113741a4ef94784e820/brandmauer-beschluss-der-fdp-es-droht-nicht-unmittelbar-der-einmarsch-der-faschisten-in-deutschland.html",
+      "published": "2026-12-01T05:43:23+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-firewall-fdp-bsw",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Kristersson bleibt Regierungschef in Schweden – und verspricht „Wachstum und Wohlstand“",
+      "title_ko": "크리스테르손, 스웨덴 총리 유임 – '성장과 번영' 약속",
+      "summary_ko": "중앙당이 보수 진영을 지지해 울프 크리스테르손 총리가 재선출됐다. 스웨덴민주당은 여전히 핵심 역할을 유지한다.",
+      "url": "https://www.welt.de/politik/ausland/article6b0dd98c741a4ef94784e9f0/schweden-kristersson-bleibt-regierungschef-und-verspricht-wachstum-und-wohlstand.html",
+      "published": "2026-12-01T05:27:26+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "sweden-kristersson-reelected",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„BSW trifft tatsächlich Absprachen“ – Kubicki sieht Vorbereitung für Koalition mit AfD",
+      "title_ko": "\"BSW가 실제로 담합\" – 쿠비키, AfD와의 연정 준비 의혹 제기",
+      "summary_ko": "FDP가 2020년의 '방화벽' 결의를 철회했다. 쿠비키 대표는 BSW가 AfD에 접근하고 있다고 비판했고, AfD 정치인 바우만은 다음 '방화벽'도 무너지고 있다고 봤다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b0dcf7439eb86163fa2447d/wolfgang-kubicki-wirft-wagenknecht-partei-vorbereitung-fuer-koalition-mit-afd-vor-die-treffen-tatsaechlich-absprachen.html",
+      "published": "2026-12-01T04:54:26+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-firewall-fdp-bsw",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Die Respekt-Rente wird in Form von warmen Händedrücken ausgezahlt",
+      "title_ko": "'존중 연금'은 따뜻한 악수로 지급된다",
+      "summary_ko": "프리드리히 메르츠가 이를 교황에게 승인받았다는 내용의 글.",
+      "url": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b0dd2cf741a4ef94784e9bb/zippert-zappt-die-respekt-rente-wird-in-form-von-warmen-haendedruecken-ausgezahlt.html",
+      "published": "2026-12-01T04:51:57+09:00",
+      "tags": [],
+      "event": "merz-respect-pension-satire",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Kinder sollen in Chatgruppe Tötung von Klassenkameradin geplant haben",
+      "title_ko": "아이들이 채팅방에서 급우 살해를 계획한 혐의",
+      "summary_ko": "한 아버지가 9세 아이 2명이 자기 딸 살해를 모의한 채팅 내역을 신고했다. 계획은 실행되지 않았다.",
+      "url": "https://www.welt.de/vermischtes/article6b0dcadc8ded4969bbad6155/nrw-kinder-sollen-in-chatgruppe-toetung-von-klassenkameradin-geplant-haben.html",
+      "published": "2026-12-01T04:22:50+09:00",
+      "tags": [],
+      "event": "nrw-nine-year-olds-murder-plot",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Man kann von Glück sagen, dass ein weiterer Terroranschlag vereitelt worden ist“",
+      "title_ko": "\"또 다른 테러가 저지된 것은 다행\"",
+      "summary_ko": "트리어에서 22세 테러 용의자 체포 후 경찰노조 하이코 테가츠가 경찰을 칭찬하며 크리스마스 마켓에 대한 '긴급 위협 상황'을 경고했다.",
+      "url": "https://www.welt.de/vermischtes/video6b0dc8c18ded4969bbad612a/festnahme-in-trier-man-kann-von-glueck-sagen-dass-ein-weiterer-terroranschlag-vereitelt-worden-ist.html",
+      "published": "2026-12-01T04:14:04+09:00",
+      "tags": [],
+      "event": "trier-christmas-market-terror-arrest",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Ausnahmezustand in Trier – 22-jähriger Jordanier soll Anschlag angekündigt haben",
+      "title_ko": "트리어 비상사태 – 22세 요르단인, 공격 예고 혐의",
+      "summary_ko": "트리어에서 수시간 대규모 경찰 작전과 주민 경고가 이어졌고, 오후 도심 인근에서 22세 요르단인이 체포됐다.",
+      "url": "https://www.welt.de/vermischtes/article6b0d685c8ded4969bbad5650/trier-weihnachtsmarkt-geschlossen-jordanier-22-festgenommen-erste-details-werden-bekannt.html",
+      "published": "2026-12-01T04:01:00+09:00",
+      "tags": [],
+      "event": "trier-christmas-market-terror-arrest",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Holocaust-Gedenkstätte Yad Vashem ehrt Familie von Theodor Heuss",
+      "title_ko": "야드 바솀, 테오도어 호이스 가족 기려",
+      "summary_ko": "나치 수용소에서 유대인 아동을 구한 공로로 안네마리 볼프와 딸 우르줄라 호이스가 사후 '열방의 의인'에 추서됐다.",
+      "url": "https://www.welt.de/politik/deutschland/video6b0dc2058ded4969bbad60cf/auszeichnung-in-berlin-holocaust-gedenkstaette-yad-vashem-ehrt-familie-von-theodor-heuss.html",
+      "published": "2026-12-01T03:51:24+09:00",
+      "tags": [],
+      "event": "yad-vashem-heuss-family",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Genossenschaftsbank: Finanzaufsicht tadelt Volksbank Kleverland",
+      "title_ko": "협동조합은행: 금융감독청, 폭스방크 클레버란트 질책",
+      "summary_ko": "바핀(BaFin)이 특별검사 후 이미 협동조합 부문의 지원을 받는 폭스방크의 결함을 지적했고, 은행은 자기자본을 더 쌓아야 한다.",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/genossenschaftsbank-finanzaufsicht-tadelt-volksbank-kleverland/100273698.html",
+      "published": "2026-12-01T04:53:15+09:00",
+      "tags": [
+        "business",
+        "legislation"
+      ],
+      "event": "bafin-volksbank-kleverland",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Interview: China-Insider Desmond Shum: „Es könnte sein, dass nicht Jensen Huang das Opfer ist“",
+      "title_ko": "인터뷰: 중국 전문가 데즈먼드 슈 \"피해자는 젠슨 황이 아닐 수도\"",
+      "summary_ko": "중국 재계 전문가 데즈먼드 슈가 엔비디아·메가스피드 스캔들에 대한 다른 해석을 제시한다.",
+      "url": "https://www.handelsblatt.com/politik/international/nvidia-es-koennte-sein-dass-nicht-jensen-huang-das-opfer-ist/100272860.html",
+      "published": "2026-12-01T04:30:11+09:00",
+      "tags": [
+        "business",
+        "industry",
+        "geopolitics"
+      ],
+      "event": "nvidia-megaspeed-scandal",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Energie: Einigung der Koalition bei Ökostrom und Netzpaket rückt näher – Solar-Förderung soll bleiben",
+      "title_ko": "에너지: 재생에너지·전력망 패키지 연정 합의 임박 – 태양광 지원 유지",
+      "summary_ko": "기민·기사연합과 사민당이 EEG 개정과 전력망 연결 패키지에 대해 합의에 근접했다. 소형 태양광 발전차액 지원은 과도기 동안만 유지된다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/energie-einigung-der-koalition-bei-oekostrom-und-netzpaket-rueckt-naeher/100273843.html",
+      "published": "2026-12-01T03:37:43+09:00",
+      "tags": [
+        "legislation",
+        "industry"
+      ],
+      "event": "eeg-solar-subsidy-coalition-talks",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Strom: Total könnte insolventen Solarpark-Betreiber Enerparc kaufen",
+      "title_ko": "전력: 토탈, 파산한 태양광단지 운영사 엔어파크 인수 가능성",
+      "summary_ko": "보도에 따르면 프랑스 에너지 기업 토탈이 함부르크의 엔어파크 인수에 관심이 있으며, 다른 입찰자도 있는 것으로 보인다.",
+      "url": "https://www.handelsblatt.com/unternehmen/energie/strom-total-koennte-insolventen-solarpark-betreiber-enerparc-kaufen/100273895.html",
+      "published": "2026-12-01T02:52:23+09:00",
+      "tags": [
+        "business",
+        "industry"
+      ],
+      "event": "total-enerparc-bid",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Kanzler in Rom: Merz und Meloni warnen Ukraine vor räumlicher Ausweitung des Kriegs",
+      "title_ko": "로마 방문 총리: 메르츠·멜로니, 우크라이나에 전쟁의 공간적 확대 경고",
+      "summary_ko": "우크라이나의 지중해 공격과 관련해 두 정상은 분쟁 확대를 우려하며 해상 교통로 위협을 막아야 한다고 했다.",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-merz-und-meloni-warnen-kiew-vor-raeumlicher-ausweitung-des-kriegs/100273252.html",
+      "published": "2026-12-01T02:39:35+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "merz-warns-ukraine-maritime-strikes",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Kommentar: Gaskraftwerke ohne Gasanschluss: Reiches Prestigeprojekt gerät ins Wanken",
+      "title_ko": "논평: 가스 연결 없는 가스발전소 – 라이헤 장관의 역점 사업 흔들",
+      "summary_ko": "입찰 낙찰자 한 곳이 계획된 발전소의 연료 공급 방법을 입증하지 못해 라이헤 장관에게 부담이 되고 있다.",
+      "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-kraftwerke-ohne-gas-reiches-prestigeprojekt-geraet-ins-wanken/100273660.html",
+      "published": "2026-12-01T02:38:44+09:00",
+      "tags": [
+        "industry",
+        "legislation"
+      ],
+      "event": "gas-power-plant-tender-reiche",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Deep Read: Die Marktgläubige: Wie die Parteichefin die Grünen auf einen radikal wirtschaftsnahen Kurs drehen will",
+      "title_ko": "심층: 시장 신봉자 – 녹색당 대표, 당을 친기업 노선으로 전환 시도",
+      "summary_ko": "녹색당 대표 프란치스카 브란트너가 공장·경영진을 돌며 친기업 행보를 하고 있으나 전당대회에서 강한 반발이 예상된다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/gruene-die-marktglaeubige-dreht-brantner-die-gruenen-auf-wirtschaftsliberal/100271880.html",
+      "published": "2026-12-01T02:30:25+09:00",
+      "tags": [],
+      "event": "greens-brantner-business-course",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Märkte Insight: Kommt nach dem „Trump-Put“ jetzt der „Fed-Put“?",
+      "title_ko": "시장 인사이트: '트럼프 풋' 다음은 '연준 풋'?",
+      "summary_ko": "젠슨 황의 엔비디아 복귀로 미 대통령이 증시를 진정시켰지만, 남은 문제들로 또 다른 지지 요인이 필요하다는 분석.",
+      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/markt-kommt-nach-dem-trump-put-jetzt-der-fed-put/100273074.html",
+      "published": "2026-12-01T02:25:47+09:00",
+      "tags": [
+        "stocks",
+        "monetary",
+        "forecast"
+      ],
+      "event": "nvidia-megaspeed-scandal",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Griechenland: Tausende Geflüchtete kommen binnen vier Tagen auf Kreta an",
+      "title_ko": "그리스: 나흘 새 난민 수천 명 크레타 도착",
+      "summary_ko": "크레타 난민 수용소가 과밀 상태이며 일부는 재활용 시설에 수용된 것으로 보인다.",
+      "url": "https://www.spiegel.de/ausland/griechenland-tausende-gefluechtete-kommen-binnen-vier-tagen-auf-kreta-an-a-95b9b44d-c593-422f-9135-d9728a132b16#ref=rss",
+      "published": "2026-12-01T05:15:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "crete-migrant-arrivals",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Affenversuche an Uni Bremen dürfen noch bis 2030 fortgesetzt werden",
+      "title_ko": "브레멘대 원숭이 실험, 2030년까지 지속 허용",
+      "summary_ko": "브레멘대 한 연구자가 교수 임기 종료 시까지 원숭이 실험을 할 수 있게 되면서 수십 년 분쟁이 끝나는 듯하다.",
+      "url": "https://www.spiegel.de/wissenschaft/affenversuche-an-uni-bremen-duerfen-noch-bis-2030-fortgesetzt-werden-a-0193b3e0-2521-4c80-a186-e3b72c34eb31#ref=rss",
+      "published": "2026-12-01T05:11:00+09:00",
+      "tags": [],
+      "event": "bremen-monkey-experiments",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Myanmar: Schulbus stürzt in eine Schlucht - mindestens 24 Tote",
+      "title_ko": "미얀마: 스쿨버스 협곡 추락, 최소 24명 사망",
+      "summary_ko": "위험 구간으로 알려진 산악도로에서 주말 스쿨버스가 도로를 이탈했고 사망자에 어린이도 포함됐다.",
+      "url": "https://www.spiegel.de/ausland/myanmar-schulbus-stuerzt-in-eine-schlucht-mindestens-24-tote-a-70c1cb50-5f6e-4df9-9807-1b721a29526b#ref=rss",
+      "published": "2026-12-01T04:42:00+09:00",
+      "tags": [],
+      "event": "myanmar-school-bus-crash",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Hunter Schafer ist »so glücklich« über geschlechtsangleichende OP",
+      "title_ko": "헌터 섀퍼, 성확정 수술에 \"너무 행복\"",
+      "summary_ko": "배우 헌터 섀퍼가 수술에 대해 '삶의 질의 엄청난 향상'이라고 밝혔다.",
+      "url": "https://www.spiegel.de/panorama/leute/hunter-schafer-ist-so-gluecklich-ueber-geschlechtsangleichende-op-a-4de38d5a-ba78-4d54-8bba-8c765d3daa31#ref=rss",
+      "published": "2026-12-01T04:41:00+09:00",
+      "tags": [],
+      "event": "hunter-schafer-surgery",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "MS »Amadea«: Das »Traumschiff« muss in die Werft",
+      "title_ko": "MS 아마데아: '꿈의 배' 조선소행",
+      "summary_ko": "기술적 문제로 노르웨이행 크루즈 운항이 중단됐다.",
+      "url": "https://www.spiegel.de/panorama/ms-amadea-das-traumschiff-muss-in-die-werft-a-a2fb23a4-da55-4f3c-b860-efa2562cc52f#ref=rss",
+      "published": "2026-12-01T04:08:00+09:00",
+      "tags": [],
+      "event": "ms-amadea-repair",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Trier: Student aus Jordanien - Kommilitonen machten Polizei auf Video von ihm aufmerksam",
+      "title_ko": "트리어: 요르단 출신 학생 – 동료 학생들이 영상 신고",
+      "summary_ko": "요르단 교환학생이 자살 테러를 계획한 것으로 보이며, 슈피겔에 따르면 동료 학생들이 의심스러운 영상을 발견했다.",
+      "url": "https://www.spiegel.de/panorama/justiz/trier-student-aus-jordanien-kommilitonen-machten-polizei-auf-video-von-ihm-aufmerksam-a-5b38289b-19c5-49a2-8164-5ca010432fa5#ref=rss",
+      "published": "2026-12-01T03:59:00+09:00",
+      "tags": [],
+      "event": "trier-christmas-market-terror-arrest",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Polen: Präsident Karol Nawrocki blockiert Lockerung des Abtreibungsrechts",
+      "title_ko": "폴란드: 나브로츠키 대통령, 낙태법 완화 저지",
+      "summary_ko": "낙태 부분 비범죄화 법안이 대통령 거부권으로 무산돼 정부의 핵심 공약 이행이 막혔다.",
+      "url": "https://www.spiegel.de/ausland/polen-praesident-karol-nawrocki-blockiert-lockerung-des-abtreibungsrechts-a-009dde9c-f6e7-4ec3-bb91-d67da6946e9e#ref=rss",
+      "published": "2026-12-01T03:53:00+09:00",
+      "tags": [
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "poland-abortion-law-veto",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Estland schließt letzte Grenzübergänge nach Russland",
+      "title_ko": "에스토니아, 러시아와의 마지막 국경검문소 폐쇄",
+      "summary_ko": "남아 있던 3곳의 국경검문소가 닫혔다. 핀란드는 2023년 12월 이미 국경을 닫았고 라트비아 경유 입국은 아직 가능하다.",
+      "url": "https://www.spiegel.de/ausland/estland-schliesst-letzte-grenzuebergaenge-nach-russland-a-005c690b-0354-40a3-b1f7-5d7bb3d9ef1f#ref=rss",
+      "published": "2026-12-01T03:45:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "estonia-closes-russia-border",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Neurobiologie: Affenversuche an der Universität Bremen werden noch bis 2030 fortgesetzt",
+      "title_ko": "신경생물학: 브레멘대 원숭이 실험 2030년까지 계속",
+      "summary_ko": "브레멘대 신경생물학자가 교수 임기 종료 시까지 원숭이 실험을 할 수 있게 됐다. 영장류 연구는 수년째 논란이다.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/bremen-affenversuche-duerfen-noch-bis-2030-fortgesetzt-werden-201732195.html",
+      "published": "2026-12-01T06:06:58+09:00",
+      "tags": [],
+      "event": "bremen-monkey-experiments",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Kompromiss gefunden?: In der Brandmauer-Frage geht ein Riss durch die FDP",
+      "title_ko": "타협?: '방화벽' 문제로 FDP 내부 균열",
+      "summary_ko": "FDP 일부는 AfD 제안에 더 개방적이기를 원하고 다른 이들은 단호히 반대한다.",
+      "url": "https://www.faz.net/aktuell/politik/inland/verhaeltnis-zur-afd-die-fdp-streitet-ueber-die-brandmauer-201729865.html",
+      "published": "2026-12-01T05:47:17+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-firewall-fdp-bsw",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Umgang mit der AfD: Der Eiertanz um die Brandmauer",
+      "title_ko": "AfD 대응: '방화벽'을 둘러싼 갈팡질팡",
+      "summary_ko": "BSW와 FDP는 AfD 배제를 깼고 CDU는 신뢰의 함정에 머물러 있다는 논평.",
+      "url": "https://www.faz.net/aktuell/politik/inland/der-eiertanz-um-die-brandmauer-zur-afd-201730532.html",
+      "published": "2026-12-01T05:47:02+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-firewall-fdp-bsw",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Erneuerbares-Energien-Gesetz: Friendly fire in der Energiepolitik",
+      "title_ko": "재생에너지법(EEG): 에너지 정책의 '아군 사격'",
+      "summary_ko": "연정 내 조율·소통이 엉망이며 태양광·바이오가스 지원에서 여당 교섭단체들이 정부를 흔들고 있다는 논평.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eeg-reform-friendly-fire-in-der-energiepolitik-201732141.html",
+      "published": "2026-12-01T04:58:02+09:00",
+      "tags": [
+        "legislation",
+        "industry"
+      ],
+      "event": "eeg-solar-subsidy-coalition-talks",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Liveblog Ukrainekrieg: Merz gegen ukrainische Angriffe in der Ostsee",
+      "title_ko": "우크라이나전 라이브블로그: 메르츠, 우크라이나의 발트해 공격에 반대",
+      "summary_ko": "메르츠 \"정당할 수는 있지만 우리는 원하지 않는다\"; 에스토니아 대러 국경검문소 폐쇄; 젤렌스키, 스페인 새 정부 지원 기대.",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-merz-gegen-ukrainische-angriffe-in-der-ostsee-faz-110683325.html",
+      "published": "2026-12-01T04:46:45+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "merz-warns-ukraine-maritime-strikes",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Auflösung von Unternehmenssammlungen: Kunst im Büro? Nicht mehr zeitgemäß!",
+      "title_ko": "기업 소장품 해체: 사무실의 미술품? 더 이상 시대에 맞지 않다",
+      "summary_ko": "바이엘에 이어 에보닉과 독일경제문화협회도 소장품을 경매에 부친다.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/auktionen-in-koeln-warum-stossen-unternehmen-wie-bayer-oder-evonik-ihre-kunstsammlungen-ab-201708586.html",
+      "published": "2026-12-01T04:31:05+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "corporate-art-collections-sale",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Hessen und Frankfurt 1946: Mit Adenauer, Löbe und Heuss auf dem Weg in eine neue Zeit",
+      "title_ko": "1946년 헤센과 프랑크푸르트: 아데나워·뢰베·호이스와 새 시대로",
+      "summary_ko": "80년 전 헤센 주민들이 신생 주 헌법을 국민투표에 부쳤고 프랑크푸르트 지방정치가 형성됐다.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/hessens-verfassung-vor-80-jahren-frankfurt-zwischen-neuanfang-und-parteienstreit-201694927.html",
+      "published": "2026-12-01T04:17:47+09:00",
+      "tags": [],
+      "event": "hesse-constitution-80-years",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Frankfurt-Marathon: Kleider im Müll statt im Recycling",
+      "title_ko": "프랑크푸르트 마라톤: 재활용 대신 쓰레기통으로 간 옷",
+      "summary_ko": "'친환경'을 내세운 마라톤의 의류 재활용이 차질을 빚었다.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-marathon-textilien-landen-im-restmuell-statt-wie-angekuendigt-im-recycling-201672576.html",
+      "published": "2026-12-01T04:02:18+09:00",
+      "tags": [],
+      "event": "frankfurt-marathon-textile-recycling",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Rüstung: US-Kampfjets kommen auch vom Niederrhein",
+      "title_ko": "방산: 미국 전투기, 니더라인에서도 생산",
+      "summary_ko": "라인메탈이 베제 공항 인근에서 스텔스기 동체 부품을 생산하며 피스토리우스 국방장관을 맞았다.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/f-35-weeze-rheinmetall-pistorius-papperger-li.3586892",
+      "published": "2026-12-01T01:26:15+09:00",
+      "tags": [
+        "industry",
+        "geopolitics"
+      ],
+      "event": "rheinmetall-weeze-fighter-parts",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "USA: Iran soll Musks Satelliten für Angriffe auf US-Soldaten genutzt haben",
+      "title_ko": "미국: 이란, 머스크 위성으로 미군 공격했나",
+      "summary_ko": "워싱턴포스트 보도에 따르면 이란이 스타링크를 이용해 미군을 공격했으며, 스페이스X는 이를 강하게 부인했다.",
+      "url": "https://www.sueddeutsche.de/politik/iran-starlink-musk-space-x-ukraine-li.3588312",
+      "published": "2026-12-01T01:16:31+09:00",
+      "tags": [
+        "geopolitics",
+        "industry"
+      ],
+      "event": "iran-starlink-attacks-report",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Faber-Castell: Der Herr der Stifte",
+      "title_ko": "파버카스텔: 연필의 주인",
+      "summary_ko": "파버카스텔 신임 CEO가 265년 된 회사를 키우면서 소유주 가문을 자극하지 않아야 하는 과제를 안았다.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/faber-castell-taro-nordheider-stifthersteller-familienunternehmen-li.3587077",
+      "published": "2026-12-01T01:15:00+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "faber-castell-new-ceo",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Heizen: Fernwärmeversorger erhöhen die Grundpreise",
+      "title_ko": "난방: 지역난방 업체들, 기본요금 인상",
+      "summary_ko": "업체들은 이를 열(난방)망 투자 재원으로도 쓰며, 소비자가 과도한 고정비에 대응하기 어려워질 수 있다.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/fernwaerme-2026-grundpreis-heizen-katherina-reiche-li.3586610",
+      "published": "2026-12-01T01:14:00+09:00",
+      "tags": [
+        "business",
+        "industry"
+      ],
+      "event": "district-heating-price-hike",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Podcast „Und nun zum Sport“: Bayern, BVB, Freiburg: Nanu, plötzlich ist die Bundesliga spannend!",
+      "title_ko": "팟캐스트 '그리고 이제 스포츠': 분데스리가, 갑자기 흥미진진",
+      "summary_ko": "바이에른 공격진 대거 이탈, 도르트문트·프라이부르크 심판 판정 불만 등 라운드 리뷰.",
+      "url": "https://www.sueddeutsche.de/sport/podcast-und-nun-zum-sport-bundesliga-fc-bayern-li.3588270",
+      "published": "2026-12-01T01:00:33+09:00",
+      "tags": [],
+      "event": "bundesliga-matchday-review",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Privatleben von Manuel Neuer: Manuel Neuer macht sich auf den letzten Karrieremetern zu einer Figur für „Bunte“ und „Gala“",
+      "title_ko": "마누엘 노이어 사생활: 커리어 막바지 가십지 인물로",
+      "summary_ko": "둘째 출산 직후 브라질로 떠나 비판을 받고 있다.",
+      "url": "https://www.sueddeutsche.de/sport/manuel-neuer-brasilien-ehefrau-wochenbett-kommentar-li.3588319",
+      "published": "2026-12-01T00:22:35+09:00",
+      "tags": [],
+      "event": "neuer-private-life",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Schweiz: Freiheit bedeutet mehr, als nach Lust und Laune zu böllern",
+      "title_ko": "스위스: 자유는 마음대로 폭죽을 터뜨리는 것 이상이다",
+      "summary_ko": "스위스 유권자들이 불꽃놀이 금지가 과도한 제한이 아니라고 결정했다는 논평.",
+      "url": "https://www.sueddeutsche.de/meinung/schweiz-feuerwerksverbot-volksabstimmung-kommentar-boellerverbot-li.3588247",
+      "published": "2026-12-01T00:12:05+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "swiss-fireworks-ban-vote",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Oper: Wir sind Tote auf Urlaub",
+      "title_ko": "오페라: 우리는 휴가 중인 망자들",
+      "summary_ko": "뉘른베르크 국립극장의 마피아 오페라 '코사 노스트라' 리뷰.",
+      "url": "https://www.sueddeutsche.de/kultur/cosa-nostra-nuernberg-falcone-borsellino-mafia-li.3586278",
+      "published": "2026-12-01T00:06:50+09:00",
+      "tags": [],
+      "event": "nuremberg-cosa-nostra-opera",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "WM-Qualifikation: Steigerung zu spät: Basketballer verlieren gegen Polen",
+      "title_ko": "월드컵 예선: 너무 늦은 반격 – 농구대표팀, 폴란드에 패배",
+      "summary_ko": "독일 농구대표팀이 폴란드에 졌다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-11/30/steigerung-zu-spaet-basketballer-verlieren-gegen-polen",
+      "published": "2026-12-01T05:37:48+09:00",
+      "tags": [],
+      "event": "germany-basketball-loss-poland",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Raumfahrt: Deutsches Startup kündigt Entwicklung von Schwerlastrakete fürs All an",
+      "title_ko": "우주: 독일 스타트업, 대형 발사체 개발 발표",
+      "summary_ko": "이자르 에어로스페이스가 대형 발사체를 개발할 계획이며, 군사 분야 수요가 크다고 밝혔다.",
+      "url": "https://www.zeit.de/wissenschaft/2026-11/isar-aerospace-spectrum-super-heavy-rakete-starship-satelliten-militaer",
+      "published": "2026-12-01T05:30:36+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "isar-aerospace-heavy-rocket",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Großeinsatz: «Mulmiges Gefühl» – Festnahme nach Gefahrenlage in Trier",
+      "title_ko": "대규모 출동: \"찜찜한 기분\" – 트리어 위험 상황 후 체포",
+      "summary_ko": "트리어 위험 상황 이후 체포가 이뤄졌다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-11/30/gefaehrdungslage-in-trier-polizei-sucht-nach-person",
+      "published": "2026-12-01T05:27:42+09:00",
+      "tags": [],
+      "event": "trier-christmas-market-terror-arrest",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Naturkatastrophe: Erdbeben der Stärke 6,8 erschüttert Südmexiko",
+      "title_ko": "자연재해: 멕시코 남부 규모 6.8 지진",
+      "summary_ko": "멕시코 남부에서 규모 6.8 지진이 발생했다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-11/30/erdbeben-der-staerke-6-8-erschuettert-suedmexiko",
+      "published": "2026-12-01T05:00:30+09:00",
+      "tags": [],
+      "event": "mexico-earthquake",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Internationaler Strafgerichtshof: Duterte versprach zu töten. Er hielt sein Wort",
+      "title_ko": "국제형사재판소: 두테르테는 죽이겠다고 약속했고, 지켰다",
+      "summary_ko": "'마약과의 전쟁'으로 수만 명을 숨지게 한 두테르테 전 필리핀 대통령이 재판을 받는다.",
+      "url": "https://www.zeit.de/politik/ausland/2026-11/internationaler-strafgerichtshof-prozess-philippinen-rodrigo-duterte",
+      "published": "2026-12-01T04:55:15+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "duterte-icc-trial",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Handball-Bundesliga: Wieder 14 Gidsel-Tore: Füchse siegen klar gegen Hannover",
+      "title_ko": "핸드볼 분데스리가: 기젤 또 14골 – 퓌크세, 하노버에 완승",
+      "summary_ko": "퓌크세 베를린이 하노버를 꺾었고 기젤이 14골을 넣었다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-11/30/wieder-14-gidsel-tore-fuechse-siegen-klar-gegen-hannover",
+      "published": "2026-12-01T04:43:37+09:00",
+      "tags": [],
+      "event": "handball-fuechse-hannover",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Zukunft der Demokratie: Der Staat als Automat",
+      "title_ko": "민주주의의 미래: 자동기계로서의 국가",
+      "summary_ko": "함부르크의 전문가 그룹은 더 나은 IT와 사법부의 소셜미디어 활동 확대로 법치를 포퓰리스트로부터 보호할 수 있다고 본다.",
+      "url": "https://www.zeit.de/hamburg/2026-11/zukunft-demokratie-rechtsstandort-hamburg-verein",
+      "published": "2026-12-01T04:40:45+09:00",
+      "tags": [],
+      "event": "rule-of-law-digital-defense",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Militärzeremonie: Was ist ein Großer Zapfenstreich?",
+      "title_ko": "군 의식: '대규모 귀영 의식(그로서 차펜슈트라이히)'이란?",
+      "summary_ko": "그로서 차펜슈트라이히가 무엇인지 설명하는 기사. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-11/30/was-ist-ein-grosser-zapfenstreich",
+      "published": "2026-12-01T04:34:37+09:00",
+      "tags": [],
+      "event": "grosser-zapfenstreich-explainer",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "trier-christmas-market-terror-arrest",
+      "title_ko": "트리어 '위험 상황': 경찰, 남성 체포",
+      "sources": [
+        "ZDF heute",
+        "WELT",
+        "Der Spiegel",
+        "Die Zeit"
+      ],
+      "count": 6
+    },
+    {
+      "event": "afd-firewall-fdp-bsw",
+      "title_ko": "BSW와 FDP, AfD '방화벽' 계속 허물어 – CDU도 일부 무너뜨려",
+      "sources": [
+        "Deutsche Welle",
+        "WELT",
+        "FAZ"
+      ],
+      "count": 5
+    },
+    {
+      "event": "eeg-solar-subsidy-coalition-talks",
+      "title_ko": "태양광 발전 지원 합의, 연정 내에서 여전히 논란인 듯",
+      "sources": [
+        "ARD Tagesschau",
+        "Handelsblatt",
+        "FAZ"
+      ],
+      "count": 3
+    },
+    {
+      "event": "spain-election-right-wins",
+      "title_ko": "산체스의 패배: 스페인, '생존의 달인'을 퇴진시키다",
+      "sources": [
+        "ARD Tagesschau",
+        "Deutsche Welle",
+        "n-tv"
+      ],
+      "count": 3
+    },
+    {
+      "event": "poland-abortion-law-veto",
+      "title_ko": "폴란드 나브로츠키 대통령, 낙태법 완화 저지",
+      "sources": [
+        "ARD Tagesschau",
+        "Der Spiegel"
+      ],
+      "count": 2
+    },
+    {
+      "event": "gaza-international-force-approved",
+      "title_ko": "이스라엘, 가자지구 국제평화유지군 주둔 처음으로 승인",
+      "sources": [
+        "ARD Tagesschau",
+        "Deutsche Welle"
+      ],
+      "count": 2
+    },
+    {
+      "event": "germany-basketball-loss-poland",
+      "title_ko": "주요 스타 다수 결장: 독일 농구대표팀, 근소한 패배로 A매치 시즌 마감",
+      "sources": [
+        "n-tv",
+        "Die Zeit"
+      ],
+      "count": 2
+    },
+    {
+      "event": "nrw-nine-year-olds-murder-plot",
+      "title_ko": "왓츠앱으로 계획: 9세 아이들이 같은 반 친구 살해 모의",
+      "sources": [
+        "n-tv",
+        "WELT"
+      ],
+      "count": 2
+    },
+    {
+      "event": "merz-warns-ukraine-maritime-strikes",
+      "title_ko": "로마 방문 총리: 메르츠·멜로니, 우크라이나에 전쟁의 공간적 확대 경고",
+      "sources": [
+        "Handelsblatt",
+        "FAZ"
+      ],
+      "count": 2
+    },
+    {
+      "event": "bremen-monkey-experiments",
+      "title_ko": "브레멘대 원숭이 실험, 2030년까지 지속 허용",
+      "sources": [
+        "Der Spiegel",
+        "FAZ"
+      ],
+      "count": 2
+    },
+    {
+      "event": "nvidia-megaspeed-scandal",
+      "title_ko": "인터뷰: 중국 전문가 데즈먼드 슈 \"피해자는 젠슨 황이 아닐 수도\"",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 2
+    },
+    {
+      "event": "tagesschau-100s-bulletin",
+      "title_ko": "타게스샤우 100초 뉴스",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "tagesschau-20h-bulletin",
+      "title_ko": "타게스샤우 20시 뉴스",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "icc-judges-election",
+      "title_ko": "국제형사재판소(ICC), 제재 압박 속 새 재판관 선출",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "tagesschau-sign-language",
+      "title_ko": "수어 타게스샤우",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "white-house-christmas-decor",
+      "title_ko": "멜라니아 트럼프의 백악관 크리스마스 장식",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "thuringia-school-principal",
+      "title_ko": "튀링겐의 한 교장이 학교를 바꾸는 방법",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "georgia-eu-protests",
+      "title_ko": "조지아 국민들이 분노하는 이유",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "east-german-mayor-gelsenkirchen",
+      "title_ko": "동독 출신이 서독 도시를 이끌다: \"쉬운 건 누구나 할 수 있다\"",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "west-bank-settler-attack-german-reporters",
+      "title_ko": "요르단강 서안: 독일 언론 기자들, 정착민에게 공격당해",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ukraine-war-live",
+      "title_ko": "우크라이나 전쟁 최신 소식",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "africa-hiv-us-aid-cuts",
+      "title_ko": "아프리카 HIV: 미국 지원 삭감이 수십 년의 진전을 무너뜨리나",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "kabayel-boxing-title",
+      "title_ko": "아기트 카바엘: 독일과 쿠르디스탄을 위한 복싱 세계챔피언",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ulay-exhibition-berlin",
+      "title_ko": "울라이: 미술품 절도에서 신체 예술로",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "drc-ebola-outbreak",
+      "title_ko": "콩고민주공화국 최악의 에볼라 유행, 사망자 6000명",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "populism-vs-science",
+      "title_ko": "증거 대신 직감: 포퓰리즘이 과학을 위협하는 이유",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "chess-world-championship",
+      "title_ko": "세계챔피언 몰락: \"구케시가 내가 본 적 없는 수를 뒀다\"",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "porzingis-career-halt",
+      "title_ko": "포르징기스 커리어 중단: 농구 거인의 미스터리한 추락",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "premier-league-var-row",
+      "title_ko": "VAR 논란과 맨시티 규정 위반: 프리미어리그를 걱정하는 잉글랜드",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "israel-government-formation-stalemate",
+      "title_ko": "협상 교착: 아이젠코트, 네타냐후 당의 정부 구성 방해 비판",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "russia-front-troop-supply",
+      "title_ko": "라이스너의 전선 분석: \"진격한 러시아군, 굶주림·추위로 사망\"",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "sweden-kristersson-reelected",
+      "title_ko": "크리스테르손, 스웨덴 총리 유임 – '성장과 번영' 약속",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "merz-respect-pension-satire",
+      "title_ko": "'존중 연금'은 따뜻한 악수로 지급된다",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "yad-vashem-heuss-family",
+      "title_ko": "야드 바솀, 테오도어 호이스 가족 기려",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "bafin-volksbank-kleverland",
+      "title_ko": "협동조합은행: 금융감독청, 폭스방크 클레버란트 질책",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "total-enerparc-bid",
+      "title_ko": "전력: 토탈, 파산한 태양광단지 운영사 엔어파크 인수 가능성",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "gas-power-plant-tender-reiche",
+      "title_ko": "논평: 가스 연결 없는 가스발전소 – 라이헤 장관의 역점 사업 흔들",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "greens-brantner-business-course",
+      "title_ko": "심층: 시장 신봉자 – 녹색당 대표, 당을 친기업 노선으로 전환 시도",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "crete-migrant-arrivals",
+      "title_ko": "그리스: 나흘 새 난민 수천 명 크레타 도착",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "myanmar-school-bus-crash",
+      "title_ko": "미얀마: 스쿨버스 협곡 추락, 최소 24명 사망",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "hunter-schafer-surgery",
+      "title_ko": "헌터 섀퍼, 성확정 수술에 \"너무 행복\"",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ms-amadea-repair",
+      "title_ko": "MS 아마데아: '꿈의 배' 조선소행",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "estonia-closes-russia-border",
+      "title_ko": "에스토니아, 러시아와의 마지막 국경검문소 폐쇄",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "corporate-art-collections-sale",
+      "title_ko": "기업 소장품 해체: 사무실의 미술품? 더 이상 시대에 맞지 않다",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "hesse-constitution-80-years",
+      "title_ko": "1946년 헤센과 프랑크푸르트: 아데나워·뢰베·호이스와 새 시대로",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "frankfurt-marathon-textile-recycling",
+      "title_ko": "프랑크푸르트 마라톤: 재활용 대신 쓰레기통으로 간 옷",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "rheinmetall-weeze-fighter-parts",
+      "title_ko": "방산: 미국 전투기, 니더라인에서도 생산",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "iran-starlink-attacks-report",
+      "title_ko": "미국: 이란, 머스크 위성으로 미군 공격했나",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "faber-castell-new-ceo",
+      "title_ko": "파버카스텔: 연필의 주인",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "district-heating-price-hike",
+      "title_ko": "난방: 지역난방 업체들, 기본요금 인상",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "bundesliga-matchday-review",
+      "title_ko": "팟캐스트 '그리고 이제 스포츠': 분데스리가, 갑자기 흥미진진",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "neuer-private-life",
+      "title_ko": "마누엘 노이어 사생활: 커리어 막바지 가십지 인물로",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "swiss-fireworks-ban-vote",
+      "title_ko": "스위스: 자유는 마음대로 폭죽을 터뜨리는 것 이상이다",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "nuremberg-cosa-nostra-opera",
+      "title_ko": "오페라: 우리는 휴가 중인 망자들",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "isar-aerospace-heavy-rocket",
+      "title_ko": "우주: 독일 스타트업, 대형 발사체 개발 발표",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "mexico-earthquake",
+      "title_ko": "자연재해: 멕시코 남부 규모 6.8 지진",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "duterte-icc-trial",
+      "title_ko": "국제형사재판소: 두테르테는 죽이겠다고 약속했고, 지켰다",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "handball-fuechse-hannover",
+      "title_ko": "핸드볼 분데스리가: 기젤 또 14골 – 퓌크세, 하노버에 완승",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "rule-of-law-digital-defense",
+      "title_ko": "민주주의의 미래: 자동기계로서의 국가",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "grosser-zapfenstreich-explainer",
+      "title_ko": "군 의식: '대규모 귀영 의식(그로서 차펜슈트라이히)'이란?",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    }
+  ],
+  "unavailable_sources": []
+}
