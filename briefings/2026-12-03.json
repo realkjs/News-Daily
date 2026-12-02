@@ -1,0 +1,1939 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03 06:20 KST",
+ "essence": {
+  "headline": "전쟁은 끝낼 합의 없이 넓어진다 — 트럼프는 '전쟁을 끝내는 데 이란과의 합의가 필요 없다'고 했고(CBS), 호르무즈에선 LNG선·유조선 피격이 관영 매체로 전해졌다(CCTV·CGTN 관영, 제목). 루비오는 우크라이나 전쟁이 다른 나라로 번질 위험을 경고했고(WaPo·FT) 같은 날 러시아 드론이 키이우 독일 대사관 앞에 떨어졌다(Le Monde·n-tv). 젠슨 황은 칩의 중국 유출을 선서 하에 인정했고(franceinfo·FT), '오마하의 현인' 버핏이 96세로 떠났다(NBC·NYT).",
+  "derivation": {
+   "assumptions": "통념 1: 전쟁은 결국 합의로 끝난다(🔎 트럼프는 이란과의 전쟁을 끝내는 데 합의가 필요 없다고 했고, 재무부는 '경제적 추방자 작전' 100일의 효과를 강조했다(CBS·WaPo)). 통념 2: 나토 영토는 전쟁 밖에 있다(🔎 루비오는 확산 위험이 커진다고 경고했고, 드론은 키이우 독일 대사관 바로 앞에 떨어졌으며(Le Monde), 에스토니아 방산공장엔 사보타주 시도가 또 있었다(Meduza)). 통념 3: 엔비디아 사태는 개인 스캔들이다(🔎 황은 칩의 중국 우회 유출을 인정했고 법무부는 소환장을 보냈다(franceinfo·ABC)). 왜 다들 '버핏 이후'를 시장 사건으로만 보는가 — Japan Times는 그의 투자가 일본 종합상사에 세계 자금을 끌어왔다고 썼다.",
+   "decomposition": "이란·걸프: 합의 불필요(CBS), 압박 100일(WaPo), UBL 차단(Reuters), LNG선·유조선(CCTV·CGTN 관영), 그림자 선단의 이란 연관(BBC), 리야드 폭발음(CGTN 관영), 사우디-카타르 협정(닛케이), 쿠웨이트 드론 조사(AP·WaPo), 이란 ICBM(n-tv·i24NEWS). 러-나토: 루비오 경고(WaPo·FT·DW·연합뉴스), 키이우 대사관(n-tv·Le Monde·Meduza·WELT), 하르키우(AP·Reuters), 외교관 철수 촉구(연합뉴스), 페스코프(Interfax), 배상 거부(CCTV 관영), 에스토니아(Rossiya 24 관영·Meduza), 디젤 무산(FT), 앵발리드 드론(Le Figaro). 엔비디아: franceinfo·FT·NBC·DW·ABC·CBS·NYT·Reuters·CNBC·SZ·Handelsblatt. 버핏: NBC·NYT·CNBC·FT·BFMTV·SZ·Japan Times·TV도쿄. 우주: WaPo·ARD·Japan Times·Kommersant·인민일보(관영); 동중국해: SCMP·Japan Times·테레비아사히. 이스라엘: Ynet·i24NEWS·Haaretz·WaPo·테레비아사히·Kommersant·franceinfo. 북중: NBC·SBS·연합뉴스·경향신문·FNN·마이니치·한국경제TV. 금리·코인: Reuters·CNBC·Bloomberg·TV도쿄·TBS·닛케이·YTN·RBC. AI·사이버: BBC·Guardian·Jerusalem Post·닛케이·Libération·SCMP·Le Figaro·Handelsblatt·BFMTV·Reuters·TV도쿄. 에너지: ZDF·ARD·FAZ·n-tv·Le Monde·신화(관영).",
+   "rebuild": "🔎 재조립: 복수 출처로 단단한 사실은 ① 버핏 별세(10개 매체 이상), ② 황 CEO의 중국 유출 인정과 법무부 소환장(franceinfo·FT·NBC·ABC 등), ③ 키이우 독일 대사관 인근 드론 피격(독일 매체 다수·Le Monde·Meduza), ④ 루비오의 확전 경고(WaPo·FT·DW·연합뉴스), ⑤ 중국 우주무기 시험 보도(WaPo·ARD·Japan Times·Kommersant)다. 트럼프의 '합의 불필요'는 CBS 단일, 호르무즈 피격 2건은 관영 매체(CCTV·CGTN)의 제목 보도, 연준 인상 전망은 Reuters 단일(제목)이다. 근본 요소로 다시 쌓으면 — 미국은 이란에 협상 대신 경제 봉쇄를 택했고, 러시아의 압박은 나토 회원국 공관·방산시설로 다가오며, 그 사이 기술 패권의 핵심(엔비디아 칩)이 경쟁국으로 새고 있었다(해석). 반론: 이스라엘 정권 교체 임박과 EU의 가스 저장 의무 완화는 위기 대응 수위가 낮아지는 신호다."
+  }
+ },
+ "fishbone": {
+  "head": "전쟁은 끝낼 합의 없이 넓어진다 — 트럼프 '이란과 합의 불필요', 루비오 확전 경고·키이우 독일 대사관 앞 드론, 황의 칩 중국 유출 인정, 버핏 별세",
+  "bones": [
+   {
+    "field": "industry",
+    "items": [
+     {
+      "id": "n1",
+      "label": "황, 칩 중국 우회 유출 선서 하 인정",
+      "country": "fr"
+     },
+     {
+      "id": "n2",
+      "label": "법무부, 엔비디아에 칩 밀수 소환장",
+      "country": "us"
+     },
+     {
+      "id": "n3",
+      "label": "폭스콘 랜섬웨어 24억 엔 요구",
+      "country": "jp"
+     },
+     {
+      "id": "n4",
+      "label": "애로-4 첫 비행시험 성공",
+      "country": "il"
+     }
+    ]
+   },
+   {
+    "field": "business",
+    "items": [
+     {
+      "id": "n5",
+      "label": "워런 버핏 96세 별세",
+      "country": "us"
+     },
+     {
+      "id": "n6",
+      "label": "오픈AI 'Dots' 유럽 출시",
+      "country": "fr"
+     },
+     {
+      "id": "n7",
+      "label": "비즈니스 인사이더, AI로 25% 감원",
+      "country": "uk"
+     }
+    ]
+   },
+   {
+    "field": "stocks",
+    "items": [
+     {
+      "id": "n8",
+      "label": "나스닥, 엔비디아 부진에 하락",
+      "country": "us"
+     },
+     {
+      "id": "n9",
+      "label": "美 MMF 사상 최대 8.52조 달러",
+      "country": "us"
+     },
+     {
+      "id": "n10",
+      "label": "美 거래소 23시간 거래 시작",
+      "country": "us"
+     }
+    ]
+   },
+   {
+    "field": "crypto",
+    "items": [
+     {
+      "id": "n11",
+      "label": "러 재무부, USDT 거래 부가세 22% 폐지안",
+      "country": "ru"
+     }
+    ]
+   },
+   {
+    "field": "monetary",
+    "items": [
+     {
+      "id": "n12",
+      "label": "Reuters '연준, 이달·내년 초 인상'(단일)",
+      "country": "uk"
+     },
+     {
+      "id": "n13",
+      "label": "엔화 161엔대·미일 재무장관 회담",
+      "country": "jp"
+     },
+     {
+      "id": "n14",
+      "label": "美 재무부 '이란 압박 100일 효과'",
+      "country": "us"
+     },
+     {
+      "id": "n15",
+      "label": "韓 예산 825조 사상 최대",
+      "country": "kr"
+     }
+    ]
+   },
+   {
+    "field": "legislation",
+    "items": [
+     {
+      "id": "n16",
+      "label": "이스라엘 정부 구성 시한 4일·병역 이견",
+      "country": "il"
+     },
+     {
+      "id": "n17",
+      "label": "獨 유류가 상한제 의결(연 10~15유로)",
+      "country": "de"
+     },
+     {
+      "id": "n18",
+      "label": "EU, AI 누드화 앱 판매 금지",
+      "country": "fr"
+     },
+     {
+      "id": "n19",
+      "label": "러트닉 상원 증언 예정",
+      "country": "us"
+     }
+    ]
+   },
+   {
+    "field": "forecast",
+    "items": [
+     {
+      "id": "n20",
+      "label": "루비오 '트럼프, 북미회담 간절히 원하지 않아'",
+      "country": "kr"
+     },
+     {
+      "id": "n21",
+      "label": "김정은 '핵보유 묵인' 해석 속 귀국",
+      "country": "kr"
+     },
+     {
+      "id": "n22",
+      "label": "EU, 고정 가스 저장 목표 폐지 추진",
+      "country": "de"
+     }
+    ]
+   },
+   {
+    "field": "geopolitics",
+    "items": [
+     {
+      "id": "n23",
+      "label": "트럼프 '이란과 합의 없이 전쟁 끝낼 수 있어'",
+      "country": "us"
+     },
+     {
+      "id": "n24",
+      "label": "호르무즈 LNG선·유조선 피격(관영)",
+      "country": "cn"
+     },
+     {
+      "id": "n25",
+      "label": "루비오 '우크라전 확산 위험 커져'",
+      "country": "us"
+     },
+     {
+      "id": "n26",
+      "label": "러 드론, 키이우 독일 대사관 앞 추락",
+      "country": "de"
+     },
+     {
+      "id": "n27",
+      "label": "中 우주무기 시험·동중국해 공중 순찰",
+      "country": "jp"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from": "n23",
+    "to": "n14",
+    "from_label": "트럼프 '이란과 합의 없이 전쟁 끝낼 수 있어'",
+    "to_label": "美 재무부 '이란 압박 100일 효과'",
+    "logic": "CBS는 트럼프가 이란과의 합의를 더는 추구하지 않는다고 썼고, WaPo는 재무부가 '경제적 추방자 작전' 100일의 효과를 강조했다고 썼다 — 협상 대신 경제 봉쇄로 끝내겠다는 노선(원문 병치·해석)."
+   },
+   {
+    "from": "n23",
+    "to": "n24",
+    "from_label": "트럼프 '이란과 합의 없이 전쟁 끝낼 수 있어'",
+    "to_label": "호르무즈 LNG선·유조선 피격(관영)",
+    "logic": "🔎 병치: 합의 불필요 발언(CBS)과 같은 날 호르무즈 LNG선·유조선 피격 보도(CCTV·CGTN 관영, 제목) — 해상 교전은 이어진다(해석)."
+   },
+   {
+    "from": "n25",
+    "to": "n26",
+    "from_label": "루비오 '우크라전 확산 위험 커져'",
+    "to_label": "러 드론, 키이우 독일 대사관 앞 추락",
+    "logic": "WaPo·FT는 루비오가 우크라이나 전쟁의 확산 위험이 커진다고 경고했다고 썼고, 같은 날 러시아 드론이 키이우 독일 대사관 앞에 떨어졌다(Le Monde·n-tv) — 나토 회원국 공관이 사정권에 들어왔다(병치)."
+   },
+   {
+    "from": "n1",
+    "to": "n2",
+    "from_label": "황, 칩 중국 우회 유출 선서 하 인정",
+    "to_label": "법무부, 엔비디아에 칩 밀수 소환장",
+    "logic": "franceinfo는 황이 칩의 중국 우회 유출을 선서 하에 인정했다고 썼고, ABC는 엔비디아가 칩 밀수 의혹 수사 중인 법무부로부터 소환장을 받았다고 썼다(원문 연결)."
+   },
+   {
+    "from": "n2",
+    "to": "n19",
+    "from_label": "법무부, 엔비디아에 칩 밀수 소환장",
+    "to_label": "러트닉 상원 증언 예정",
+    "logic": "CBS는 러트닉이 황의 증언 몇 시간 뒤 상원 증언 일정을 잡았다고 썼다 — 조사가 기업에서 행정부(상무부)로 넓어진다(원문 연결)."
+   },
+   {
+    "from": "n1",
+    "to": "n8",
+    "from_label": "황, 칩 중국 우회 유출 선서 하 인정",
+    "to_label": "나스닥, 엔비디아 부진에 하락",
+    "logic": "CNBC는 나스닥이 엔비디아 부진에 하락했다고 썼고, Handelsblatt는 청문회 이후 엔비디아 주가 하락을 전했다(원문 인과)."
+   },
+   {
+    "from": "n5",
+    "to": "n9",
+    "from_label": "워런 버핏 96세 별세",
+    "to_label": "美 MMF 사상 최대 8.52조 달러",
+    "logic": "🔎 병치: 장기 가치투자의 상징인 버핏이 떠난 날(NBC) 미국 머니마켓펀드 자산은 사상 최대였다(Bloomberg) — 현금 대기 자금이 쌓인 시장(해석)."
+   },
+   {
+    "from": "n12",
+    "to": "n13",
+    "from_label": "Reuters '연준, 이달·내년 초 인상'(단일)",
+    "to_label": "엔화 161엔대·미일 재무장관 회담",
+    "logic": "🔎 병치: Reuters의 연준 추가 인상 전망(단일·제목)과 엔화 161엔대 약세(TV도쿄) — TBS는 협조 개입 이후 4개월 만의 엔저 수준에서 미일 재무장관 회담이 열린다고 썼다(제목)."
+   },
+   {
+    "from": "n11",
+    "to": "n14",
+    "from_label": "러 재무부, USDT 거래 부가세 22% 폐지안",
+    "to_label": "美 재무부 '이란 압박 100일 효과'",
+    "logic": "🔎 병치: 러시아는 USDT 거래 부가세를 없애 달러 스테이블코인 거래를 열려 하고(RBC), 미국은 이란의 은행 통로를 차단한다(Reuters, 제목) — 달러 결제망의 안팎에서 동시에 벌어지는 일(해석)."
+   },
+   {
+    "from": "n20",
+    "to": "n21",
+    "from_label": "루비오 '트럼프, 북미회담 간절히 원하지 않아'",
+    "to_label": "김정은 '핵보유 묵인' 해석 속 귀국",
+    "logic": "한국경제TV는 루비오가 트럼프가 북미회담을 간절히 원하지 않는다고 말했다고 썼고(제목), 경향신문은 김정은이 사실상 핵보유 묵인을 얻었다고 썼다 — 북미 대화는 멀어지고 북중은 가까워진다(병치)."
+   },
+   {
+    "from": "n3",
+    "to": "n7",
+    "from_label": "폭스콘 랜섬웨어 24억 엔 요구",
+    "to_label": "비즈니스 인사이더, AI로 25% 감원",
+    "logic": "🔎 병치: 폭스콘 랜섬웨어(닛케이, 제목)와 비즈니스 인사이더의 AI발 감원(Reuters, 제목) — AI가 공격과 고용 양쪽에서 비용을 키운다(해석)."
+   },
+   {
+    "from": "n17",
+    "to": "n22",
+    "from_label": "獨 유류가 상한제 의결(연 10~15유로)",
+    "to_label": "EU, 고정 가스 저장 목표 폐지 추진",
+    "logic": "🔎 병치: 독일은 유류가 상한제를 의결했고(ZDF), EU는 고정 가스 저장 목표를 없애되 공격·사이버 위협 대비를 강화하려 한다(n-tv·Le Monde) — 에너지 정책이 가격 통제와 안보 대비로 갈린다(해석)."
+   }
+  ]
+ },
+ "fields": [
+  {
+   "id": "industry",
+   "phenomenon": "엔비디아: 황 CEO, 자사 제품의 중국 우회 유출 선서 하 인정(franceinfo), 하원 위원장들 '순진하다' 비판(FT), 12시간 비공개 청문·기기를 스파이 혐의자와 방치(NBC), 법무부 소환장(ABC), 러트닉 상원 증언 예정(CBS), 법률총괄 테터 신문(NYT·FT), 워너 '시장에 끔찍한 신호'(CNBC). 사이버: 폭스콘 랜섬웨어 24억 엔 요구(닛케이, 제목), 브레드 은행 데이터 유출(Libération), 옥토퍼스 FPS 60만 건(SCMP), AI 공격 인간보다 1600% 빠름(Jerusalem Post, 제목). 방산: 애로-4 첫 비행시험 성공(Ynet·Globes).",
+   "precedent": "🔎 1987년 도시바기계가 대공산권 수출통제(COCOM)를 어기고 소련에 잠수함 프로펠러 가공용 공작기계를 판 사실이 드러나 미국의 제재 압박을 받았고, 그해 7월 도시바 회장·사장이 물러났다 — 기술 유출이 기업 수뇌부 퇴진과 동맹 간 마찰로 번진 선례.",
+   "cause": "원자료: 고객사의 칩 밀수 의혹(FT), 중국 국가안전부의 권한 확대(SZ). 🔎 해석: 수출 통제는 기업의 공급망 관리 능력을 넘어섰고, 이제 수사·의회·행정부가 동시에 개입한다.",
+   "essence": "🔎 수출 통제의 구멍은 기업 안에 있었다 — 황이 우회 유출을 인정하자 법무부·의회·상무부가 한꺼번에 움직였다(franceinfo·ABC·CBS)(해석).",
+   "counter": "이 해석이 틀렸다면: 황은 앨리스 황에게 기밀을 준 적이 없다고 했고(NBC), 유출은 고객사 단계의 문제일 수 있다(FT) — 회사 차원의 고의로 단정할 근거는 없다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "법무부 수사·의회 추가 청문, 수출 통제 강화.",
+     "signal": "러트닉 상원 증언 내용"
+    },
+    {
+     "name": "상방",
+     "desc": "엔비디아 협조로 제재 없이 정리.",
+     "signal": "법무부 합의·과징금 발표"
+    },
+    {
+     "name": "하방",
+     "desc": "기소·대중 수출 전면 차단.",
+     "signal": "엔비디아 또는 임원 기소"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "phenomenon": "워런 버핏 96세 별세(NBC·NYT), 다이먼·게이츠 추모(FT·CNBC), 아르노 추모(BFMTV), 일본 종합상사 투자 재조명(Japan Times). AI: 오픈AI 'Dots' 프랑스 출시·카르푸 파트너(Le Figaro), 비즈니스 인사이더 AI로 25% 감원(Reuters, 제목). 러시아: 곡물 수출 절반(RBC). 독일: 포드 쾰른 생산 종료(DW).",
+   "precedent": "🔎 버핏은 2025년 5월 3일 버크셔 해서웨이 주총에서 그해 말 CEO에서 물러나고 그레그 에이블이 뒤를 잇는다고 발표했다 — 이번 별세 전에 경영 승계가 이미 준비된 선례.",
+   "cause": "원자료: 별세(NBC). 🔎 해석: '사람이 곧 자산'이던 투자 시대의 상징이 사라지고, AI 에이전트·자동화가 기업과 일자리의 형태를 바꾼다.",
+   "essence": "🔎 장기 가치투자의 상징이 떠난 날, AI가 사람 대신 일하는 에이전트가 유럽에 상륙했다(NBC·Le Figaro)(해석).",
+   "counter": "이 해석이 틀렸다면: 버크셔는 이미 승계를 마쳤고 일본 투자자들은 주식 투자가 지속될 것으로 본다(Japan Times) — 상징적 사건일 뿐 시장 구조 변화는 아니다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "버크셔 승계 체제 유지, 시장 영향 제한.",
+     "signal": "버크셔 주가·자사주 정책"
+    },
+    {
+     "name": "상방",
+     "desc": "버크셔 보유 자산 재평가·일본 증시 관심 지속.",
+     "signal": "종합상사 주가"
+    },
+    {
+     "name": "하방",
+     "desc": "버크셔 지분 정리 관측에 보유 종목 약세.",
+     "signal": "보유 지분 매각 공시"
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "phenomenon": "나스닥 엔비디아 부진에 하락·다우 상승(CNBC), 엔비디아 주가 하락(Handelsblatt). 美 MMF 자산 사상 최대 8.52조 달러(Bloomberg). 미국 거래소 23시간 거래 시작(Bloomberg). 러시아 증권시장 범죄 처벌 강화(Vedomosti, 제목).",
+   "precedent": "🔎 엔비디아는 2024년 6월 18일 마이크로소프트를 제치고 처음으로 세계 시가총액 1위에 올랐다 — AI 랠리의 정점을 상징한 날로, 이후 한 종목에 대한 시장 의존이 커졌다.",
+   "cause": "원자료: 청문회 이후 엔비디아 하락(Handelsblatt), MMF 성장 둔화 시작(Bloomberg). 🔎 해석: AI 대표주의 정치·법적 리스크가 커지자 자금이 현금성 자산에 머문다.",
+   "essence": "🔎 시장은 AI에 걸린 돈을 빼지 않되 현금도 쌓는다 — 엔비디아 하락과 MMF 사상 최대가 같은 날이다(CNBC·Bloomberg)(해석).",
+   "counter": "이 해석이 틀렸다면: 다우는 300포인트 올랐고(CNBC) MMF는 성장 속도가 둔화하기 시작했다(Bloomberg) — 위험 회피가 강해진 신호는 약하다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "AI주 변동성 속 지수 박스권.",
+     "signal": "엔비디아 주가·수사 진행"
+    },
+    {
+     "name": "상방",
+     "desc": "MMF 대기 자금의 주식 유입.",
+     "signal": "MMF 자산 감소 전환"
+    },
+    {
+     "name": "하방",
+     "desc": "연준 인상 확인에 AI주 급락.",
+     "signal": "12월 FOMC 인상"
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "phenomenon": "러시아 재무부, USDT 거래에 붙는 22% 부가가치세 폐지 개정안 마련 — 거래소 USDT 첫날 거래 0건의 원인으로 지목(RBC).",
+   "precedent": "🔎 러시아는 2024년 8월 대외무역 결제에 암호화폐 사용을 허용하는 법을 만들어 9월부터 시행했다 — 제재 속 코인을 결제 우회로로 제도화한 선례.",
+   "cause": "원자료: 22% 부가세가 투자자 장벽(RBC). 🔎 해석: 러시아는 달러 연동 스테이블코인을 막는 대신 세제를 고쳐 제도권으로 끌어들이려 한다.",
+   "essence": "🔎 제재 대상국이 달러 스테이블코인의 세금을 없앤다 — 달러 결제망 밖에서 달러 단위가 쓰이는 역설(RBC)(해석).",
+   "counter": "이 해석이 틀렸다면: 개정안은 아직 마련 단계이고 첫날 거래는 0건이었다(RBC) — 실제 거래 확대로 이어질지 불확실하다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "부가세 폐지 후 소규모 거래 시작.",
+     "signal": "개정안 국회 통과"
+    },
+    {
+     "name": "상방",
+     "desc": "러시아 내 USDT 거래 급증.",
+     "signal": "모스크바거래소 USDT 거래량"
+    },
+    {
+     "name": "하방",
+     "desc": "테더 측 러시아 관련 지갑 동결.",
+     "signal": "테더 동결 발표"
+    }
+   ]
+  },
+  {
+   "id": "monetary",
+   "phenomenon": "연준 이달·내년 초 인상 전망(Reuters, 제목·단일), ADP 11월 민간고용 7.6만(CNBC). 엔화 161엔대·4개월 만의 약세(TV도쿄, 제목), 미일 재무장관 회담(TBS·닛케이, 제목). 미 재무부 '이란 압박 100일 효과'(WaPo), 파키스탄 UBL UAE 지점 차단 추진(Reuters, 제목). 한국 예산 825조 원 사상 최대(SBS·연합뉴스), 물가 석 달째 2%대 중후반(YTN, 제목). 러시아 10대 은행 예금금리 13.33%(RBC).",
+   "precedent": "🔎 2024년 8월 5일 일본은행 금리 인상과 엔 캐리 트레이드 청산 우려가 겹치며 닛케이평균이 하루 12.4% 폭락했다 — 엔화 약세 국면의 급반전이 세계 시장을 흔든 선례.",
+   "cause": "원자료: 협조 개입 이후 4개월 만의 엔저(TBS, 제목), 이란 거래 차단(Reuters). 🔎 해석: 미국 금리 인상 기대가 달러를 밀어 올리고, 미국은 같은 달러 결제망으로 이란을 조인다.",
+   "essence": "🔎 달러는 금리로 강해지고 제재로 무기가 된다 — 연준 인상 전망, 엔화 161엔, 이란 은행 통로 차단이 같은 날이다(Reuters·TV도쿄·WaPo)(해석).",
+   "counter": "이 해석이 틀렸다면: 연준 인상 전망은 Reuters 단일·제목이고, 미일 재무장관 회담에서 엔저 대응이 나오면 달러 강세는 꺾일 수 있다(TBS, 제목).",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "미일 공조 언급으로 엔저 일시 진정.",
+     "signal": "가타야마-베선트 회담 결과"
+    },
+    {
+     "name": "상방",
+     "desc": "연준 동결·달러 약세.",
+     "signal": "금요일 고용보고서 둔화"
+    },
+    {
+     "name": "하방",
+     "desc": "엔 급변동·협조 개입.",
+     "signal": "엔화 165엔 돌파"
+    }
+   ]
+  },
+  {
+   "id": "legislation",
+   "phenomenon": "이스라엘: 정부 구성 시한 4일·토라유대교연합 병역 이견, 대통령 최대 14일 추가 가능(Ynet), 리베르만 총리 대행 겸 국방장관 내정 보도(i24NEWS, 제목), 베네트 비밀 설득 시도(Haaretz), 카르히 12시간 필리버스터(Ynet). 미국: 러트닉 상원 증언 예정(CBS), 대법원 AR-15 변론(NBC). 독일: 유류가 상한제(ZDF). EU: AI 누드화 앱 판매 금지(BFMTV). 한국: 예산·미래대응기금·종부세 통과(SBS).",
+   "precedent": "🔎 2024년 6월 25일 이스라엘 대법원은 만장일치로 초정통파 예시바 학생도 징집 대상이라고 판결했다 — 이번 연정 협상의 핵심 쟁점인 하레디 병역 문제의 법적 출발점.",
+   "cause": "원자료: 광범위한 면제와 대법원 심사 통과를 원하는 토라유대교연합 vs 제한적 면제의 아이젠코트(Ynet). 🔎 해석: 2024년 판결 이후 병역 면제는 정치 협상만으로 줄 수 없게 됐다.",
+   "essence": "🔎 이스라엘 새 정부의 문턱은 대법원 판결이 만든 병역 조항이다 — 연정 합의는 끝났지만 시한 4일을 남기고 이 한 조항에서 막혔다(Ynet)(해석).",
+   "counter": "이 해석이 틀렸다면: 헤르초그 대통령이 최대 14일을 더 줄 수 있고(Ynet), 야샤르 측은 소속 의원 전원 찬성을 자신한다(Haaretz) — 시간 문제일 수 있다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "시한 연장 후 아이젠코트 정부 출범.",
+     "signal": "대통령의 시한 연장"
+    },
+    {
+     "name": "상방",
+     "desc": "시한 내 병역 합의·조기 출범.",
+     "signal": "토라유대교연합 합의 발표"
+    },
+    {
+     "name": "하방",
+     "desc": "베네트 이탈·연정 붕괴.",
+     "signal": "베네트 측 반대 표명"
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "phenomenon": "북중: 김정은 귀국길(연합뉴스), 중난하이 차담(NBC), 당 대 당 관계·경제 협력 요구(SBS), 핵보유 묵인 해석(경향신문·FNN, 제목), 경제 의존(마이니치, 제목). 미국: 루비오 '트럼프, 북미회담 간절히 원하지 않아'(한국경제TV, 제목). 에너지: EU, 고정 가스 저장 목표 폐지 추진(n-tv). 이스라엘: 아이젠코트 정부 임박(WaPo).",
+   "precedent": "🔎 김정은은 2019년 1월 7~10일 베이징을 방문해 시진핑과 회담한 뒤 2월 27~28일 하노이에서 트럼프와 2차 정상회담을 했지만 합의 없이 끝났다 — 방중 뒤 북미 회담이 결렬된 선례.",
+   "cause": "원자료: 사실상 핵보유 묵인·체제 안정 지지(경향신문). 🔎 해석: 북한은 중국의 묵인을 확보해 미국과 서두를 이유가 줄었고, 미국도 서두르지 않는다.",
+   "essence": "🔎 북미 대화는 양쪽 모두 서두르지 않는 국면으로 들어갔다 — 김정은은 중국의 지지를 얻고 루비오는 '간절하지 않다'고 했다(경향신문·한국경제TV)(해석).",
+   "counter": "이 해석이 틀렸다면: 트럼프는 김정은과의 회담에 관심을 보여 왔고, 루비오 발언은 제목 수준이다 — 일정은 언제든 생길 수 있다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "북중 경제 협력 확대, 북미 정체.",
+     "signal": "북중 교역·관광 재개"
+    },
+    {
+     "name": "상방",
+     "desc": "미중 정상회담에서 북미 대화 중재.",
+     "signal": "마이애미 회담 의제"
+    },
+    {
+     "name": "하방",
+     "desc": "북한 무력 시위.",
+     "signal": "미사일·핵실험"
+    }
+   ]
+  },
+  {
+   "id": "geopolitics",
+   "phenomenon": "이란·걸프: 트럼프 '합의 필요 없어'·테헤란 '같은 입장 안 머물 것'(CBS), LNG선 피격·IRGC '불법 유조선 2척 폭발'(CCTV·CGTN 관영, 제목), 리야드 폭발음(CGTN 관영, 제목), 사우디-카타르 방위협정(닛케이, 제목), 쿠웨이트 미군 6명 숨지게 한 이란 드론 방공망 회피(AP·WaPo), 러시아의 이란 ICBM 지원 보도(n-tv). 러-나토: 루비오 확산 경고(WaPo·FT), 키이우 독일 대사관 앞 드론(Le Monde·n-tv), 하르키우 6명 사망(AP), 외교관 철수 촉구(연합뉴스), 페스코프 '나토에 맞설 수 있다'(Interfax), 에스토니아 사보타주 재시도(Meduza), 앵발리드 드론(Le Figaro). 아시아: 中 우주무기 시험(WaPo·Japan Times), 동중국해 순찰(SCMP).",
+   "precedent": "🔎 2025년 9월 10일 러시아 드론 여러 대가 폴란드 영공에 들어와 나토 전투기가 격추했고, 폴란드는 같은 날 나토 조약 4조 협의를 요청했다 — 우크라이나 전쟁이 나토 회원국 영토로 넘어온 첫 대규모 사례.",
+   "cause": "원자료: 나토의 신중한 대응에 동부 국가들 좌절(WaPo), 경제적 추방자 작전(WaPo). 🔎 해석: 미국은 이란엔 협상 대신 봉쇄로, 러시아엔 경고로 대응하고, 그 사이 공관 주변·방산시설·해상에서 공격과 사보타주 시도가 이어진다(에스토니아 사보타주·호르무즈 피격의 주체는 원자료에서 확인되지 않음).",
+   "essence": "🔎 출구 없는 두 전쟁이 동맹의 문턱까지 왔다 — 이란과는 합의를 접었고, 러시아 드론은 나토 회원국 대사관 앞에 떨어졌다(CBS·Le Monde)(해석).",
+   "counter": "이 해석이 틀렸다면: 호르무즈 피격은 관영 매체 제목 보도뿐이고, 드론 피해는 대사관 손상 수준이었다(Le Monde) — 확전으로 단정하기 이르다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "저강도 해상 교전·러시아의 공관 주변 공격 지속.",
+     "signal": "추가 선박 피격 복수 확인"
+    },
+    {
+     "name": "상방",
+     "desc": "이란 경제 붕괴 후 협상 복귀.",
+     "signal": "이란 측 협상 제안"
+    },
+    {
+     "name": "하방",
+     "desc": "나토 회원국 영토 직접 피격.",
+     "signal": "나토 4조·5조 협의 요청"
+    }
+   ]
+  }
+ ],
+ "hypothesis_check": {
+  "support": [
+   "이란 전쟁의 '합의 없는 종결' 노선(단일 포함): 트럼프 '합의 필요 없어'(CBS 단일), 재무부 압박 100일(WaPo), UBL 은행 통로 차단(Reuters 제목)",
+   "러-나토 확전 위험(복수): 루비오 경고(WaPo·FT·DW·연합뉴스), 키이우 독일 대사관 앞 드론(Le Monde·n-tv·Meduza·WELT), 에스토니아 사보타주 재시도(Meduza)",
+   "우주·동중국해 군비 경쟁(복수): 中 우주무기 시험(WaPo·ARD·Japan Times·Kommersant), 동중국해 순찰(SCMP·Japan Times)",
+   "단일·관영·주장(판정 근거 제외): 호르무즈 LNG선·유조선 피격(CCTV·CGTN 관영 제목), 리야드 폭발음(CGTN 관영), 러시아의 이란 ICBM 지원(n-tv·i24NEWS 보도 전언)"
+  ],
+  "against": [
+   "🔎 이스라엘 정권 교체 임박(Ynet·WaPo) — 트럼프와 아이젠코트의 관계는 전날 '같은 생각'으로 보도됐다",
+   "🔎 EU의 고정 가스 저장 의무 폐지 추진(n-tv) — 에너지 위기 대응 수위 완화",
+   "🔎 트럼프·푸틴 디젤 거래 무산(FT) — 미러 경제 거래 시도 자체는 있었다는 점에서 대러 관계가 완전 단절은 아님",
+   "코인 경로(양면): 러시아의 USDT 부가세 폐지안(RBC) — 제재국이 달러 스테이블코인을 제도권에 들이려는 움직임으로, '달러 단위 확산'으로도 '제재 우회'로도 읽힌다. 가설 판정 근거로 쓰지 않는다"
+  ],
+  "verdict": "강화",
+  "note": "🔎 판정 '강화'(18일째). ① 기준 점검: '유지' 조건(우크라이나 합의 문안 복수 확인 또는 트럼프의 이스라엘 공격 명시 거부)은 미충족 — 오히려 트럼프는 이란과의 합의 자체가 필요 없다고 했다(CBS 단일). '강화 확정' 조건(이란 영토·군함에 대한 미군 공격 복수 확인)도 미충족 — 호르무즈 피격 2건은 관영 매체 제목 보도이고 공격 주체가 불분명하며, 쿠웨이트 드론 조사는 과거 사건이다. ② 지지: 합의 없는 종결 노선과 경제 봉쇄, 러-나토 확전 위험, 우주 군비 경쟁. ③ 반박: 이스라엘 정권 교체, EU 가스 저장 의무 완화. ④ 관찰: 미국이 이란에 대해 '협상'에서 '봉쇄'로 축을 옮겼다(해석) — 봉쇄가 이란 영토·함정 타격으로 이어지는지가 다음 판정 기준이다. ⑤ 코인 경로: 양면(근거로 쓰지 않음). 기준 유지."
+ },
+ "top10": [
+  {
+   "headline_ko": "이란·걸프 — 트럼프 '전쟁 끝내는 데 이란과의 합의 필요 없어', 테헤란 '같은 입장 안 머물 것'; 美 재무부 '압박 100일, 이란 절박함 징후'; 호르무즈서 LNG선 피격·IRGC '불법 유조선 2척 폭발'(관영 보도); 리야드 폭발음; 사우디-카타르 방위협정; 美 육군 조사 '쿠웨이트서 장병 6명 숨지게 한 이란 드론, 방공망 회피'(과거 공격 조사 결과)",
+   "importance": 5,
+   "why": "미국: CBS는 트럼프가 이란과의 전쟁을 끝내기 위한 합의를 더는 추구하지 않는다고 했고 테헤란은 '같은 입장에 머물지 않겠다'고 밝혔다고 썼다. WaPo는 베선트 재무장관이 이란의 긴축 조치가 '경제적 추방자 작전'의 효과를 보여준다고 말했다고 썼다. Reuters 단독은 미 재무부가 이란 거래를 이유로 파키스탄 UBL 은행 UAE 지점 차단을 추진한다고 썼다(제목 기준). 해상: CCTV(관영)는 호르무즈 해협에서 LNG 운반선이 미확인 비행체 공격을 받았다고 전했고(제목 기준), CGTN(관영)은 이란 매체가 IRGC 해군을 인용해 '불법' 유조선 2척이 폭발했다고 보도했다고 전했다(제목 기준). BBC는 EU 함대가 아라비아해에서 승선한 그림자 선단 의심 유조선이 이란과도 오랜 연관이 있다고 썼다. 걸프: CGTN(관영)은 리야드에서 폭발음이 들렸다고 전했고(제목 기준), 닛케이는 사우디와 카타르가 방위협정을 맺었다고 썼다(제목 기준). 미군 피해: AP는 미 육군 조사 결과 쿠웨이트에서 장병 6명을 숨지게 한 이란 드론이 미국 방어망을 회피했다고 썼고(제목 기준), WaPo는 조사가 누구에게도 책임을 묻지 않았다고 썼다. 미사일: n-tv와 i24NEWS는 러시아가 이란의 ICBM 개발을 도울 수 있다는 보도를 전했다.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/02/100-days-into-us-pressure-campaign-iran-is-showing-signs-desperation-treasury-says/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdOTm9uWFpiSS1hMjlhRW52LXZiLTB2SUZrcFByaks3SFNtcFNRdDZJb1RDWVJIWldCSFlQdUlnN1FEVjFDVWRkdV9wVUM3VVRyR2tPaDBlMkc1V3pkVWN0WFctQ2NYV3hYNDNURklzOTQ0RWFwSkE2TDhIUDhUQlJJTU1BT0xhUGxzdDR3dkxPN3ZETHE2b0dJZnZUQlczLWxEcWVuZ2tlQXRyYi1aUkNfbVI0MGszclE?oc=5"
+    },
+    {
+     "name": "CCTV [관영]",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhb3MwdjRnV1djeGE2NUVEMWdGZnVRMXRNai1JX2VXWTBTckJZWlpaVFRjY2pnZ0tRN3M3THpNQXhfaV9MNlZNRm5vaTdfUk5HbVRhOHp4RDNFX3pjd1BKLUc2d09lNmRIRW1tcUJ4S2EzZGQ2aURLZg?oc=5"
+    },
+    {
+     "name": "CGTN [관영]",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84MVBsNDNUSDk2UFg1cmFJQVRuZ3VwM3ZXT3NtSktUWGVwaGxYX3FIU0kxT2xRU2xOd25Hc0dHMlBuYWhZY0dmS1FEd1k0anVKbUpwcFh5SWZfLTh0bEpCdDFWV1V5SzJqNE1RMTJ5Y2dTRjBZOUdZSw?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CGTN [관영]",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xNnZvWXRTS2F3VUNFWTlNYThsbkRCdldVT2QtU0F2R0JHeVo5Mmk3UlpLcFFOSTJRUzFsbEJodlJUMS1CdGJ2SWZpaDJqdVEwb3hqWmhkaktrbkUxelYtWE1iTVVzSHRNdmhWYk1HY3VOb3RfSThtaQ?oc=5"
+    },
+    {
+     "name": "日本経済新聞",
+     "url": "https://www.nikkei.com/article/DGXZQOGR02BZN0S6A201C2000000/"
+    },
+    {
+     "name": "AP",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmxRQmVpdjJLWFhnTmJZNzR1ekZJT2E2ZGRMaEhaUVNSbmFNdXZhYTFOT09TSzZ6OVpRNk5TNElxTHZCQlpMVVVSOEJyMzRPMTVnZE5GQTRwUWU1bGVfYWQwSUdkNUtWTTltLUVxS3Ztd3BtM3NjdzJYSjMxTWRhT2Z2SFJUb2t6SmFGM0lWcFBCbk40eDR0Z2lvMG1TakM5eUZmaHpyckVqYmFE?oc=5"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/01/us-defenses-failed-detect-iranian-drone-that-killed-6-troops-military-finds/"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/politik/Iran-schraubt-am-Traum-von-der-Raketen-Revolution-mit-dem-Segen-Moskaus-id31603346.html"
+    },
+    {
+     "name": "i24NEWS",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTU1UeVRQMElVYll1dmZYckF2b3VoNVJVZW4xNVFpcTV4c1JwaG5PdmEtVG12d1hhbTIyMG0wLWNla0JOZ2l6UF9zRUdMVHJDSnhBTE92aFVBN0V3YWxHc01TS011TWZTcTc1dFphcm1HNFNGTkIySFYyVXNSRW1Ma3pTQUFYVVBtSU5lcWRBSUk3ZE5QQ3c3NXZIS05tb2ZtNzVrWnplWGZDQzhRODZOUGRISThKNlEtSXJralJScDN2RGRMRDlBZGs4WWlLaWxoRDVxX0JnOVJrR0pVVGtFV2tFSWMtRzhzblJqTlVFRU4xSWIt?oc=5"
+    }
+   ],
+   "fields": [
+    "geopolitics",
+    "industry"
+   ],
+   "hypothesis": "지지"
+  },
+  {
+   "headline_ko": "우크라이나전 '나토 확전' 경고 — 루비오 '다른 나라로 번질 위험 커져'; 러 드론, 키이우 독일 대사관 앞 추락; 하르키우 버스터미널 공격 6명 사망; 러 '키이우 외교관 떠나라'; 페스코프 '나토에 맞설 수 있다'; 트럼프-푸틴 디젤 거래 무산(FT)",
+   "importance": 5,
+   "why": "확전 경고: WaPo는 루비오가 우크라이나 전쟁이 다른 나라로 확산될 위험이 커진다고 경고했으며 나토의 신중한 대응이 동부 강경 국가들을 좌절시킨다고 썼다. FT는 나토 외무장관들이 브뤼셀에서 러시아 공격 대응을 논의했다고 썼고, DW·연합뉴스도 나토 영토로 번질 위험 경고를 전했다. 키이우: n-tv는 장시간 공습 속 독일 외교공관 바로 옆이 피격됐다고 썼고, Le Monde는 우크라이나 국방부 발표와 현장 확인으로 독일 대사관이 손상됐다고 썼다. Meduza는 드론 공격으로 6명이 숨졌다고 썼고 WELT도 전했다. 하르키우: AP는 우크라이나 당국을 인용해 버스터미널 공격으로 6명이 숨졌다고 썼고(제목 기준), Reuters는 젤렌스키가 제재를 촉구했다고 썼다(제목 기준). 러시아: 연합뉴스는 러시아가 키이우 주재 외교관들에게 거듭 철수를 촉구했다고 썼고, Interfax는 페스코프가 러시아는 나토에 맞설 수 있다고 말했다고 썼다. CCTV(관영)는 자하로바가 우크라이나에 어떤 배상도 하지 않겠다고 했다고 전했다(제목 기준). 발트: Rossiya 24(관영)는 러 외무부가 에스토니아 국경 폐쇄 대응을 검토한다고 전했고(제목 기준), Meduza는 에스토니아 검찰이 Threod Systems 공장에서 사보타주 시도가 또 있었다고 밝혔다고 썼다. 기타: FT는 트럼프·푸틴 디젤 거래가 사실상 무산됐다고 썼고, Le Figaro는 파리 앵발리드 상공에 드론을 띄운 러시아인 2명이 체포·추방됐다고 썼다.",
+   "sources": [
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/02/rubio-warns-growing-risk-war-ukraine-spreading-other-countries/"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1"
+    },
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-warnen-vor-übergreifen-des-ukraine-krieges-auf-nato-staaten/a-80116888?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "name": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261202182551098"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/politik/Kiew-Russische-Drohne-schlaegt-neben-deutscher-Botschaft-ein-id31603622.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-une-attaque-de-drones-russes-sur-kiev-fait-quatre-morts-et-17-blesses_6816226_3210.html"
+    },
+    {
+     "name": "Meduza (독립·망명)",
+     "url": "https://meduza.io/news/2026/12/02/rossiya-udarila-bespilotnikami-po-tsentru-kieva-vozle-posolstva-germanii-zagorelis-avtomobili"
+    },
+    {
+     "name": "WELT",
+     "url": "https://www.welt.de/politik/ausland/video6b10364dafcf6e398431d12a/christoph-wanner-immer-wieder-luftabwehrfeuer-auch-im-zentrum-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab.html"
+    },
+    {
+     "name": "AP",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHZHdDVrM05jN3JUZ0pncVJma3JpV0xDS2dMSU5xQzNFLVY0U2tvUWtXeXVVYk5zNExTelpMdzgyQ1p0YnhOUXVWT1dFR1NKR3lQVWRMREl4cEJFandlem9oSUFfd19US2lWaFg3R3ZkWW1BX1dyV3NUS3oxc2NmYnpybEJwWE9KYklCVldsREtVcDQxNG9oUw?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5"
+    },
+    {
+     "name": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261202179951109"
+    },
+    {
+     "name": "Interfax",
+     "url": "https://www.interfax.ru/russia/1132933"
+    },
+    {
+     "name": "CCTV [관영]",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5U0ZVcGlqcmNLTmduWlZiQmFIUnV2SmI5SFFZdmpLZG5QcXBLQmlOd2hhYzdEWUp5ZW5IY21qSXRZVG9SaFVINThucXBBdnp5OGVSbFNTVVRMdFJTU01Ya1MwLWZ2djU3eUY0Y213NHROa2dGcjZYUQ?oc=5"
+    },
+    {
+     "name": "Rossiya 24 (Vesti) [관영]",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUViZ0JPWXRsSWpmREZaUHliemV1Smk1ZEpweExTZ0luUFpZRU1qUGhIeXFkUzZISjJvTmlBWFRib1NxdFZZNGF5cWlpZFJ5RENwR3FCOVY3LTJGd1pmeFR3c0pfeTVITGNUa2RYaG54UnBBN1RpMUV4VDJ5b3hLVlJocHoyZEF5cS1oc1g3bFFub1BpR3gwbEloLUI2YnM?oc=5"
+    },
+    {
+     "name": "Meduza (독립·망명)",
+     "url": "https://meduza.io/news/2026/12/02/na-zavode-threod-systems-snova-pytalis-sovershit-diversiyu-zayavila-prokuratura-estonii-iz-za-predyduschey-popytki-strana-zakryla-granitsu-s-rossiey"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/deux-russes-interpelles-apres-avoir-fait-voler-un-drone-au-dessus-des-invalides-a-paris-20261202"
+    }
+   ],
+   "fields": [
+    "geopolitics"
+   ],
+   "hypothesis": "지지"
+  },
+  {
+   "headline_ko": "젠슨 황, 엔비디아 칩의 중국 밀반입 선서 하 인정 — 12시간 비공개 청문·'기기를 스파이 혐의자와 방치'; 법무부 소환장; 러트닉 상원 증언 예정·법률총괄 티터 신문; 워너 '트럼프 개입은 시장에 끔찍한 신호'; 엔비디아 주가 하락",
+   "importance": 5,
+   "why": "인정: franceinfo는 황이 자사 제품이 중국으로 우회 유출된 사실을 선서 하에 인정했다고 썼고, FT는 황이 엔비디아 칩의 중국 밀반입을 인정했으며 하원 위원장들이 그를 국가안보 우려에 '순진하다'고 비판했다고 썼다. NBC는 약 12시간의 비공개 청문에서 황이 앨리스 황에게 기밀을 준 적이 없다고 했지만 기기를 그녀와 함께 둔 적이 있다고 의원들이 밝혔다고 썼다. DW는 외부로 알려진 내용이 그에게 불리하다고 썼다. 수사: ABC는 엔비디아가 중국 AI 칩 밀수 의혹을 수사하는 법무부로부터 소환장을 받았다고 썼고, CBS는 러트닉이 상원 위원회에서 증언할 예정이라고 썼다. NYT·FT·Reuters는 법률총괄 팀 테터가 의회 신문을 받는다고 썼다. 정치: CNBC는 워너 상원의원이 트럼프의 엔비디아 개입이 시장에 '끔찍한 신호'라고 말했다고 썼다. SZ는 이 사태가 중국 국가안전부에 대한 관심을 불러왔다고 썼다. 시장: CNBC는 나스닥이 엔비디아 부진에 하락했다고 썼고 Handelsblatt도 청문회 이후 엔비디아 주가 하락을 전했다. CNBC는 황이 의회 방문 뒤 GTC DC에 깜짝 등장했다고 썼다.",
+   "sources": [
+    {
+     "name": "franceinfo (France 2)",
+     "url": "https://www.franceinfo.fr/internet/nvidia/il-a-ete-tres-naif-ce-qu-il-faut-retenir-de-l-audition-du-pdg-de-nvidia-jensen-huang-devant-le-congres-americain_8310798.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.today.com/video/jensen-huang-s-devices-left-alone-with-alleged-spy-lawmakers-274488389761"
+    },
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/huang-aussage-unter-eid-gedächtnislücken-und-ahnungslosigkeit/a-80114865?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html"
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "url": "https://www.sueddeutsche.de/politik/china-geheimdienst-nvidia-xi-jinping-li.3584665"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-starten-uneinheitlich-tech-aktien-verlieren/100274452.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
+    }
+   ],
+   "fields": [
+    "industry",
+    "legislation",
+    "stocks"
+   ],
+   "hypothesis": "무관"
+  },
+  {
+   "headline_ko": "워런 버핏, 96세로 별세 — 다이먼·게이츠·아르노 추모; 일본 종합상사 투자로 日 증시에 세계적 관심; 버크셔 해서웨이와 월가의 향후 주목",
+   "importance": 4,
+   "why": "별세: NBC는 전설적 기업인이자 자선가인 버핏이 화요일 96세로 별세했다고 썼고, NYT는 그가 실용적 투자 철학으로 월가와 일반 투자자 모두의 존경을 받았다고 썼다. CNBC는 제이미 다이먼 등 리더들이 '기관'이자 '전설'로 애도했으며 버크셔 해서웨이와 월가의 향후를 다뤘다고 썼고, FT는 빌 게이츠·다이먼 등의 추모를 전하며 '또 다른 버핏은 없을 것'이라고 썼다. BFMTV는 베르나르 아르노가 X에 추모 글을 올렸다고 썼다. SZ는 그가 투자 수익이 부도덕할 필요가 없음을 보여줬다고 썼다. 일본: Japan Times는 버핏의 일본 5대 종합상사 투자가 간과된 기업들에 세계적 관심을 끌었으며 일본 투자자들이 주식 투자는 지속될 것으로 본다고 썼다. TV도쿄는 엔화 161엔대 소식과 함께 버핏 사망을 전했다(제목 기준).",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.today.com/video/warren-buffett-legendary-billionaire-investor-dies-at-96-274488901589"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/economie/entreprises/j-ai-cheri-le-souvenir-de-nos-rencontres-bernard-arnault-salue-la-memoire-de-warren-buffett-dont-la-contribution-a-notre-monde-moderne-a-ete-veritablement-exceptionnelle_AV-202612020618.html"
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "url": "https://www.sueddeutsche.de/wirtschaft/warren-buffett-berkshire-hathaway-kapitalismus-kommentar-investor-li.3589648"
+    },
+    {
+     "name": "Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/"
+    },
+    {
+     "name": "テレビ東京(日経)",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlbEJBZ3pZOGxKZDBzbnJ2dnNidlJFWk9tUE9vWkVaelpjYUUxemFobEEzTURVd25jTWswSElNYUo1Mk1DQ2QzYmN3NjNfUTJRRGdqb2tBWWFkZVBpLWF0VFJYc0tKdw?oc=5"
+    }
+   ],
+   "fields": [
+    "stocks",
+    "business"
+   ],
+   "hypothesis": "무관"
+  },
+  {
+   "headline_ko": "우주·동중국해 — 美 국방부 '중국, 최근 우주무기 시험'(로이터 소식통 4명: 10월 말 운동에너지 위성요격무기); 中 '디얼 6·11호' 우주 시험기 발사; 中군, '일본 도발 대응' 동중국해 공중 순찰",
+   "importance": 4,
+   "why": "우주: WaPo는 펜타곤이 중국이 최근 우주 무기를 시험했다고 밝혔고 미 공군은 9월 미국도 '궤도상' 우주 무기를 보유한다고 했다고 썼다. ARD는 미 국방부 관계자가 중국이 미국 안보를 위협하는 무기체계를 개발 중이라고 했으며 트럼프는 미국이 '선두'라고 했다고 썼다. Japan Times는 저궤도 시험에 다른 위성을 공격할 수 있는 운동에너지 무기 체계가 포함됐다고 썼고, Kommersant는 로이터가 소식통 4명을 인용해 중국이 10월 말 운동에너지 위성요격무기를 시험했다고 보도한 배경을 다뤘다. 인민일보(관영)는 중국이 '디얼 6호·11호' 우주 시험기 결합체를 발사했다고 전했다(제목 기준). 동중국해: SCMP는 인민해방군 동부전구가 일본의 '도발'에 대응해 동중국해 상공에서 전투준비 순찰을 했다고 썼고, Japan Times는 중국군이 어떤 일본 측 활동이 순찰을 촉발했는지 밝히지 않았다고 썼다. 테레비아사히도 전했다(제목 기준).",
+   "sources": [
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/02/china-recently-tested-space-weapon-pentagon-says/"
+    },
+    {
+     "name": "ARD Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html"
+    },
+    {
+     "name": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/"
+    },
+    {
+     "name": "Kommersant",
+     "url": "https://www.kommersant.ru/doc/9148072"
+    },
+    {
+     "name": "People's Daily [관영]",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5waUJIQi00bTkzUWhHdkgxSThtUGZjWDlXZHVIZGdEMWRPUGR4MlVDRzFNLU1Ea0RDMmFGMHFyMVVGeEFKMFlDMWhaSlc3V21mZHZEM3g2WHl0aEtKR3VCMnlDdzRIMXhaOHVVLWE1UQ?oc=5"
+    },
+    {
+     "name": "SCMP (홍콩)",
+     "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations"
+    },
+    {
+     "name": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/patrols-east-china-sea/"
+    },
+    {
+     "name": "テレビ朝日",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Q3VacFo3azBpendxZlJOMElrZUllb2wtQng2WGhxSlc0V3RTZ1ZrSVV5bElNd2JyU3VmbHBDaGNSamF0WUlsS1VPQjhWSzBXbUZkaU1fRmdlTnJIdjdNT3dhQ1RmSVVsRWpyOFkzRHFpY3F3dUthWmF3?oc=5"
+    }
+   ],
+   "fields": [
+    "geopolitics",
+    "industry"
+   ],
+   "hypothesis": "지지"
+  },
+  {
+   "headline_ko": "이스라엘 — 정부 구성 시한 4일, 아이젠코트-토라유대교연합 병역 이견 지속; 리베르만 총리 대행 겸 국방장관 내정 보도; 베네트, 아랍계 지지 정부 반대 비밀 설득 시도(Haaretz); 리쿠드 장관 12시간 필리버스터; 서안 불법 전초기지 '마일스톤' 작전; 교황, 교회 공격 규탄",
+   "importance": 4,
+   "why": "연정: Ynet은 정부 구성 시한이 4일 남은 가운데 토라유대교연합은 광범위한 병역 면제와 법적 보장을, 아이젠코트는 제한적 면제를 고수하며 헤르초그 대통령이 최대 14일을 추가로 줄 수 있다고 썼다. i24NEWS는 아이젠코트가 리베르만을 총리 대행 겸 국방장관에 임명할 것이라는 보도를 전했고(제목 기준), Ynet은 라피드가 장관 인선을 발표했다고 썼다. Haaretz는 베네트가 아랍계 지지 정부에 반대하도록 아이젠코트 진영 의원들을 비밀리에 설득하려 했으나 이들이 이를 알렸다고 썼다. Ynet은 퇴임하는 카르히 장관이 사법·통신 개혁 철회를 막으려 12시간 필리버스터로 크네세트 기록을 깼다고 썼다. WaPo·테레비아사히·Kommersant도 연정 임박을 전했다. 서안: i24NEWS는 민족주의 범죄 단속으로 불법 전초기지 6곳 대상 '마일스톤' 작전이 시작됐다고 썼고(제목 기준), franceinfo·Ynet은 교황 레오 14세가 교회 공격을 '반기독교적'이라고 규탄했다고 썼다.",
+   "sources": [
+    {
+     "name": "Ynet News",
+     "url": "https://www.ynetnews.com/article/syioxb6jql"
+    },
+    {
+     "name": "i24NEWS",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcE93OFpFenEwQ3BYaF9ySHlxaU43RENodGRKbHAwdE1naTFMMGdLbWo4YW1ndHQxdkM1YWdBaVNTQkJKYjV1OXJsSnRjbU5TRTNXajR5RUd0Qm1vQTNzdmdRcjB4NE5hYnNCbFdrYjd6ZWM4WjQ1Z3FlQmhfMUQzX2J0NHpqeFl3ZUhaZ0NFNVNjZ01XODdiMy1ITjFwZGsxZ1FoUGQ0QWFNMmdSOHdsWjFmVVVKN29ISmhZc2ROQmpBUF8zWndyWk9Ob0UteXpnckZYNWhsYjA2SUdyN3l4MlpHcUZIdldfYVlPT2JiNUxPUjVz?oc=5"
+    },
+    {
+     "name": "Ynet News",
+     "url": "https://www.ynetnews.com/article/h1nrr4aj7g"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-02/ty-article/.premium/bennett-secretly-tried-to-push-eisenkot-bloc-mks-to-thwart-an-arab-backed-govt/000001a2-3705-dd87-abfb-378dc3140000"
+    },
+    {
+     "name": "Ynet News",
+     "url": "https://www.ynetnews.com/article/b1vjve61qx"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/"
+    },
+    {
+     "name": "テレビ朝日",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Qb3RYUkItcC1lXzZndHBkZVRjcl94clNCbHNkRTFYM0d2cElMQkJGbXZsNFB0QXNiRWROeTc5LU1Na0N1ZWY3WjQ5c3dtdTEyMG8xcC1IcVVfY0dFcTl3R3E0ME1BTmhmb0VGc28tQ0pXWE9wMnJZT0VR?oc=5"
+    },
+    {
+     "name": "Kommersant",
+     "url": "https://www.kommersant.ru/doc/9147988"
+    },
+    {
+     "name": "i24NEWS",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNU2FOWXFwdmVHby1IT1lXUGtwbWNucHJ2QnhkbkhzM0ptczQ1VVhTa2Rnako2S2FMUnEyS1UwdzRXWTAyaEtvMGp0YkdiZ1lyZUFQakhjcDM0Yzh0eFo3YXF5Z0FDMUJFcGdLMDFueTJQWjk2OERWVHBzWEMzOFl3eVdRSjlXeGRlUW5fcFYtNlZ1R1M4TlA4cTd5SFpFdm1EOHpTUFFpY1RYcnBTbU1YWkF4Nk0tUEdzUDItZHpfLXNteFhGR2UzY0tuR1JxZlhqbzctSk5wRFR2eHVlQzBOSDFybjloN3pqQ1NxU29zb1EyTEd2TGRqdDRzS09RTmRsU1U4RDNRUHBtUHN3Ry13?oc=5"
+    },
+    {
+     "name": "franceinfo (France 2)",
+     "url": "https://www.franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "Ynet News",
+     "url": "https://www.ynetnews.com/article/bjifqwtyqe"
+    }
+   ],
+   "fields": [
+    "legislation",
+    "geopolitics"
+   ],
+   "hypothesis": "무관"
+  },
+  {
+   "headline_ko": "김정은 첫 국빈 방중 마무리 — 시진핑과 중난하이 차담, '당 대 당' 관계·무역·관광 협력; 김여정 배석·김주애 안 보여; '핵보유 묵인' 해석; 루비오 '트럼프, 북미회담 간절히 원하지 않아'",
+   "importance": 4,
+   "why": "회담: NBC는 김정은이 베이징 옛 황실 시설에서 시진핑과 차를 마시며 협력 심화를 다짐했다고 썼다. SBS는 전례 없이 당 대 당 관계가 강조됐고 김정은이 무역·관광 등 경제 협력을 요구했다고, 김여정이 회담에 배석했고 김주애는 보이지 않았다고 썼다. 연합뉴스는 김정은이 톈진에서 전용열차로 귀국길에 오른 것으로 보인다고 썼다. 해석: 경향신문은 김정은이 사실상 '핵보유국' 묵인과 체제 안정 지지를 얻었고 시진핑은 대미 변수인 북한을 '관리'했다고 썼고, FNN은 전문가 해설로 '핵 개발 묵인으로 이어질 수도'라고 썼다(제목 기준). 마이니치는 김정은이 '중국을 본보기로' 삼겠다고 했다며 경제 의존을 짚었다(제목 기준). 미국: 한국경제TV는 루비오가 트럼프가 북미회담을 간절히 원하지 않으며 잡힌 일정이 없다고 말했다고 썼다(제목 기준).",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/kim-jong-un-china-xi-tea-tianjin-cooperation-north-korea-nuclear-trump-rcna612323"
+    },
+    {
+     "name": "SBS",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874996"
+    },
+    {
+     "name": "SBS",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874997"
+    },
+    {
+     "name": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261203000200083"
+    },
+    {
+     "name": "경향신문",
+     "url": "https://www.khan.co.kr/article/202612022141025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+    },
+    {
+     "name": "フジテレビ(FNN)",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FR1h6RktLdEQwQVdwNTRoS2JPTXFkejhqNlBZY0phUHBtVi01amhWXzVHajNkamxWMlVtSmxHckwzVWl0SGFyNXZwUFdBUQ?oc=5"
+    },
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261202/k00/00m/030/264000c"
+    },
+    {
+     "name": "한국경제TV",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS213elJ6dk9lOGJFXzBoQjJMeUVrSVJUX3RmeHo3X0htY2s3X2x5REw1NFJKdnNJVnU1bVVEQzR3dG1DZzZFRG14c0tJS3V1NWRrOEdCR0NUU3AzbmRycm9zaEdsU2c5NW9zd3RXZXU0cFByUE45cHVCcElucEVTRw?oc=5"
+    }
+   ],
+   "fields": [
+    "geopolitics"
+   ],
+   "hypothesis": "무관"
+  },
+  {
+   "headline_ko": "금리·환율·코인 — Reuters '연준, 이달·내년 초 금리 인상 예상'(단일); ADP 11월 민간고용 7.6만; 美 MMF 사상 최대 8.52조 달러; 엔화 161엔대 4개월 만의 약세·미일 재무장관 회담; 한국 물가 석 달째 2%대 중후반; 러 재무부 'USDT 거래 부가세 22% 폐지' 개정안",
+   "importance": 4,
+   "why": "미국: Reuters는 연준이 이달과 내년 초 추가 금리 인상을 할 것으로 예상된다고 썼다(제목 기준·단일). CNBC는 11월 ADP 민간 고용이 7만6천 명 늘어 예상에 부합했다고 썼고, Bloomberg는 미국 머니마켓펀드 자산이 사상 최대 8.52조 달러라고 썼다. Bloomberg는 이번 일요일부터 미국 거래소에서 23시간 거래가 시작된다고 썼다. 일본: TV도쿄는 엔화가 161엔대로 약 4개월 만의 약세라고 썼고(제목 기준), TBS는 협조 개입 이후 4개월 만의 엔저 수준에서 미일 재무장관 회담이 열린다고(제목 기준), 닛케이는 가타야마 재무상과 베선트 장관이 3일 밤 온라인 회담한다고 썼다(제목 기준). 한국: YTN은 소비자물가가 석 달째 2%대 중후반이라고 썼다(제목 기준). 코인: RBC는 USDT 거래에 22% 부가가치세가 부과돼 거래소 첫날 거래가 한 건도 없었으며 재무부가 세금을 없애는 개정안을 마련했다고 썼다.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/us-money-market-assets-rise-to-record-8-52-trillion-crane-says"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/big-take-how-all-night-us-stock-trading-will-change-global-markets"
+    },
+    {
+     "name": "テレビ東京(日経)",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xalpoMFFISGZudDBoa1N0VlNrcG1aRjJoZkM3VVpqOHE2OEVHVnpCU1hwbTlINTI4ekVmRENGYzlObjdUaWFyd0NLZE1TN3JhRlY3Zmd0RzJzN1RHS1BxUjZJdw?oc=5"
+    },
+    {
+     "name": "TBS",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lSml6ZWl2V295b2tBTVRYc2hkTkRlNTRkVEZuT19WSm1rYmo3aElJa0FRaFU3c3Q1NU10dFQ4bUJhV05NVk9RQXdNcDNjejFpZk9KN2lFNA?oc=5"
+    },
+    {
+     "name": "日本経済新聞",
+     "url": "https://www.nikkei.com/article/DGXZQOUA02CLY0S6A201C2000000/"
+    },
+    {
+     "name": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZUktSMjdoR2JIRzJUNjlfeU9xM181eUc1OUFGUGN3WHBDaGMyR2pveUlQUmE0Rkxvd1lfbThfQ2l0NXY3NVBfYlRTbHd2WnFPb3hFUW16VW02UWtQcXc?oc=5"
+    },
+    {
+     "name": "RBC",
+     "url": "https://www.rbc.ru/quote/02/12/2026/6b0d6483d51a080b7c6751a8"
+    }
+   ],
+   "fields": [
+    "monetary",
+    "crypto",
+    "stocks"
+   ],
+   "hypothesis": "무관"
+  },
+  {
+   "headline_ko": "AI·사이버 — 英 AI 장관 'AI·사이버 마비 대비해 은행 계좌 두 개'; 팰로앨토 'AI 공격, 인간보다 1600% 빨라'; 폭스콘 랜섬웨어 24억 엔 요구·佛 브레드 은행·홍콩 옥토퍼스 데이터 유출; 오픈AI 에이전트 'Dots' 유럽 출시; EU, AI 누드화 앱 판매 금지; 비즈니스 인사이더 AI로 25% 감원",
+   "importance": 4,
+   "why": "경고: BBC는 AI 담당 장관이 예방 차원에서 은행 계좌를 두 개 두는 것을 고려하라고 말했다고 썼고, Guardian은 정부의 식량·물 비축 권고에 이은 것이라고 썼다. Jerusalem Post는 팰로앨토 네트웍스가 AI 기반 사이버공격이 인간보다 1600% 빠르다고 밝혔다고 썼다(제목 기준). 피해: 닛케이는 폭스콘이 사이버 공격을 받아 공격자가 몸값 24억 엔을 요구했다고 썼고(제목 기준), Libération은 브레드 방크 포퓔레르가 해킹으로 데이터 유출을 확인했다고 썼다. SCMP는 옥토퍼스카드가 FPS 거래 60만 건 관련 데이터 유출을 확인했다고 썼다. AI 서비스: Le Figaro는 오픈AI가 사용자 대신 행동하는 '슈퍼 에이전트' Dots를 카르푸·블라블라카와 함께 프랑스에 출시한다고 썼고 Handelsblatt도 유럽 출시를 전했다. BFMTV는 12월 2일부터 EU에서 AI 누드화 앱 판매가 금지됐다고 썼다. 고용: Reuters는 비즈니스 인사이더가 AI로 웹 트래픽이 재편되며 직원 25%를 감축한다고 썼다(제목 기준). TV도쿄는 앤트로픽의 차세대 AI 개발 6주 연기를 전했다(제목 기준).",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+    },
+    {
+     "name": "Jerusalem Post",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdy13elF5QTJsdWJMNDBNUDRMM3RjMFU1WnNtZkNmOEVvb1YtNkMtSmlmS0tHNnFWVzJaMWwyRWR6U1puWEZXRDZHRVF2V3huU25zTlFhYWhMUDJLTDN4Wm9tZHpxU3QwNlEteGJfcFZSUXh2NmRVZU9wVlZSNXdzZEtLeG9EZw?oc=5"
+    },
+    {
+     "name": "日本経済新聞",
+     "url": "https://www.nikkei.com/article/DGXZQOGM02CEA0S6A201C2000000/"
+    },
+    {
+     "name": "Libération",
+     "url": "https://www.liberation.fr/economie/economie-numerique/la-bred-banque-populaire-piratee-une-fuite-de-donnees-confirmee-20261202_V7GHSPSLJBHKJBY4IC7SX2Y25A/"
+    },
+    {
+     "name": "SCMP (홍콩)",
+     "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376616/octopus-says-cyberattack-exposed-data-600000-fps-users"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/reserver-des-voyages-faire-des-courses-repondre-aux-mails-dots-ces-super-agents-d-openai-qui-agissent-a-votre-place-debarquent-en-france-20261202"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/technik/ki/openai-die-persoenlichen-agenten-kommen-dots-wird-in-europa-eingefuehrt/100274150.html"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/tech/intelligence-artificielle/scandale-des-photos-de-nus-generes-par-grok-l-union-europeenne-interdit-les-applications-qui-transforment-des-cliches-en-nus-avec-l-ia_AD-202612020634.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSll6a2dtQW1HTEExUHFyUUZVMkExM3U5ZFhaSzhOQ050NVdLUmdTM0RLLUlUWWZBeEFEaWV2VmNOLWJSS1FsUkR4OWMycnlmVWxIUHptdldFR3B1TlQ1bEN6dTZubkN4MTduMzd4WWtlR19nbE9MbWJMWVpvbVhHa0hfMXBHZU1kZDVLZm5KeXphX0RubEI0bGxiSFJ4Q2FvcGdsY2xxcGk0VmNaSkE3MXNR?oc=5"
+    },
+    {
+     "name": "テレビ東京(日経)",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13SmY0Y2dad3RSbnlvc2JhTDBIMEhJX0xTbVduQmZZWlR2aFV4N1JVZVI0dVNEbld4STkzZzB3dU9Pdm5oaHhHRTlSOGM3UTQ1dFgybVBleWVJWHliMHN6ZUdRSQ?oc=5"
+    }
+   ],
+   "fields": [
+    "industry",
+    "legislation"
+   ],
+   "hypothesis": "무관"
+  },
+  {
+   "headline_ko": "에너지 안보 — 독일 내각, 2027년 1월 유류가 상한제 의결(경감 연 10~15유로, RWI); EU 집행위, 고정 가스 저장 목표 폐지·인프라 '물리적 공격·사이버 위협' 대비 규정안; 中 재생에너지 설비 60% 돌파",
+   "importance": 3,
+   "why": "독일: ZDF는 연방 내각이 2027년 1월 적용 유류가 상한제 법안을 의결했으나 초기 계산으로 연 10~15유로 경감에 그친다고 썼고, ARD는 RWI 계산으로 주유소 가격을 최소한으로만 낮출 것이라고 썼다. FAZ도 같은 계산을 전했다. EU: n-tv는 집행위가 에너지 위기 후 도입한 의무 가스 저장 목표를 없애고 공급 중단·사이버 공격 대비는 강화하려 한다고 썼고, Le Monde는 요르겐센 위원이 인프라 대상 '물리적 공격'과 '사이버 위협'을 경고하는 에너지 안보 규정안을 제시했다고 썼다. 중국: 신화(관영)는 중국 재생에너지 설비용량이 전체 발전설비의 60%를 넘었다고 전했다(제목 기준).",
+   "sources": [
+    {
+     "name": "ZDF heute",
+     "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
+    },
+    {
+     "name": "ARD Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
+    },
+    {
+     "name": "FAZ",
+     "url": "https://www.faz.net/video/bundesregierung-beschliesst-spritpreisdeckel-201738419.html"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/wirtschaft/EU-Kommission-will-feste-Gasspeicherziele-abschaffen-id31603459.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html"
+    },
+    {
+     "name": "Xinhua [관영]",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qZGtnNDFTbm4zRk96Sk5RdkNsN1kwZWtUVXhpX3dqVGtVTEhaMW1VbWM3QTFGMEZWT0ZPd0E2WWRhaUdKbnA3b0gxZDl3R2ZSRXk4NDZIVnN5eXVaU0hnOENxSVBnMmtkQWQ3bDJZNV9QVXFiU01r?oc=5"
+    }
+   ],
+   "fields": [
+    "industry",
+    "legislation"
+   ],
+   "hypothesis": "무관"
+  }
+ ],
+ "by_country": {
+  "us": [
+   {
+    "headline_ko": "대법원, AR-15 등 공격용 무기 금지 위헌 여부 변론",
+    "importance": 4,
+    "why": "NBC, ABC, AP(제목 기준).",
+    "sources": [
+     {
+      "name": "NBC News",
+      "url": "https://www.nbcnews.com/video/watch-live-supreme-court-hears-arguments-in-case-challenging-ar-15-bans-274492997698"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://abcnews.com/Politics/families-children-killed-gun-massacres-implore-supreme-court/story?id=138330899"
+     },
+     {
+      "name": "AP",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjdTTkJCN2txanVXb0hjWEFmZ1ZmSGRFQWlVdVg2RmZLV3U4TEJjbENGZmsyajQydFRoZVVfS3c0MVpUSnhpQ1NNRVItdGFwV3lmUFJNeEVMRWtIdFpXb0xYa0FLUUVTSHNJT3ZpdkUxVDhCVUtaa2pMeU81RVNVTHRKMzEwZ0p2bWNsT1lOeVVoeHlFcnBBUUVsM1FueDBlQUVXaWhocWJjc3gxU29tU0ZJMm50dw?oc=5"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "포드, 일산화탄소 누출로 2명 사망 후 SUV 70만4천 대 리콜",
+    "importance": 3,
+    "why": "CNBC, AP·WSJ(제목 기준).",
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/ford-recalls-704000-us-suvs-for-carbon-monoxide-leaks.html"
+     },
+     {
+      "name": "AP",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZG56bXlTamJzSTBXVWdCZm9SRzQtYnpQdjh0MnBYdVh2NUtYdGZTN1V4Y0lyOURlRTNYVUUycmJ1aW9nTmtIcDM3TGxWM252X3Qwenl0NzA2ZGN4eUdTdW5KdUJHLVd0X0JzeHVTQWFDUHNOWndldzZQT0E5RVdGZnQwYXBkZGExYjg3Nm9TR1JkbHYxaXhZNmlMVUVXRWlNYVE?oc=5"
+     },
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHZ2amNPOVF3RS1jWUIwU01ndFgwVVFpNWdjMDdTeTNKM2p6ZzZZd1lIZWYxMkFQZDNSWjVTUF8zSWNLR0d4cHdORmI4ZDEtaHhNQUJyeURFOWpXdE4tbUs4eXJ4VFJqbnNkdTRkbE1HaGNXN0RMeS1jdEY4NXc2M09tNzVQc0RX?oc=5"
+     }
+    ],
+    "fields": [
+     "business",
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "MLB 직장폐쇄 돌입 — 2027 시즌 취소 위기",
+    "importance": 3,
+    "why": "NBC, CBS.",
+    "sources": [
+     {
+      "name": "NBC News",
+      "url": "https://www.today.com/video/fans-strike-out-after-mlb-officially-announces-lockout-274489413757"
+     },
+     {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/video/mlb-owners-lock-out-baseball-players-as-labor-negotiations-stall/"
+     }
+    ],
+    "fields": [
+     "business"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "ICE 반대 시위대 기소 실패로 트럼프의 시카고 연방검사장 도마에",
+    "importance": 3,
+    "why": "CNN·AP(제목 기준).",
+    "sources": [
+     {
+      "name": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15TTNoR0ItSkhHeldpbzhmYlVCZThVckNRbkRQV1gtQVktSTNIb0d5aV9xZ0xLdi1zdkdicEkwMkpZZkhRWnQ1UVgxOXJfN1NINEtiT0ZHYThOc3VmQktVY0xscGRha1N0RGw5MVpnQQ?oc=5"
+     },
+     {
+      "name": "AP",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORGIxY1ZpV2NERGlCMThiU0VpajRjU3Z1RFVMeXg3UUJtbWVpcG1wb29RWjRyNTVJYkpBUm1yUWI4eUVvLVNQYWR2X3hxR0xibXZrTFE4WFg1RUZoQmFBTWZIYWdqSWM1aC1KSWVVUnJOWnRvYzV3M1BPQlhBSE9Pa1JQUlJWSGpFVzBHV3VBOGlDbDgxZmU4bWt2ZWFueWRkeWlEaVFkb1V2OEFfd25nNW5xLTc1OWhBQktKOVM1SGRUbU5RYnRUbm5uY2F5c25mdDAxOWRMeHh6QkE?oc=5"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "더피 교통장관, 전국 이륙 중단 사태·500억 달러 예산 요청 증언",
+    "importance": 3,
+    "why": "ABC.",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://abcnews.com/Politics/transportation-secretary-duffy-testify-ground-stop-50b-funding/story?id=138536973"
+     }
+    ],
+    "fields": [
+     "industry",
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "kr": [
+   {
+    "headline_ko": "2027년 예산 825조 원 국회 통과 — 사상 최대, 정부안보다 4.1조 순증",
+    "importance": 4,
+    "why": "KBS(제목 기준), SBS, 연합뉴스, 경향신문, 한겨레(제목 기준).",
+    "sources": [
+     {
+      "name": "KBS",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ta2RxQ0w0SUdRdnk1b2JjdEptMjZDWHpPcWNyU2gwY3FxRjItX0tESkxyRGo3WU9VXzZZRmdudm1Cd0Z3VzlwMFpYYmExZDFmaWpXaFh2aDRPMGc?oc=5"
+     },
+     {
+      "name": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874970"
+     },
+     {
+      "name": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202182351001"
+     },
+     {
+      "name": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612022343001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+     },
+     {
+      "name": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fLWtvU2FQWUlnM1NQTDRRS1dqUUw1TXhzcUZxcFphT1U1bFZ3R1NQSDJONWJzelJfbnd3aUlweDhyMnZLUDhoWFlBTUdMVUNXUGFKdUJyZUVOWWxLSGdzUndKWldHU2NQbXVJbzJGQ0RTZw?oc=5"
+     }
+    ],
+    "fields": [
+     "legislation",
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "미래대응기금 신설·1주택 종부세 공제 '거주 14억·비거주 12억' 통과",
+    "importance": 4,
+    "why": "SBS, KBS·한겨레(제목 기준).",
+    "sources": [
+     {
+      "name": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874978"
+     },
+     {
+      "name": "KBS",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jOWtRRlUtRng2QnVSak5jaTdkT1YxeVFmNnlGSE9iX0M1Mkp2VHdaMG5qTlV0TXpacWtlUUsxVExZTkpNeTVqRjZtRHB2ZDBxZFFlNFFaUUkyNGM?oc=5"
+     },
+     {
+      "name": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Tb1E3TTFzNjVhZnJwNVRtTUFaMHdQbTVNRHlGZFNyMHBvM1FKWk9LMVU3UU9jZ3F0YWV4VHhxWUkzRndSWFBQVlp6bEVhZUNXeXhHbmVHNER2UXhOV1ZfSkJnb2g0Ni02LXE3R01FUF9Hdw?oc=5"
+     }
+    ],
+    "fields": [
+     "legislation",
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "'73년생부터 정년 65세' — 노사 합의 없는 민주당 중재안",
+    "importance": 3,
+    "why": "SBS.",
+    "sources": [
+     {
+      "name": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874998"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "국산 전기차 지원 패키지 — 생산세액공제·배터리 리스제, 2030년 200만 대",
+    "importance": 3,
+    "why": "매일경제.",
+    "sources": [
+     {
+      "name": "매일경제",
+      "url": "https://www.mk.co.kr/news/business/12224307"
+     },
+     {
+      "name": "매일경제",
+      "url": "https://www.mk.co.kr/news/business/12224308"
+     }
+    ],
+    "fields": [
+     "industry",
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "DL이앤씨 '이해욱 갑질' 논란 — 경찰 수사 착수",
+    "importance": 3,
+    "why": "YTN·JTBC(제목 기준).",
+    "sources": [
+     {
+      "name": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGbkQ1bWdWZk56S2h1T0ppS2EwMXBqYW5aa3k1bVFlTUhKNWZNV0dPcTdiTTEwOHZpMWs5Tmp3cnR3TENfVGdTZ2FlZTBxN0JEcER3dEctSjZvQi1zelE?oc=5"
+     },
+     {
+      "name": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9weG9wLTdzZmdnU1U5ak1ZbTFsOF9zc19rTVNCeDNlVmpleGM2Vy15cHVwQ2NkTHVKOTVlYkktWUpfZEtpNGlHTDZDZV9mclY5ZUE?oc=5"
+     }
+    ],
+    "fields": [
+     "business"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "jp": [
+   {
+    "headline_ko": "국내 첫 경구 GLP-1 비만약 승인",
+    "importance": 3,
+    "why": "TBS·마이니치(제목 기준).",
+    "sources": [
+     {
+      "name": "TBS",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZcjZWYkVTTGh4UFVkZ0VGNFdTbG9IbUFBd0JUOFFIVnVGTkRKMnd5ekVkMGNtdmFmejRzRWlvR1A2YnljZDVCblRManlaRXNlbkdoc2JNTQ?oc=5"
+     },
+     {
+      "name": "毎日新聞",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/040/280000c"
+     }
+    ],
+    "fields": [
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "최고재 '용의자에게 스마트폰 잠금 해제시켜 데이터 추출은 위법' 첫 판단",
+    "importance": 3,
+    "why": "FNN·아사히(제목 기준).",
+    "sources": [
+     {
+      "name": "フジテレビ(FNN)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUEV3ZFNXbmpPMjBwbmtYOFlJMzk4RURfRmNSWkhZTmF3RnpyZ1FpQm90VU5NYktKM3BSb3NwbWJVX3RWUXd1WHNaYnFpUQ?oc=5"
+     },
+     {
+      "name": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVD2342SVD2PTIL011M.html?ref=rss"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "소비세 감세 법안 — 재원 논쟁·공명당 '집중해야'",
+    "importance": 3,
+    "why": "TV도쿄·요미우리(제목 기준).",
+    "sources": [
+     {
+      "name": "テレビ東京(日経)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hbnFPQUVsVVBpVU5NdHhJcENuZThZd202TmhSQ3Y0WkZYaU1NS1pTU3RjWEVvOUFRbGowSGFDTmh4Q2RqZnduTy14aE1EaGlPd2pPY0U3dTREUVktQldVZjRTYl95aEpJTFVz?oc=5"
+     },
+     {
+      "name": "読売新聞",
+      "url": "https://www.yomiuri.co.jp/politics/20261203-GYT1T00001/"
+     }
+    ],
+    "fields": [
+     "legislation",
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "다카이치, 회기 내 법안 성립 지시 — 야당 난색",
+    "importance": 3,
+    "why": "마이니치(제목 기준).",
+    "sources": [
+     {
+      "name": "毎日新聞",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/010/261000c"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "전 안보 고위관료 '미국 핵우산 신뢰성 약화' — 비핵 3원칙 변경 검토 속",
+    "importance": 3,
+    "why": "Japan Times.",
+    "sources": [
+     {
+      "name": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/us-japan-nuclear-umbrella-trump/"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "de": [
+   {
+    "headline_ko": "내각, 관료주의 축소·'건물 유형 E' 의결 — 80억 유로 부담 경감 약속",
+    "importance": 3,
+    "why": "ARD(제목 기준), SZ, Die Zeit.",
+    "sources": [
+     {
+      "name": "ARD Tagesschau",
+      "url": "https://www.tagesschau.de/video/video-1693900.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/bundesregierung-entlastungen-buerokratieabbau-li.3589649"
+     },
+     {
+      "name": "Die Zeit",
+      "url": "https://www.zeit.de/video/2026-12/guenstigeres-bauen-ohne-schnickschnack-kabinett-billigt-gebaeudetyp-e"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "포드, 2028년 쾰른 생산 종료 — 독일 자동차 산업 경고",
+    "importance": 3,
+    "why": "DW.",
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/ford-beendet-autoproduktion-in-köln/a-80110844?maca=de-rss-de-all-1119-rdf"
+     }
+    ],
+    "fields": [
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "철도 안전 행동계획 중간 결과 — DB 폭력 대응 강화에 노조 불만",
+    "importance": 3,
+    "why": "ZDF, n-tv.",
+    "sources": [
+     {
+      "name": "ZDF heute",
+      "url": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251697"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Bahn-ruestet-gegen-Gewalt-auf-Eisenbahner-trotzdem-wuetend-id31603318.html"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "헝가리 마자르 총리, 연 4% 이자 경제기금·유로 도입 추진",
+    "importance": 3,
+    "why": "n-tv.",
+    "sources": [
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Magyar-will-Ersparnisse-der-Ungarn-fuer-Wirtschaftsfonds-id31603238.html"
+     }
+    ],
+    "fields": [
+     "monetary",
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "브라질 댐 붕괴 유족, TÜV 쥐드에 약 6억 유로 소송",
+    "importance": 3,
+    "why": "FAZ.",
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/video/klaeger-werfen-tuev-sued-fahrlaessigkeit-vor-201738420.html"
+     }
+    ],
+    "fields": [
+     "legislation",
+     "business"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "uk": [
+   {
+    "headline_ko": "버넘-베이디넉, 노동당 교육개혁 '사악하다' 공방",
+    "importance": 3,
+    "why": "BBC, Guardian, Independent(제목 기준).",
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates"
+     },
+     {
+      "name": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVkU4NXFjeV9XbGFqWVNHLW94bFJDakJnN1NVTllpaEhxS1ZISFNuY0Rpb1RUNmxVMVpLeGktVHZiVzh6WWJwMDg3VFRjUndWbVNZcnR5dTdHS3dRNHR6T2hmMnA1OGRBN2p4NG9fLVJPenlYeWRXZFM5S05MWnl3NVJicXZmR2RvWlBXTGliTDFrNTlPem9rZ3pmNWJCaGppaUltSDloWkh2OGlEQ3RPcTZtWm9LYWxPQ1FIQ1lWSQ?oc=5"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "UAE, 수단 평화 협의체(쿼드) 탈퇴 — 사우디는 노력 지속",
+    "importance": 3,
+    "why": "Reuters(제목 기준), Times of Israel(제목 기준).",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5"
+     },
+     {
+      "name": "Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkVZOHQ0TExEaXdra0pkbEJFb19TbVk1TFpJeDRKbEVVc0VsQm1HUHdmRFJQdldSS0NZS1RCcU1DQVUta0E4VlhiOXRiSE55VDZ1Z3NkMFI1eHBYOW1RcXlUaVdSSDFwQ3hETzFyN1NJN0xVWFJJZWJDZ05yYnpQNC1YUVR5Vkl4Wm1KSHNoOTNXS2g3X2hwc2pydWZXRnhlZXNYbXR2ZnRqLTJlR0JvcWd1WURNbUJaT0Rqb2pXY2dGQlA0M1QyclZR?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "로즈뱅크 유전 승인 결정 내년으로 연기 전망 — 노동당 분열",
+    "importance": 3,
+    "why": "BBC.",
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "fields": [
+     "industry",
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "브라질 룰라 재선",
+    "importance": 3,
+    "why": "Economist(제목 기준).",
+    "sources": [
+     {
+      "name": "The Economist",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93TVNtRWNPQ0tkSzk3VkUzVlU0ejE2RUxTM1IzVHd6eWJDUDk1dlZlWnlicmtLNWFPS3F2RmwzMGNlVkxfWkcxQ2NVb0dqejhzR3lTRzVQNHNzaEtCenpZM0UzcF9Xd1BpTS1uUVRtRWlhSEVp?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "미 민주당의 우크라이나 지원 계획",
+    "importance": 3,
+    "why": "Economist(제목 기준).",
+    "sources": [
+     {
+      "name": "The Economist",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDJaMVdYT0Z2UWxXdnNmTEZBN0lPVDVGcW03RjRrZDJacEtvYVV2VkFCTElJTkFvdmFzQzY1Zm9LWkJZa2FlRFVhZVREM2M3UUtEUTBNN0dCTTY3M21FVW1CMFA3elVrbkFQaDQ4UGkzTnl1TWQxdXUyNC0wSUVfNlhzQ1NpQzJMclQ0V1pTdw?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "fr": [
+   {
+    "headline_ko": "레바논, 헤즈볼라 대원 특별법정 '사법위원회' 회부 — 지지자 도로 봉쇄",
+    "importance": 4,
+    "why": "France 24, Le Monde.",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-tensions-%C3%A0-beyrouth-pourquoi-des-partisans-du-hezbollah-ont-ils-bloqu%C3%A9-des-routes"
+     },
+     {
+      "name": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-nuit-de-colere-apres-la-decision-du-gouvernement-de-poursuivre-des-membres-du-hezbollah-devant-une-justice-d-exception_6817556_3210.html"
+     }
+    ],
+    "fields": [
+     "geopolitics",
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "프랑스 정부, 유상증자 후 에라메트(리튬·니켈·망간) 최대주주로",
+    "importance": 3,
+    "why": "Les Echos(제목 기준).",
+    "sources": [
+     {
+      "name": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUVJ3aml6X242R1R3YWtWcjFuLWRnQUZVZmxjcWNaVkFWb0lIWVF0a0dJUUVkNUpxZTlteTVrNDA0aVpiWk9CSndtVnk5b29jUFQxTjQ0OVlSOGU2SnN0X1BhZHJGS3l4REhKaHhKQTJqV1o4Q2NOQVNLYmJEWDdUNlB2UW1WU2xyWF94OGtXc3JmRHUzR2o3Y1dfbXk5OEdVdWRXY2tsTkxkaXpCQXRDSXFNMlBYZFRBMjFTU2xKSXRzcFdNaFo4eUJtNzNMYkhNXzgxeXFLblJGcTloM25PdEZCM0tCZXFFdVZ6NnNvNHh5b0Y3NVViaWZOTzIzQmRDMkpudw?oc=5"
+     }
+    ],
+    "fields": [
+     "industry",
+     "business"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "의회 조사단 '초가공식품은 생태 전환과 양립 불가' — 광고 금지 요구",
+    "importance": 3,
+    "why": "Le Monde, Les Echos(제목 기준).",
+    "sources": [
+     {
+      "name": "Le Monde",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/02/les-aliments-ultratransformes-sont-incompatibles-avec-la-transition-ecologique-conclut-une-mission-parlementaire_6817569_3244.html"
+     },
+     {
+      "name": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNaEJyMU5FSFV0WTRmbUc3WFBvUUpCb2lNNjBNUXg0Y2VyNHFrcFZsM3VyZHA0d1lKWWUtcHJhVHFOeEtCeVg1ZjlFWmhXaWdwQk9ZcjRlMjU4dnFLMDFJQzEzMXAyMTlrQ2tabGNnc01PVVBlZkZfS0hTZUtEXy0zNWdOS1d1WEtKdkdjQm9WelgxUlcwY0Y0ejNkOUthN21WTzNFd1BrdXR2MUtrMGU5Z2RlcjA5VTZ4bEZITmMzOUZnbGV6VHYteTREcWs0M1FqLXByV0dpNFFOdTRGYWJJZGNpcmlGRndUYkxNUWNOSEZiUVJQdW9aNkt6S2hPMDA0em9sNUZuZnVHZkZDNXFGYjUzVQ?oc=5"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "르펜, 헌법서 '사전예방 원칙' 삭제 국민투표 추진",
+    "importance": 3,
+    "why": "Le Monde.",
+    "sources": [
+     {
+      "name": "Le Monde",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html"
+     }
+    ],
+    "fields": [
+     "legislation",
+     "forecast"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "프랑스 방첩기관, 중국 비밀경찰서 추적 — 2023년 이후 4명 추방 명령",
+    "importance": 3,
+    "why": "Le Figaro.",
+    "sources": [
+     {
+      "name": "Le Figaro",
+      "url": "https://www.lefigaro.fr/actualite-france/comment-le-contre-espionnage-francais-traque-les-commissariats-clandestins-chinois-en-france-20261202"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "il": [
+   {
+    "headline_ko": "애로-4 첫 비행시험 성공 — 향후 애로-2 대체",
+    "importance": 4,
+    "why": "i24NEWS(제목 기준), Ynet, Globes.",
+    "sources": [
+     {
+      "name": "i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNUVXaDZnRU9nMTRhN3RyZWpPSTY5NEJQdDRLWTZuZHVmUlgyenFmV0dlRW1WN0QwWFRTS2JiWW1CY2RUMW55SjN6ZmVSRE5oem5scEdmcDk1eUt3VVl0RXJtNUxHb1dyUjJpaHdPS2R6X1NETi1RNGFNdzNjX21IMXNkaERaSVV2V2h5WlVsZ184cDVYLV91SW9xM0tmUmw0U1JFUHNYRnN5dlBWRXF0T2luV3k2WTdXTGdYcFpJbko1Rmk1VTNER3QxRS0tRWdPWU9lQVhSLWdod2ZEbTJGS2t2X3pWaEpvUkdhMVVfRWs?oc=5"
+     },
+     {
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/sjooklakxg"
+     },
+     {
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/article-1001565971#utm_source=RSS"
+     }
+    ],
+    "fields": [
+     "industry",
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "일라이 릴리, 바이오로직과 10억 달러 규모 AI 항체 계약",
+    "importance": 3,
+    "why": "Haaretz, Globes.",
+    "sources": [
+     {
+      "name": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/business/economy-finance/2026-12-02/ty-article/.premium/u-s-drugmaker-eli-lilly-signs-1-billion-ai-drug-deal-with-israeli-biotech/000001a2-36a8-dd69-a7fb-b7fd802a0000"
+     },
+     {
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/article-1001565981#utm_source=RSS"
+     }
+    ],
+    "fields": [
+     "business",
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "플레이티카, AI 이유로 직원 15% 추가 감원",
+    "importance": 3,
+    "why": "Globes, i24NEWS(제목 기준).",
+    "sources": [
+     {
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/article-1001566002#utm_source=RSS"
+     },
+     {
+      "name": "i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkFjT0p5U0IzeE9Ub2hQWXVTV1h3eXJjRnFNZDlxOXBRN2ZGamdoU2JzWnFVV3l5RzJ3LUZacE5RZmRBc3dBbm9QOUpQSlRxcGZpUzVjQ1gydnlYNjh2TkxPX3RVdTlJU3ZDZlhhU0d0NUdoV21YdjJrcW9NVHZQOV9WMVk1ajdTSDZKVHVuRFA4SlhqdU4wOEd6bVNITi1oZnMxMlU4dlo0RHRRSV9ybkJPa1VKakRYR1dkY0Zoa2FjNDhmMFE?oc=5"
+     }
+    ],
+    "fields": [
+     "business",
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "라파엘·엘빗, 마이크로파 대드론 무기 개발 — 방사선 우려",
+    "importance": 3,
+    "why": "Haaretz.",
+    "sources": [
+     {
+      "name": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article/.premium/israel-investing-in-microwave-anti-drone-weapons-defense-official-says/000001a2-3713-df92-a1ff-77fffa100000"
+     }
+    ],
+    "fields": [
+     "industry",
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "이스라엘, 30년 만에 미래 전차 전면 재설계",
+    "importance": 3,
+    "why": "Times of Israel(제목 기준).",
+    "sources": [
+     {
+      "name": "Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVm12Z0x0UEgyVXg2MUtiX09MaW9VRzJuVmRZMFhtVUc0Qm1WbVBwdXJ3SUtfS1c0Z25aa2UzamU3aXZnYUZDUlk5cXpNb1lQY1FSRGJfVktzNU9PdFBMejVkMFVmTkhJcFktX0JfaTdtLWh1WEVYcGltQ1NyTFZVNVhtYlQ0bTIwRW11dXZxUWRFVXNPdUhqZFdaN1RJenVxekdBS2NqQ09BaFdLMTU0aU1mQTlkc0xJaDZlTWNsMWVXZnhxaEhKYV9HSEpPakYwdDZrQnpNQV9PbTAxeHdrc2w4UEVQRUJrMno2MjZKNA?oc=5"
+     }
+    ],
+    "fields": [
+     "industry"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "ru": [
+   {
+    "headline_ko": "러시아 곡물 수출 전년의 절반(1,550만 톤)",
+    "importance": 3,
+    "why": "RBC.",
+    "sources": [
+     {
+      "name": "RBC",
+      "url": "https://www.rbc.ru/rbcfreenews/6b1032dbbb1f3a0af1efee37"
+     }
+    ],
+    "fields": [
+     "industry",
+     "business"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "푸틴, 루코일에 CPC-R 주식·'루코일-AIK' 지분 49% 매입 허가",
+    "importance": 3,
+    "why": "Interfax, RBC.",
+    "sources": [
+     {
+      "name": "Interfax",
+      "url": "https://www.interfax.ru/business/1132936"
+     },
+     {
+      "name": "RBC",
+      "url": "https://www.rbc.ru/business/02/12/2026/6b103862f5ac525b63457907"
+     }
+    ],
+    "fields": [
+     "industry",
+     "business"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "소뱌닌 '모스크바 시민 약 10만 명 참전 중'·'모스크바 세금 7조 루블은 군사비 절반'",
+    "importance": 3,
+    "why": "Interfax, RBC.",
+    "sources": [
+     {
+      "name": "Interfax",
+      "url": "https://www.interfax.ru/russia/1132939"
+     },
+     {
+      "name": "RBC",
+      "url": "https://www.rbc.ru/politics/02/12/2026/6b103794a505aaf88e202e0a"
+     },
+     {
+      "name": "Interfax",
+      "url": "https://www.interfax.ru/business/1132935"
+     }
+    ],
+    "fields": [
+     "geopolitics",
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "10대 은행 평균 예금금리 13.33% 유지",
+    "importance": 3,
+    "why": "RBC.",
+    "sources": [
+     {
+      "name": "RBC",
+      "url": "https://www.rbc.ru/quote/02/12/2026/6b0fe929857193b132a3ee54"
+     }
+    ],
+    "fields": [
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "푸틴, 증권시장 범죄 처벌 강화법 서명",
+    "importance": 3,
+    "why": "Vedomosti(제목 기준).",
+    "sources": [
+     {
+      "name": "Vedomosti",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/02/1417447-podpisal-zakon"
+     }
+    ],
+    "fields": [
+     "legislation",
+     "stocks"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "cn": [
+   {
+    "headline_ko": "[메시지] 프랑스·네덜란드 '전진 억지' 핵억지 협력 프레임워크 합의",
+    "importance": 3,
+    "why": "CCTV·신화(관영, 제목 기준).",
+    "sources": [
+     {
+      "name": "CCTV [관영]",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mVFBCcy1Kak9oTlhTVEZhc0h2RmF3dEFVdFpibUlTTk55X1hKZVVGalVxbFZSbzJjYXJWMnRLcnZNMzRHUHU2YzRGMEJWTFVwQnZ6aWo1amdkdHlpbWpiZkFUYlhjUmVaZzJWeHZSdmtqRTdyRTJFTA?oc=5"
+     },
+     {
+      "name": "Xinhua [관영]",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uejFpZE1RRGFpYk5temFpR1N3SEF3bTlrWTRJQ083Vkl2dVBITE5xdTdzbFptckRLUXVqRk14ZGtGaHFodXlXWkdPZkhob0N5Q2VjY0xaY2VweC1KYktRVDhGdU9QRWJiQzZhQWhmZnVuaDhNTVRV?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "[메시지] 키프로스 대통령 '영국 주권 군사기지 철수 희망'",
+    "importance": 3,
+    "why": "신화(관영, 제목 기준).",
+    "sources": [
+     {
+      "name": "Xinhua [관영]",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfYnY1NTZySXFQMWZFN1cyNG5BRDgtaDFwUkxtcWNGbi12RV9fRFhyaWJJQXBUODhGLWs4bDlfNk41Q2xSSW9TN0wtMElzSV9yaWhEbGJqVzFQWkRSUTV0UUhHUzhjR2h3Y3dxUi1EMmFwSHBjMUlJZTc0UzhOX0U?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "[메시지] 자하로바 '일본의 난징대학살 서술 수정은 역사 조작'",
+    "importance": 3,
+    "why": "China Daily(관영, 제목 기준).",
+    "sources": [
+     {
+      "name": "China Daily [관영]",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vWEdnYTM1QkVFbzF5d29Oazg3cDlPNzU2eEhVNlBRaE9RWVlBMW5QNzR6SXFjb3ladFIzT3Y1SVk1VWZlT3NGTm5TQWdlRnhoTWZLT2taQnF3VmRZSFctOXY0ai1jcTZ1QTBVSU85Y3B0MkJfM3JxY2dYUjF2WEk?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "중국, 세계 가동 핵시계 3대 중 2대 보유",
+    "importance": 3,
+    "why": "SCMP.",
+    "sources": [
+     {
+      "name": "SCMP (홍콩)",
+      "url": "https://www.scmp.com/news/china/science/article/3376531/precision-timing-race-china-now-has-2-worlds-3-working-nuclear-clocks"
+     }
+    ],
+    "fields": [
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "엠브라에르 'C909 부상에도 중국 시장 720대 여지'",
+    "importance": 3,
+    "why": "SCMP.",
+    "sources": [
+     {
+      "name": "SCMP (홍콩)",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376579/defying-headwinds-embraer-sees-room-grow-china-despite-rise-c909-jet"
+     }
+    ],
+    "fields": [
+     "business",
+     "industry"
+    ],
+    "hypothesis": "무관"
+   }
+  ]
+ },
+ "watch": [
+  "호르무즈 선박 피격의 복수 확인과 공격 주체",
+  "트럼프 '합의 불필요' 이후 미군의 이란 대응",
+  "러트닉 상원 증언·엔비디아 법무부 수사",
+  "이스라엘 정부 구성 시한(4일)·대통령 연장 여부",
+  "가타야마-베선트 회담과 엔화 161엔대",
+  "금요일 미국 고용보고서·12월 FOMC"
+ ],
+ "coverage": {
+  "us": {
+   "headlines": 88,
+   "unavailable": []
+  },
+  "kr": {
+   "headlines": 108,
+   "unavailable": []
+  },
+  "jp": {
+   "headlines": 96,
+   "unavailable": [
+    "Nikkei Asia"
+   ]
+  },
+  "de": {
+   "headlines": 80,
+   "unavailable": []
+  },
+  "uk": {
+   "headlines": 85,
+   "unavailable": []
+  },
+  "fr": {
+   "headlines": 64,
+   "unavailable": []
+  },
+  "il": {
+   "headlines": 48,
+   "unavailable": [
+    "N12 (Channel 12)"
+   ]
+  },
+  "ru": {
+   "headlines": 72,
+   "unavailable": []
+  },
+  "cn": {
+   "headlines": 48,
+   "unavailable": [
+    "Global Times",
+    "Caixin"
+   ]
+  }
+ }
+}
