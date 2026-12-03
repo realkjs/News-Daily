@@ -1,0 +1,1476 @@
+{
+  "team": "de",
+  "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+      "title_ko": "낮 시간 키이우 공습: \"목적은 공포 확산\"",
+      "summary_ko": "러시아가 키이우를 점점 낮 시간에 공격하고 있으며, 전문가들은 이를 새로운 확전 단계이자 공포를 퍼뜨리려는 시도로 본다. 전선에서 러시아군의 성과 부진과 관련 있을 수 있다는 분석이다.",
+      "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
+      "published": "2026-12-04T05:41:25+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-air-strikes-ukraine",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau in 100 Sekunden",
+      "title_ko": "(기사 아님) 타게스샤우 100초 뉴스 영상",
+      "summary_ko": "",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1694824.html",
+      "published": "2026-12-04T05:25:11+09:00",
+      "tags": [],
+      "event": "tagesschau-video-program",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+      "title_ko": "엔비디아 CEO 황, 중국으로의 칩 우회 유출 인지 시인",
+      "summary_ko": "미 상원에서 엔비디아 CEO 젠슨 황이 자사 칩이 불법적으로 중국에 흘러갔음을 시인했다. 복귀를 위한 백악관의 압력이 얼마나 컸는지도 쟁점으로 다뤄졌다.",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
+      "published": "2026-12-04T05:10:25+09:00",
+      "tags": [
+        "industry",
+        "business",
+        "geopolitics"
+      ],
+      "event": "nvidia-huang-senate-hearing",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau mit Gebärdensprache",
+      "title_ko": "(기사 아님) 수어 타게스샤우 방송",
+      "summary_ko": "",
+      "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12408.html",
+      "published": "2026-12-04T04:54:44+09:00",
+      "tags": [],
+      "event": "tagesschau-video-program",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Wahlumfrage: Mehrheit in Schleswig-Holstein für Schwarz-Grün",
+      "title_ko": "여론조사: 슐레스비히-홀슈타인, 기민-녹색 연정 지지가 과반",
+      "summary_ko": "4월 슐레스비히-홀슈타인 주선거를 앞둔 infratest dimap(NDR 의뢰) 조사에서 귄터 주총리의 CDU가 선두, 녹색당이 2위를 유지했다. AfD와 좌파당도 주의회 진입이 예상된다.",
+      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/sonntagsfrage-mehrheit-in-sh-fuer-schwarz-gruen,infratest-130.html",
+      "published": "2026-12-04T04:43:45+09:00",
+      "tags": [],
+      "event": "schleswig-holstein-poll",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Bundeskriminalamt warnt vor Gewaltbereitschaft von türkeistämmigen Mafiabanden",
+      "title_ko": "연방범죄수사청(BKA), 튀르키예계 마피아 조직의 폭력성 경고",
+      "summary_ko": "연방범죄수사청이 튀르키예계 마피아 조직의 폭력 성향을 경고했다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694780.html",
+      "published": "2026-12-04T04:26:44+09:00",
+      "tags": [],
+      "event": "bka-turkish-mafia-report",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
+      "title_ko": "반도체 제조: EU, 미국의 수출 통제 '강요'에 경계",
+      "summary_ko": "미국 법안이 유럽의 글로벌 반도체 산업 내 역할을 압박할 수 있다. 워싱턴이 유럽 제품의 수출과 유지보수를 통제하려 하자 EU가 강하게 반발했다.",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
+      "published": "2026-12-04T04:26:00+09:00",
+      "tags": [
+        "industry",
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "eu-us-chip-export-controls",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Kinder- und Jugendgipfel der Bundesregierung zur politischen Teilhabe",
+      "title_ko": "연방정부, 정치 참여 주제 어린이·청소년 정상회의 개최",
+      "summary_ko": "연방정부가 정치 참여를 주제로 어린이·청소년 정상회의를 열었다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694778.html",
+      "published": "2026-12-04T04:22:50+09:00",
+      "tags": [],
+      "event": "youth-summit-participation",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Aktuelles zum Krieg in der Ukraine",
+      "title_ko": "우크라이나 전쟁 최신 소식 (라이브티커)",
+      "summary_ko": "2022년 2월부터 이어지는 러시아의 우크라이나 침공 전쟁 관련 실시간 소식 페이지.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "published": "2026-12-04T06:06:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-war-liveticker",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Bundesregierung bestellt russischen Botschafter ein",
+      "title_ko": "독일 정부, 러시아 대사 초치",
+      "summary_ko": "키이우 주재 독일 대사관 인근에 드론이 추락한 뒤 독일 외무부가 러시아 대사를 초치했다. 바데풀 외무장관이 이에 대해 입장을 밝혔다.",
+      "url": "https://www.zdfheute.de/politik/ausland/botschafter-einbestellung-ukraine-krieg-russland-100.html",
+      "published": "2026-12-04T05:22:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "german-embassy-kyiv-drone",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Wück: Berger auch gegen Peru im Tor",
+      "title_ko": "뷔크 감독: 페루전에서도 베르거가 골문",
+      "summary_ko": "독일 여자축구 대표팀의 연말 페루전에서도 안카트린 베르거가 골키퍼로 나선다고 크리스티안 뷔크 감독이 밝혔다.",
+      "url": "https://www.zdfheute.de/sport/fussball-frauen-laenderspiel-peru-deutschland-dfb-100.html",
+      "published": "2026-12-04T04:38:00+09:00",
+      "tags": [],
+      "event": "germany-women-football-peru",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Machtpoker in Sachsen-Anhalt: Hilft das BSW der AfD ins Amt?",
+      "title_ko": "작센안할트 권력 다툼: BSW가 AfD 집권을 돕나?",
+      "summary_ko": "BSW 주대표 디트리히는 AfD 집권을 돕는다는 비판을 부인했고, SPD와 녹색당은 지그문트에 맞설 대항 후보를 내세웠다.",
+      "url": "https://www.zdfheute.de/politik/deutschland/machtprobe-sachsen-anhalt-bsw-afd-ministerpraesident-100.html",
+      "published": "2026-12-04T04:07:00+09:00",
+      "tags": [],
+      "event": "saxony-anhalt-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Petra Grimm-Benne tritt gegen Ulrich Siegmund an",
+      "title_ko": "페트라 그림-베네, 울리히 지그문트에 맞서 출마",
+      "summary_ko": "작센안할트 주총리 선거에서 AfD 지그문트에 맞설 후보가 추가됐다. SPD와 녹색당이 페트라 그림-베네를 내세운다.",
+      "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-ministerpraesidenten-wahl-gegenkandidatin-grimm-benne-100.html",
+      "published": "2026-12-04T03:46:00+09:00",
+      "tags": [],
+      "event": "saxony-anhalt-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Wetten, dass.. Sie diese Begriffe kennen sollten?",
+      "title_ko": "'베텐 다스..?' 꼭 알아야 할 용어들",
+      "summary_ko": "'베텐 다스..?'를 이해하려면 알아야 할 '내기 이행', '내기 후원자' 등 용어 정리.",
+      "url": "https://www.zdfheute.de/panorama/wetten-dass-wettpate-saalwette-100.html",
+      "published": "2026-12-04T03:05:00+09:00",
+      "tags": [],
+      "event": "wetten-dass-show",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Zahl der Milliardäre auf Rekordhoch",
+      "title_ko": "전 세계 억만장자 수 사상 최대",
+      "summary_ko": "전 세계 억만장자 수가 사상 최대를 기록했다. 자산 상당 부분이 미국에 집중돼 있으며 독일도 상위권이다.",
+      "url": "https://www.zdfheute.de/wirtschaft/anzahl-milliardaere-deutschland-rekordhoch-100.html",
+      "published": "2026-12-04T02:52:00+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "billionaires-record",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Neuschnee und Nebel: Abfahrt in Beaver Creek abgesagt",
+      "title_ko": "폭설·안개로 비버크리크 활강 경기 취소",
+      "summary_ko": "목요일 예정이던 시즌 첫 알파인 스키 월드컵 활강 경기가 취소됐다.",
+      "url": "https://www.zdfheute.de/sport/wintersport/ski-alpin-abfahrt-beaver-creek-absage-100.html",
+      "published": "2026-12-04T02:29:36+09:00",
+      "tags": [],
+      "event": "beaver-creek-downhill-cancelled",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "\"Streaming-Kampf\" zwischen Indien und Pakistan",
+      "title_ko": "인도-파키스탄 '스트리밍 전쟁'",
+      "summary_ko": "인도와 파키스탄이 상대국 영화·시리즈의 스트리밍 방영을 서로 금지했다.",
+      "url": "https://www.dw.com/de/streaming-kampf-zwischen-indien-und-pakistan/a-80125952?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-04T05:52:00+09:00",
+      "tags": [
+        "geopolitics",
+        "business"
+      ],
+      "event": "india-pakistan-streaming-ban",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Deutschlandtrend: Finanzhilfen für die Ukraine ohne Mehrheit",
+      "title_ko": "도이칠란트트렌드: 우크라이나 재정 지원에 과반 반대",
+      "summary_ko": "ARD 도이칠란트트렌드 조사에서도 독일의 우크라이나 지원에 회의적인 시민이 늘고 있음이 확인됐다. AfD 주총리 선출은 과반이 우려스럽다고 답했다.",
+      "url": "https://www.dw.com/de/deutschlandtrend-finanzhilfen-für-die-ukraine-ohne-mehrheit/a-80127896?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-04T02:00:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "deutschlandtrend-poll",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Faktencheck: Wie erkenne ich Fake-Accounts, Bots und Trolle?",
+      "title_ko": "팩트체크: 가짜 계정·봇·트롤 구별법",
+      "summary_ko": "틱톡·X의 게시물을 믿을 수 있는지, 계정의 정체를 확인하고 봇·트롤을 가려내는 DW 팩트체크 팁.",
+      "url": "https://www.dw.com/de/faktencheck-wie-erkenne-ich-fake-accounts-bots-und-trolle/a-60032289?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-04T01:45:00+09:00",
+      "tags": [],
+      "event": "dw-factcheck-bots",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Bundesliga-Klubs für 50+1 - Ausnahmen auf dem Prüfstand",
+      "title_ko": "분데스리가 구단들 50+1 규정 유지 지지, 예외는 재검토",
+      "summary_ko": "분데스리가에서 투자자가 지배권을 갖지 못하게 하는 원칙이 유지된다. 기업 구단 예외가 쟁점이며, FC 바이에른은 외부 투자 개방에 열려 있다. 5월까지 타협안을 찾는다.",
+      "url": "https://www.dw.com/de/bundesliga-klubs-für-50-1-ausnahmen-auf-dem-prüfstand/a-80133480?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-04T00:57:00+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "bundesliga-50plus1",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "BKA warnt vor Ausbreitung türkischer Mafia in Deutschland",
+      "title_ko": "BKA, 독일 내 튀르키예 마피아 확산 경고",
+      "summary_ko": "총격·갈취·수사관 매수 의혹 등 BKA 기밀 보고서가 심각한 실태를 보여주며, 특히 젊은 범죄 조직이 당국의 우려 대상이다.",
+      "url": "https://www.dw.com/de/bka-warnt-vor-ausbreitung-türkischer-mafia-in-deutschland/a-80129675?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-03T23:30:00+09:00",
+      "tags": [],
+      "event": "bka-turkish-mafia-report",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Nordkorea und China: Ziemlich beste Freunde",
+      "title_ko": "북한과 중국: 아주 가까운 친구",
+      "summary_ko": "김정은의 베이징 국빈 방문은 대중 관계 강화를 겨냥한다. 북한은 동시에 모스크바와도 관계를 유지하며 트럼프와 직접 대화를 모색할 가능성이 있다.",
+      "url": "https://www.dw.com/de/nordkorea-und-china-ziemlich-beste-freunde/a-80129110?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-03T20:38:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "kim-jong-un-beijing-visit",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Nach Sturzflut: Nepal erklärt Tausende Vermisste für tot",
+      "title_ko": "돌발홍수 이후: 네팔, 실종자 수천 명 사망 선언",
+      "summary_ko": "히말라야 돌발홍수 100일 만에 네팔이 실종자를 사망 처리하면서 공식 사망자 수가 크게 늘었다.",
+      "url": "https://www.dw.com/de/nach-sturzflut-nepal-erklärt-tausende-vermisste-für-tot/a-80127554?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-03T20:26:00+09:00",
+      "tags": [],
+      "event": "nepal-flash-flood",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Israelischer Historiker Moshe Zimmermann ist tot",
+      "title_ko": "이스라엘 역사학자 모셰 치머만 별세",
+      "summary_ko": "반유대주의 연구자이자 독일 전문가, 네타냐후 비판자였던 치머만이 별세했다.",
+      "url": "https://www.dw.com/de/israelischer-historiker-moshe-zimmermann-ist-tot/a-80126563?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-03T20:08:00+09:00",
+      "tags": [],
+      "event": "moshe-zimmermann-death",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Botschafter einbestellt: Kreml empört sich über gefälschtes Gespräch zwischen Macron und Burnham",
+      "title_ko": "대사 초치: 크렘린, 마크롱-번햄 위조 통화록에 격앙",
+      "summary_ko": "파리와 런던이 부인했음에도 마크롱 프랑스 대통령(원문 표기 Premier)과 번햄 영국 총리 간 위조로 보이는 통화 녹취록이 러시아에서 파문을 일으켰다. 페스코프 크렘린 대변인은 유럽이 핵전쟁을 원한다고 주장했다.",
+      "url": "https://www.n-tv.de/politik/Kreml-empoert-sich-ueber-gefaelschtes-Gespraech-zwischen-Macron-und-Burnham-id31608736.html",
+      "published": "2026-12-04T05:54:10+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "kremlin-fake-macron-burnham-transcript",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Wegen wankender Brandmauer: Strack-Zimmermann erwägt erneute Kandidatur für FDP-Vorsitz",
+      "title_ko": "방화벽 흔들림에 슈트라크-치머만, FDP 대표 재도전 검토",
+      "summary_ko": "유럽의회 의원 슈트라크-치머만이 AfD 대응을 둘러싼 FDP의 새 노선에 반대하며 당대표 재출마를 검토하고 있다.",
+      "url": "https://www.n-tv.de/politik/Strack-Zimmermann-erwaegt-erneute-Kandidatur-fuer-FDP-Vorsitz-id31608675.html",
+      "published": "2026-12-04T05:54:08+09:00",
+      "tags": [],
+      "event": "fdp-leadership-strack-zimmermann",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Glauben Sie, dass Elvis lebt?: Frustrierte US-Senatoren grillen Nvidia-Chef Huang in seltener Eintracht",
+      "title_ko": "\"엘비스가 살아있다고 믿나?\" 美 상원의원들, 초당적으로 엔비디아 황 추궁",
+      "summary_ko": "젠슨 황이 미 상원에서 사내 불륜 사실을 인정했으나 다른 질문에는 말을 아꼈다. 민주·공화 양당 의원들이 거듭 압박했다.",
+      "url": "https://www.n-tv.de/wirtschaft/Frustrierte-US-Senatoren-grillen-Nvidia-Chef-Huang-id31608704.html",
+      "published": "2026-12-04T05:27:05+09:00",
+      "tags": [
+        "industry",
+        "business",
+        "geopolitics"
+      ],
+      "event": "nvidia-huang-senate-hearing",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Reaktion auf Botschafts-Vorfall: Deutschland liefert kurzfristig neue Flugabwehrraketen an Ukraine",
+      "title_ko": "대사관 사건 대응: 독일, 우크라이나에 신규 방공미사일 긴급 공급",
+      "summary_ko": "독일 대사관 앞 드론 피격을 계기로 피스토리우스 국방장관이 연방군 재고에서 유도미사일을 우크라이나에 추가 공급하기로 했다.",
+      "url": "https://www.n-tv.de/politik/Deutschland-liefert-kurzfristig-neue-Flugabwehrraketen-an-Ukraine-id31608606.html",
+      "published": "2026-12-04T04:58:48+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "german-embassy-kyiv-drone",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Keine neue Staffel : \"The Masked Singer\" geht im nächsten Jahr nicht auf Sendung",
+      "title_ko": "'더 마스크드 싱어', 내년 방송 없어",
+      "summary_ko": "2019년 시청률 흥행작 '더 마스크드 싱어'가 내년에는 방송되지 않는다. 향후 복귀는 예정돼 있다.",
+      "url": "https://www.n-tv.de/leute/The-Masked-Singer-wird-vorerst-eingestellt-id31608669.html",
+      "published": "2026-12-04T04:36:24+09:00",
+      "tags": [],
+      "event": "masked-singer-pause",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Achillesferse der Ukraine?: Warum Russland auf die Dnipro-Brücken zielt",
+      "title_ko": "우크라이나의 아킬레스건? 러시아가 드니프로 교량을 노리는 이유",
+      "summary_ko": "러시아가 미사일·드론·순항미사일로 우크라이나 방어선 후방의 취약점을 겨냥하며 공습을 확대하고 있다.",
+      "url": "https://www.n-tv.de/politik/Warum-Russland-auf-die-Dnipro-Bruecken-zielt-id31607366.html",
+      "published": "2026-12-04T04:08:37+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-air-strikes-ukraine",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Teil von Trumps Friedensplan: Internationale Stabilisierungstruppe sendet 500 Soldaten nach Gaza",
+      "title_ko": "트럼프 평화구상 일환: 국제안정화군, 가자에 500명 파병",
+      "summary_ko": "향후 두 달 내 ISF 병력 최대 500명이 가자에 투입돼 비무장화와 치안을 맡는다. 여러 나라가 병력 참여에 합의했다.",
+      "url": "https://www.n-tv.de/politik/Internationale-Stabilisierungstruppe-sendet-500-Soldaten-nach-Gaza-id31608312.html",
+      "published": "2026-12-04T04:07:36+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "gaza-isf-deployment",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "SPD wirft Reiche Drohkulisse vor: Schwarz-rote Einigung auf EEG-Reform wohl geplatzt",
+      "title_ko": "SPD, 라이헤 장관 '위협' 비판: 기민-사민 EEG 개혁 합의 무산 위기",
+      "summary_ko": "연립정부 에너지 패키지 논란이 연장전에 들어가 연내 처리가 불투명하다. SPD는 월요일 합의 파기를 라이헤 경제장관 탓으로 돌렸고, 업계는 2027년부터 지원 공백을 경고했다.",
+      "url": "https://www.n-tv.de/politik/Schwarz-rote-Einigung-auf-EEG-Reform-wohl-geplatzt-id31608507.html",
+      "published": "2026-12-04T04:07:13+09:00",
+      "tags": [
+        "legislation",
+        "industry"
+      ],
+      "event": "eeg-reform-coalition-dispute",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Deutlicher kann das Warnsignal kaum sein“ – Rhein drängt SPD nach Umfrage-Schlappe zum Ausstieg",
+      "title_ko": "\"이보다 분명한 경고는 없다\" — 라인, 여론조사 부진 후 SPD에 연정 협상 이탈 촉구",
+      "summary_ko": "베를린 SPD가 적-녹-적 연정을 협상 중이나 지지층의 39%만 선호한다. 헤센 SPD 주총리(원문 표기)가 강하게 비판했다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b11ce5f5dd56e60f2c8c380/rot-gruen-rot-in-berlin-deutlicher-kann-das-warnsignal-kaum-sein-rhein-draengt-spd-nach-umfrage-schlappe-zum-ausstieg.html",
+      "published": "2026-12-04T05:46:36+09:00",
+      "tags": [],
+      "event": "berlin-coalition-talks",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Zwei Hamburger, zwei tote Kinder und eine grausame Gemeinsamkeit",
+      "title_ko": "함부르크 출신 두 남성, 숨진 두 아이, 끔찍한 공통점",
+      "summary_ko": "'화이트 타이거' 판결을 앞두고, 또 다른 함부르크 청년이 인터넷으로 미국 아동을 죽음으로 몰았다는 새 사건이 드러났다.",
+      "url": "https://www.welt.de/regionales/hamburg/article6b11ca21c3a60b026957d88e/neuer-fall-in-den-usa-zwei-hamburger-zwei-tote-kinder-und-eine-grausame-gemeinsamkeit.html",
+      "published": "2026-12-04T05:35:22+09:00",
+      "tags": [],
+      "event": "hamburg-online-sadism-cases",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Union und SPD sagen Koalitionsausschuss ab",
+      "title_ko": "기민·사민, 연정위원회 취소",
+      "summary_ko": "마그데부르크에서 AfD 주총리 선출이 임박한 가운데 연정 수뇌 회의가 취소됐다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b11c34c5dd56e60f2c8c304/wegen-siegmund-wahl-union-und-spd-sagen-koalitionsausschuss-ab.html",
+      "published": "2026-12-04T04:57:18+09:00",
+      "tags": [],
+      "event": "coalition-committee-cancelled",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Russland teilt immer mehr Schläge gegen uns aus“",
+      "title_ko": "\"러시아의 대독 공격이 늘고 있다\"",
+      "summary_ko": "독일은 러시아 선박 검문에 소극적이다. 안보 연구자 모리츠 브라케는 이것이 커지는 위험이라고 본다.",
+      "url": "https://www.welt.de/politik/ausland/video6b11c3985dd56e60f2c8c312/russlands-schattenflotte-moritz-brake-ueber-oelgeschaefte-und-kriegsgefahr.html",
+      "published": "2026-12-04T04:45:50+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-shadow-fleet-controls",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Zu liberales Jugendstrafrecht“",
+      "title_ko": "\"지나치게 관대한 소년형법\"",
+      "summary_ko": "점점 어린 가해자가 SNS로 중범죄에 포섭되고 있다며 보안 컨설턴트 나흐티갈이 근본적 법 개정을 요구했다.",
+      "url": "https://www.welt.de/politik/deutschland/video6b11bc8b5d19d68bf91409a2/tuerkische-mafia-in-berlin-und-nrw-sicherheitsexperte-fordert-strengeres-jugenstrafrecht.html",
+      "published": "2026-12-04T04:34:15+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "juvenile-criminal-law-debate",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Wie die Trump-Regierung den Wissenschaftsbetrieb umkrempeln will",
+      "title_ko": "트럼프 정부의 학계 개편 구상",
+      "summary_ko": "WELT 단독 입수 내부 문서에 따르면 미 정부는 공적 지원 연구자가 동료 심사 전에 연구를 공개하도록 하는 개혁을 추진한다. (단일 출처)",
+      "url": "https://www.welt.de/politik/ausland/article6b11ae9cd08af517bfabc704/veroeffentlichung-von-studien-wie-die-trump-regierung-den-wissenschaftsbetrieb-umkrempeln-will.html",
+      "published": "2026-12-04T04:28:36+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "us-science-reform",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Sie sollte gegen Siegmund antreten – SPD-Ministerin scheitert noch vor ihrer Vorstellung",
+      "title_ko": "지그문트 대항마 SPD 장관, 공개 전 좌초",
+      "summary_ko": "여러 CDU 의원이 WELT에 그림-베네는 선택할 수 없다고 밝혀, CDU 없이는 과반이 불가능하다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b11b8075dd56e60f2c8c26e/sachsen-anhalt-sie-sollte-gegen-siegmund-antreten-spd-ministerin-scheitert-noch-vor-ihrer-vorstellung.html",
+      "published": "2026-12-04T04:17:26+09:00",
+      "tags": [],
+      "event": "saxony-anhalt-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Damit ist Bitcoin wirklich in Gefahr“",
+      "title_ko": "\"비트코인이 정말 위험하다\"",
+      "summary_ko": "구글·마이크로소프트 등이 암호화 데이터 보안 표준 강화를 요구하자 투자자 프랑크 텔렌은 암호화폐에 심각한 도전이라며 이미 대응했다고 밝혔다.",
+      "url": "https://www.welt.de/wirtschaft/video6b11b034d08af517bfabc728/frank-thelen-ueber-bitcoin-crash-quantencomputer-kryptowaehrungen-und-ki.html",
+      "published": "2026-12-04T04:05:19+09:00",
+      "tags": [
+        "crypto",
+        "industry"
+      ],
+      "event": "post-quantum-encryption-bitcoin",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Schulden: Rechnungshof nennt Berliner Haushaltslage „besorgniserregend“",
+      "title_ko": "부채: 베를린 회계감사원, 재정 상황 '우려스럽다'",
+      "summary_ko": "베를린 회계감사원이 지출·부채 증가를 경고했다. 차기 연정에 예산이 시험대가 되지만 절감 여지도 있다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/schulden-rechnungshof-nennt-berliner-haushaltslage-besorgniserregend/100272737.html",
+      "published": "2026-12-04T04:36:25+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "berlin-budget-audit",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Interview: BSI-Präsidentin: „KI unterscheidet nicht zwischen guten und bösen Absichten“",
+      "title_ko": "인터뷰: BSI 청장 \"AI는 선의와 악의를 구분하지 않는다\"",
+      "summary_ko": "플라트너 BSI 청장은 AI가 사이버 공격을 대량 사업으로 만든다며 독일의 방어 방안과 최대 우려를 설명했다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/interview-ki-unterscheidet-nicht-zwischen-guten-und-boesen-absichten/100274023.html",
+      "published": "2026-12-04T04:00:00+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "bsi-ai-cyber",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Kommentar: Huang spielt den Ahnungslosen – und Trump hilft ihm",
+      "title_ko": "논평: 모르는 척하는 황, 그리고 돕는 트럼프",
+      "summary_ko": "청문회 전 황은 결백을 주장했고 트럼프는 '사업하게 두겠다'고 했다. 의회는 추궁을 늦추지 말아야 한다는 논평.",
+      "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-huang-spielt-den-ahnungslosen-und-trump-hilft-ihm/100273907.html",
+      "published": "2026-12-04T03:46:32+09:00",
+      "tags": [
+        "industry",
+        "business",
+        "geopolitics"
+      ],
+      "event": "nvidia-huang-senate-hearing",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Wall Street: Warnung vor KI-Sicherheitsrisiken – Quanten-Aktien legen kräftig zu",
+      "title_ko": "월가: AI 보안 위험 경고 — 양자 관련주 급등",
+      "summary_ko": "NSA와 기술기업들이 더 안전한 암호화를 촉구하자 암호화폐 업계 우려가 커져 비트코인이 하락했다. 양자컴퓨터·사이버보안주는 상승했다.",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-warnung-vor-ki-sicherheitsrisiken-quanten-aktien-legen-kraeftig-zu/100274841.html",
+      "published": "2026-12-04T03:32:43+09:00",
+      "tags": [
+        "stocks",
+        "crypto",
+        "industry"
+      ],
+      "event": "post-quantum-encryption-bitcoin",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Deep Read: „Aus dem Schandfleck wird wieder ein Treffpunkt“ – Wie ein Familienunternehmen Galeria-Warenhäuser retten will",
+      "title_ko": "딥리드: 가족기업이 갈레리아 백화점 건물을 살리는 법",
+      "summary_ko": "마스 가문 기업인들이 옛 백화점 건물 재활용 방식을 개발해 뒤셀도르프 카우프호프 등 전국에 계획을 갖고 있다.",
+      "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/galeria-die-familie-die-reihenweise-warenhausruinen-rettet/100272312.html",
+      "published": "2026-12-04T03:15:02+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "galeria-store-conversion",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Sachsen-Anhalt: Sozialministerin soll gegen Siegmund bei Ministerpräsidentenwahl antreten",
+      "title_ko": "작센안할트: 사회장관, 주총리 선거에서 지그문트와 대결",
+      "summary_ko": "첫 AfD 주총리를 노리는 지그문트에 맞서 SPD 소속 페트라 그림-베네가 대항 후보로 나선다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalts-sozialministerin-soll-gegen-siegmund-antreten/100274911.html",
+      "published": "2026-12-04T03:13:09+09:00",
+      "tags": [],
+      "event": "saxony-anhalt-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Huang-Anhörung: Nvidia-Chef Huang über Affäre: „Hätte vorsichtiger sein müssen“",
+      "title_ko": "황 청문회: 엔비디아 CEO \"더 조심했어야\"",
+      "summary_ko": "위원회가 엔비디아 이사회 소환을 검토하고, 워런 상원의원은 황이 거짓말했다고 비판했다. 트럼프는 황에 견줄 사람이 없다고 옹호했다. (뉴스블로그)",
+      "url": "https://www.handelsblatt.com/politik/international/huang-anhoerung-nvidia-chef-huang-ueber-affaere-haette-vorsichtiger-sein-muessen/100274821.html",
+      "published": "2026-12-04T03:09:08+09:00",
+      "tags": [
+        "industry",
+        "business",
+        "geopolitics"
+      ],
+      "event": "nvidia-huang-senate-hearing",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Henriette Held und Luis Bobga: Vorsitzende der Grünen Jugend: „Wir sollten einfach auch mal Mist vor das Kanzleramt kippen“",
+      "title_ko": "녹색청년단 공동대표 \"총리실 앞에 거름이라도 쏟아야\"",
+      "summary_ko": "전당대회를 앞두고 젊은 세대의 우려, 부유세, 기민-녹색 노선 반대 이유를 밝힌 인터뷰.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/interview-wir-sollten-einfach-auch-mal-mist-vor-das-kanzleramt-kippen/100273888.html",
+      "published": "2026-12-04T02:57:31+09:00",
+      "tags": [],
+      "event": "green-youth-interview",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Zendaya: Tom Hollands Alkoholkonsum war ein Problem",
+      "title_ko": "젠데이아: 톰 홀랜드의 음주가 문제였다",
+      "summary_ko": "젠데이아가 두 사람의 미래가 위태로웠던 이유와 사랑에 빠진 시점을 털어놓았다.",
+      "url": "https://www.spiegel.de/panorama/leute/zendaya-tom-hollands-alkoholkonsum-war-ein-problem-a-36550d42-f2fc-4da2-a333-599b4f1af315#ref=rss",
+      "published": "2026-12-04T05:46:00+09:00",
+      "tags": [],
+      "event": "zendaya-tom-holland",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Ukraine: Wadephul kritisiert Russland nach Beschädigung deutscher Botschaft",
+      "title_ko": "우크라이나: 바데풀, 독일 대사관 피해 후 러시아 비판",
+      "summary_ko": "바데풀 외무장관은 키이우 독일 대사관 주변 공격으로 러시아가 무고한 다수의 희생을 감수했다고 비판했다. 독일은 IRIS-T 미사일 공급을 발표했다.",
+      "url": "https://www.spiegel.de/politik/ukraine-wadephul-kritisiert-russland-nach-beschaedigung-deutscher-botschaft-a-31aa9743-5178-41f9-8fec-1305d9e0cc4e#ref=rss",
+      "published": "2026-12-04T05:34:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "german-embassy-kyiv-drone",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Streit über EEG und Netzpaket: Energie-Chaostage in der Union",
+      "title_ko": "EEG·전력망 패키지 갈등: 연합(Union)의 에너지 혼란",
+      "summary_ko": "연립정부 에너지 법안 패키지가 막판 좌초 위기다. 연합이 SPD와의 타협안을 문제 삼고 일부는 전면 철회를 원한다.",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/streit-ueber-eeg-und-netzpaket-energie-chaostage-in-der-union-a-e612175e-f632-4634-a9b6-60ddb4c6dc4f#ref=rss",
+      "published": "2026-12-04T05:25:00+09:00",
+      "tags": [
+        "legislation",
+        "industry"
+      ],
+      "event": "eeg-reform-coalition-dispute",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Organisierte Kriminalität: BKA warnt vor gewaltbereiten türkischen Banden",
+      "title_ko": "조직범죄: BKA, 폭력적 튀르키예 조직 경고",
+      "summary_ko": "BKA 기밀 보고서 관련 보도가 폭력적 튀르키예계 조직과 젊은 범죄자들의 실태를 전했다.",
+      "url": "https://www.spiegel.de/panorama/justiz/organisierte-kriminalitaet-bka-warnt-vor-gewaltbereiten-tuerkischen-banden-a-c44739c4-7a59-4f82-b7f1-94a9b0cce9d9#ref=rss",
+      "published": "2026-12-04T05:02:00+09:00",
+      "tags": [],
+      "event": "bka-turkish-mafia-report",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Gaza: Internationale Truppe entsendet bis zu 500 Soldaten",
+      "title_ko": "가자: 국제군 최대 500명 파병",
+      "summary_ko": "향후 60일 내 국제 평화유지군이 가자에 도착해 비무장화와 치안을 맡지만, 유엔 위임 사항 전부를 수행하지는 못한다.",
+      "url": "https://www.spiegel.de/ausland/gaza-internationale-truppe-entsendet-bis-zu-500-soldaten-a-d4408ff8-f3d2-4466-b776-8af61e2b9608#ref=rss",
+      "published": "2026-12-04T04:28:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "gaza-isf-deployment",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Nick Fuentes: Wie ein jüdischer Barmann den US-Antisemiten aus einem Restaurant warf",
+      "title_ko": "닉 푸엔테스: 유대인 바텐더가 美 반유대주의자를 식당에서 쫓아낸 사연",
+      "summary_ko": "가명으로 시카고 식당에 간 푸엔테스를 유대인 바텐더가 알아보고 내쫓았다.",
+      "url": "https://www.spiegel.de/ausland/nick-fuentes-wie-ein-juedischer-barmann-den-us-antisemiten-aus-einem-restaurant-warf-a-e2855d49-ea22-44d8-ae25-f341bcb1c569#ref=rss",
+      "published": "2026-12-04T04:00:00+09:00",
+      "tags": [],
+      "event": "nick-fuentes-restaurant",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Helene Fischer: Schlagerstar verrät, warum sie gern über toxische Beziehungen singt",
+      "title_ko": "헬레네 피셔, 해로운 관계를 노래하는 이유 밝혀",
+      "summary_ko": "가수 헬레네 피셔가 인터뷰에서 근황과 노래 주제 변화를 이야기했다.",
+      "url": "https://www.spiegel.de/panorama/helene-fischer-schlagerstar-verraet-warum-sie-gern-ueber-toxische-beziehungen-singt-a-3bf777ed-c015-46cb-9d24-31c61c79680f#ref=rss",
+      "published": "2026-12-04T03:36:00+09:00",
+      "tags": [],
+      "event": "helene-fischer-interview",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Kurt Beck: Ex-SPD-Chef wirbt für Lars Klingbeil als Parteichef: »Brauchen Kontinuität«",
+      "title_ko": "쿠르트 베크 전 SPD 대표 \"클링바일 유임해야, 연속성 필요\"",
+      "summary_ko": "SPD가 새 지도부를 찾는 가운데 베크 전 대표가 클링바일의 당대표 유임을 지지했다.",
+      "url": "https://www.spiegel.de/politik/deutschland/kurt-beck-ex-spd-chef-wirbt-fuer-lars-klingbeil-als-parteichef-brauchen-kontinuitaet-a-0eb19c26-2557-4e2b-bdd0-73770676c9e5#ref=rss",
+      "published": "2026-12-04T03:34:00+09:00",
+      "tags": [],
+      "event": "spd-leadership",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
+      "title_ko": "상원 청문회: 젠슨 황 \"앨리스와의 관계를 밝히지 않았다\"",
+      "summary_ko": "황이 청문회에서 강하게 추궁받으며 불륜을 언급하고, 자사의 지정학적 중요성을 과소평가했음을 인정했다.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
+      "published": "2026-12-04T06:05:10+09:00",
+      "tags": [
+        "industry",
+        "business",
+        "geopolitics"
+      ],
+      "event": "nvidia-huang-senate-hearing",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Pommersches Landesmuseum: Greifswalds unerwartete Schätze",
+      "title_ko": "포메른 주립박물관: 그라이프스발트의 뜻밖의 보물",
+      "summary_ko": "회화관 소장품을 새 상설전으로 재구성하며 처음 공개되는 작품들이 드러났다.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/das-pommersche-landesmuseum-greifswald-richtet-dauerausstellung-ein-201719243.html",
+      "published": "2026-12-04T05:45:55+09:00",
+      "tags": [],
+      "event": "greifswald-museum",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Eva Illouz: Universitäten sind Nährböden des neuen Antisemitismus",
+      "title_ko": "에바 일루즈: 대학이 새 반유대주의의 온상",
+      "summary_ko": "하마스의 이스라엘 공격 후 일부 좌파의 공감 부재 원인을 사회학자 일루즈가 대학에서 찾았다.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/eva-illouz-der-linke-antisemitismus-wurde-an-den-universitaeten-gross-201672769.html",
+      "published": "2026-12-04T05:42:44+09:00",
+      "tags": [],
+      "event": "eva-illouz-antisemitism",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Frührente unter Druck: Was der Kompromiss zur „Rente mit 63“ kostet",
+      "title_ko": "조기연금 압박: '63세 연금' 타협안의 비용",
+      "summary_ko": "63세 연금은 폐지되지 않고 2047년까지 66세 연금으로 바뀐다. 그 파장은?",
+      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/rente-mit-63-kompromiss-kostet-die-rentenversicherung-dreimal-mehr-201740494.html",
+      "published": "2026-12-04T05:29:47+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "pension-63-compromise",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Konferenz in Hamburg: In einem abhörsicheren Raum sprechen die Innenminister über die AfD",
+      "title_ko": "함부르크 회의: 내무장관들, 도청 방지실에서 AfD 논의",
+      "summary_ko": "다른 주가 작센안할트에 경찰 파견을 계속해야 하는지에 대한 한 사민당 장관의 제안에 연합 측 장관들이 놀랐다.",
+      "url": "https://www.faz.net/aktuell/politik/inland/innenminister-sind-uneins-ueber-den-umgang-mit-der-afd-201740817.html",
+      "published": "2026-12-04T05:25:09+09:00",
+      "tags": [],
+      "event": "interior-ministers-afd",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "HR-Sinfonieorchester: Gestatten, die Diva des Orchesters",
+      "title_ko": "hr 교향악단: 오케스트라의 디바를 소개합니다",
+      "summary_ko": "'Quick & Classy' 콘서트에서 수석 오보에 주자들이 악기를 소개한다.",
+      "url": "https://www.faz.net/aktuell/rhein-main/kultur/die-diva-des-orchesters-warum-die-oboe-so-zickig-ist-201733312.html",
+      "published": "2026-12-04T05:00:00+09:00",
+      "tags": [],
+      "event": "hr-orchestra-oboe",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Kunstbetrieb-ranking: Der wichtigste Künstler der Welt?",
+      "title_ko": "미술계 랭킹: 세계에서 가장 중요한 예술가는?",
+      "summary_ko": "'아트리뷰'가 미술계 영향력 100인 명단을 발표했다.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/power-100-von-art-review-was-die-liste-ueber-den-kunstbetrieb-verraet-201739083.html",
+      "published": "2026-12-04T04:28:45+09:00",
+      "tags": [],
+      "event": "art-review-power-100",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "In Missbrauchsfällen: Die Bischöfe verstoßen gegen ihre eigenen Regeln",
+      "title_ko": "성학대 사건: 주교들, 자체 규정 위반",
+      "summary_ko": "독립 전문가들이 모든 가톨릭 교구의 학대 사건 처리를 처음 평가했으며 가장 흔한 판정은 '매우 문제적'이었다.",
+      "url": "https://www.faz.net/aktuell/politik/inland/umgang-mit-missbrauch-bischoefe-missachten-eigene-regeln-201740754.html",
+      "published": "2026-12-04T04:22:30+09:00",
+      "tags": [],
+      "event": "catholic-abuse-review",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Krieg in der Ukraine: Deutschland liefert Ukraine weitere Flugabwehrraketen",
+      "title_ko": "우크라이나 전쟁: 독일, 방공미사일 추가 공급",
+      "summary_ko": "키이우 독일 대사관 인근에 러시아 드론이 떨어진 다음 날 국방부가 우크라이나 방공 지원 확대를 발표했다.",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810",
+      "published": "2026-12-04T05:04:21+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "german-embassy-kyiv-drone",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Debatte: Gospodin Präsident!",
+      "title_ko": "논쟁: 고스포딘 프레지덴트!",
+      "summary_ko": "피스토리우스 국방장관이 푸틴에게 러시아어로 호소했다. 이해 증진보다 모스크바 선전에 기여한다는 비판적 논평.",
+      "url": "https://www.sueddeutsche.de/kultur/boris-pistorius-russisch-wladimir-putin-li.3590624",
+      "published": "2026-12-04T04:32:49+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "pistorius-russian-appeal",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "USA: „Glauben Sie, dass Elvis noch lebt?“: US-Senatoren befragen Nvidia-Chef",
+      "title_ko": "\"엘비스가 아직 살아있다고 믿나?\" 美 상원, 엔비디아 CEO 신문",
+      "summary_ko": "황이 대규모 중국 칩 밀수 의혹에 맞서 해명하면서, 엔비디아 칩 탑재 컴퓨터가 중국으로 우회된 사례 하나를 알고 있었다고 인정했다.",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754",
+      "published": "2026-12-04T02:26:32+09:00",
+      "tags": [
+        "industry",
+        "business",
+        "geopolitics"
+      ],
+      "event": "nvidia-huang-senate-hearing",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Newsblog zu den Landtagswahlen: Berichte: Sachsen-Anhalts Sozialministerin Petra Grimm-Benne soll gegen Siegmund antreten",
+      "title_ko": "주선거 뉴스블로그: 작센안할트 사회장관 그림-베네, 지그문트 대항 출마 보도",
+      "summary_ko": "녹색당과 SPD가 AfD 후보의 주총리 선출을 막으려 한다. 금요일 기자회견 예정.",
+      "url": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-petra-grimm-benne-gegenkandidatin-li.3590083",
+      "published": "2026-12-04T01:22:10+09:00",
+      "tags": [],
+      "event": "saxony-anhalt-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Smarte Brille: Der Dieb, der sich selbst filmte",
+      "title_ko": "스마트 안경: 자신을 촬영한 도둑",
+      "summary_ko": "메타 스마트 안경을 훔친 도둑이 안경 기능 탓에 스스로를 찍었다. 디지털화가 고전적 절도를 어렵게 만든다.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/diebstahl-kanada-meta-ray-ban-brille-li.3589286",
+      "published": "2026-12-04T00:58:17+09:00",
+      "tags": [],
+      "event": "meta-glasses-thief",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Facharzttermine: Patienten sollen nicht länger als sieben Tage warten müssen",
+      "title_ko": "전문의 예약: 대기 7일 이내로",
+      "summary_ko": "린네만 보건장관이 일주일 내 전문의 예약을 약속했으나 두 가지 핵심 사항이 미정이다.",
+      "url": "https://www.sueddeutsche.de/politik/facharzttermin-sieben-tage-garantie-linnemann-li.3590459",
+      "published": "2026-12-03T23:55:54+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "specialist-appointment-guarantee",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Bahn-Politik: Widersprüchliche Signale beim Brenner-Nordzulauf",
+      "title_ko": "철도 정책: 브레너 북부 연결선 엇갈린 신호",
+      "summary_ko": "죄더 주총리와 빌거 교통장관이 수십억 유로 사업 추진을 확인했으나 이틀 뒤 차관 울리히 랑게가 전혀 다른 우선순위를 언급했다.",
+      "url": "https://www.sueddeutsche.de/bayern/brenner-nordzulauf-markus-soeder-steffen-bilger-ulrich-lange-rosenheim-li.3589840",
+      "published": "2026-12-03T23:55:53+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "brenner-rail-link",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Tierpark Hellabrunn: Zwei Pandas für München und eine wunderbare Freundschaft",
+      "title_ko": "헬라브룬 동물원: 뮌헨에 판다 두 마리",
+      "summary_ko": "새 판다 사육장 착공식에서 죄더의 중국 판다 사랑이 드러났으나 수백만 유로 사업에 비판도 있다.",
+      "url": "https://www.sueddeutsche.de/muenchen/muenchen-pandas-tierpark-hellabrunn-china-zoo-soeder-spatenstich-li.3583112",
+      "published": "2026-12-03T23:35:35+09:00",
+      "tags": [],
+      "event": "munich-pandas",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Sperrzone: Streit um Flurfenster löst Polizeieinsatz in Potsdam aus",
+      "title_ko": "포츠담, 복도 창문 다툼으로 경찰 출동",
+      "summary_ko": "포츠담에서 복도 창문 다툼으로 경찰이 출동했다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/03/streit-um-flurfenster-loest-polizeieinsatz-in-potsdam-aus",
+      "published": "2026-12-04T05:51:44+09:00",
+      "tags": [],
+      "event": "potsdam-police-dispute",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Lagerfeuer-TV: Kaulitz-Brüder verraten Details zu «Wetten, dass..?»",
+      "title_ko": "카울리츠 형제, '베텐 다스..?' 세부 내용 공개",
+      "summary_ko": "카울리츠 형제가 '베텐 다스..?' 관련 세부 내용을 밝혔다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/03/kaulitz-brueder-verraten-details-zu-wetten-dass",
+      "published": "2026-12-04T05:49:54+09:00",
+      "tags": [],
+      "event": "wetten-dass-show",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Friedensnobelpreis: Trump nennt Nobelkomitee nach Personalwechsel »politisch kontrolliert«",
+      "title_ko": "노벨평화상: 트럼프, 위원장 교체 후 위원회 '정치적 통제' 비판",
+      "summary_ko": "논쟁 끝에 프뤼드네스가 노벨평화상 위원장직을 떠나자 트럼프는 독립성 부족의 증거라고 주장했다.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/friedensnobelpreis-donald-trump-joergen-watne-frydnes-norwegen",
+      "published": "2026-12-04T05:42:15+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "nobel-committee-trump",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Krieg gegen die Ukraine: Deutschland liefert Ukraine kurzfristig weitere Flugabwehrraketen",
+      "title_ko": "우크라이나 전쟁: 독일, 방공미사일 긴급 추가 공급",
+      "summary_ko": "러시아 공습에 대응해 독일이 IRIS-T 미사일을 공급한다. 마린 르펜은 우크라이나 재정 지원 중단을 주장했다. (라이브블로그)",
+      "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "published": "2026-12-04T05:30:55+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "german-embassy-kyiv-drone",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Deutsche Musik im Radio: Deutschsprachige Musik bei 1Live? Senderchefin erklärt Kurs",
+      "title_ko": "1Live 독일어 음악 비중? 방송국장이 방침 설명",
+      "summary_ko": "1Live 방송국장이 독일어 음악 편성 방침을 설명했다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/03/deutschsprachige-musik-bei-1live-senderchefin-erklaert-kurs",
+      "published": "2026-12-04T05:14:25+09:00",
+      "tags": [],
+      "event": "1live-german-music",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "8. Partie der Schach-WM: Die Chancen, die Sindarov liegen lässt",
+      "title_ko": "체스 세계선수권 8국: 신다로프가 놓친 기회",
+      "summary_ko": "구케시가 수비에 몰렸지만 신다로프는 기회를 살리지 못했다. (영상 분석)",
+      "url": "https://www.zeit.de/video/2026-12/schach-weltmeisterschaft-javokhir-sindarov-gukesh-dommaraju-partie-8",
+      "published": "2026-12-04T05:10:30+09:00",
+      "tags": [],
+      "event": "chess-world-championship",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Russischer Orden der Freundschaft: Putin zeichnet Egon Krenz mit russischem Freundschaftsorden aus",
+      "title_ko": "푸틴, 에곤 크렌츠에 러시아 우호훈장 수여",
+      "summary_ko": "러시아 대통령이 에곤 크렌츠에게 훈장을 수여했다. 독·러 관계는 우크라이나 침공 전쟁으로 크게 긴장된 상태다.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/egon-krenz-wladimir-putin-orden-der-freundschaft-russland",
+      "published": "2026-12-04T04:54:37+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "putin-krenz-medal",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Landkreis Osnabrück: Zwei Tote und ein Schwerverletzter nach Frontalzusammenstoß",
+      "title_ko": "오스나브뤼크 군: 정면충돌로 2명 사망·1명 중상",
+      "summary_ko": "오스나브뤼크 군에서 정면충돌 사고로 2명이 숨지고 1명이 중상을 입었다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/03/zwei-tote-und-ein-schwerverletzter-nach-frontalzusammenstoss",
+      "published": "2026-12-04T04:49:54+09:00",
+      "tags": [],
+      "event": "osnabrueck-crash",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "nvidia-huang-senate-hearing",
+      "title_ko": "엔비디아 CEO 황, 중국으로의 칩 우회 유출 인지 시인",
+      "sources": [
+        "ARD Tagesschau",
+        "n-tv",
+        "Handelsblatt",
+        "FAZ",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 5
+    },
+    {
+      "event": "german-embassy-kyiv-drone",
+      "title_ko": "독일 정부, 러시아 대사 초치",
+      "sources": [
+        "ZDF heute",
+        "n-tv",
+        "Der Spiegel",
+        "Süddeutsche Zeitung",
+        "Die Zeit"
+      ],
+      "count": 5
+    },
+    {
+      "event": "saxony-anhalt-pm-election",
+      "title_ko": "작센안할트 권력 다툼: BSW가 AfD 집권을 돕나?",
+      "sources": [
+        "ZDF heute",
+        "WELT",
+        "Handelsblatt",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 4
+    },
+    {
+      "event": "bka-turkish-mafia-report",
+      "title_ko": "연방범죄수사청(BKA), 튀르키예계 마피아 조직의 폭력성 경고",
+      "sources": [
+        "ARD Tagesschau",
+        "Deutsche Welle",
+        "Der Spiegel"
+      ],
+      "count": 3
+    },
+    {
+      "event": "russia-air-strikes-ukraine",
+      "title_ko": "낮 시간 키이우 공습: \"목적은 공포 확산\"",
+      "sources": [
+        "ARD Tagesschau",
+        "n-tv"
+      ],
+      "count": 2
+    },
+    {
+      "event": "wetten-dass-show",
+      "title_ko": "'베텐 다스..?' 꼭 알아야 할 용어들",
+      "sources": [
+        "ZDF heute",
+        "Die Zeit"
+      ],
+      "count": 2
+    },
+    {
+      "event": "gaza-isf-deployment",
+      "title_ko": "트럼프 평화구상 일환: 국제안정화군, 가자에 500명 파병",
+      "sources": [
+        "n-tv",
+        "Der Spiegel"
+      ],
+      "count": 2
+    },
+    {
+      "event": "eeg-reform-coalition-dispute",
+      "title_ko": "SPD, 라이헤 장관 '위협' 비판: 기민-사민 EEG 개혁 합의 무산 위기",
+      "sources": [
+        "n-tv",
+        "Der Spiegel"
+      ],
+      "count": 2
+    },
+    {
+      "event": "post-quantum-encryption-bitcoin",
+      "title_ko": "\"비트코인이 정말 위험하다\"",
+      "sources": [
+        "WELT",
+        "Handelsblatt"
+      ],
+      "count": 2
+    },
+    {
+      "event": "tagesschau-video-program",
+      "title_ko": "(기사 아님) 타게스샤우 100초 뉴스 영상",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "schleswig-holstein-poll",
+      "title_ko": "여론조사: 슐레스비히-홀슈타인, 기민-녹색 연정 지지가 과반",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "eu-us-chip-export-controls",
+      "title_ko": "반도체 제조: EU, 미국의 수출 통제 '강요'에 경계",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "youth-summit-participation",
+      "title_ko": "연방정부, 정치 참여 주제 어린이·청소년 정상회의 개최",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ukraine-war-liveticker",
+      "title_ko": "우크라이나 전쟁 최신 소식 (라이브티커)",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "germany-women-football-peru",
+      "title_ko": "뷔크 감독: 페루전에서도 베르거가 골문",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "billionaires-record",
+      "title_ko": "전 세계 억만장자 수 사상 최대",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "beaver-creek-downhill-cancelled",
+      "title_ko": "폭설·안개로 비버크리크 활강 경기 취소",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "india-pakistan-streaming-ban",
+      "title_ko": "인도-파키스탄 '스트리밍 전쟁'",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "deutschlandtrend-poll",
+      "title_ko": "도이칠란트트렌드: 우크라이나 재정 지원에 과반 반대",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "dw-factcheck-bots",
+      "title_ko": "팩트체크: 가짜 계정·봇·트롤 구별법",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "bundesliga-50plus1",
+      "title_ko": "분데스리가 구단들 50+1 규정 유지 지지, 예외는 재검토",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "kim-jong-un-beijing-visit",
+      "title_ko": "북한과 중국: 아주 가까운 친구",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "nepal-flash-flood",
+      "title_ko": "돌발홍수 이후: 네팔, 실종자 수천 명 사망 선언",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "moshe-zimmermann-death",
+      "title_ko": "이스라엘 역사학자 모셰 치머만 별세",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "kremlin-fake-macron-burnham-transcript",
+      "title_ko": "대사 초치: 크렘린, 마크롱-번햄 위조 통화록에 격앙",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "fdp-leadership-strack-zimmermann",
+      "title_ko": "방화벽 흔들림에 슈트라크-치머만, FDP 대표 재도전 검토",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "masked-singer-pause",
+      "title_ko": "'더 마스크드 싱어', 내년 방송 없어",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "berlin-coalition-talks",
+      "title_ko": "\"이보다 분명한 경고는 없다\" — 라인, 여론조사 부진 후 SPD에 연정 협상 이탈 촉구",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "hamburg-online-sadism-cases",
+      "title_ko": "함부르크 출신 두 남성, 숨진 두 아이, 끔찍한 공통점",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "coalition-committee-cancelled",
+      "title_ko": "기민·사민, 연정위원회 취소",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "russia-shadow-fleet-controls",
+      "title_ko": "\"러시아의 대독 공격이 늘고 있다\"",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "juvenile-criminal-law-debate",
+      "title_ko": "\"지나치게 관대한 소년형법\"",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "us-science-reform",
+      "title_ko": "트럼프 정부의 학계 개편 구상",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "berlin-budget-audit",
+      "title_ko": "부채: 베를린 회계감사원, 재정 상황 '우려스럽다'",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "bsi-ai-cyber",
+      "title_ko": "인터뷰: BSI 청장 \"AI는 선의와 악의를 구분하지 않는다\"",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "galeria-store-conversion",
+      "title_ko": "딥리드: 가족기업이 갈레리아 백화점 건물을 살리는 법",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "green-youth-interview",
+      "title_ko": "녹색청년단 공동대표 \"총리실 앞에 거름이라도 쏟아야\"",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "zendaya-tom-holland",
+      "title_ko": "젠데이아: 톰 홀랜드의 음주가 문제였다",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "nick-fuentes-restaurant",
+      "title_ko": "닉 푸엔테스: 유대인 바텐더가 美 반유대주의자를 식당에서 쫓아낸 사연",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "helene-fischer-interview",
+      "title_ko": "헬레네 피셔, 해로운 관계를 노래하는 이유 밝혀",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "spd-leadership",
+      "title_ko": "쿠르트 베크 전 SPD 대표 \"클링바일 유임해야, 연속성 필요\"",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "greifswald-museum",
+      "title_ko": "포메른 주립박물관: 그라이프스발트의 뜻밖의 보물",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "eva-illouz-antisemitism",
+      "title_ko": "에바 일루즈: 대학이 새 반유대주의의 온상",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "pension-63-compromise",
+      "title_ko": "조기연금 압박: '63세 연금' 타협안의 비용",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "interior-ministers-afd",
+      "title_ko": "함부르크 회의: 내무장관들, 도청 방지실에서 AfD 논의",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "hr-orchestra-oboe",
+      "title_ko": "hr 교향악단: 오케스트라의 디바를 소개합니다",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "art-review-power-100",
+      "title_ko": "미술계 랭킹: 세계에서 가장 중요한 예술가는?",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "catholic-abuse-review",
+      "title_ko": "성학대 사건: 주교들, 자체 규정 위반",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "pistorius-russian-appeal",
+      "title_ko": "논쟁: 고스포딘 프레지덴트!",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "meta-glasses-thief",
+      "title_ko": "스마트 안경: 자신을 촬영한 도둑",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "specialist-appointment-guarantee",
+      "title_ko": "전문의 예약: 대기 7일 이내로",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "brenner-rail-link",
+      "title_ko": "철도 정책: 브레너 북부 연결선 엇갈린 신호",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "munich-pandas",
+      "title_ko": "헬라브룬 동물원: 뮌헨에 판다 두 마리",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "potsdam-police-dispute",
+      "title_ko": "포츠담, 복도 창문 다툼으로 경찰 출동",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "nobel-committee-trump",
+      "title_ko": "노벨평화상: 트럼프, 위원장 교체 후 위원회 '정치적 통제' 비판",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "1live-german-music",
+      "title_ko": "1Live 독일어 음악 비중? 방송국장이 방침 설명",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "chess-world-championship",
+      "title_ko": "체스 세계선수권 8국: 신다로프가 놓친 기회",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "putin-krenz-medal",
+      "title_ko": "푸틴, 에곤 크렌츠에 러시아 우호훈장 수여",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "osnabrueck-crash",
+      "title_ko": "오스나브뤼크 군: 정면충돌로 2명 사망·1명 중상",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    }
+  ],
+  "unavailable_sources": []
+}
