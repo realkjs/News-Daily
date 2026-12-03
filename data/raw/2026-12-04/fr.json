@@ -1,8 +1,26 @@
 {
   "team": "fr",
   "team_name_ko": "프랑스팀",
-  "collected_at": "2026-12-04T05:19:16.747012+09:00",
+  "collected_at": "2026-12-04T06:13:17.830400+09:00",
   "headlines": [
+    {
+      "source": "France 24",
+      "title_original": "Attentat de Trappes : les victimes refusent que le RN participe à l'hommage national",
+      "summary_original": "Alors que le Rassemblement national doit être représenté par la présidente du groupe au Sénat, Edwige Diaz, et par le député Kévin Mauvieux, lors de l'hommage national qui sera rendu aux Invalides, les victimes de l'attentat raciste du 23 octobre à Trappes ont demandé jeudi le retrait de toute personnalité appartenant au parti d'extrême droite.",
+      "url": "https://www.france24.com/fr/france/20261203-attentat-de-trappes-les-victimes-refusent-que-le-rn-participe-%C3%A0-l-hommage-national",
+      "published": "2026-12-04T05:19:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Sénégal : deuil à Bargny, ville de départ des bateaux de migrants morts en mer",
+      "summary_original": "Ce serait l'un des pires drames de l'émigration qu'ait connu le Sénégal ces dernières années. Une pirogue partie de Bargny, à 30 km de Dakar, en vue de rallier l'Europe, a échoué vendredi sur les côtes mauritaniennes après des jours d'errance en mer. Il y aurait eu près de 400 personnes à bord, et les autorités locales parlent de 224 disparus. À Bargny, la nouvelle choque les habitants.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261203-s%C3%A9n%C3%A9gal-deuil-%C3%A0-bargny-ville-de-d%C3%A9part-des-bateaux-de-migrants-morts-en-mer",
+      "published": "2026-12-04T05:04:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
     {
       "source": "France 24",
       "title_original": "Niger : sanctions contre des sociétés pétrolières chinoises",
@@ -58,20 +76,11 @@
       "state_media": false
     },
     {
-      "source": "France 24",
-      "title_original": "Sénégal : Bargny pleure ses enfants disparus en mer et interpelle l'Etat",
-      "summary_original": "🇸🇳 Au Sénégal, Bargny est en Deuil. Plus de 200 morts sont redoutés dans un drame migratoire avec une pirogue partie de cette localité située à une trentaine de kilomètre de Dakar. Sur place, parents et autorités locales sont encore sous le choc.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-s%C3%A9n%C3%A9gal-bargny-pleure-ses-enfants-disparus-en-mer-et-interpelle-l-etat",
-      "published": "2026-12-04T02:59:58+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "France 24",
-      "title_original": "Le Danemark et la France signent un accord de coopération en matière de dissuasion nucléaire",
-      "summary_original": "La Première ministre danoise Mette Frederiksen signe, jeudi à Paris avec le président français Emmanuel Macron, une \"déclaration d'intention sur une coopération stratégique en matière de dissuasion nucléaire\". Cette signature intervient au lendemain de la signature d'un accord similaire entre la France et les Pays-Bas.",
-      "url": "https://www.france24.com/fr/europe/20261203-danemark-france-signent-accord-coop%C3%A9ration-dissuasion-nucl%C3%A9aire-frederiksen-macron",
-      "published": "2026-12-04T02:49:33+09:00",
+      "source": "franceinfo (France 2)",
+      "title_original": "Présidentielle 2027 : \"Un candidat unique de la gauche, ça ne permet pas de gagner\", affirme Fabien Roussel sur France 2",
+      "summary_original": "Fabien Roussel a estimé, jeudi, que \"celles et ceux qui s'apprêtent à voter\" pour lui \"ne sont pas des électeurs de Jean-Luc Mélenchon, parce qu'ils ne se reconnaissent pas dans sa candidature\", ni des électeurs de \"Raphaël Glucksmann, social-démocrate, qui se tourne beaucoup vers le centre avec des propositions libérales\".",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-04T05:24:37+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -81,15 +90,6 @@
       "summary_original": "Au sommaire : \"Crans-Montana : un an après le drame\", \"Christophe, ce père qui n’abandonne jamais\", \"Maroc, les lions de l'X\".",
       "url": "https://www.franceinfo.fr/replay-magazine/france-2/envoye-special/envoye-special-du-jeudi-3-decembre-2026_8280215.html#xtor=RSS-3-[lestitres]",
       "published": "2026-12-04T05:16:41+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "franceinfo (France 2)",
-      "title_original": "Présidentielle 2027 : \"Un candidat unique de la gauche, ça ne permet pas de gagner\", affirme Fabien Roussel sur France 2",
-      "summary_original": "Fabien Roussel a estimé, jeudi, que \"celles et ceux qui s'apprêtent à voter\" pour lui \"ne sont pas des électeurs de Jean-Luc Mélenchon, parce qu'ils ne se reconnaissent pas dans sa candidature\", ni des électeurs de \"Raphaël Glucksmann, social-démocrate, qui se tourne beaucoup vers le centre avec des propositions libérales\".",
-      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
-      "published": "2026-12-04T05:10:19+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -148,74 +148,164 @@
       "state_media": false
     },
     {
+      "source": "TF1 Info",
+      "title_original": "Violences lors du match OM-Levski : un supporter du club marseillais mis en examen",
+      "summary_original": "Violences lors du match OM-Levski : un supporter du club marseillais mis en examen TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkFwdzQ3Z3pmNWYzY09KZFE1aXQta3duU2RNXzdZMWh0cGFOZnlZcUR5NVlsQmNQR3dKOFpPeEhsaGdia0ljQUpJOVg3Q3ctQVcwR0liTVhyMzZxUFF3YXhYdFY2a0EyUGI3UTRmUHdUaXR2UUdtcmVWUVAzQU83NDdMSDc0Y0F0djhkSEpYS1ZvVUUyY3ROT2RHWmZSM2NSV3F6Uy1TRVctRVVNMUlsM05ka2Y1aHdmZ1VwZzJYSU1FVWVhUHdSbVZkMkNWRWxpMmxr?oc=5",
+      "published": "2026-12-04T06:02:24+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "\"Confinement obligatoire\" : comment FR-Alert permet de vous prévenir d'un danger directement sur votre téléphone",
+      "summary_original": "\"Confinement obligatoire\" : comment FR-Alert permet de vous prévenir d'un danger directement sur votre téléphone TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNDEta19HUjNCejNDY3hLRU9kYUk3aVhFMU94c29DVjhuVWZkY2xpUktGRzhoVWVZNHozcmVjY2dOTFpZcjY1UGRDMUdVc24wTGJteUd6S1IwamtBM3ROVl9ibmdQTjhUQkhSc2gzYzl4Z2RTbVpRckpSTC1nS1kwa1BnQlJoV3R1YW9xT2Z2SzBlSFRMNklSR3lxdGVsZXROY0VJZmx2ODZ3eUs2S2QzMkd4eUxkVDl4cXRVVDBEVWdzNmlZN1FkRkw4Z2ptNGs3NUNpdFNXTkgzQ0FJekNoVHluMDdsUHlkQ3NfcXBta080TzY1?oc=5",
+      "published": "2026-12-04T05:58:11+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Nucléaire : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs modulaires",
+      "summary_original": "Nucléaire : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs modulaires TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSTNpM3lLcVZqQm4wYVNoY1JWQ1JlazBBbWY5UWZqRE8xZ3Jqei1OZVpTVTN2UlpZNkpGd0RqVl9FdVlDS2J5aFhqWDE1RDV2NWNwOWJqOFJza2pTVUtIa1hpYTlPMmd1WGVpcHZ2cWhSLXVndkwyNTEwNEZJdnRqdjlyU2JuaDYxRERjU092ZVpmbWJwc3V4dmlTV182andraGFJLUZIRHduSkktNW16ZzhEcEhndlVESXFHY3J4YTU2NW5ZSWJ2SWdpSQ?oc=5",
+      "published": "2026-12-04T05:28:37+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Disparition de Marion Wagon : fin des fouilles entamées lundi près d'Agen, des véhicules saisis",
+      "summary_original": "Disparition de Marion Wagon : fin des fouilles entamées lundi près d'Agen, des véhicules saisis TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVhOMmZYNW5sQ05FQm1oYXhQb3h0NVc2RVpTbTlrN0ZzS3RiVTlGUU9ZR1dhN1RoZ2tTaXRBaGhuanBVZFg1WG9Vc1VZQVNRZWxRd1E3aW02MXJBV1RIVGdPVEN0MDRid1o0SEJiY0cyYXRNSHpIYVZwUGpXUzNuMGNucVd3VWxrNWM2eXpjY0ZGakxQcXdJU2tGbi1zQnJabzlfVFMtY3pJY1Rzc1RvckhJOWRQNm9oVnd4MVJuT2hEbjBmYU9FQnN2VGNLdkZDUWE0c0FB?oc=5",
+      "published": "2026-12-04T05:17:57+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Audition de Jensen Huang devant le Sénat : le patron de Nvidia reconnaît que des puces font l’objet d’une contrebande vers l’étranger",
+      "summary_original": "Audition de Jensen Huang devant le Sénat : le patron de Nvidia reconnaît que des puces font l’objet d’une contrebande vers l’étranger TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZkxTYzVET3hlVFUyekQwU1JvTzluSUJMZEdKMEl1T1k5czdFVDAyWlg5Rm9LeVdkWjg5ZGMzMWlsZTMxdWtfN1Vyc2lEOVNSMDVyYlJKLTQ0MEdNNEduMWNKUVY1NGZBUUNXbnVYVy1kZ2c3OC1weHNjOFVvcTNfanByMmhTODFBZ0V5bFVyMkQwQnhieDhUalJad25FMlNsMWtHWkxVMm5VVHhmQUcxNE8tVEx2ZWs5a2JEQ1VDbkpzVW0ySTVmX0VYQUFrUHpEUHExOGVNZGIzVFJMREgxLTczeDJ4Z1NCeWQ3czhpMzI0Q2E2b2hoZ3RVbUxILTV2ZlEyT0lOdW5ZZmxpcHNTOWdpbHFIMlZkNjNLTkxmNFhaVnBhOGdj?oc=5",
+      "published": "2026-12-04T05:10:24+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "\"Une sorte de trêve des cœurs\" : pourquoi 43% des jeunes ont déjà repoussé ou provoqué une rupture pendant les fêtes, selon une étude",
+      "summary_original": "\"Une sorte de trêve des cœurs\" : pourquoi 43% des jeunes ont déjà repoussé ou provoqué une rupture pendant les fêtes, selon une étude TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMjJ0bXNYbUNBLTNFdWZsZnh6ZFBfZFdLQ2tUdVFUVkdRY1FRWWhqamhwNllxNm5wdzlENm9VWFFCMjVrcVpaaWotUXU2azQyTW02UHpFZE05UHkzcGU2OFE5Rkl2YmlGZERwSlVCUFE2bWpQRU5KTkMxZ0tUUVJTeWlLc1FHTmlua0VVWjBrQjhQNXF0VmNYMXBNandlUTB3aFRMcVF3a2NVZmoxdXZrVXNfeEU1NDBuRU5oTHhaLXlOSVVmUmo0OEdjbGRjdG1fVnpOWkN4R0NBY0VlQ2xTVkF6OVpaTV8wNnRZY1UxUGxEdS1GSzlKbk85STZhbDB5?oc=5",
+      "published": "2026-12-04T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "LCI Direct du jeudi 3 décembre 2026",
+      "summary_original": "LCI Direct du jeudi 3 décembre 2026 TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUFHQlU2YTNjYnpQQ0tYWmhmWnBrVEd3RVhoMml2dmI2dDdpTTZwZ0JfeXpOWVNab1NqOHV0aG5zM3FDVW9UY2JqQVFxaXM2aGc5ZVk3dmtuM3dqLTZUZ3QxeFJIVjNOdElsM3VEaUlGQnBYc0Rnd2V3TXJiU3JFSkpqa1VETTlfTEVSWTdQNE9KQzZrMkpKRVh5NA?oc=5",
+      "published": "2026-12-04T04:47:55+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Marion Wagon : une autre affaire bientôt résolue ?",
+      "summary_original": "Marion Wagon : une autre affaire bientôt résolue ? TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0N4MUZiU0szWnJqZGMtQVk0ZlFqemJac181a2xkdldXbWRSY0lEXzhjSXFWYmE3dlBlNlNVR25EaS1OVDBUNDFyX0dqSHl6QzZDcVNfQnBybG9SY0pvczNOaE1HVmhkd3N2UjVwTkhZTUxVNktROTBjYlRsTFNhbF9OOEJrLTJBY2xJVFZsVjd2cGNHX2oweXg1em9iMk5JT2xOdU10Sy1wTlVmUW4zWWdzLWFFQ3R0MzZHa3JGOA?oc=5",
+      "published": "2026-12-04T04:45:15+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
       "source": "BFMTV",
-      "title_original": "INFO BFMTV/RMC. \"Reconnaître la jeunesse comme une force politique\": le député LFI Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans",
-      "summary_original": "Le député LFI Louis Boyard a l'intention de déposer dans les jours à venir une proposition de loi visant à instaurer le droit de vote à 16 ans. Il est question de \"reconnaître la jeunesse comme une force politique à part entière\".",
-      "url": "https://www.bfmtv.com/politique/la-france-insoumise/info-bfmtv-rmc-reconnaitre-la-jeunesse-comme-une-force-politique-le-depute-lfi-louis-boyard-va-deposer-une-proposition-de-loi-pour-instaurer-le-droit-de-vote-a-16-ans_AN-202612030875.html",
-      "published": "2026-12-04T05:19:24+09:00",
+      "title_original": "LE FORUM BFMTV - Le Canon français \"fait travailler les porudcteurs locaux\", se satisfait Didier, restaurateur en Haute-Garonne",
+      "summary_original": "Ce jeudi soir à 21h, BFMTV propose un nouveau numéro du FORUM BFMTV : “Canon Français, 2027 : les Français face à face ?” présenté par Maxime Switek. Après l’annulation du rendez-vous initialement prévu à Quimper et dans le sillage des “violents heurts” survenus samedi dernier en marge de l’étape de Biarritz, le banquet du Canon français doit réunir près de 3.000 convives ce samedi 5 décembre 2026",
+      "url": "https://www.bfmtv.com/societe/video-le-forum-bfmtv-le-canon-francais-fait-travailler-les-porudcteurs-locaux-se-satisfait-didier-restaurateur-en-haute-garonne_VN-202612030901.html",
+      "published": "2026-12-04T06:09:42+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Gautier Cloix (H Company) : H Company mise sur le cloud souverain d'AWS - 03/12",
-      "summary_original": "Gautier Cloix, PDG de H Company, était l'invité de François Sorel dans Tech & Co, la quotidienne, ce jeudi 3 décembre. Il s'est penché sur les raisons de la présence de H Company à l'événement AWS, le développement d'agents IA pilotant des logiciels, et les ambitions de l'entreprise dans le secteur de l'IA agentique, sur BFM Business. Retrouvez l'émission du lundi au jeudi et réécoutez la en podca",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-gautier-cloix-h-company-h-company-mise-sur-le-cloud-souverain-d-aws-03-12_VN-202612030877.html",
-      "published": "2026-12-04T05:14:22+09:00",
+      "title_original": "Vietnam : un homme secouru juste avant le passage d'un train",
+      "summary_original": "À Da Nang, au Vietnam, un homme à bord de son scooter est tombé brusquement sur les rails ce mercredi 2 décembre. Sauvé in extremis avant le passage d'un train, il a par la suite été transporté à l'hôpital et ne s'en sort finalement qu'avec quelques blessures.",
+      "url": "https://www.bfmtv.com/international/video-vietnam-un-homme-secouru-juste-avant-le-passage-d-un-train_VN-202612030890.html",
+      "published": "2026-12-04T06:00:48+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "États-Unis: un Salvadorien gagne 1 million de dollars au loto juste avant d'être arrêté par l'ICE",
-      "summary_original": "Le 18 novembre dernier, Ariel Antonio Velasquez-Morales remporte cette énorme somme à la loterie de l’État du Massachusetts. Mais une semaine plus tard, Ariel est interpellé par la police de l’immigration, après une courte course-poursuite à pied.",
-      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-etats-unis-un-salvadorien-gagne-1-million-de-dollars-au-loto-juste-avant-d-etre-arrete-par-l-ice_VN-202612030866.html",
-      "published": "2026-12-04T05:03:13+09:00",
+      "title_original": "LE FORUM BFMTV - James, retraité de 64 ans, estime que le Canon français est \"un projet politique\"",
+      "summary_original": "Ce jeudi soir à 21h, BFMTV propose un nouveau numéro du FORUM BFMTV : “Canon Français, 2027 : les Français face à face ?” présenté par Maxime Switek. Après l’annulation du rendez-vous initialement prévu à Quimper et dans le sillage des “violents heurts” survenus samedi dernier en marge de l’étape de Biarritz, le banquet du Canon français doit réunir près de 3.000 convives ce samedi 5 décembre 2026",
+      "url": "https://www.bfmtv.com/societe/video-le-forum-bfmtv-james-retraite-de-64-ans-estime-que-le-canon-francais-est-un-projet-politique_VN-202612030889.html",
+      "published": "2026-12-04T05:58:12+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Rick Schneider (Helical) : Helical, la recherche pharmaceutique à l'ère de l'IA - 03/12",
-      "summary_original": "Rick Schneider, CEO et cofondateur d'Helical, était l'invité de François Sorel dans Tech & Co, la quotidienne, ce jeudi 3 décembre. Il s'est penché sur le rôle d'Helical dans l'accélération de la recherche pharmaceutique, et sur les conséquences de l'IA dans la découverte de médicaments, sur BFM Business. Retrouvez l'émission du lundi au jeudi et réécoutez la en podcast.",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-rick-schneider-helical-helical-la-recherche-pharmaceutique-a-l-ere-de-l-ia-03-12_VN-202612030864.html",
-      "published": "2026-12-04T04:54:13+09:00",
+      "title_original": "LE FORUM BFMTV - Jacline, ancienne figure des Gilets Jaunes dénonce \"des attaques organisées\" contre le Canon français",
+      "summary_original": "Ce jeudi soir à 21h, BFMTV propose un nouveau numéro du FORUM BFMTV : “Canon Français, 2027 : les Français face à face ?” présenté par Maxime Switek. Après l’annulation du rendez-vous initialement prévu à Quimper et dans le sillage des “violents heurts” survenus samedi dernier en marge de l’étape de Biarritz, le banquet du Canon français doit réunir près de 3.000 convives ce samedi 5 décembre 2026",
+      "url": "https://www.bfmtv.com/societe/video-le-forum-bfmtv-jacline-ancienne-figure-des-gilets-jaunes-denonce-des-attaques-organisees-contre-le-canon-francais_VN-202612030885.html",
+      "published": "2026-12-04T05:40:54+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Procès des viols de Mazan: une pièce de théâtre jouée à Londres sur l'affaire Pelicot disponible sur Youtube",
-      "summary_original": "Organisée par le théâtre Young Vice, la pièce jouée ce 30 novembre dans la capitale britannique se présente comme une œuvre documentaire sur le procès des viols de Mazan. “The Pelicot Trial” se base ainsi sur des témoignages recueillis durant l’audience, des comptes rendus judiciaires, des dossiers de polices et même des rapports psychiatriques. Durant les cinq heures de performance sans entracte,",
-      "url": "https://www.bfmtv.com/international/video-proces-des-viols-de-mazan-une-piece-de-theatre-jouee-a-londres-sur-l-affaire-pelicot-disponible-sur-youtube_VN-202612030860.html",
-      "published": "2026-12-04T04:53:16+09:00",
+      "title_original": "Le Débrief de la tech - jeudi 3 décembre",
+      "summary_original": "Ce jeudi 3 décembre, François Sorel a reçu Bruno Guglielminetti, journaliste et animateur de \"Mon Carnet de l'actualité numérique\", et Jérôme Colombain, journaliste et créateur du podcast \"Monde Numérique\", dans l'émission Tech & Co, la quotidienne. Retrouvez l'émission du lundi au jeudi et réécoutez la en podcast.",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-le-debrief-de-la-tech-jeudi-3-decembre_VN-202612030888.html",
+      "published": "2026-12-04T05:39:44+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Californie: des animaux retrouvés dans une voiture arrêtée au drive d'un fast-food",
-      "summary_original": "Alors qu’il faisait la queue au drive-in de Chick-fil-A, un homme, sous l’emprise de stupéfiants, a été interpellé par la police. Les forces de l’ordre ont trouvé dans son véhicule un serpent, deux renardeaux et une grosse tortue.",
-      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-californie-des-animaux-retrouves-dans-une-voiture-arretee-au-drive-d-un-fast-food_VN-202612030855.html",
-      "published": "2026-12-04T04:39:47+09:00",
+      "title_original": "Résultats EuroDreams: le tirage du jeudi 3 décembre 2026",
+      "summary_original": "Découvrez les numéros qui ont été tirés au sort lors du tirage de l'EuroDreams de ce jeudi 3 décembre 2026.",
+      "url": "https://www.bfmtv.com/loto/resultats-euro-dreams-le-tirage-du-jeudi-3-decembre-2026_AN-202612030881.html",
+      "published": "2026-12-04T05:25:55+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Stéphan Hadinger (Amazon Web Services) : AWS fait son show à Las Vegas - 03/12",
-      "summary_original": "Stéphan Hadinger, directeur technique d'Amazon Web Services, était l'invité de François Sorel dans Tech & Co, la quotidienne, ce jeudi 3 décembre. Il s'est penché sur la naissance d'Amazon Web Services, la puissance de l'événement AWS à Las Vegas, le changement de stratégie d'AWS vers la révolution des agents IA, et la volonté d'AWS d'automatiser la détection des cybermenaces, sur BFM Business. Re",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-stephan-hadinger-amazon-web-services-aws-fait-son-show-a-las-vegas-03-12_VN-202612030854.html",
-      "published": "2026-12-04T04:36:22+09:00",
+      "title_original": "LE FORUM BFMTV - Banquet du Canon français: \"Dire que ce n'est pas politique, je trouve ça malhonnête\", estime Mehdi, étudiant et militant LFI",
+      "summary_original": "Ce jeudi soir à 21h, BFMTV propose un nouveau numéro du FORUM BFMTV : “Canon Français, 2027 : les Français face à face ?” présenté par Maxime Switek. Après l’annulation du rendez-vous initialement prévu à Quimper et dans le sillage des “violents heurts” survenus samedi dernier en marge de l’étape de Biarritz, le banquet du Canon français doit réunir près de 3.000 convives ce samedi 5 décembre 2026",
+      "url": "https://www.bfmtv.com/societe/video-le-forum-bfmtv-banquet-du-canon-francais-dire-que-ce-n-est-pas-politique-je-trouve-ca-malhonnete-estime-mehdi-etudiant-et-militant-lfi_VN-202612030882.html",
+      "published": "2026-12-04T05:25:54+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Violences lors d'OM-Levski Sofia: un supporter marseillais mis en examen pour \"violence aggravée\"",
-      "summary_original": "Placé en garde à vue mardi, cinq jours après les violents affrontements entre supporters de l’OM et du Levski Sofia qui ont éclaté avant le match de Ligue Europa au stade Vélodrome, un supporter marseillais des South Winners a été mis en examen pour \"violence aggravée\".",
-      "url": "https://rmcsport.bfmtv.com/football/europa-league/violences-lors-d-om-levski-sofia-un-supporter-marseillais-mis-en-examen-pour-violence-aggravee_AN-202612030846.html",
-      "published": "2026-12-04T04:25:18+09:00",
+      "title_original": "LE FORUM BFMTV - Pierre-Alexandre de Boisse, co-fondateur du Canon français, n'a \"aucun doute\" sur la tenue du banquet ce samedi à Vannes",
+      "summary_original": "Ce jeudi soir à 21h, BFMTV propose un nouveau numéro du FORUM BFMTV : “Canon Français, 2027 : les Français face à face ?” présenté par Maxime Switek. Après l’annulation du rendez-vous initialement prévu à Quimper et dans le sillage des “violents heurts” survenus samedi dernier en marge de l’étape de Biarritz, le banquet du Canon français doit réunir près de 3.000 convives ce samedi 5 décembre 2026",
+      "url": "https://www.bfmtv.com/societe/video-forum-bfmtv-pierre-alexandre-de-boisse-co-fondateur-du-canon-francais-n-a-aucun-doute-sur-la-tenue-du-banquet-ce-samedi-a-vannes_VN-202612030878.html",
+      "published": "2026-12-04T05:21:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-est",
+      "summary_original": "A Salon-de-Provence, dans les Bouches-du-Rhône, David Lisnard, maire de Cannes et candidat à l’élection présidentielle de 2027, a reçu le soutien d’une quarantaine de maires et a tenu une conférence en forme de meeting devant 2 000 personnes.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html",
+      "published": "2026-12-04T06:04:56+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Projet de loi de protection des enfants : la commission mixte paritaire entérine une imprescriptibilité des crimes sexuels",
+      "summary_original": "Sénateurs et députés se sont mis d’accord sur une version du texte sur la protection des enfants rendant imprescriptibles les crimes sexuels sur les mineurs. Le projet de loi étend par ailleurs le contrôle d’honorabilité à tous les professionnels à leur contact.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/03/projet-de-loi-de-protection-des-enfants-la-commission-mixte-paritaire-enterine-une-imprescriptibilite-des-crimes-sexuels_6817947_3224.html",
+      "published": "2026-12-04T05:30:04+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -248,15 +338,6 @@
     },
     {
       "source": "Le Monde",
-      "title_original": "Refus de mariage : fronde à l’Association des maires de France après le soutien de son président, David Lisnard, à Robert Ménard",
-      "summary_original": "Le maire de Béziers a été condamné par la justice le 1ᵉʳ décembre pour avoir refusé de procéder à un mariage dans lequel un conjoint était en situation irrégulière. L’AMF a publié, sans concertation de son bureau, un communiqué de soutien à l’édile, très proche de la position de son président, David Lisnard, candidat à l’Elysée.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/03/refus-de-mariage-fronde-a-l-association-des-maires-de-france-apres-le-soutien-de-son-president-david-lisnard-a-robert-menard_6817943_3224.html",
-      "published": "2026-12-04T04:36:57+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Monde",
       "title_original": "Présidentielle 2027 : le ralliement de Bouamrane à Glucksmann, une portée plus symbolique qu’électorale",
       "summary_original": "Le maire socialiste de Saint-Ouen (Seine-Saint-Denis), Karim Bouamrane, a retiré jeudi sa candidature à l’élection présidentielle pour soutenir le candidat social-démocrate.",
       "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html",
@@ -266,9 +347,9 @@
     },
     {
       "source": "Le Monde",
-      "title_original": "Comment Montpellier s’est imposée comme le laboratoire incontournable du jeu vidéo français, de « Rayman » à « Clair Obscur : Expedition 33 »",
-      "summary_original": "« Clair Obscur : Expedition 33 », « Stray » ou « Cairn »… Ces récents succès confirment que Montpellier est un bastion créatif du jeu vidéo tricolore. Une histoire née il y a trente ans avec « Rayman » et qu’Ubisoft souhaite réactiver avec « Legends Retold », disponible le 3 décembre.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/03/comment-montpellier-s-est-imposee-comme-le-laboratoire-incontournable-du-jeu-video-francais-de-rayman-a-clair-obscur-expedition-33_6817941_4408996.html",
+      "title_original": "En Birmanie, la junte militaire continue de mener des frappes aériennes sans « se soucier des dommages infligés aux populations civiles »",
+      "summary_original": "En dépit de sa condamnation par la Cour internationale de justice, qui reconnaît la responsabilité de l’Etat birman dans le génocide des Rohingya, le régime de Min Aung Hlaing poursuit sa campagne de bombardements sur les zones rebelles. Du 26 au 28 novembre, près de 80 civils ont été tués, d’après l’ONU.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/en-birmanie-la-junte-militaire-continue-de-mener-des-frappes-aeriennes-sans-se-soucier-des-dommages-infliges-aux-populations-civiles_6817940_3210.html",
       "published": "2026-12-04T04:00:09+09:00",
       "via": "rss",
       "state_media": false
@@ -283,11 +364,110 @@
       "state_media": false
     },
     {
-      "source": "Le Monde",
-      "title_original": "L’ex-général syrien Bassam Al-Hassan mis en examen en France pour crimes contre l’humanité",
-      "summary_original": "L’ancien officier avait été arrêté le 18 novembre à Beyrouth et remis à la France mercredi soir. Les attaques au gaz sarin ont fait en août 2013 plus de 1 400 morts dans les environs de Damas.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/03/l-ex-general-syrien-bassam-al-hassan-mis-en-examen-en-france-pour-crimes-contre-l-humanite_6817933_3210.html",
-      "published": "2026-12-04T02:57:06+09:00",
+      "source": "Les Echos",
+      "title_original": "Nucléaire : Macron annonce trois nouveaux projets de mini-réacteurs",
+      "summary_original": "Nucléaire : Macron annonce trois nouveaux projets de mini-réacteurs Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTDVvY1lvN015WFNWZ2s4RF9jSTdfSDQwc2ZfTEN2MFFscjJySHdJWDFXWFV0bm1XRU45cktPNWh3QWVKNHBwQ1dZRUcwYmZtQzhRM193VnRlNmpRZUtvSTBwbEZHdU9ydGpTMl9OTU8ySUwwTzJFS3lPWVdzdzBsRTVwYlpGUXVpUWkxR25VaGM1ZkZ5QjZPZTBFUjBVc0FCMTFHTkZNYUJQYmhRNWRuUTJsSW0yOTB6SHNBeWFXT1JXSWRJcHRsWUs1dmctZlZXMVY4UA?oc=5",
+      "published": "2026-12-04T05:42:49+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "« Pour avoir un vrai effet, il faut monter le plafond du Livret A à 30.000 euros »",
+      "summary_original": "« Pour avoir un vrai effet, il faut monter le plafond du Livret A à 30.000 euros » Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaEFDZ0x0VlU3U003b295eGJ4ODA1M1dCRnpKb0g5VVJwNXdBTDZCN2xsTjBWdDV1dHFuZWxpYnBjV2hVNENzRGlxNkdHOWlvTDB6bEE1WTJ3MTJta1B2TmtZSFF1U0hVYzBGMUs2YjRwZG54c1ZONUVIRER6VUsxeUVGNFdpZ2ZnM0EtdTh2RU14RFdqSmNmYUJkSGFWaER4WVBRVDJpeGs0ZFFHR3FRTU40elJDV1Qtdk5Xb1JJZGNCUlo0b0hRUkZjaFc5UGNHb0YtNFJfUWtXdw?oc=5",
+      "published": "2026-12-04T05:32:07+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Livrets de développement durable et solidaire : la Cour des comptes appelle à un grand ménage",
+      "summary_original": "Livrets de développement durable et solidaire : la Cour des comptes appelle à un grand ménage Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeDlTWDAyVUZLTnFOaElsdllUVEoxNUtLN1VUanF0V09HTl9ndXktWERCOWNTU255R1hVZHlCUW40eHRUVkVVak82Rlp5WDlRTm1iVFVfYTd1cjFJbVh6OWo4WjMyV200bHJrSFhRMk1VbzFfdHJMYjVSVGFja2diYW52dWJ4MEN0UHI5WFo0dnhjVW5xZi1seVlUQnRRZWdpSjBaUDNPNUk3TTBYSUFSamxiV3FEbHREZlZ3cC1OUmk3clgtdzB3NzhDcjdSdVRveUlIMTlJZDhsejktWmFRaHRjVGtKRkxoT0JLc0RR?oc=5",
+      "published": "2026-12-04T04:00:12+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Safran, le maître des ténèbres",
+      "summary_original": "Safran, le maître des ténèbres Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWUxbjduY0Q2M0MzSF9aWGJDczZPLVlkUWpDS0w0RDFqY0llX2dnTkNSdnB6cDR2S0dVa0tPZnlkem9kY29sU3dwMTIzVXZWZ2ExTUU5LWFFM1NLbml0Wk5kbEU0UTFfVXJaUUJPMU1kdFF4ejd6R01aWXVIRWZiSzR5S0lMUVNwTlZVTlgwczRSb2RPRnJwUEthd0FON00?oc=5",
+      "published": "2026-12-04T03:29:12+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "SCOR, la croissance à la régulière",
+      "summary_original": "SCOR, la croissance à la régulière Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGtGNmhWS0p2Wm4yaFJaSHllRHVGOUZvLWpmaEFXTEtfMFVzMmpJbDEwRTRsSUFSMTNnVmNBWmxPMU9IdVNEY1o2X2dHOVEwYVNTU18zSkhKYXllWVVoVVZ0RXpjaW5iZUQxVDg1SXpEc3Nid1dxX1BPZ2w4ZjBNVGpLcHk5NGZrME9NVWxGYmE2ZUU5aFB6a2RSN1hjcnVMNV9ORw?oc=5",
+      "published": "2026-12-04T03:21:15+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Transport maritime : la taxation CO2 reste à quai",
+      "summary_original": "Transport maritime : la taxation CO2 reste à quai Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOREgwN3hmSEFrNGxYTkdZTkZLYU1rTTc3SU1EZmtSSTFhWVN1dlExellwb3lreVQtLW1UdEJJSnBKcVlzQ25sbVcwNGdiU3JOT2JNYm5lSWlrbC0tY0NBczNfMlJub0dOM0JyWlJ1X2lIVGpJVDZOTGFhTGl2RGE1OEg3Z1h4bGRJMkMzMV9ULUpIUzZCWXllOVJqSklEazJHcWlIQm4yNDBwTnFNWjY5MEh2ZTJwS0lv?oc=5",
+      "published": "2026-12-04T03:19:10+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Fonds immobiliers : des épargnants portent plainte contre Crédit Mutuel Arkéa et Praemia",
+      "summary_original": "Fonds immobiliers : des épargnants portent plainte contre Crédit Mutuel Arkéa et Praemia Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNXhrZ3NNcWdJSnAzZnRRNXBvNHI2dlFfOWtyVTJBdFlFYkNhRG1idkpaUGN6aF9hOGNvV3paOHdJUEl1WUxsd3J2STBTUGs1VjIxcUpEQnBLM05oTEVINk9tYlN2TVZiZ1RBY1p1X19tV3dvX3otMjAwaEU1b0M3cW43dXotTExvRjY1b1lVYldvdmJpLVhITWdPM0pDZDF2Tk40VWtDY2RTRFFURzBOZU5zX09SS192cDltVmd5TkpQcG8wZUZtYlRUdkEzN0xkRVJoSVNfcHRyM2E4SzJXckVrdw?oc=5",
+      "published": "2026-12-04T03:07:07+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Domani enclenche la vitesse supérieure avec ses résidences d'habitat partagé pour les seniors",
+      "summary_original": "Domani enclenche la vitesse supérieure avec ses résidences d'habitat partagé pour les seniors Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN3RkSDRDT21CM0h1VFc3dWFEazJYSklmVVVhSVFkdnMwa1g3LVJtVm9YbkNfM3ZkWnY0emlxeF9TTFdNajdTdVhVdkp4US1kS3JVZXdRaC1tMkswQlljRjQ4a2tYZmhVXzNwcEdiRlZNaHprekJuT0J2NlhQal8yYmFMNHVGbnh3Vk1OSkY0Wk52Vjg5NmV3T21RMG9kUThFLWtVRWMtMGxMVDVNOXlnYmxjcVptdFZhNFdFT01sTUgtZDhXMENiZzQ1M0FuYjNtSm9NRnVKMVIyNzB6elc5akdnQ1EteDk0aHRr?oc=5",
+      "published": "2026-12-04T02:58:41+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "«Viandards» de droite, végétariens de gauche, halal et LFI : ce sondage sur l’alimentation qui révèle les fractures politiques des Français",
+      "summary_original": "Un sondage Ifop pour Darwin Nutrition publié mercredi montre à quel point le régime alimentaire des Français est corrélé au vote, à quelques mois de l’élection présidentielle.",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/viandards-de-droite-vegetariens-de-gauche-halal-et-lfi-ce-sondage-sur-l-alimentation-qui-revele-les-fractures-politiques-des-francais-20261203",
+      "published": "2026-12-04T06:09:37+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Des tombes royales «parmi les plus anciennes de l’archéologie maya» découvertes au Guatemala",
+      "summary_original": "Ces sépultures, qui étaient restées scellées et contenaient divers objets, datent des années 300 à 350 après J.-C.",
+      "url": "https://www.lefigaro.fr/sciences/des-tombes-royales-parmi-les-plus-anciennes-de-l-archeologie-maya-decouvertes-au-guatemala-20261203",
+      "published": "2026-12-04T05:51:14+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "L’entreprise européenne Eutelsat va lancer 32 satellites ce dimanche pour élargir son offre de connexion internet",
+      "summary_original": "Les lancements visent «à renouveler et à améliorer les performances de la constellation OneWeb» a expliqué l’opérateur européen.",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/l-entreprise-europeenne-eutelsat-va-lancer-32-satellites-ce-dimanche-pour-elargir-son-offre-de-connexion-internet-20261203",
+      "published": "2026-12-04T05:48:03+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "«La famille vivait dans un logement de fortune en forêt» : en Haute-Garonne, une mère de famille et ses deux enfants retrouvés après plus d’un an d’enquête",
+      "summary_original": "Lors de sa garde à vue, la mère aurait expliqué qu’elle n’avait pas trouvé d’autre solution pour fuir son ex-compagnon.",
+      "url": "https://www.lefigaro.fr/faits-divers/la-famille-vivait-dans-un-logement-de-fortune-en-foret-en-haute-garonne-une-mere-de-famille-et-ses-deux-enfants-retrouves-apres-plus-d-un-an-d-enquete-20261203",
+      "published": "2026-12-04T05:38:16+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -296,16 +476,7 @@
       "title_original": "EN DIRECT - Présidentielle 2027 : «Ce sont eux les fascistes», David Lisnard dénonce les propos de Mathilde Panot sur les grands-parents et le vote",
       "summary_original": "Le candidat de la droite libérale a lancé jeudi une «nouvelle étape» de sa campagne axée sur le terrain et un «gros travail d’explication» sur son programme à Salon-de-Provence dans les Bouches-du-Rhône.",
       "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-teddy-riner-s-accroche-edouard-philippe-acte-sa-rupture-avec-emmanuel-macron-20261203",
-      "published": "2026-12-04T05:20:03+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "«Viandards» de droite, végétariens de gauche, halal et LFI : ce sondage sur l’alimentation qui révèle les fractures politiques des Français",
-      "summary_original": "Un sondage Ifop pour Darwin Nutrition publié mercredi montre à quel point le régime alimentaire des Français conditionne le vote, à quelques mois de l’élection présidentielle.",
-      "url": "https://www.lefigaro.fr/elections/presidentielles/viandards-de-droite-vegetariens-de-gauche-halal-et-lfi-ce-sondage-sur-l-alimentation-qui-revele-les-fractures-politiques-des-francais-20261203",
-      "published": "2026-12-04T05:09:58+09:00",
+      "published": "2026-12-04T05:31:03+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -337,29 +508,11 @@
       "state_media": false
     },
     {
-      "source": "Le Figaro",
-      "title_original": "Violences en marge de OM-Levski Sofia : un supporter marseillais mis en examen",
-      "summary_original": "De violentes échauffourées avaient éclaté dans les tribunes du stade Vélodrome à l’occasion de la rencontre de Ligue Europa entre Marseille et le Levski Sofia.",
-      "url": "https://www.lefigaro.fr/sports/football/ligue-europa/violences-lors-de-om-levski-sofia-un-supporter-marseillais-mis-en-examen-20261203",
-      "published": "2026-12-04T04:17:51+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "Marine Le Pen et Marion Maréchal en Italie pour sceller une « alliance » avec Giorgia Meloni",
-      "summary_original": "DÉCRYPTAGE - Après des années à se regarder de loin, la candidate du RN à la présidentielle, accompagnée de sa nièce, va rencontrer en tête-à-tête la présidente du Conseil italien ce dimanche.",
-      "url": "https://www.lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
-      "published": "2026-12-04T04:17:15+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "Navires vieillissants, cibles pour l’Ukraine… La «flotte fantôme» russe sous surveillance",
-      "summary_original": "DÉCRYPTAGE - La France accueille vendredi une conférence internationale sur la lutte contre la flotte russe. Depuis 2025, une quinzaine de bâtiments ont été visés par des interventions européennes.",
-      "url": "https://www.lefigaro.fr/international/navires-vieillissants-cibles-pour-l-ukraine-la-flotte-fantome-russe-sous-surveillance-20261203",
-      "published": "2026-12-04T03:59:38+09:00",
+      "source": "Libération",
+      "title_original": "Prétendue discussion Macron-Burnham : Paris et Londres dénoncent «un faux», la Russie convoque les ambassadeurs",
+      "summary_original": "Selon des captures d’écran d’un échange prêté par Moscou aux deux dirigeants, daté du «16 octobre 2008», le président français aurait proposé de prolonger la guerre en Ukraine «au moins jusqu’en 2029».",
+      "url": "https://www.liberation.fr/international/europe/pretendue-discussion-macron-burnham-paris-et-londres-denoncent-un-faux-la-russie-convoque-les-ambassadeurs-20261203_OY3KQ6OAJFGPBD4KOOWXLCQJSY/",
+      "published": "2026-12-04T05:25:18+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -425,28 +578,12 @@
       "published": "2026-12-04T03:30:05+09:00",
       "via": "rss",
       "state_media": false
-    },
-    {
-      "source": "Libération",
-      "title_original": "Eric Cantona a joué le premier rôle dans un film de propagande chinois tourné dans la région des Ouïghours",
-      "summary_original": "Dans «Magic 7», sorti uniquement en Chine, l’ex-footballeur incarne un coach dans le Xinjiang. Il affirme ne pas avoir été au courant de la politique génocidaire que le Parti communiste chinois commençait à mener à l’époque du tournage.",
-      "url": "https://www.liberation.fr/international/eric-cantona-a-joue-le-premier-role-dans-un-film-de-propagande-chinois-tourne-dans-la-region-des-ouighours-20261203_PXAPSURXCFC5BLXG365MDBHBOY/",
-      "published": "2026-12-04T03:23:29+09:00",
-      "via": "rss",
-      "state_media": false
     }
   ],
-  "unavailable_sources": [
-    "TF1 Info",
-    "Les Echos"
-  ],
+  "unavailable_sources": [],
   "errors": {
-    "TF1 Info": [
-      "google_news 실패: HTTPError: HTTP Error 503: Service Unavailable"
-    ],
     "Les Echos": [
-      "rss 실패: HTTPError: HTTP Error 503: Backend fetch failed",
-      "google_news 실패: HTTPError: HTTP Error 503: Service Unavailable"
+      "rss 실패: HTTPError: HTTP Error 503: Backend fetch failed"
     ]
   }
 }

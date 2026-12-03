@@ -1,87 +1,44 @@
 {
   "us": {
-    "headlines": 64,
-    "unavailable": [
-      "CNN",
-      "AP",
-      "Wall Street Journal"
-    ]
+    "headlines": 88,
+    "unavailable": []
   },
   "kr": {
-    "headlines": 48,
-    "unavailable": [
-      "KBS",
-      "MBC",
-      "YTN",
-      "JTBC",
-      "한국경제TV",
-      "중앙일보",
-      "동아일보",
-      "한겨레"
-    ]
+    "headlines": 112,
+    "unavailable": []
   },
   "jp": {
-    "headlines": 48,
-    "unavailable": [
-      "NHK",
-      "日本テレビ(NTV)",
-      "TBS",
-      "テレビ朝日",
-      "フジテレビ(FNN)",
-      "テレビ東京(日経)",
-      "Nikkei Asia"
-    ]
+    "headlines": 97,
+    "unavailable": []
   },
   "de": {
     "headlines": 80,
     "unavailable": []
   },
   "uk": {
-    "headlines": 40,
-    "unavailable": [
-      "ITV News",
-      "Channel 4 News",
-      "Reuters",
-      "The Times",
-      "The Independent"
-    ]
+    "headlines": 88,
+    "unavailable": []
   },
   "fr": {
-    "headlines": 48,
-    "unavailable": [
-      "TF1 Info",
-      "Les Echos"
-    ]
+    "headlines": 64,
+    "unavailable": []
   },
   "il": {
-    "headlines": 16,
+    "headlines": 48,
     "unavailable": [
       "Kan (KAN News)",
-      "N12 (Channel 12)",
-      "i24NEWS",
-      "Times of Israel",
-      "Jerusalem Post",
-      "Ynet News"
+      "N12 (Channel 12)"
     ]
   },
   "ru": {
-    "headlines": 48,
-    "unavailable": [
-      "Channel One (1tv)",
-      "Rossiya 24 (Vesti)",
-      "RBC"
-    ]
+    "headlines": 72,
+    "unavailable": []
   },
   "cn": {
-    "headlines": 8,
+    "headlines": 48,
     "unavailable": [
-      "CCTV",
-      "CGTN",
-      "Xinhua",
-      "People's Daily",
       "Global Times",
-      "Caixin",
-      "China Daily"
+      "Caixin"
     ]
   }
 }
