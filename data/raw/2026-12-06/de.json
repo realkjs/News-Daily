@@ -1,8 +1,26 @@
 {
   "team": "de",
   "team_name_ko": "독일팀",
-  "collected_at": "2026-12-06T06:12:52.791118+09:00",
+  "collected_at": "2026-12-06T10:16:36.551846+09:00",
   "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Grüne bestätigen Doppelspitze und setzen auf Wachstumskurs",
+      "summary_original": "Grüne bestätigen Doppelspitze und setzen auf Wachstumskurs",
+      "url": "https://www.tagesschau.de/tagesthemen/video-1695974.html",
+      "published": "2026-12-06T07:49:02+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Sepp Müller ist neuer CDU-Landesvorsitzender in Sachsen-Anhalt",
+      "summary_original": "Sepp Müller ist neuer CDU-Landesvorsitzender in Sachsen-Anhalt",
+      "url": "https://www.tagesschau.de/tagesthemen/video-1695972.html",
+      "published": "2026-12-06T07:44:52+09:00",
+      "via": "rss",
+      "state_media": false
+    },
     {
       "source": "ARD Tagesschau",
       "title_original": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
@@ -58,20 +76,56 @@
       "state_media": false
     },
     {
-      "source": "ARD Tagesschau",
-      "title_original": "US-Kampfflugzeug nahe der Straße von Hormus abgestürzt",
-      "summary_original": "US-Kampfflugzeug nahe der Straße von Hormus abgestürzt",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695926.html",
-      "published": "2026-12-06T04:17:02+09:00",
+      "source": "ZDF heute",
+      "title_original": "Brantner: Grüne wollen \"nach innen alle Kräfte befreien\"",
+      "summary_original": "\"Wir haben uns klar für neues Wachstum ausgesprochen\", sagt die wiedergewählte Co-Vorsitzende der Grünen. Auch die Parteibasis sei dabei an Bord.",
+      "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-vorsitzende-parteitag-100.html",
+      "published": "2026-12-06T09:38:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "ARD Tagesschau",
-      "title_original": "Wirtschaftliche Lage in Venezuela",
-      "summary_original": "Wirtschaftliche Lage in Venezuela",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695930.html",
-      "published": "2026-12-06T04:16:13+09:00",
+      "source": "ZDF heute",
+      "title_original": "\"Wetten, dass..?\" Und wieder siegt die Bagger-Wette",
+      "summary_original": "Der \"Wetten, dass..?\"-Abend zum Nachlesen im Ticker: Das war die ZDF-Kult-Show aus Halle – moderiert von Bill und Tom Kaulitz.",
+      "url": "https://www.zdfheute.de/panorama/wetten-dass-zdf-tom-kaulitz-bill-kaulitz-liveticker-100.html",
+      "published": "2026-12-06T07:50:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Aktuelles zum Krieg in der Ukraine",
+      "summary_original": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "published": "2026-12-06T07:30:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "summary_original": "Die Lage in Nahost ist weiter angespannt - es kommt immer wieder zu Angriffen. Im Westjordanland spitzt sich die Situation zu. Alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "published": "2026-12-06T07:30:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Bauer im Westjordanland: \"Nur noch Angst und Schrecken\"",
+      "summary_original": "Nie war die Ernte im Westjordanland so gefährlich. Israelische Siedler greifen Bauern an, nehmen Land und Wasser. Doch gibt es Israelis, die den Palästinensern zur Seite stehen.",
+      "url": "https://www.zdfheute.de/politik/ausland/israel-palaestina-westjordanland-siedler-landbesetzung-gewalt-gegen-bauern-100.html",
+      "published": "2026-12-06T07:22:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Keeper Weinkauf trifft - Hannover punktet gegen Hertha",
+      "summary_original": "Hannover 96 hat in der 2. Fußball-Bundesliga spät einen Punkt gegen Tabellenführer Hertha BSC gerettet. Den Ausgleich zum 3:3 erzielte 96-Keeper Leo Weinkauf.",
+      "url": "https://www.zdfheute.de/sport/fussball-bundesliga/2-bundesliga-hannover-96-hertha-bsc-weinkauf-100.html",
+      "published": "2026-12-06T06:36:12+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -90,60 +144,6 @@
       "summary_original": "Eintracht Frankfurt hat Werder Bremen geschlagen und in der Bundesligatabelle nach Punkten mit den Norddeutschen gleichgezogen. Chaibi sorgte für die Entscheidung.",
       "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-eintracht-frankfurt-werder-bremen-12-spieltag-26-27-100.html",
       "published": "2026-12-06T05:04:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Aktuelles zum Krieg in der Ukraine",
-      "summary_original": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-      "published": "2026-12-06T05:00:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-      "summary_original": "Die Lage in Nahost ist weiter angespannt - es kommt immer wieder zu Angriffen. Im Westjordanland spitzt sich die Situation zu. Alle Entwicklungen im Liveblog.",
-      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "published": "2026-12-06T05:00:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-      "summary_original": "Erstmals seit 65 Jahren hat das US-Militär wieder eine Hinrichtung durchgeführt. Ein Erschießungskommando tötete den verurteilten Nidal Hasan auf einem Stützpunkt in Texas.",
-      "url": "https://www.zdfheute.de/politik/ausland/hinrichtung-militaer-usa-fort-hood-100.html",
-      "published": "2026-12-06T04:42:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Wetten, dass..?",
-      "summary_original": "Es heißt wieder \"Wetten, dass..?\": Zum ersten Mal moderieren Bill und Tom Kaulitz die ZDF-Show. Aktuelles und Hintergründe zur Sendung in Halle im Liveticker.",
-      "url": "https://www.zdfheute.de/panorama/wetten-dass-zdf-tom-kaulitz-bill-kaulitz-liveticker-100.html",
-      "published": "2026-12-06T04:14:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Grüne bestätigen Brantner und Banaszak als Vorsitzende",
-      "summary_original": "Franziska Brantner und Felix Banaszak bleiben Vorsitzende der Grünen: Der Parteitag in Berlin bestätigte die Doppelspitze.",
-      "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-banaszak-vorsitzende-parteitag-100.html",
-      "published": "2026-12-06T03:59:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Mercedes will alle Werke in Deutschland erhalten",
-      "summary_original": "Zweieinhalb Stunden mehr unbezahlte Wochenarbeitszeit - dafür keine Standortschließungen. Im Streit um die Arbeitskosten haben sich Konzern, Betriebsrat und IG Metall geeinigt.",
-      "url": "https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html",
-      "published": "2026-12-06T03:39:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -221,6 +221,42 @@
     },
     {
       "source": "n-tv",
+      "title_original": "\"Wir sind wieder weg\": Kaulitze moderieren \"Wetten, dass..?\" nicht wieder",
+      "summary_original": "Thomas Gottschalk ist weg, aber \"Wetten, dass..?\" wieder da - zumindest für einen Samstagabend. Für die Tokio-Hotel-Zwillinge Bill und Tom Kaulitz soll die Moderation aber eine einmalige Sache bleiben.",
+      "url": "https://www.n-tv.de/leute/Kaulitze-moderieren-Wetten-dass-nicht-wieder-id31614563.html",
+      "published": "2026-12-06T08:43:06+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Viele Top-Talente verlieren: Bei Oktagon in Dortmund knallt's vor allem bei den schweren Jungs",
+      "summary_original": "In Dortmund ist bereits der Stern einiger deutscher MMA-Kämpfer aufgegangen. Im letzten Jahr erlebte die Westfalenhalle die Geburtsstunde des Neandertalers. Bei Oktagon 99 stehen neue Talente in den Startlöchern, die auf den großen Durchbruch hoffen.",
+      "url": "https://www.n-tv.de/sport/mma/Oktagon-Dortmund-Zwei-Top-Talente-verlieren-bei-den-schweren-Jungs-knallt-s-gewaltig-id31613665.html",
+      "published": "2026-12-06T08:32:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Wiederwahl der Grünen-Spitze: Trotz Kontroversen: Merz gratuliert Brantner und Banaszak",
+      "summary_original": "Parteichefin Brantner verpasst dem Kanzler auf dem Grünen-Parteitag eine Breitseite. Merz nimmt das offenbar sportlich - und freut sich schon auf weitere kontroverse Debatten mit den Grünen.",
+      "url": "https://www.n-tv.de/politik/Trotz-Kontroversen-Merz-gratuliert-Brantner-und-Banaszak-id31614544.html",
+      "published": "2026-12-06T08:09:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Krimi-Remis in letzter Sekunde: 96-Torhüter verdirbt Hertha BSC mit Tor den 100-Punkte-Ohrwurm",
+      "summary_original": "Völlige Ekstase in Hannover: 96 holt mit der allerletzten Aktion ein Remis gegen Zweitliga-Spitzenreiter Hertha BSC. Torhüter Leo Weinkauf verdirbt den Berliner Fans den 100-Punkte-Song, weil er selbst trifft. Dabei führt deren Team zunächst souverän.",
+      "url": "https://www.n-tv.de/sport/fussball/96-Torhueter-verdirbt-Hertha-BSC-mit-Tor-den-100-Punkte-Ohrwurm-id31614514.html",
+      "published": "2026-12-06T06:27:30+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
       "title_original": "Füchse und THW mit Kantersiegen: DHB-Star Wolff glänzt vor WM mit unmenschlicher Topquote",
       "summary_original": "Zwei überlegene Favoritensiege und eine ganz knappe Kiste bei Johannes Gollas Rückkehr: In der Handball-Bundesliga geben sich die Topteams keine Blöße. Während der THW Kiel und die Füchse Berlin lockere Arbeitstage haben, muss sich die SG Flensburg-Handewitt gegen ihren Ex-Kapitän strecken.",
       "url": "https://www.n-tv.de/sport/DHB-Star-Wolff-glaenzt-vor-WM-mit-unmenschlicher-Topquote-id31614449.html",
@@ -230,9 +266,9 @@
     },
     {
       "source": "n-tv",
-      "title_original": "UFC-Kampf mitten im Kriegsgebiet: Islam Dulatov verliert erstmals seit zehn Jahren",
+      "title_original": "UFC-Kampf mitten im Kriegsgebiet: MMA-Star Islam Dulatov verliert erstmals seit zehn Jahren",
       "summary_original": "Angriffe auf die saudi-arabische Hauptstadt überschatten das UFC-Event und verzögern die Übertragung. Im Käfig liefert sich Islam Dulatov mit Levan Chokheli einen engen Kampf - nach drei intensiven Runden entscheiden die Punktrichter.",
-      "url": "https://www.n-tv.de/sport/mma/Islam-Dulatov-verliert-erstmals-seit-zehn-Jahren-id31613791.html",
+      "url": "https://www.n-tv.de/sport/mma/MMA-Star-Islam-Dulatov-verliert-erstmals-seit-zehn-Jahren-id31613791.html",
       "published": "2026-12-06T05:40:51+09:00",
       "via": "rss",
       "state_media": false
@@ -256,47 +292,38 @@
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Fan-Protest verschiebt Anpfiff: Blitzstart-Sieg lässt Manchester United wilden Chaos-Tag vergessen",
-      "summary_original": "Manchester United durchbricht den Abwärtsstrudel in der Premier League an einem wilden Spieltag. Erst wird der Bus durch protestierende Fans gestoppt, dann dreht ein Ex-Herthaner richtig auf.",
-      "url": "https://www.n-tv.de/sport/fussball/Blitzstart-Sieg-laesst-Manchester-United-wilden-Chaos-Tag-vergessen-id31614381.html",
-      "published": "2026-12-06T04:50:38+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "n-tv",
-      "title_original": "Eintracht siegt vor Klopps Augen: Ohne Füllkrug-Treffer, mit Eigentor: Werder patzt in Frankfurt",
-      "summary_original": "Drei Nationalstürmer sind beim Bundesliga-Duell zwischen Eintracht Frankfurt und Werder Bremen im Einsatz. Grund genug für Bundestrainer Jürgen Klopp, dem Spiel ebenfalls beizuwohnen. Doch dann trifft keiner von ihnen. Am Ende siegt die Eintracht auch dank Patzern des Gegners.",
-      "url": "https://www.n-tv.de/sport/fussball/Ohne-Fuellkrug-Treffer-mit-Eigentor-Werder-patzt-in-Frankfurt-id31614408.html",
-      "published": "2026-12-06T04:28:45+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "n-tv",
-      "title_original": "Kessler schießt zurück: Köln-Fans brüllen Trainer Wagner ihren Frust lautstark entgegen",
-      "summary_original": "Unter der Woche blamiert sich der 1. FC Köln gegen Kiel im DFB-Pokal und fährt nun auch in Augsburg eine Niederlage ein. Teile der Fans haben die Faxen dicke und fordern den Rauswurf von Coach Wagner. Geschäftsführer Kessler reagiert mit Durchhalteparolen.",
-      "url": "https://www.n-tv.de/sport/fussball/Koeln-Fans-bruellen-Trainer-Wagner-ihren-Frust-lautstark-entgegen-id31614355.html",
-      "published": "2026-12-06T03:58:07+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "n-tv",
-      "title_original": "\"An Penis durch Raum gezogen\": Ex-Stripper zieht erneut gegen Sean \"Diddy\" Combs vor Gericht",
-      "summary_original": "Drogen, Drohungen, sexuelle Gewalt: Erneut erhebt ein ehemaliger Stripper schwere Anschuldigungen gegen den Musiker Sean \"Diddy\" Combs. Die Klageschrift enthält drastische Szenen. Eine frühere Klage mit ähnlichem Inhalt war vor Gericht gescheitert.",
-      "url": "https://www.n-tv.de/leute/Ex-Stripper-zieht-erneut-gegen-Sean-Diddy-Combs-vor-Gericht-id31614336.html",
-      "published": "2026-12-06T03:46:02+09:00",
+      "source": "WELT",
+      "title_original": "Fünf Öltanker stehen in Flammen – Revolutionsgarden sprechen von „nicht genehmigter Route“",
+      "summary_original": "Die Revolutionsgarden des Iran behaupten, einige Öltanker hätten ihre Ortungssysteme abgeschaltet und eine nicht genehmigte Route durch die Straße von Hormus genommen – sie stünden nun in Flammen.",
+      "url": "https://www.welt.de/politik/ausland/article6b14b3b0d08af517bfabffce/iran-krieg-fuenf-oeltanker-stehen-in-flammen-revolutionsgarden-sprechen-von-nicht-genehmigter-route.html",
+      "published": "2026-12-06T10:11:55+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "WELT",
-      "title_original": "Bill und Tom Kaulitz starten „Wetten, dass..?“ mit Herbert Grönemeyer und Nina Chuba",
-      "summary_original": "Drei Jahre nach der letzten Ausgabe kehrt „Wetten, dass..?“ zurück. Die Tokio-Hotel-Musiker Bill und Tom Kaulitz übernehmen die Moderation und begrüßen Dwayne Johnson und Kevin Hart.",
-      "url": "https://www.welt.de/kultur/article6b146e3ad08af517bfabfd21/show-comeback-bill-und-tom-kaulitz-starten-wetten-dass-mit-herbert-groenemeyer-und-nina-chuba.html",
-      "published": "2026-12-06T05:11:01+09:00",
+      "title_original": "Nicht länger „von der SPD treiben“ lassen – JU-Chef nennt Rentenkompromiss „kurzfristigen Murks“",
+      "summary_original": "Die Kritik an dem Rentenkompromiss reißt nicht ab. Aus der Union wächst der Unmut über Koalitionspartner SPD. JU-Chef Johannes Winkel findet harte Worte, ebenso Pascal Reddig, Chef der „Jungen Gruppe“.",
+      "url": "https://www.welt.de/politik/deutschland/article6b14a5af5dd56e60f2c8eff3/rentenreform-nicht-laenger-von-der-spd-treiben-lassen-ju-chef-nennt-rentenkompromiss-kurzfristigen-murks.html",
+      "published": "2026-12-06T09:18:22+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "US-Militär hat offensichtlich eigenen Kampfjet abgeschossen",
+      "summary_original": "Rätselraten um den Abschuss eines US-Kampfjets über der Straße von Hormus. Offensichtlich handelt es sich um einen Selbstbeschuss der Amerikaner. Präsident Trump feiert die Rettung des Piloten.",
+      "url": "https://www.welt.de/politik/ausland/article6b149d92d08af517bfabff90/iran-krieg-us-militaer-hat-offensichtlich-eigenen-kampfjet-abgeschossen.html",
+      "published": "2026-12-06T08:39:12+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Herr Putin, Sie verstehen ja Deutsch, also hören Sie gut zu!“",
+      "summary_original": "Die Grünen sprechen auf ihrem Parteitag positiv über Wachstum. Der eher links tickende Parteitag will das Ende der „Rente mit 63“. Die größte Begeisterung gibt es aber für eine harte Ansage Franziska Brantners an Wladimir Putin.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b12ccead08af517bfabddf2/franziska-brantner-herr-putin-sie-verstehen-ja-deutsch-also-hoeren-sie-gut-zu.html",
+      "published": "2026-12-06T08:17:16+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -305,7 +332,25 @@
       "title_original": "„Im Grunde lassen die Chinesen Russland doch ausbluten“, diagnostiziert Robert Habeck",
       "summary_original": "Ex-Vizekanzler Habeck sieht China als Nutznießer des Ukraine-Kriegs: Peking mache Russland zur „Tankstelle“. Bei „Ronzheimer“ berichtete er von einer Reise nach China, bei der ihn ein privates Foto im Hotelzimmer erwartete.",
       "url": "https://www.welt.de/politik/deutschland/article6b143000957a99ce123edfdb/ronzheimer-im-grunde-lassen-die-chinesen-russland-doch-ausbluten-diagnostiziert-robert-habeck.html",
-      "published": "2026-12-06T04:56:00+09:00",
+      "published": "2026-12-06T07:19:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Freue mich auf den weiteren konstruktiven Austausch“ – Merz gratuliert Brantner und Banaszak",
+      "summary_original": "Franziska Brantner greift Friedrich Merz beim Grünen-Parteitag an. Der Bundeskanzler gratuliert ihr und Felix Banaszak trotzdem zur Wiederwahl.",
+      "url": "https://www.welt.de/politik/article6b1488b15dd56e60f2c8ef20/wiedergewaehlte-parteivorsitzende-freue-mich-auf-den-weiteren-konstruktiven-austausch-merz-gratuliert-brantner-und-banaszak.html",
+      "published": "2026-12-06T07:10:24+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Ein Kindertraum, der für uns wahr wird“ – Bill und Tom Kaulitz eröffnen „Wetten, dass..?“ opulent",
+      "summary_original": "Drei Jahre nach der letzten Ausgabe kehrt „Wetten, dass..?“ zurück. Die Tokio-Hotel-Musiker Bill und Tom Kaulitz übernehmen die Moderation und begrüßen Dwayne Johnson und Kevin Hart.",
+      "url": "https://www.welt.de/kultur/article6b146e3ad08af517bfabfd21/show-comeback-ein-kindertraum-der-fuer-uns-wahr-wird-bill-und-tom-kaulitz-eroeffnen-wetten-dass-opulent.html",
+      "published": "2026-12-06T06:41:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -319,47 +364,20 @@
       "state_media": false
     },
     {
-      "source": "WELT",
-      "title_original": "Kein Elfmeter für Union Berlin – Schiedsrichter räumt Fehler ein",
-      "summary_original": "Nach der unglücklichen Niederlage gegen den HSV monierte Union Berlin eine Fehlentscheidung. Die Hauptstädter fühlten sich um einen Handelfmeter gebracht. Zu Recht, wie selbst Schiedsrichter Robert Schröder selbstkritisch zugab.",
-      "url": "https://www.welt.de/sport/fussball/article6b145d9f979da0a9446ee90c/pleite-gegen-den-hsv-kein-elfmeter-fuer-union-berlin-schiedsrichter-raeumt-fehler-ein.html",
-      "published": "2026-12-06T04:36:25+09:00",
+      "source": "Handelsblatt",
+      "title_original": "+++ Iran-Krieg +++: Medien: US-Militär prüft Eigenbeschuss bei F-16-Absturz",
+      "summary_original": "Armee beendet Geiselnahme in Pakistan: acht Arbeiter getötet +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Irans Außenminister warnt – Lage könnte außer Kontrolle geraten +++ Der Newsblog.",
+      "url": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-prueft-offenbar-eigenbeschuss-bei-f-16-absturz/100136895.html",
+      "published": "2026-12-06T08:30:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "WELT",
-      "title_original": "Hannover schafft den verdienten Anschlusstreffer, doch Hertha BSC schlägt direkt zurück",
-      "summary_original": "Tabellenführer Hertha BSC will in Hannover seinen komfortablen Vorsprung an der Spitze verteidigen. Nach der Pokalniederlage bei Bayern München sind die Berliner in der Liga immer noch unbesiegt. Verfolgen Sie das Duell hier im Liveticker.",
-      "url": "https://www.welt.de/sport/fussball/2-bundesliga/article6b14505c979da0a9446ee856/2-liga-ticker-hannover-96-gegen-hertha-bsc-live.html",
-      "published": "2026-12-06T04:34:03+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "USA vollziehen erste Militärhinrichtung seit 65 Jahren",
-      "summary_original": "Die Trump-Regierung plante zunächst eine Übertragung der Hinrichtung im Internet. Nun starb der Attentäter Nidal Hasan am Ort seines Massakers durch ein Erschießungskommando.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b146638964cbb56c02f70e7/erschiessung-in-texas-usa-vollziehen-erste-militaerhinrichtung-seit-65-jahren.html",
-      "published": "2026-12-06T04:32:18+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Grüne bestätigen Franziska Brantner und Felix Banaszak in ihren Ämtern als Parteivorsitzende",
-      "summary_original": "Franziska Brantner erhält erneut das Vertrauen der Grünen. Ohne Gegenkandidatin startet sie in zwei weitere Jahre an der Parteispitze.",
-      "url": "https://www.welt.de/politik/article6b144d8837cb572979a75855/parteitag-in-berlin-gruene-bestaetigen-franziska-brantner-und-felix-banaszak-in-ihren-aemtern-als-parteivorsitzende.html",
-      "published": "2026-12-06T03:54:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "„Es liegt jetzt an Putin“ – Das ist das Verhandlungsangebot an Russland",
-      "summary_original": "Die Europäer starten mit Washington und Kiew einen neuen Anlauf, um „so schnell wie möglich“ mit Moskau über ein Kriegsende zu verhandeln. Nun liegt ein neues Angebot auf dem Tisch – das weitreichende russische Forderungen berücksichtigt.",
-      "url": "https://www.welt.de/politik/ausland/plus6b141de7979da0a9446ee440/ukraine-gespraeche-es-liegt-jetzt-an-putin-das-ist-das-verhandlungsangebot-an-russland.html",
-      "published": "2026-12-06T03:28:56+09:00",
+      "source": "Handelsblatt",
+      "title_original": "Handelsblatt-Adventskalender: Welches Arbeitsmodell wird 2027 in deutschen Unternehmen am stärksten an Bedeutung gewinnen?",
+      "summary_original": "Geben Sie Ihre Prognose ab und vergleichen Sie sich mit anderen Leserinnen und Lesern. Heute haben Sie die Chance, eine Apple Watch „Series 12“ zu gewinnen.",
+      "url": "https://www.handelsblatt.com/was-bringt-2027-fuer-deutschland-und-die-wirtschaft/100090976.html",
+      "published": "2026-12-06T08:09:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -375,7 +393,7 @@
     {
       "source": "Handelsblatt",
       "title_original": "+++ USA unter Trump +++: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-      "summary_original": "Trump benennt Wald und Berg in Kalifornien um +++ ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ UN-Botschafter Waltz wird Pressesprecher im Weißen Haus +++ Der Newsblog.",
+      "summary_original": "Hegseth dringt auf 1,5 Billionen Dollar für US-Militär +++ Trump benennt Wald und Berg in Kalifornien um +++ ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ Der Newsblog.",
       "url": "https://www.handelsblatt.com/politik/international/usa-erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen/29669594.html",
       "published": "2026-12-06T04:36:00+09:00",
       "via": "rss",
@@ -418,92 +436,119 @@
       "state_media": false
     },
     {
-      "source": "Handelsblatt",
-      "title_original": "Die Welt in Bildern: Blickfang",
-      "summary_original": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang.",
-      "url": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
-      "published": "2026-12-05T23:10:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Handelsblatt",
-      "title_original": "Nachlassplanung: Wie das Erbe auch in einer Patchwork-Familie bei den Richtigen landet",
-      "summary_original": "In Familien mit Kindern aus früheren Partnerschaften verteilt die gesetzliche Erbfolge das Vermögen oft anders, als Partner es sich wünschen. Wie Paare ihr Erbe richtig aufteilen.",
-      "url": "https://www.handelsblatt.com/finanzen/vorsorge/nachlass-wie-das-erbe-trotz-patchwork-familie-bei-den-richtigen-landet/100272925.html",
-      "published": "2026-12-05T22:49:29+09:00",
+      "source": "Der Spiegel",
+      "title_original": "Timothée Chalamet ist für »Dune«-Premiere in Berlin - und schaut Amateurfußball",
+      "summary_original": "US-Schauspieler und Sportfan Timothée Chalamet tourt gerade um die Welt, um Teil drei der »Dune«-Saga zu bewerben. Seinen Stopp in Berlin nutzte er auch zum Besuch eines Sechsligaspiels – und hat dafür eine simple Erklärung.",
+      "url": "https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball-a-459d6aba-7dca-4d34-a945-29d51f7c22f0#ref=rss",
+      "published": "2026-12-06T10:05:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Der Spiegel",
-      "title_original": "Ilka Bessin berichtet über Auseinandersetzung bei der Arbeitsagentur",
-      "summary_original": "Eine Beraterin soll ihr zunächst Geld verwehrt haben, später wollte sie ein Autogramm: Die Komikerin Ilka Bessin erinnert sich an schwierige Zeiten in ihrem Leben.",
-      "url": "https://www.spiegel.de/panorama/leute/ilka-bessin-berichtet-ueber-auseinandersetzung-bei-der-arbeitsagentur-a-776fe978-511d-49e4-b9fa-ab0484d6a6cd#ref=rss",
-      "published": "2026-12-06T06:00:00+09:00",
+      "title_original": "»Wetten, dass..?« mit Bill und Tom Kaulitz: Die besten Bilder der Show",
+      "summary_original": "Ein Riesenspektakel schon zur Eröffnung, dazu lustige und erstaunliche Wetten und zum Abschluss eine öffentliche Rasur: die besten Bilder von »Wetten, dass..?« mit den Kaulitz-Zwillingen.",
+      "url": "https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-besten-bilder-der-show-a-90df7c86-4b06-4ee2-b2a4-05ece3638eff#ref=rss",
+      "published": "2026-12-06T08:34:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Der Spiegel",
-      "title_original": "USA: Hinrichtung von Fort-Hood-Attentäter Nidal Hasan - Der Kommandant habe die Anklagepunkte verlesen, heißt es. Dann gab er den Befehl zum Schießen",
-      "summary_original": "Die 14 Soldaten sollen sich freiwillig gemeldet haben: Ein Erschießungskommando hat in den USA Fort-Hood-Attentäter Nidal Hasan hingerichtet. Laut Armee vorschriftsgemäß.",
-      "url": "https://www.spiegel.de/ausland/usa-hinrichtung-von-fort-hood-attentaeter-nidal-hasan-der-kommandant-habe-die-anklagepunkte-verlesen-heisst-es-dann-gab-er-den-befehl-zum-schiessen-a-347ce6d9-fab9-4151-bfae-7b3dfb35d692#ref=rss",
-      "published": "2026-12-06T05:50:00+09:00",
+      "title_original": "Sachsen-Anhalt: CDU-Generalsekretärin Franziska Hoppermann droht Siegmund-Unterstützern",
+      "summary_original": "Helfen Christdemokraten einem AfD-Politiker an die Macht? Vor der Ministerpräsidentenwahl in Sachsen-Anhalt wendet sich CDU-Generalsekretärin Franziska Hoppermann an ihre Parteikollegen – mit einer deutlichen Warnung.",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-generalsekretaerin-franziska-hoppermann-droht-siegmund-unterstuetzern-a-bf0912c7-aa1f-4f0c-81de-e26bcb3f17ee#ref=rss",
+      "published": "2026-12-06T08:08:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Der Spiegel",
-      "title_original": "»Wetten, dass..?« im Livekommentar: Zuckende Hintern, deutsch sprechende US-Stars und Mähroboter",
-      "summary_original": "Bill Kaulitz ist begeistert von einer ganz bestimmten Wette. Fahrräder schalten Mähroboter aus. Und: Hollywoodstars werden gezwungen, Deutsch zu sprechen. »Wetten, dass..?« ist zurück! Verfolgen Sie die Show im Livekommentar.",
+      "title_original": "»Wetten, dass..?« im Livekommentar: »Wetten, dass..?« gelingt mit den Kaulitz-Brüdern, einem Hintern und einem Bagger der Generationenwechsel",
+      "summary_original": "Bill und Tom Kaulitz haben Thomas Gottschalk erfolgreich als Samstagabend-Show-Moderatoren beerbt. Nina Chuba und Vicky Leandros schunkeln über die Bühne. Und ein Bagger begeistert Deutschland. Der Livekommentar zum Nachlesen.",
       "url": "https://www.spiegel.de/kultur/tv/wetten-dass-im-livekommentar-bill-und-tom-kaulitz-beleben-wetten-dass-wieder-a-5e95f264-3dd0-4f8a-8162-d5e7ec67f2c0#ref=rss",
-      "published": "2026-12-06T05:27:00+09:00",
+      "published": "2026-12-06T07:48:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Der Spiegel",
-      "title_original": "USA: Luigi Mangione entschuldigt sich für Schüsse auf United-Healthcare-Chef",
-      "summary_original": "Auf offener Straße soll er den Chef eines US-Versicherungskonzerns erschossen haben. Nun hat sich Luigi Mangione an die Familie des Opfers gewandt.",
-      "url": "https://www.spiegel.de/panorama/justiz/usa-luigi-mangione-entschuldigt-sich-fuer-schuesse-auf-united-healthcare-chef-a-76a429ce-b5e5-4dc5-baa7-4f8337a13506#ref=rss",
-      "published": "2026-12-06T05:22:00+09:00",
+      "title_original": "Bare-Knuckle-Fight: Boxer Janusz Magdon stirbt nach Kampf bei umstrittenem Veranstalter",
+      "summary_original": "Nach einem Körpertreffer brach Janusz Magdon im Ring zusammen: Bei einem Kampf im hochumstrittenen Bare-Knuckle-Fighting ist der Boxer aus Polen ums Leben gekommen.",
+      "url": "https://www.spiegel.de/panorama/bare-knuckle-fight-boxer-janusz-magdon-stirbt-nach-kampf-bei-umstrittenem-veranstalter-a-d3a4c775-ec52-4377-9337-3af3583051f3#ref=rss",
+      "published": "2026-12-06T07:28:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Der Spiegel",
-      "title_original": "Grünen-Parteitag in Berlin: Ein bisschen links",
-      "summary_original": "Franziska Brantner und Felix Banaszak bleiben Chefs der Grünen. In Berlin wollen sie die Partei als neue Wirtschaftskraft inszenieren. Doch eine Abstimmung sorgt für Ärger.",
-      "url": "https://www.spiegel.de/politik/deutschland/gruenen-parteitag-in-berlin-ein-bisschen-links-a-eb0d52f0-2585-4095-9bf2-52e489bb072b#ref=rss",
-      "published": "2026-12-06T05:03:00+09:00",
+      "title_original": "2. Bundesliga: Hertha BSC verspielt Sieg in Hannover nach spätem Torwarttor",
+      "summary_original": "Zwölf Siege und ein Unentschieden, das war die bisherige Berliner Zweitliga-Bilanz. Auch in Hannover sah es für Hertha BSC lange gut aus, dann drehte der Club von Ex-Profi Sandro Wagner plötzlich auf. Mit einem spektakulären Finale.",
+      "url": "https://www.spiegel.de/sport/fussball/2-bundesliga-hertha-bsc-verspielt-sieg-in-hannover-nach-spaetem-torwarttor-a-c78a64b4-87fb-4d51-90c8-eaed37745a74#ref=rss",
+      "published": "2026-12-06T06:52:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Der Spiegel",
-      "title_original": "Bundesliga: Werder Bremen unterliegt Eintracht Frankfurt nach Eigentor und Pfosten-Pech",
-      "summary_original": "Eigentor, Pfosten-Pech, kein Füllkrug-Treffer: Die Saisonüberraschung Werder Bremen musste sich in Frankfurt geschlagen geben. Die Eintracht setzt nach der Pokal-Gala gegen Dortmund das nächste Ausrufezeichen.",
-      "url": "https://www.spiegel.de/sport/fussball/bundesliga-werder-bremen-unterliegt-eintracht-frankfurt-nach-eigentor-und-pfosten-pech-a-f9f4e447-c882-46eb-b862-7080036f7f82#ref=rss",
-      "published": "2026-12-06T05:00:00+09:00",
+      "title_original": "Gambia wählt – mit Glasmurmeln",
+      "summary_original": "Seit seiner Unabhängigkeit von Großbritannien wählt Gambia barrierefrei mit Glasmurmeln. Jugendarbeitslosigkeit, hohe Lebenshaltungskosten und marode Infrastruktur haben den Wahlkampf bestimmt.",
+      "url": "https://www.spiegel.de/ausland/gambia-waehlt-mit-glasmurmeln-a-ad152f39-c7da-4be7-b612-a91dd18cca88#ref=rss",
+      "published": "2026-12-06T06:27:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Der Spiegel",
-      "title_original": "USA: Fort-Hood-Attentäter von Erschießungskommando hingerichtet",
-      "summary_original": "Bis zuletzt hatte er vor Gericht um sein Leben gekämpft – jetzt ist Nidal Hasan tot. Der Fort-Hood-Attentäter ist in den USA exekutiert worden. Zum ersten Mal seit Jahrzehnten kam dabei ein Erschießungskommando zum Einsatz.",
-      "url": "https://www.spiegel.de/ausland/usa-fort-hood-attentaeter-von-erschiessungskommando-hingerichtet-a-52c6fbde-c322-40aa-ae41-ee9bfef3709d#ref=rss",
-      "published": "2026-12-06T04:29:00+09:00",
+      "title_original": "Sahra Wagenknecht bedauert Austritt von BSW-Gründungsmitgliedern",
+      "summary_original": "Keine »Lagerbildung mit der AfD«: Gleich vier Vize-Vorsitzende haben das BSW aus Protest gegen einen Kuschelkurs mit den Rechtsextremen verlassen. Schade, findet Parteigründerin Sahra Wagenknecht – und weist die Kritik zurück.",
+      "url": "https://www.spiegel.de/politik/sahra-wagenknecht-bedauert-austritt-von-bsw-gruendungsmitgliedern-a-2653bc0a-7269-4847-896a-1b1de3329c50#ref=rss",
+      "published": "2026-12-06T06:11:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "Der Spiegel",
-      "title_original": "Talk-Talk-Frontmann Mark Hollis: Er wollte nie ein Popstar sein - dann kamen die Hits",
-      "summary_original": "Mit seiner Band Talk Talk landete er Hits wie »It’s My Life«, später zog er sich aus der Öffentlichkeit zurück. Eine Biografie geht dem Mythos Mark Hollis nun auf den Grund.",
-      "url": "https://www.spiegel.de/kultur/talk-talk-frontmann-mark-hollis-er-wollte-nie-ein-popstar-sein-dann-kamen-die-hits-a-972d1ef6-97ec-4b15-a01b-1ea2b40f089e#ref=rss",
-      "published": "2026-12-06T03:53:00+09:00",
+      "source": "FAZ",
+      "title_original": "„Wetten, dass“-Liveblog: Kaulitz-Brüder verabschieden sich: „Wir sind wieder weg!“",
+      "summary_original": "Wie schlagen sich Bill und Tom Kaulitz in Halle (Saale)? „Wetten, dass“ im Liveticker",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wetten-dass-im-liveticker-welche-stars-sind-bei-bill-und-tom-kaulitz-in-halle-saale-dabei-201729799.html",
+      "published": "2026-12-06T07:28:49+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Goethe-Uni Frankfurt: Kleine Fächer sind die größten Leidtragenden",
+      "summary_original": "Frankfurts Klassische Philologie bietet mehr Einsparungen an als verlangt. Doch das Dekanat will lieber den Gräzistik-Lehrstuhl streichen. Damit steht das Institut auf dem Spiel.",
+      "url": "https://www.faz.net/aktuell/politik/inland/uni-frankfurt-einsparungen-treffen-kleine-faecher-hart-201744431.html",
+      "published": "2026-12-06T06:39:31+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Unerwartete Wendung: Hannovers Torwart trifft kurz vor Abpfiff zum Punktgewinn",
+      "summary_original": "Ein Keeper wackelt, der andere trifft: In der letzten Minute der Partie Hannover gegen Hertha entsteht eine besondere Situation. Leo Weinkauf zeigt dabei ungeahnte Fähigkeiten und sichert 96 das Remis.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/2-liga-hannover-96-sichert-dank-tor-von-keeper-weinkauf-in-der-nachspielzeit-einen-punkt-gegen-hertha-201712113.html",
+      "published": "2026-12-06T06:37:23+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Marathonfrau Johaug: „Ich möchte ein gutes Vorbild für andere Mütter sein“",
+      "summary_original": "Therese Johaug ist Olympiasiegerin im Skilanglauf, Unternehmerin und zweifache Mutter. Mit 38 Jahren gibt die Norwegerin ihr Marathon-Debüt – und peilt eine Spitzenzeit an.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/wie-sich-laeuferin-therese-johaug-als-role-model-fuer-junge-muetter-positioniert-201698277.html",
+      "published": "2026-12-06T06:32:37+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Schach-WM: Wenn der Staat mitspielt",
+      "summary_original": "Würde Dschawochir Sindarow Schachweltmeister, wäre auch der Präsident Usbekistans am Ziel. Was tun, wenn Sportler durch Nähe zum Staat in Zugzwang kommen? Ein ehemaliger Trainingspartner weiß es.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/schach-wm-wie-sindarows-trainingspartner-einst-ein-echtes-opfer-brachte-201743954.html",
+      "published": "2026-12-06T06:29:30+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -528,54 +573,27 @@
     {
       "source": "FAZ",
       "title_original": "Eklat in Manchester: United-Fans blockieren Bus – Spiel startet 95 Minuten später",
-      "summary_original": "Die Lage bei Manchester United eskaliert immer mehr. Weil vermummte Fans den Teambus blockieren, beginnt die Partie gegen Coventry eineinhalb Stunden später. Diese gewann das Team allerdings.",
+      "summary_original": "Die Lage bei Manchester United eskaliert immer mehr. Weil vermummte Fans den Teambus blockieren, beginnt die Partie gegen Coventry eineinhalb Stunden später. Dann gewinnt United allerdings.",
       "url": "https://www.faz.net/aktuell/sport/fussball/manchester-united-fans-blockieren-bus-spiel-startet-95-minuten-spaeter-201748237.html",
       "published": "2026-12-06T04:15:15+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "FAZ",
-      "title_original": "„Wetten, dass“-Liveblog: Wie schlagen sich Bill und Tom Kaulitz?",
-      "summary_original": "Wie schlagen sich Bill und Tom Kaulitz in Halle (Saale)? „Wetten, dass“ im Liveticker",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wetten-dass-im-liveticker-welche-stars-sind-bei-bill-und-tom-kaulitz-in-halle-saale-dabei-201729799.html",
-      "published": "2026-12-06T04:11:48+09:00",
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Fernsehen: Und dann wackeln die Pobacken „Atemlos durch die Nacht“",
+      "summary_original": "Die Zwillinge Bill und Tom Kaulitz geben ihr Debüt als mausige Moderatoren von „Wetten, dass..?“. Thomas Gottschalk geht währenddessen lieber in die Oper. Hat er etwas verpasst – und äußern sich die Brüder zur AfD?",
+      "url": "https://www.sueddeutsche.de/medien/wetten-dass-kritik-kaulitz-bill-tom-premiere-li.3589672",
+      "published": "2026-12-06T09:10:08+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "FAZ",
-      "title_original": "Sven Giegold: Die Grünen wählen einen Generalsekretär, der kein Lautsprecher sein will",
-      "summary_original": "Sven Giegold hatte einen außergewöhnlichen Weg in die Spitzenpolitik. Als erster gewählter Grünen-Generalsekretär will er viel verändern – das Rampenlicht aber eher meiden.",
-      "url": "https://www.faz.net/aktuell/politik/inland/sven-giegold-der-erste-gewaehlte-gruenen-generalsekretaer-201747995.html",
-      "published": "2026-12-06T04:05:28+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "FAZ",
-      "title_original": "Deutschland Liveblog: Grüne bestätigen Banaszak und Brantner an der Parteispitze",
-      "summary_original": "Vorsitzende bekommen rund 80 und 82 Prozent der Delegiertenstimmen +++ Grüne Jugend setzt sich bei Vermögensteuer durch +++ Sepp Müller neuer Chef der CDU Sachsen-Anhalt +++ alle Entwicklungen im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-gruene-bestaetigen-banaszak-und-brantner-an-der-parteispitze-faz-110093143.html",
-      "published": "2026-12-06T03:41:44+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "FAZ",
-      "title_original": "Youtube prescht vor: Kein Geld mehr für KI-Musik?",
-      "summary_original": "Komplett KI-generierte Songs sollen auf Youtube keine Tantiemen aus dem Topf mit Abogebühren mehr erhalten. Wie Spotify und Co aktuell mit KI-Musik umgehen – und um welche Dimensionen es eigentlich geht.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/abo-modelle-youtube-verguetet-keine-komplett-ki-generierten-songs-mehr-201745076.html",
-      "published": "2026-12-06T03:34:43+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "FAZ",
-      "title_original": "Britischer Geheimdienst: MI6-Chefin warnt vor „potentiell katastrophalen Risiken“ von KI",
-      "summary_original": "Angriffe auf kritische Infrastruktur, neue Waffen, russische Desinformation – die Chefin des britischen MI6 sieht große Gefahren durch Künstliche Intelligenz.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/mi6-chefin-warnt-vor-potentiell-katastrophalen-risiken-von-ki-201747858.html",
-      "published": "2026-12-06T03:21:52+09:00",
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Hinrichtung in den USA: Sie nennen es Gerechtigkeit",
+      "summary_original": "Das US-Militär führt die erste Hinrichtung seit 65 Jahren durch - per Erschießungskommando. Rechte Aktivisten bejubeln Nidal Hasans Tod im Netz, immerhin der Livestream bleibt aus.",
+      "url": "https://www.sueddeutsche.de/politik/usa-hinrichtung-hasan-militaer-li.3590514",
+      "published": "2026-12-06T06:06:50+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -634,92 +652,74 @@
       "state_media": false
     },
     {
-      "source": "Süddeutsche Zeitung",
-      "title_original": "Kopenhagens neues Badehaus: Schöner schwimmen",
-      "summary_original": "Kopenhagen hat ein neues Postkartenbauwerk: Der dänische König eröffnet das vom japanischen Architekten Kengo Kuma entworfene „Kai“, ein Schwimmbad, das gar keines sein will.",
-      "url": "https://www.sueddeutsche.de/panorama/kopenhagen-kai-kengo-kuma-badehaus-daenemark-li.3590466",
-      "published": "2026-12-05T23:43:45+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Süddeutsche Zeitung",
-      "title_original": "Newsblog zu den Landtagswahlen: CDU wählt Sepp Müller zum Landesvorsitzenden in Sachsen-Anhalt",
-      "summary_original": "Nach der deutlichen Niederlage bei der Landtagswahl im September stellt sich die Führung der CDU Sachsen-Anhalt neu auf.",
-      "url": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-abstimmung-vorsitzender-cdu-li.3590083",
-      "published": "2026-12-05T21:52:31+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
       "source": "Die Zeit",
-      "title_original": "Ermittlungen laufen: Auto fährt 16-Jährigen auf E-Scooter an - Junge stirbt",
+      "title_original": "Kreis Geiz: Neun Menschen bei Autounfall auf Landstraße verletzt",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/05/auto-faehrt-16-jaehrigen-auf-e-scooter-an-junge-stirbt",
-      "published": "2026-12-06T05:49:06+09:00",
+      "url": "https://www.zeit.de/news/2026-12/06/neun-menschen-bei-autounfall-auf-landstrasse-verletzt",
+      "published": "2026-12-06T10:13:20+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Bundesliga: Flensburgs Handballer bezwingen Melsungen bei Golla-Rückkehr",
+      "title_original": "Verkehrsunglück mit 26 Toten: Nach Tunnelbrand in China: schwere Vorwürfe gegen Busfahrer",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/05/flensburgs-handballer-bezwingen-melsungen-bei-golla-rueckkehr",
-      "published": "2026-12-06T05:47:44+09:00",
+      "url": "https://www.zeit.de/news/2026-12/06/nach-tunnelbrand-in-china-schwere-vorwuerfe-gegen-busfahrer",
+      "published": "2026-12-06T10:07:23+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Parteitag: Brantner und Banaszak bleiben Grünen-Chefs",
+      "title_original": "Hilfsorganisationen: «Kraft zum Leben schöpfen» - Spendenaktion Brot für die Welt",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/05/gruene-beraten-zu-wachstum-und-rente-spitze-vor-wiederwahl",
-      "published": "2026-12-06T05:39:05+09:00",
+      "url": "https://www.zeit.de/news/2026-12/06/kraft-zum-leben-schoepfen-spendenaktion-brot-fuer-die-welt",
+      "published": "2026-12-06T10:00:04+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Volleyball-Bundesliga: Berlin Volleys siegen auch glatt in Karlsruhe",
+      "title_original": "Irankrieg: US-Militär prüft offenbar Eigenbeschuss nach Absturz von US-Kampfjet",
+      "summary_original": "Medienberichten zufolge prüft das US-Militär Eigenbeschuss beim F-16-Absturz nahe Hormus. Saudi-Arabien macht Huthis für Hafenangriff verantwortlich. Mehr im Liveblog",
+      "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+      "published": "2026-12-06T09:44:04+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "AfD in Sachsen-Anhalt: CDU-Generalsekretärin warnt Magdeburger Abgeordnete vor Wahl Siegmunds",
+      "summary_original": "Wer den AfD-Kandidaten zum Ministerpräsidenten wähle, habe in der CDU nichts mehr verloren, sagt Generalsekretärin Franziska Hoppermann. Auch Bundesministerinnen mahnen.",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-ulrich-siegmund-ministerpraesident-karin-prien-cdu",
+      "published": "2026-12-06T09:40:34+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "«Wetten, dass..?»: Nina Chuba und Vicky Leandros singen «Ich liebe das Leben»",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/05/berlin-volleys-siegen-auch-glatt-in-karlsruhe",
-      "published": "2026-12-06T05:36:28+09:00",
+      "url": "https://www.zeit.de/news/2026-12/05/nina-chuba-und-vicky-leandros-singen-ich-liebe-das-leben",
+      "published": "2026-12-06T09:30:30+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Unfälle: Mann wird von Bus erfasst und lebensgefährlich verletzt",
+      "title_original": "Gesundheit: Schwesig begrüßt Änderungen an Pflegereform",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/05/mann-wird-von-bus-erfasst-und-lebensgefaehrlich-verletzt",
-      "published": "2026-12-06T05:25:54+09:00",
+      "url": "https://www.zeit.de/news/2026-12/06/schwesig-begruesst-aenderungen-an-pflegereform",
+      "published": "2026-12-06T09:10:04+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "«Dune»-Star bei 6. Liga: Timothée Chalamet schaut Amateurfußball in Berlin",
+      "title_original": "AfD: CDU-Spitze warnt Magdeburger Abgeordnete vor Wahl Siegmunds",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/05/timoth-e-chalamet-schaut-amateurfussball-in-berlin",
-      "published": "2026-12-06T05:24:25+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Die Grünen: Sie wollen wieder. Aber können sie auch?",
-      "summary_original": "Die Grünen bestätigen ihre Vorsitzenden im Amt. Die versprechen: Wir haben einen Plan für das Land. Jetzt bräuchte die Partei nur noch das Personal, um ihn wahr zu machen",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/parteitag-die-gruenen-franziska-brantner-felix-banaszak",
-      "published": "2026-12-06T05:20:33+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Volleyball-Bundesliga: Dresdner Volleyballerinnen mit Pflichtsieg in Borken",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/05/dresdner-volleyballerinnen-mit-pflichtsieg-in-borken",
-      "published": "2026-12-06T05:20:20+09:00",
+      "url": "https://www.zeit.de/news/2026-12/06/cdu-spitze-warnt-magdeburger-abgeordnete-vor-wahl-siegmunds",
+      "published": "2026-12-06T09:00:04+09:00",
       "via": "rss",
       "state_media": false
     }

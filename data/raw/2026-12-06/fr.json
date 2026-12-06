@@ -1,8 +1,17 @@
 {
   "team": "fr",
   "team_name_ko": "프랑스팀",
-  "collected_at": "2026-12-06T06:12:52.791118+09:00",
+  "collected_at": "2026-12-06T10:16:36.551846+09:00",
   "headlines": [
+    {
+      "source": "France 24",
+      "title_original": "Paul Gogo : \"Poutine s'est beaucoup servi de la réécriture de l'Histoire pour asseoir son pouvoir\"",
+      "summary_original": "Vladimir Poutine accroît la pression tant sur Kiev que sur ses soutiens européens, et menace désormais les pays baltes. La population russe, elle, baigne dans la propagande distillée par les chaînes d'info officielles, tandis que les dernières voix discordantes se sont tues en Russie, avec la fermeture de Novaïa Gazeta. Paul Gogo, ancien correspondant à Moscou désormais banni de Russie, co-auteur ",
+      "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261205-paul-gogo-poutine-s-est-beaucoup-servi-de-la-r%C3%A9%C3%A9criture-de-l-histoire-pour-asseoir-son-pouvoir",
+      "published": "2026-12-06T05:54:34+09:00",
+      "via": "rss",
+      "state_media": false
+    },
     {
       "source": "France 24",
       "title_original": "Royaume-Uni : trois migrants sont morts en deux jours, lors de tentatives de traversées de la Manche",
@@ -67,15 +76,6 @@
       "state_media": false
     },
     {
-      "source": "France 24",
-      "title_original": "Sénégal : la Dakar Fashion Week célèbre 25 ans de création africaine avec Adama Paris",
-      "summary_original": "La Dakar Fashion Week célèbre cette semaine ses 25 ans. Au programme : des défilés, une exposition et un documentaire pour raconter un quart de siècle de création africaine. Derrière cette aventure, une femme : Adama Paris, qui a fait le pari de réconcilier les Africains avec leurs propres créateurs. Aujourd'hui, la mode africaine séduit bien au-delà du continent. Mais entre cette reconnaissance i",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-s%C3%A9n%C3%A9gal-la-dakar-fashion-week-c%C3%A9l%C3%A8bre-25-ans-de-cr%C3%A9ation-africaine-avec-adama-paris",
-      "published": "2026-12-06T01:29:09+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
       "source": "franceinfo (France 2)",
       "title_original": "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
       "summary_original": "Un an après le succès planétaire de son loup, Intermarché lance un deuxième épisode publicitaire dans lequel apparaît un louveteau. Entre produits dérivés et retombées commerciales, l'enseigne entend prolonger le phénomène qui a cumulé un milliard de vues dans le monde.",
@@ -99,15 +99,6 @@
       "summary_original": "Ils peuvent régulièrement hanter la vie d’une commune ou d’une famille. Dans les Vosges, la réapparition de lettres anonymes, d’insultes et de menaces en 2020 avait résonné avec l’affaire Grégory. Que risquent ces corbeaux, et les affaires sont-elles prises au sérieux par les enquêteurs ? Enquête.",
       "url": "https://www.franceinfo.fr/faits-divers/ca-empeche-parfois-de-s-endormir-qui-sont-les-mysterieux-corbeaux-qui-terrorisent-les-villages-a-coups-de-courriers-anonymes_8316507.html#xtor=RSS-3-[lestitres]",
       "published": "2026-12-06T04:51:05+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "franceinfo (France 2)",
-      "title_original": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
-      "summary_original": "\"Pourquoi serait-il plus redoutable que Jean-Luc Mélenchon ?\", a aussi interrogé la candidate du RN, donnée au second tour avec le candidat insoumis pour le moment.",
-      "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
-      "published": "2026-12-06T04:37:23+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -148,146 +139,200 @@
       "state_media": false
     },
     {
+      "source": "franceinfo (France 2)",
+      "title_original": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
+      "summary_original": "Les marins contestent la procédure d'infraction de la Commission européenne demandant à la France, l'Italie et l'Espagne de se mettre en conformité avec la législation européenne, en mettant fin à l'obligation de battre le pavillon national pour les navires de remorquage.",
+      "url": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-06T02:57:44+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
       "source": "TF1 Info",
-      "title_original": "Quel est ce \"super drone\" russe qui terrorise les Ukrainiens",
-      "summary_original": "Quel est ce \"super drone\" russe qui terrorise les Ukrainiens TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmp0c3ZTMUJUWVNKcFRmekUtQXYwZHZKT3Zpakd3Vk5xVFZGMS1MNkNaM2xYZ0k0ajlRUWFyZlpFcXJxbVh5bjJYalhtYnhSYkxiSzZiTmwwR2IxR3c0clRlRjRXaEF3MEQxcjNnR2FrcWlzTEFEQVNlT0tWZm5pNlgyUnA3MWl2LXdBUHZ1eWFvTE8tTUJRbjJsMW9LX0NYaDY0dEpMYUJwVDFyTG5zZnpOcjlPcERLd2xLVklhQXVJU3RlMVE?oc=5",
-      "published": "2026-12-06T05:40:07+09:00",
+      "title_original": "France-Algérie : Marine Le Pen indique qu’elle pourrait \"inviter le président Tebboune à Paris\"",
+      "summary_original": "France-Algérie : Marine Le Pen indique qu’elle pourrait \"inviter le président Tebboune à Paris\" TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb0Mtc3BCTE5RM21xUkF4UkdMSXJ3cHBLT2I4TjQwUDNENnMzZ3FrMjB4MFV6VTlnei1OQkNuTlRKLUp4MWFQYXJNYThQcGlucUJhY1g3cjlmQ1pkckNSWFAxZnM5djF5VTBCeTVjZzJuUnR1MC1ZN2VFQXp3Q1lLMnpIMTdtT0Zjbno1TWk2RF9HQlJMNDlESUdTTURmOUNEVEpCZklWOWdSNGw1SVYwOXVmWjdWRW9UQk1XUVNuZ2dUZmJMNG9SMXktWjEzQW9qSXowc3NUUmpKU1BFVHE0VHFWdHhpT2dLa2YxVg?oc=5",
+      "published": "2026-12-06T09:40:18+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "\"Voici la raison pour laquelle je n’avance pas dans l’histoire…\" : dans GTA VI, ces joueurs préfèrent sortir leur appareil photo plutôt que de braquer des banques",
-      "summary_original": "\"Voici la raison pour laquelle je n’avance pas dans l’histoire…\" : dans GTA VI, ces joueurs préfèrent sortir leur appareil photo plutôt que de braquer des banques TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOeFVGSUM3d1ZGZE9QeDJMN1NmUmg5Vk05T2o5X0xBS25sdXFtOEQ2VHVwSUtvblpta0hCTXhVYVhjbnMycUhzTGV4OVlSTGhTZjVaVXp3WkJJV3hUVVJ2azdzUXhsVDVYMTk2c013T2V6TDA2OXgtWUd2Qk1LTkFGQjA0dFZaY1FPNlhrT05rdEY1eG94Y2c4NEIxUFk4S1hYVElxTUJJWEluZWRVaHJTNFdNb1pYN200OUM0Q0piMkprU2thdmFtM3lYdllEUWZFbFVzaml0M3l2TGE2R2pPaHhSRVZYZXlqUGNLTE1uSXYtWWpLRWpfNTZYemUzcHJvd0RlZ1lOVjhrY0o0NkVEdmYyVWNjR1lwaGdLeEV2RG1lb0JGamxB?oc=5",
-      "published": "2026-12-06T05:00:00+09:00",
+      "title_original": "\"Star Academy\" : prestation \"époustouflante\", \"show exceptionnel\"... Qui est déjà qualifié pour la tournée",
+      "summary_original": "\"Star Academy\" : prestation \"époustouflante\", \"show exceptionnel\"... Qui est déjà qualifié pour la tournée TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYndtTDVtVWtXRDF3Mjk0VzhvWTlpWE40SkdnOUlYZDk1dGUxS1NMVmx2M2hxN1o3cS16di13cXFMS3NmakxLSndTLWtRRDNibm9IUHpEejZWWldFdTVDd1hkZC14eUFidTJkUmoxTFlEUkZRcE9rdWpTbXQ4U1JabjJzRWNEeERBMDdKaVpuREVscGxMalRucDdUaEhrWXFMRkpnYUFZcWozcjdYVUpSXzkxZmpfQ000RW8zbXktM0NXWUgzdTdUcGw0cWVDaFRWbF9XY05KYmJjYmdBcVBjTTdnLVJBUnhiMXJ3SzJvUkpiUQ?oc=5",
+      "published": "2026-12-06T07:56:00+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "L'IMAGE DU JOUR - Des policiers de la CRS 8 rendent visite aux enfants hospitalisés",
-      "summary_original": "L'IMAGE DU JOUR - Des policiers de la CRS 8 rendent visite aux enfants hospitalisés TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdC1wVHFBTW1KSHJqZ0cyblhtN2d0REozVWRaTHBNVkNaRnNzOU1yT19KSUV4SWpWLWVGVGg3djd4aG90UURzeElfRE0wX0pNOFZZNVJFcnFWajRvX1psYjhkek9KdkdBeWNPNDJVVmNtdVFKSEY1VTNNMEpKdVE0M3l6T20tcDAyTXpuVVJROFBaTUFsWDlxVlpNbjZISjFmalBtYkxkYjg4dlpzNTVMVC05cVY3VVdlOXlfcUMyLUQ5b1dlUzdmTnpPZFVGbF9DNVI4YjhDb2FnX1Vj?oc=5",
-      "published": "2026-12-06T04:10:07+09:00",
+      "title_original": "\"C'est super bon sur du pain\" : quand les touristes étrangers plébiscitent le beurre made in France",
+      "summary_original": "\"C'est super bon sur du pain\" : quand les touristes étrangers plébiscitent le beurre made in France TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYVlkaGtaT05pSFdFTU1HTUJETnpvcTZCSGUyOXdIZU5fYW54TmVDTmFMbGg1RkpUQ2ozR3VIMG5idmNWWjRNaDlfeEROYk1zYkFVR1J1M2dweTNTeGlWTV9OampVQ2liRGJFakNFVm1xaHp5QkJqTTZTOE1nRlpsVC1XWUhFZ0lfV3F2VGl0TDJMTE5LbHh3a1A0b0Y5TDA0bVFYZC1Tc25qYko0YUpBMXhpbVQxQXFrYV9TRGNCbjN2UzJsZy1nQ2VHNFV0M0NvbTU4?oc=5",
+      "published": "2026-12-06T07:33:57+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "\"Des contenus fédérateurs\" : pourquoi la tendance du \"rêve niche\" cartonne sur TikTok et Instagram en cette fin d’année",
-      "summary_original": "\"Des contenus fédérateurs\" : pourquoi la tendance du \"rêve niche\" cartonne sur TikTok et Instagram en cette fin d’année TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYTVfSDk4aXg5czJ1dEcweTBKZnpTZFdVRW1COUpURUYwZ2VOeElzR0VFSUZNbUh0Mjd6Yl9rQ0tKYndXMlVYYkFiLV84QWNLdUJxdjFzVVRJSzN6NVhHMVV0d0FPMzdIWWUxRDQtbzRGZmJuT3dEUVowanZRVnpWaU9nb1JidVBtb29fVlVwVWxUb1kwZXY4NXNkOTNLNXY2bjJrZ1VaVjBYZFJMWnBsc2steUdzNUJ2NDhodXBUVG5mSkloMW0tYjdSOUdjVGE5YVRmQWJ3eWFXeEhtRDhwS3JKNW5oV1Jpbk1iNEdkdHl4ZEdzMWp2NnlFYw?oc=5",
-      "published": "2026-12-06T04:00:00+09:00",
+      "title_original": "Le célèbre loup \"mal aimé\" d'Intermarché de retour dans une nouvelle pub",
+      "summary_original": "Le célèbre loup \"mal aimé\" d'Intermarché de retour dans une nouvelle pub TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORkN5R25EOXFVX1pxeWJ4bFF3REFHbGNFeWxwSGY0WmNzdTVoWVplT0VjWC16V01TaFBNdzhFS2x3b0lfdVU2Rl9EVmNGTWV5dl9oRzNPUmlkUVpPNlNNVXUteVJSLXFCUzZtQ25IMmpmS3JnMlgxSDgyTzdDTnpnVWRicHlmT0tKcVFoUW44ZlFwSFRRRC1BU1lnWVJwV3dfVmVWSVB4c3BySUs4RWpWTmpxX3I?oc=5",
+      "published": "2026-12-06T07:18:36+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "\"Secret Santa\", \"repas de Noël\"... combien bien aborder les soirées de fin d’année entre collègues",
-      "summary_original": "\"Secret Santa\", \"repas de Noël\"... combien bien aborder les soirées de fin d’année entre collègues TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlMtbHFNSUNfVlA1S0FZdkU2OWtYMTNOVGk4ekg1Yl93cDdnZ05YMW1mRzJZbjFuSFNLWDZ5NXVlRjZvbWJwOEpjdFphcVYxOU5EY3QxblR1Nmg4dm9LOFBKeWJGUkFweS1sOTFKdGNkcVhZOXRzUEg1ZHgxZGFobm9pLWZ1Rjh5QkVPRGdVbU1pSFVUbFUzbENWOEdDZ3RXSlNyUGNmWUMzeUxaaWpKWnRRaUVMZjlmOTdwTXp1Y2VTS0VSeG1GTFFrU1c2dVE?oc=5",
-      "published": "2026-12-06T03:30:00+09:00",
+      "title_original": "Nidal Hasan a été fusillé au Texas par un peloton d'exécution pour le meurtre de soldats américains",
+      "summary_original": "Nidal Hasan a été fusillé au Texas par un peloton d'exécution pour le meurtre de soldats américains TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQakZyVjlsbXoyaGlIVnNIMngwdWVPRHVQQ243QmUxeFctZXR5a3prVm1JSGJSejBXQUVYNUF0MXMwWHpPbjJfR2xMSUlzeVptLS1DMnZQTzJNdlB0Y24tdmZjUjYxVGVqN1lqMVVnX29XMkJ6V1IxWEdXRkttWnB0VUM2eVVpeDdUTkhoOWNSeU53dkVtTGxORVNia3ZvVnI5dk8tMy12N0p3YXR4cUFNSjF3RUkwRk5CRF9nSktnTENpMlI0cGcwbklQRDNpUE5JdTRaQ0dMTlp4V3ZoTDFqcTlnb2ZIUXE4WG9Jc1hZTExCdw?oc=5",
+      "published": "2026-12-06T06:57:12+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "Les conseils d'un médecin pour éviter d'attraper une verrue plantaire quand on va à la piscine",
-      "summary_original": "Les conseils d'un médecin pour éviter d'attraper une verrue plantaire quand on va à la piscine TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX04xRVphUHpZelBEWnZqWUc5VWJlQkhIQ0ZCdmlENVVuTnBqQlRIcjA1cWNTYkw1emZfdHZ3ZGwxanpmcS1XWTF2ZzdKX1NVVG52Rjh0bVE2QUdWX3VKT0d5d1NrVFowbTZqa2pMbVJIOFNpM3llOGM5NHRSbjgyN2FiZTJac0phb2czTUFzUERiOUpGd3Uxa3U0TGs2Y3RvQ0JtdjEya2FQSHJ0SHBpSXRyXzVRVFJnVUVuZW5DbUVCM0RSRkdDTklpNEw0Szh6b2c?oc=5",
-      "published": "2026-12-06T03:30:00+09:00",
+      "title_original": "EN BREF - Présidentielle 2027 : ce qu'il faut retenir de l'interview de Marine Le Pen à LCI",
+      "summary_original": "EN BREF - Présidentielle 2027 : ce qu'il faut retenir de l'interview de Marine Le Pen à LCI TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZFoybEtWUUZpdFRnWXVlbVJGQ2JIMTJhUHRJTm5TYlU5TWtueDBVVDZHZGJRdWw3ejdmanBDanhDdlNfTlQ4cHNySkxvZzhqLWZGLW5OTkNnYUZ5aERaOUNXMnZxN0UxNG5CRjJlQlZlWV9wQkd3MUZHcDlPRHI2Tl9MZ0V5QmxDb25FRHJwNjFNMGliU0VhRERvc3YxQy0wamdSR3VpeFNMbFEtc2RXNFd5X0xBWE4ySnkyTUhTWS1pSGRLT2pPR3QzLWM2Nl9ncDgybHp1bmdDMlZGYjZDSnZNa3BMVEZkblE3bGxycw?oc=5",
+      "published": "2026-12-06T06:51:04+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "Trois cas de diphtérie diagnostiqués au sein d'une même famille à Lille : ce que l'on sait",
-      "summary_original": "Trois cas de diphtérie diagnostiqués au sein d'une même famille à Lille : ce que l'on sait TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTlh5bWVBNnI5b0FzYnI2T2RDWHRJN2tpbDJ6dWtjd01CbV9UM3dBV1RyU0dnWlNCYUtjTzJiSmdLSGN4ZXpvQkgwSE1pMk1VcG9hcWhkM29DNF9PZ2xvVDRPYmJBWW9yTzdXbm1GRmpMODZzTTJuaWJ0eU4yQWVydEQzT0JadjRkclhvMVd3QkhQMkVRb05pWGRTWnRoX2NERjdJQVFOMnRlNXZ6OUlUeHBOX3JaUHI1T0hnaDhrOEJzTzlWaGZoeXpsVENTdVppbGstbUtn?oc=5",
-      "published": "2026-12-06T03:28:22+09:00",
+      "title_original": "Présidentielle : \"Si je perds, ce sera ma dernière campagne\" - Marine Le Pen",
+      "summary_original": "Présidentielle : \"Si je perds, ce sera ma dernière campagne\" - Marine Le Pen TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeF9hOUtfZXg0Rzc0TFp2ak1yb1d0eVh1N09wdFp4RlFnWkxFRlZxQVhIRy1fbDVvNnoydGNaUnhDbktjOTFaSjEyUkx5Vm40MWp5ZmFYRkxoWGVBMkQ1bU85aHQ0RHVPV1paYTJBMVd1elF5SmhwUEFUX0V0bk5nTkF6eTlzUGgtY3lna0pBa1lBUUZ2OVdIT1hkQW5tMVhtU3RFZXpVeWFNNkJfMHNNR2hkdVotRzZUUlpZblk0ZGV6RFc3V0hXOE5OcmpwY0U?oc=5",
+      "published": "2026-12-06T06:40:08+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "\"L'escapade proche est devenue un voyage à part entière\" : ces destinations françaises qui séduisent de plus en plus les vacanciers cet hiver",
-      "summary_original": "\"L'escapade proche est devenue un voyage à part entière\" : ces destinations françaises qui séduisent de plus en plus les vacanciers cet hiver TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVEJmQ2dzRnBCQWxRQlZfd1hrb0IySVNaZEl2VVp5LW5yM3J5bkkwSV8zUUFMZWhmTi01bHpQTnNUdjI5UGgwcndaa1ZCdGRDQzZkakZIUHdULTVWV0RlVkJaRXozTkttVmhxMWRwQTRWUzVGTWNWUmxRdjZkUG5iZDE4cmc0dk1zOWVMRkcyUURMV0lKVXZNLVZzUDBnd2dBeWFKaXg5MUtCRTZqZWpJaFppY2xJSWRLX2Z1QjFlZVRLOXlZUm9tS01rODVuRXBORUdGbVBiVXhQQU9OODhyX1ZuZTg5V2hTcVhBc01uYmh3RjFzTFBwNHVvQjZDZFJ3Mkd1Tml0VU1nWkNCR0E?oc=5",
-      "published": "2026-12-06T03:00:00+09:00",
+      "title_original": "Faut-il avoir peur des jouets gonflés à l'IA ?",
+      "summary_original": "Faut-il avoir peur des jouets gonflés à l'IA ? TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcVFaTU1mWkJ4SV9QV1A5cEduN05XYXZlYmJEdEpFRXc0YkVPb0Jyb3hKcXRQWW5Ga3R1M3pQTjZDRjZ0eFU4U1ljeVRmX1kzclJjRjBpZzdzOXZkMWE1X0NINnpUTWFmRzJSSTNKbm82MnRrVFZlLU0tWUYxZHg1U1lhbGVuQUxBSkZpM1NkTVo2TGdqc3Q2d2lfV3R2eldOQWJDRkE4TVQ?oc=5",
+      "published": "2026-12-06T06:05:12+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Affaire Quentin Deranque: Martin Mechin, avocat de l'un des jeunes mis en examen, a pris la parole",
+      "title_original": "Faut-il abaisser le droit de vote à 16 ans ? - 05/12",
+      "summary_original": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.",
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-faut-il-abaisser-le-droit-de-vote-a-16-ans-05-12_VN-202612050486.html",
+      "published": "2026-12-06T08:20:51+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, réagit sur BFMTV",
+      "summary_original": "Pierre Flecheux, directeur de campagne de Julie Martinez lors des municipales de 2026 à Clichy-la-Garenne, réagit sur BFMTV ce samedi après l'agression de l'élue. Elle a été victime de coups devant son domicile mercredi soir et se trouve toujours hospitalisée. Enceinte, la viabilité de sa grossesse n'est pas garantie.",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/elle-vit-un-cauchermar-un-collaborateur-de-julie-martinez-elue-ps-violemment-agressee-a-clichy-la-garenne-reagit-sur-bfmtv_AV-202612050473.html",
+      "published": "2026-12-06T08:00:58+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Quentin Deranque : les messages troublants d'un député LFI - 05/12",
+      "summary_original": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.",
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-quentin-deranque-les-messages-troublants-d-un-depute-lfi-05-12_VN-202612050474.html",
+      "published": "2026-12-06T07:57:51+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Canon français : l'image d'une France divisée ? - 05/12",
+      "summary_original": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.",
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-canon-francais-l-image-d-une-france-divisee-05-12_VN-202612050477.html",
+      "published": "2026-12-06T07:56:42+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Bronca, série noire et nouvelle claque: Lens en pleine chute libre après son revers face au Havre",
+      "summary_original": "Le RC Lens poursuit sa période compliquée après une défaite face à la lanterne rouge, Le Havre (0-1), ce samedi 5 décembre. Les signes sont inquiétants pour le club nordiste.",
+      "url": "https://rmcsport.bfmtv.com/football/ligue-1/bronca-serie-noire-et-nouvelle-claque-lens-en-pleine-chute-libre-apres-son-revers-face-au-havre_AV-202612050468.html",
+      "published": "2026-12-06T07:49:27+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Révélations dans l'affaire Quentin Deranque: Raphaël Arnault \"n’a pas été entendu pour des faits relatifs à des violences mortelles\", rappelle son avocate, Chirinne Ardakani",
       "summary_original": "Trois heures après l'agression mortelle de Quentin Deranque, en février dernier, le député Raphaël Arnault échangeait des messages avec les protagonistes de la rixe, aujourd'hui accusés d'homicide volontaire. Et quelques mois avant les faits, il s'entraînait au combat avec ses camarades antifascistes, alors que son collectif La Jeune Garde venait d'être dissous.",
-      "url": "https://www.bfmtv.com/police-justice/video-affaire-quentin-deranque-martin-mechin-avocat-de-l-un-des-jeunes-mis-en-examen-a-pris-la-parole_VN-202612050432.html",
-      "published": "2026-12-06T06:02:11+09:00",
+      "url": "https://www.bfmtv.com/police-justice/video-revelations-dans-l-affaire-quentin-deranque-raphael-arnault-n-a-pas-ete-entendu-pour-des-faits-relatifs-a-des-violences-mortelles-rappelle-son-avocate-chirinne-ardakani_VN-202612050466.html",
+      "published": "2026-12-06T07:43:32+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Jordan Bardella pris à partie en Guadeloupe: \"Je n'ai fait preuve d'aucune violence\", assure Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen",
-      "summary_original": "Alors qu'il se rendait dans les locaux de la chaîne de télévision Guadeloupe la Première, le convoi de Jordan Bardella a été bloqué par un groupe de personnes venant protester contre sa venue sur l'île. Chants, pancartes, casseroles, jets de projectiles… Les forces de l'ordre sont intervenues pour mettre fin à ce que le RN dénonce comme un \"guet-apens\".",
-      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-pris-a-partie-en-guadeloupe-je-n-ai-fait-preuve-d-aucune-violence-assure-yoann-gillet-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612050430.html",
-      "published": "2026-12-06T05:48:48+09:00",
+      "title_original": "Canon français: \"Est-ce qu'on doit interdire ce type de banquet ? Bien évidemment que non\", déclare Jean-Charles Orsucci, porte-parole de Gabriel Attal",
+      "summary_original": "Environ 3.000 convives étaient attendus ce samedi à Vannes pour un banquet du Canon français, après les violences survenues à Biarritz le week-end dernier. Un rassemblement d'opposants était organisé en parallèle pour dénoncer cet événement, au capital duquel figure le milliardaire ultraconservateur Pierre-Édouard Stérin.",
+      "url": "https://www.bfmtv.com/politique/video-canon-francais-est-ce-qu-on-doit-interdire-ce-type-de-banquet-bien-evidemment-que-non-declare-jean-charles-orsucci-porte-parole-de-gabriel-attal_VN-202612050463.html",
+      "published": "2026-12-06T07:34:19+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Jordan Bardella pris à partie en Guadeloupe: \"Oui, il y a eu un guet-apens\", estime Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen",
-      "summary_original": "Alors qu'il se rendait dans les locaux de la chaîne de télévision Guadeloupe la Première, le convoi de Jordan Bardella a été bloqué par un groupe de personnes venant protester contre sa venue sur l'île. Chants, pancartes, casseroles, jets de projectiles… Les forces de l'ordre sont intervenues pour mettre fin à ce que le RN dénonce comme un \"guet-apens\".",
-      "url": "https://www.bfmtv.com/politique/video-jordan-bardella-pris-a-partie-en-guadeloupe-oui-il-y-a-eu-un-guet-apens-estime-yoann-gillet-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612050426.html",
-      "published": "2026-12-06T05:46:42+09:00",
+      "title_original": "Éric Zemmour chahuté à Amiens: \"Ces choses-là ont toujours existé\", raconte Benjamin Lucas-Lundy, député Écologiste et Social",
+      "summary_original": "En déplacement au marché de Noël d'Amiens samedi, le candidat Reconquête à la présidentielle Éric Zemmour a dû écourter sa visite, ciblé par des slogans hostiles et des jets de projectiles, a constaté un correspondant de l'AFP.",
+      "url": "https://www.bfmtv.com/politique/video-eric-zemmour-chahute-a-amiens-ces-choses-la-ont-toujours-existe-raconte-benjamin-lucas-lundy-depute-ecologiste-et-social_VN-202612050461.html",
+      "published": "2026-12-06T07:32:49+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "BFMTV",
-      "title_original": "Nouvelles révélations dans l'affaire Quentin Deranque: les messages \"ne changent rien\", explique Martin Mechin, avocat de l'un des jeunes mis en examen",
-      "summary_original": "Trois heures après l'agression mortelle de Quentin Deranque, en février dernier, le député Raphaël Arnault échangeait des messages avec les protagonistes de la rixe, aujourd'hui accusés d'homicide volontaire. Et quelques mois avant les faits, il s'entraînait au combat avec ses camarades antifascistes, alors que son collectif La Jeune Garde venait d'être dissous.",
-      "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-dans-l-affaire-quentin-deranque-les-messages-ne-changent-rien-explique-martin-mechin-avocat-de-l-un-des-jeunes-mis-en-examen_VN-202612050427.html",
-      "published": "2026-12-06T05:46:16+09:00",
+      "source": "Le Monde",
+      "title_original": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
+      "summary_original": "Le militant écologiste et propalestinien controversé, notamment pour ses propos sur les attaques du 7-Octobre en Israël, avait été expulsé vendredi vers la Suède. Il devait rencontrer ses éditeurs dimanche et participer à une rencontre universitaire lundi.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+      "published": "2026-12-06T08:34:36+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "BFMTV",
-      "title_original": "Nouvelles révélations dans l'affaire Quentin Deranque: \"Ce sont des choses qui sont dans le dossier d'instruction\", rappelle Martin Mechin, avocat de l'un des jeunes mis en examen",
-      "summary_original": "Trois heures après l'agression mortelle de Quentin Deranque, en février dernier, le député Raphaël Arnault échangeait des messages avec les protagonistes de la rixe, aujourd'hui accusés d'homicide volontaire. Et quelques mois avant les faits, il s'entraînait au combat avec ses camarades antifascistes, alors que son collectif La Jeune Garde venait d'être dissous.",
-      "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-dans-l-affaire-quentin-deranque-ce-sont-des-choses-qui-sont-dans-le-dossier-d-instruction-rappelle-martin-mechin-avocat-de-l-un-des-jeunes-mis-en-examen_VN-202612050425.html",
-      "published": "2026-12-06T05:40:29+09:00",
+      "source": "Le Monde",
+      "title_original": "Football : la victoire facile de l’équipe de France féminine face au Maroc ne lève pas toutes les incertitudes",
+      "summary_original": "Six jours après avoir battu le Venezuela, les Bleues terminent l’année par un large succès face aux Marocaines (4-0), samedi à Montbéliard (Doubs). Des succès obtenus contre des adversaires de niveau inférieur qui ne suffisent pas pour mesurer la valeur réelle des Tricolores.",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/06/football-la-victoire-facile-de-l-equipe-de-france-feminine-face-au-maroc-ne-leve-pas-toutes-les-incertitudes_6818629_3242.html",
+      "published": "2026-12-06T08:06:21+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "BFMTV",
-      "title_original": "Nouvelles révélations dans l'affaire Quentin Deranque: voici ce que l'on sait",
-      "summary_original": "Trois heures après l'agression mortelle de Quentin Deranque, en février dernier, le député Raphaël Arnault échangeait des messages avec les protagonistes de la rixe, aujourd'hui accusés d'homicide volontaire. Et quelques mois avant les faits, il s'entraînait au combat avec ses camarades antifascistes, alors que son collectif La Jeune Garde venait d'être dissous.",
-      "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-dans-l-affaire-quentin-deranque-voici-ce-que-l-on-sait_VN-202612050423.html",
-      "published": "2026-12-06T05:33:14+09:00",
+      "source": "Le Monde",
+      "title_original": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+      "summary_original": "Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé, pour la première fois, à élargir sa base électorale.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
+      "published": "2026-12-06T07:41:52+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "BFMTV",
-      "title_original": "Disparition inquiétante dans la Manche: un homme de 89 ans recherché à Marcilly",
-      "summary_original": "La gendarmerie de la Manche a lancé un appel à témoins pour retrouver Ferdinand Turquetil, âgé de 89 ans. L'homme a disparu entre entre le 1er et le 2 décembre à Marcilly, dans la Manche.",
-      "url": "https://www.bfmtv.com/police-justice/disparition-inquietante-dans-la-manche-un-homme-de-89-ans-recherche-a-marcilly_AN-202612050421.html",
-      "published": "2026-12-06T05:30:48+09:00",
+      "source": "Le Monde",
+      "title_original": "EN DIRECT, guerre en Ukraine : les dernières informations",
+      "summary_original": "En visite en Estonie, Jean-Noël Barrot a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025.",
+      "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+      "published": "2026-12-06T06:51:13+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "BFMTV",
-      "title_original": "BFMTV condamne fermement les attaques contre la liberté de la presse",
-      "summary_original": "Lors de son meeting au Havre samedi, Jean-Luc Mélenchon a accusé BFMTV d’insulter La France insoumise \"du matin au soir\" et sa rédaction d’agir sur instruction. Des allégations formellement récusées par la chaîne.",
-      "url": "https://www.bfmtv.com/bfmtv-et-vous/making-of/bfmtv-condamne-fermement-les-attaques-contre-la-liberte-de-la-presse_AN-202612050420.html",
-      "published": "2026-12-06T05:23:29+09:00",
+      "source": "Le Monde",
+      "title_original": "La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik Oussekine",
+      "summary_original": "Le maire, Emmanuel Grégoire, souhaite poursuivre un « travail de mémoire et de réappropriation de l’espace public » en rendant ainsi hommage au jeune homme tué par deux policiers dans la nuit du 5 au 6 décembre 1986.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/05/la-ville-de-paris-veut-debaptiser-l-avenue-lamoriciere-pour-la-renommer-malik-oussekine_6818591_823448.html",
+      "published": "2026-12-06T05:38:50+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -302,65 +347,29 @@
     },
     {
       "source": "Le Monde",
-      "title_original": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon s’érige en rempart contre l’ultralibéralisme au Havre, Marine Le Pen à Rome pour voir Giorgia Meloni : suivez le week-end de campagne",
-      "summary_original": "Marine Le Pen doit tenir un discours dans la capitale italienne, dimanche, et rencontrer la présidente du conseil italien après plusieurs années de distance entre les deux femmes politiques.",
-      "url": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html",
-      "published": "2026-12-06T03:16:45+09:00",
+      "title_original": "« Nous payons des décennies de récession de l’enseignement des maths » : crise de recrutement dans les écoles d’ingénieurs",
+      "summary_original": "Confrontées à une diminution du recrutement auprès des lycéens moins friands de sciences, les écoles doivent séduire de nouveaux profils.",
+      "url": "https://www.lemonde.fr/campus/article/2026/12/05/nous-payons-des-decennies-de-recession-de-l-enseignement-des-maths-crise-de-recrutement-dans-les-ecoles-d-ingenieurs_6818588_4401467.html",
+      "published": "2026-12-06T04:00:02+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Le Monde",
-      "title_original": "Banquet du Canon français à Vannes : les convives ont pu participer sans encombre à l’événement, la manifestation d’opposants s’est dispersée « dans le calme »",
-      "summary_original": "Le préfet a salué le fait que les organisateurs de la manifestation avaient respecté le caractère uniquement « statique » du rassemblement. Tout en critiquant les « violences » menées par 250 personnes, qui ont, selon lui, procédé à « des jets de pierre, des jets d’excréments et des jets de peinture » contre les forces de l’ordre.",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/05/banquet-du-canon-francais-a-vannes-les-convives-ont-pu-participer-sans-encombre-a-l-evenement-la-manifestation-d-opposants-s-est-dispersee-dans-le-calme_6818585_823448.html",
-      "published": "2026-12-06T03:01:00+09:00",
+      "title_original": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
+      "summary_original": "Après quelques années de recrutement soutenu, le marché de l’emploi lié à la RSE, la responsabilité sociétale des entreprises, s’est retourné. Pour les professionnels du secteur, la désillusion est à la hauteur des espoirs suscités.",
+      "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
+      "published": "2026-12-06T03:30:10+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "Le Monde",
-      "title_original": "Reportage à la Fondation Jan Michalski, en Suisse, pour l’exposition Jean Potocki, auteur du mythique « Manuscrit trouvé à Saragosse »",
-      "summary_original": "L’exposition « “Manuscrit trouvé à Saragosse”, enquête sur un roman-monde » livre quelques-uns des secrets qui entourent le dernier grand roman des Lumières, publié au début du XIXᵉ siècle.",
-      "url": "https://www.lemonde.fr/livres/article/2026/12/05/reportage-a-la-fondation-jan-michalski-en-suisse-pour-l-exposition-jean-potocki-auteur-du-mythique-manuscrit-trouve-a-saragosse_6818584_3260.html",
-      "published": "2026-12-06T03:00:14+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Monde",
-      "title_original": "Avec « Monsieur et les siens », la journaliste Emilie Lanez plonge dans les secrets de la famille Arnault",
-      "summary_original": "Dans un livre-enquête saisissant, la grande reporter à « L’Express » met au jour la guerre larvée à laquelle se livrent les cinq enfants de Bernard Arnault pour prendre sa succession à la tête du géant du luxe LVMH.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html",
-      "published": "2026-12-06T03:00:11+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Monde",
-      "title_original": "L’île de Bora Bora parie sur l’énergie thermique des mers pour atteindre sa souveraineté énergétique",
-      "summary_original": "Le maire de l’île polynésienne vise la construction d’un OTEC, un système de production d’électricité à partir de l’eau froide des profondeurs, d’ici à 2032. Ce système permettrait d’assurer 40 % de la production électrique locale, en complément de l’énergie solaire.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/05/l-ile-de-bora-bora-parie-sur-l-energie-thermique-des-mers-pour-atteindre-sa-souverainete-energetique_6818578_3244.html",
-      "published": "2026-12-06T02:00:07+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Monde",
-      "title_original": "« Filmer après Assad », sur Arte : la renaissance du cinéma syrien",
-      "summary_original": "Deux ans après la chute de Bachar Al-Assad, rencontre avec les acteurs du cinéma et de l’audiovisuel qui, à l’image de la société syrienne, affrontent le passé pour le dépasser.",
-      "url": "https://www.lemonde.fr/culture/article/2026/12/05/filmer-apres-assad-sur-arte-la-renaissance-du-cinema-syrien_6818577_3246.html",
-      "published": "2026-12-06T01:30:03+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Monde",
-      "title_original": "Le secret de famille de Marie-Claude : « J’avais une honte mortelle. J’avais été à l’école pour apprendre à lire et à écrire et je ne savais pas le faire »",
-      "summary_original": "Dans chaque maison dort un secret. Qu’il soit lié aux origines, à un concours de circonstances ou un événement tragique, qu’advient-il à l’heure de la révélation ? Marie-Claude a caché toute sa vie son illettrisme. En 2024, elle a écrit sa minibiographie.",
-      "url": "https://www.lemonde.fr/m-perso/article/2026/12/05/le-secret-de-famille-de-marie-claude-j-avais-une-honte-mortelle-j-avais-ete-a-l-ecole-pour-apprendre-a-lire-et-a-ecrire-et-je-ne-savais-pas-le-faire_6818573_4497916.html",
-      "published": "2026-12-06T01:00:10+09:00",
-      "via": "rss",
+      "source": "Les Echos",
+      "title_original": "Modification du capital social - Côte-d'Or - ALP01598343 - Les Echos",
+      "summary_original": "Modification du capital social - Côte-d'Or - ALP01598343 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSElfbkRIYmR5bjVTeWxrelpJai04RFVEbkpWMm50SnRtN1VNWGU3TXFhVm53NFRMSHU5RExYb0piNlJXQ2ZGMmhEMmw4TkpGemtFejVZYmRhR3FfQW45OGo1WnRib25FMnZSYXpRZlNvcFM4SE1XYW1acEZzeFd0Um9pbkRGSE81UzdTb2JlUUNSSkRGTEM1aE4zc29oUQ?oc=5",
+      "published": "2026-12-06T06:25:24+09:00",
+      "via": "google_news",
       "state_media": false
     },
     {
@@ -427,29 +436,56 @@
       "state_media": false
     },
     {
-      "source": "Les Echos",
-      "title_original": "Malgré l'invitation de Trump, Poutine ne sera pas présent au G20 de Miami",
-      "summary_original": "Malgré l'invitation de Trump, Poutine ne sera pas présent au G20 de Miami Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbHBocTlxZWxING1oc3JvNkxaTnlPMndDY29NOHFKanJMOEpDNF93c3JMNjZ0Wjgxcm4zU2lzeDZLTl9xUEN4OVFUTXJWVFVDc2ctbTdtMmtFQ1pjQzFLYlFncEFxYTFRTFhRNW5sbjAtOVEzbmtOUG5TLUNoU05EbXlpTVU2LWxIX3ROVHJsX3NaMUhJQVFSemJIbk0zYkI1Z1NYc0VJcUVPSFpXRE9ZSE9Ydm1HOXZDbFRuRQ?oc=5",
-      "published": "2026-12-06T01:21:12+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
       "source": "Le Figaro",
-      "title_original": "EN DIRECT - Multiplex Ligue 1 : le Paris FC cherche la faille, Monaco accroché, Lens en difficulté",
-      "summary_original": "Quatre rencontres sont au programme du multiplex de la 13e journée de Ligue 1 ce samedi, avec le Paris FC, Lens et Monaco sur le pont.",
-      "url": "https://www.lefigaro.fr/sports/football/ligue-1/en-direct-multiplex-ligue-1-le-paris-fc-doit-se-relancer-monaco-et-lens-pour-confirmer-20261205",
-      "published": "2026-12-06T06:11:02+09:00",
+      "title_original": "Top 14 : Pau étrille le Stade Français et prend la tête du championnat",
+      "summary_original": "La Section Paloise a facilement disposé du Stade Français samedi à l’occasion de la 11e journée de championnat.",
+      "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-pau-etrille-le-stade-francais-et-suit-la-cadence-du-leader-toulousain-20261205",
+      "published": "2026-12-06T07:38:26+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Le Figaro",
-      "title_original": "Rugby : l’Afrique du Sud tient une nouvelle terreur… Son extraordinaire essai en vidéo",
-      "summary_original": "L’arrière des Sharks de Durban Zekhetelo Siyaya, 19 ans, a inscrit un somptueux essai en solitaire ce samedi en URC.",
-      "url": "https://www.lefigaro.fr/sports/rugby/rugby-l-afrique-du-sud-tient-une-nouvelle-terreur-son-extraordinaire-essai-en-video-20261205",
-      "published": "2026-12-06T06:05:55+09:00",
+      "title_original": "Ligue 1 : le Paris FC rate le coche, Lens sombre à domicile, Monaco s’en sort",
+      "summary_original": "Le multiplex de la 13e journée de championnat, qui s’est tenu ce samedi, a vu le Paris FC se contenter du match nul face au Mans, tandis que le RC Lens s’est incliné contre Le Havre.",
+      "url": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-le-paris-fc-rate-le-coche-lens-sombre-a-domicile-monaco-s-en-sort-20261205",
+      "published": "2026-12-06T07:35:51+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Au Texas, l’armée a fusillé Nidal Hasan, auteur d’un attentat mortel contre des soldats, par un peloton d’exécution",
+      "summary_original": "RÉCIT - Le médecin militaire, qui avait commis un attentat sur une base militaire en 2009, a été mis à mort par balle par l’armée américaine ce samedi sur la base de Fort Hood. Une première depuis 1945.",
+      "url": "https://www.lefigaro.fr/international/la-cour-supreme-americaine-autorise-l-execution-par-l-armee-de-l-auteur-d-un-attentat-contre-des-soldats-20261204",
+      "published": "2026-12-06T06:57:51+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Le militant suédois Andreas Malm voulait revenir en France, sa demande rejetée",
+      "summary_original": "Le très controversé théoricien du sabotage écologique, qui glorifie le 7 Octobre et l’action du Hamas, était invité ce vendredi par la Sorbonne. Il a été arrêté et expulsé vers la Suède.",
+      "url": "https://www.lefigaro.fr/actualite-france/le-militant-suedois-andreas-malm-voulait-revenir-en-france-sa-demande-rejetee-20261205",
+      "published": "2026-12-06T06:53:47+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+      "summary_original": "Les parlementaires appellent à un «moment d’échange démocratique» entre David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe après l’échec d’un dîner organisé par le président LR du Sénat Gérard Larcher.",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-20261205",
+      "published": "2026-12-06T06:37:07+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Donald Trump qualifie «d’acte de justice» l’exécution de Nidal Hasan, l’auteur d’une tuerie sur une base militaire",
+      "summary_original": "Un médecin militaire, qui avait commis un attentat sur une base militaire en 2009, a été mis à mort par balle par l’armée américaine ce samedi sur la base de Fort Hood.",
+      "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-acte-de-justice-l-execution-de-nidal-hasan-l-auteur-d-une-tuerie-sur-une-base-militaire-20261205",
+      "published": "2026-12-06T06:33:40+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -468,42 +504,6 @@
       "summary_original": "La candidate du Rassemblement national s’est exprimée en marge d’un déplacement à Rome pour rencontrer Giorgia Meloni.",
       "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-meeting-havre-bruno-retailleau-raphael-glucksmann-fabien-roussel-20261205",
       "published": "2026-12-06T05:56:15+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "«Ces gens-là vont nous rendre des comptes» : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne",
-      "summary_original": "Le leader Insoumis multiplie les invectives à l’égard des médias depuis plusieurs semaines. Il avait déjà taxé la chaîne d’informations de «raciste».",
-      "url": "https://www.lefigaro.fr/medias/ces-gens-la-vont-nous-rendre-des-comptes-bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-des-critiques-envers-la-chaine-20261205",
-      "published": "2026-12-06T05:47:48+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "Torrent de boue, voitures emportées… Les images spectaculaires des pluies torrentielles qui ont fait 13 blessés au Portugal",
-      "summary_original": "Des pluies torrentielles se sont abattues samedi 5 décembre sur l’île de São Miguel, dans l’archipel portugais des Açores, faisant 13 blessés, selon les autorités locales.",
-      "url": "https://www.lefigaro.fr/international/torrent-de-boue-voitures-emportees-les-images-spectaculaires-des-pluies-torrentielles-qui-ont-fait-13-blesses-au-portugal-20261205",
-      "published": "2026-12-06T05:40:03+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "La lutte contre la «domination adulte», ce nouveau grand combat pour les droits des enfants, repris dans le programme de LFI",
-      "summary_original": "D’Instagram au programme de la France insoumise. Ces trois dernières années, ce concept est sorti de la marge. Selon cette hypothèse, les enfants sont méprisés par la majorité des adultes, même les mieux intentionnés via un mécanisme inconscient.",
-      "url": "https://www.lefigaro.fr/actualite-france/la-lutte-contre-la-domination-adulte-ce-nouveau-grand-combat-pour-les-droits-des-enfants-repris-dans-le-programme-de-lfi-20261205",
-      "published": "2026-12-06T05:37:47+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "On a classé tous les films de James Bond du pire au meilleur : découvrez notre palmarès",
-      "summary_original": "EXCLUSIF - Notre jury de quatre journalistes cinéma a revu et noté tous les films de la saga James Bond, de l’ère Sean Connery à l’époque Daniel Craig. Découvrez leurs avis sans filtre.",
-      "url": "https://www.lefigaro.fr/cinema/on-a-classe-tous-les-films-de-james-bond-du-pire-au-meilleur-decouvrez-notre-palmares-20261205",
-      "published": "2026-12-06T04:38:29+09:00",
       "via": "rss",
       "state_media": false
     },
