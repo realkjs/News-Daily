@@ -1,6 +1,6 @@
 {
   "us": {
-    "headlines": 86,
+    "headlines": 87,
     "unavailable": []
   },
   "kr": {
@@ -8,7 +8,7 @@
     "unavailable": []
   },
   "jp": {
-    "headlines": 95,
+    "headlines": 94,
     "unavailable": [
       "Nikkei Asia"
     ]
@@ -37,10 +37,11 @@
     "unavailable": []
   },
   "cn": {
-    "headlines": 48,
+    "headlines": 40,
     "unavailable": [
       "Global Times",
-      "Caixin"
+      "Caixin",
+      "China Daily"
     ]
   }
 }
