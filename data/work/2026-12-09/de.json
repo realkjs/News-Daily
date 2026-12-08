@@ -1,0 +1,1337 @@
+{
+  "team": "de",
+  "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
+      "title_ko": "독일 전역서 수천 명, 작센안할트 AfD 정부에 반대 시위",
+      "summary_ko": "울리히 지크문트가 첫 AfD 주총리로 선출된 뒤 전국에서 시위가 열렸다. 마그데부르크에 약 2,000명이 모였고 뮌헨·프랑크푸르트에서는 시장들도 참여했다.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+      "published": "2026-12-09T06:03:39+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-protests",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
+      "title_ko": "작센안할트 라이브블로그: 지크문트 \"이민정책 신속히 바꾸겠다\"",
+      "summary_ko": "독일 첫 AfD 주총리 지크문트가 ARD 브렌풍크트에서 새 정부의 우선순위를 밝혔다. 이민정책과 치안이 최우선이다.",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+      "published": "2026-12-09T05:56:10+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-siegmund-policy-priorities",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Der russische Blick auf die Ministerpräsidentenwahl in Sachsen-Anhalt",
+      "title_ko": "작센안할트 주총리 선거를 바라보는 러시아의 시선",
+      "summary_ko": "작센안할트 주총리 선거에 대한 러시아 측 시각을 다룬 영상 (제목 기준)",
+      "url": "https://www.tagesschau.de/video/video-1697944.html",
+      "published": "2026-12-09T05:04:10+09:00",
+      "tags": [
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
+      "title_ko": "작센안할트 선거 후 메르츠 \"민주주의 제도를 믿는다\"",
+      "summary_ko": "메르츠 총리는 AfD 지크문트 선출 이후에도 민주적 제도에 대한 신뢰를 강조하며 사람들의 우려를 이해한다고 ARD 인터뷰에서 말했다. 연방대통령은 지크문트에게 헌법 준수를 촉구했다.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+      "published": "2026-12-09T04:46:52+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-merz-reaction",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau 20:00 Uhr",
+      "title_ko": "타게스샤우 20시 뉴스 (기사 아님)",
+      "summary_ko": "방송 프로그램 페이지. 다룬 항목: 지크문트 2차 투표서 주총리 선출, AfD 주정부가 법적으로 할 수 있는 일, 메르츠 '깊은 단절' 발언, 연금개혁 2027년 1월로 연기 등.",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697900.html",
+      "published": "2026-12-09T04:46:04+09:00",
+      "tags": [],
+      "event": "tagesschau-program-page",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
+      "title_ko": "AfD 주정부 직책 맡은 모링, CDU가 출당 추진",
+      "summary_ko": "튀링겐 CDU 전 대표 모링이 CDU 당적을 유지한 채 작센안할트 AfD 주정부 차관이 된다. 메르츠 총리에 따르면 연방 당 지도부가 이미 출당 절차를 시작했다.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
+      "published": "2026-12-09T04:41:21+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-mohring-cdu-expulsion",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Fraktionsspitzen von CDU und SPD kündigen Verschiebung der Abstimmung über die Rentenreform an",
+      "title_ko": "CDU·SPD 원내 지도부, 연금개혁 표결 연기 발표",
+      "summary_ko": "CDU·SPD 원내 지도부가 연금개혁 표결 연기를 발표했다 (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697890.html",
+      "published": "2026-12-09T04:17:39+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "german-pension-reform-delay",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Reaktionen der Bundespolitik auf die Ministerpräsidentenwahl in Sachsen-Anhalt",
+      "title_ko": "작센안할트 주총리 선거에 대한 연방 정치권 반응",
+      "summary_ko": "작센안할트 주총리 선거에 대한 연방 정치권의 반응 영상 (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697892.html",
+      "published": "2026-12-09T04:16:40+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-merz-reaction",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Aktuelles zum Krieg in der Ukraine",
+      "title_ko": "우크라이나 전쟁 최신 소식 (라이브티커)",
+      "summary_ko": "2022년 2월부터 러시아의 우크라이나 침공 전쟁이 계속되고 있으며, 관련 전개를 라이브티커로 전한다.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "published": "2026-12-09T05:54:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-war-liveblog",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "title_ko": "이란 전쟁과 중동 분쟁: 라이브블로그",
+      "summary_ko": "중동 정세는 여전히 긴장 상태로 공격이 반복되고 있으며, 요르단강 서안 상황이 악화되고 있다.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "published": "2026-12-09T05:54:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "middle-east-liveblog",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Bundesweite Proteste gegen AfD-Landesregierung",
+      "title_ko": "AfD 주정부에 반대하는 전국적 시위",
+      "summary_ko": "지크문트의 주총리 선출 이후 전국에서 시민들이 거리로 나섰고 저녁에도 추가 시위가 예정돼 있다.",
+      "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html",
+      "published": "2026-12-09T05:27:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-protests",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Sachsen-Anhalt: Wohin steuert die CDU?",
+      "title_ko": "작센안할트: CDU는 어디로 가나?",
+      "summary_ko": "작센안할트에서 AfD가 승리를 과시하는 동안 CDU는 분열·방향 상실·정치적 약세를 드러냈다.",
+      "url": "https://www.zdfheute.de/video/frontal/nach-ministerpraesidentenwahl-sachsen-anhalt-wohin-steuert-die-cdu-100.html",
+      "published": "2026-12-09T05:00:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Die Russlandgeschäfte der Deutschen Bank",
+      "title_ko": "도이체방크의 러시아 사업",
+      "summary_ko": "도이체방크는 내부에서 푸틴 체제 리스크 경고가 거듭됐음에도 수년간 러시아 올리가르히·기업과의 거래로 수백만 유로를 벌었다.",
+      "url": "https://www.zdfheute.de/video/frontal/inside-deutsche-bank-fragwuerdige-russland-geschaefte-100.html",
+      "published": "2026-12-09T05:00:00+09:00",
+      "tags": [
+        "business",
+        "geopolitics"
+      ],
+      "event": "deutsche-bank-russia-data-leak",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Ministerpräsidentenwahl in Sachsen-Anhalt",
+      "title_ko": "프론탈: 작센안할트 주총리 선거 (기사 아님)",
+      "summary_ko": "방송 회차 페이지. 다룬 주제: 작센안할트 정치적 단절, CDU의 향방, 데이터 유출 폭로 반응, 도이체방크의 러시아 부유층 고객.",
+      "url": "https://www.zdf.de/video/magazine/frontal-das-magazin-100/frontal-vom-8-dezember-2026-ministerpraesidentenwahl-in-sachsen-anhalt-100",
+      "published": "2026-12-09T05:00:00+09:00",
+      "tags": [],
+      "event": "frontal-program-page",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Reaktionen auf Datenleak-Enthüllungen",
+      "title_ko": "데이터 유출 폭로에 대한 반응",
+      "summary_ko": "도이체방크 데이터 유출이 전 세계적으로 주목받고 있다. 프론탈은 세계 50개 언론사와 함께 데이터를 분석해 의심스러운 거래를 밝혀냈다.",
+      "url": "https://www.zdfheute.de/video/frontal/nachgehakt-reaktionen-auf-datenleak-enthuellungen-100.html",
+      "published": "2026-12-09T05:00:00+09:00",
+      "tags": [
+        "business",
+        "geopolitics"
+      ],
+      "event": "deutsche-bank-russia-data-leak",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Politische Zäsur in Sachsen-Anhalt",
+      "title_ko": "작센안할트의 정치적 단절",
+      "summary_ko": "울리히 지크문트가 작센안할트 주총리로 선출되면서 처음으로 AfD 정치인이 주정부 수장이 됐다.",
+      "url": "https://www.zdfheute.de/video/frontal/ministerpraesident-wahl-sachsen-anhalt-ulrich-siegmund-100.html",
+      "published": "2026-12-09T05:00:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Wie Russlands Ukraine-Krieg das Leben in Kaliningrad verändert",
+      "title_ko": "러시아의 우크라이나 전쟁이 바꾼 칼리닌그라드의 삶",
+      "summary_ko": "러시아에서 가장 유럽적인 지역으로 여겨졌던 칼리닌그라드는 전쟁 이후 고립이 심해지고 있으며, SNS를 보면 많은 주민이 불안해한다.",
+      "url": "https://www.dw.com/de/wie-russlands-ukraine-krieg-das-leben-in-kaliningrad-verändert/a-80169026?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-09T04:01:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "kaliningrad-isolation",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Merz: Erster AfD-Ministerpräsident ist \"tiefe Zäsur\" für Deutschland",
+      "title_ko": "메르츠 \"첫 AfD 주총리는 독일에 깊은 단절\"",
+      "summary_ko": "AfD 정치인 울리히 지크문트가 작센안할트 주총리가 되면서 처음으로 극우 정당이 주를 통치하게 됐다. 첫 반응들.",
+      "url": "https://www.dw.com/de/merz-erster-afd-ministerpräsident-ist-tiefe-zäsur-für-deutschland/a-80170005?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-09T02:01:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-merz-reaction",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Pakistan greift Ziele in Afghanistan aus der Luft an",
+      "title_ko": "파키스탄, 아프가니스탄 내 목표물 공습",
+      "summary_ko": "파키스탄 광산 습격으로 사망자가 나온 뒤 파키스탄군이 아프가니스탄에 공습을 가했다. 양측의 사상자 발표가 다르며 인도도 분쟁에 연루되고 있다.",
+      "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-08T23:30:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "pakistan-afghanistan-airstrikes",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Mutmaßlicher Femizid: Äthiopische Leichtathletin tot aufgefunden",
+      "title_ko": "여성 살해 의혹: 에티오피아 육상선수 숨진 채 발견",
+      "summary_ko": "세계선수권 동메달리스트인 20세 프레히워트 게세세가 아디스아바바 자택에서 숨진 채 발견됐고 남편이 용의자로 지목됐다.",
+      "url": "https://www.dw.com/de/mutmaßlicher-femizid-äthiopische-leichtathletin-tot-aufgefunden/a-80169602?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-08T23:19:00+09:00",
+      "tags": [],
+      "event": "ethiopian-athlete-femicide",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Erstmals seit 1945: Extrem rechter AfD-Ministerpräsident gewählt",
+      "title_ko": "1945년 이후 처음으로 극우 AfD 주총리 선출",
+      "summary_ko": "작센안할트에서 헌법수호청이 극우로 분류한 정당 소속 울리히 지크문트가 처음으로 주정부를 이끌게 됐다. 마그데부르크 현장 관찰.",
+      "url": "https://www.dw.com/de/erstmals-seit-1945-extrem-rechter-afd-ministerpräsident-gewählt/a-80167624?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-08T23:14:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Wie tickt der erste AfD-Ministerpräsident Ulrich Siegmund?",
+      "title_ko": "첫 AfD 주총리 울리히 지크문트는 어떤 인물인가",
+      "summary_ko": "36세 울리히 지크문트가 독일 첫 AfD 주총리로 선출됐다. 그의 주 정당 조직은 헌법수호청이 극우로 분류하고 있다.",
+      "url": "https://www.dw.com/de/wie-tickt-der-erste-afd-ministerpräsident-ulrich-siegmund/a-80160506?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-08T20:46:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Siegmund wird erster AfD-Ministerpräsident in Deutschland",
+      "title_ko": "지크문트, 독일 첫 AfD 주총리 선출",
+      "summary_ko": "AfD 정치인이 처음으로 독일 주정부 수장이 됐다. 지크문트는 2차 투표에서 당선됐으며 결정적 추가 표가 어디서 왔는지는 아직 불분명하다.",
+      "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-08T20:37:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "\"Geradezu magisch\": NASA-Teleskop liefert Bilder aus dem All",
+      "title_ko": "\"그야말로 마법 같다\": NASA 망원경이 우주 이미지 전송",
+      "summary_ko": "NASA 국장은 우주 사진이 매혹적이라고 말했다. 이 망원경으로 '새로운 우주 지도'를 만들 계획이다.",
+      "url": "https://www.dw.com/de/geradezu-magisch-nasa-teleskop-liefert-bilder-aus-dem-all/a-80165645?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-08T19:51:00+09:00",
+      "tags": [],
+      "event": "nasa-telescope-images",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Vorwürfe an Regierung und Armee: US-Botschafter: Israel setzt Recht nicht gegen Siedler-Terroristen durch",
+      "title_ko": "주이스라엘 미 대사 \"이스라엘, 정착민 테러리스트에 법 집행 안 해\"",
+      "summary_ko": "서안 정착촌 건설을 지지해 온 마이크 허커비 미국 대사가 이스라엘 정부와 군이 정착민 테러리스트를 형사 처벌하지 않는다고 비판했다.",
+      "url": "https://www.n-tv.de/politik/US-Botschafter-Israel-setzt-Recht-nicht-gegen-Siedler-Terroristen-durch-id31625119.html",
+      "published": "2026-12-09T06:10:31+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-ambassador-israel-settler-violence",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Hat sich nicht imstande gesehen\": Merz gibt Schweitzer Schuld für Rentenreform-Verzögerung",
+      "title_ko": "메르츠, 연금개혁 지연 책임을 슈바이처에게 돌려",
+      "summary_ko": "연금위원회가 여름에 제안한 개혁안은 성탄절 전 내각 의결 예정이었으나 무산됐다. 메르츠 총리는 SPD 소속 '주무 장관'을 압박했다.",
+      "url": "https://www.n-tv.de/politik/Merz-gibt-Schweitzer-Schuld-fuer-Rentenreform-Verzoegerung-id31624957.html",
+      "published": "2026-12-09T05:48:06+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "german-pension-reform-delay",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "WM-Rivale kann's nicht glauben: Schach-Weltmeister \"vernichtet\" sich mit Anfängerfehler selbst",
+      "title_ko": "체스 세계챔피언 구케시, 초보적 실수로 자멸",
+      "summary_ko": "자보히르 신다로프가 21번째 생일에 세계선수권 12국을 이겨 타이틀에 바짝 다가섰다.",
+      "url": "https://www.n-tv.de/sport/Folgenschweres-WM-Fiasko-gegen-Javokhir-Sindarov-Schach-Weltmeister-Dommaraju-Gukesh-vernichtet-sich-selbst-id31624679.html",
+      "published": "2026-12-09T05:20:00+09:00",
+      "tags": [],
+      "event": "chess-world-championship",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Präsident dringt auf Regulierung: Microsoft: Können Kommunikation von KI-Agenten nicht mehr verstehen",
+      "title_ko": "마이크로소프트 \"AI 에이전트 간 소통을 더는 이해할 수 없다\"…사장, 규제 촉구",
+      "summary_ko": "AI 기업들이 자사 모델 위험을 경고하면서도 개발을 서두르고 있고 워싱턴에선 규제 강화가 예상되지 않는다. 마이크로소프트 사장이 5개 항목 계획을 내놨다.",
+      "url": "https://www.n-tv.de/wirtschaft/Microsoft-Koennen-Kommunikation-von-KI-Agenten-nicht-mehr-verstehen-id31625062.html",
+      "published": "2026-12-09T05:09:12+09:00",
+      "tags": [
+        "industry",
+        "legislation"
+      ],
+      "event": "microsoft-ai-risk-plan",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Prozess in Berlin: Frau soll Kind gekauft und als \"Dienstmädchen\" ausgebeutet haben",
+      "title_ko": "베를린 재판: 아이를 사서 '하녀'로 착취한 혐의 여성",
+      "summary_ko": "한 여성이 세르비아에서 소녀를 사 베를린으로 데려와 수년간 가사도우미로 착취·학대한 혐의로 재판을 받고 있다. 피고는 41세다.",
+      "url": "https://www.n-tv.de/panorama/Frau-soll-Kind-gekauft-und-als-Dienstmaedchen-ausgebeutet-haben-id31624821.html",
+      "published": "2026-12-09T04:10:29+09:00",
+      "tags": [],
+      "event": "berlin-child-exploitation-trial",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Habe mir nichts vorzuwerfen\": Leiter von Siegmunds Staatskanzlei hat Neonazi-Vergangenheit",
+      "title_ko": "지크문트 주총리실장, 네오나치 전력 논란",
+      "summary_ko": "작센안할트 AfD는 주 헌법수호청이 극우로 분류하고 있다. 지크문트 새 정부 인사 중 일부의 과거가 문제로 떠올랐고, 특히 새 주총리실장이 주목받고 있다.",
+      "url": "https://www.n-tv.de/politik/Leiter-von-Siegmunds-Staatskanzlei-hat-Neonazi-Vergangenheit-id31624744.html",
+      "published": "2026-12-09T04:09:59+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-cabinet",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Zum Wohle des gesamten Landes\": Merz wendet sich per Brief an AfD-Ministerpräsident Siegmund",
+      "title_ko": "메르츠, AfD 주총리 지크문트에게 서한 \"나라 전체의 이익을 위해\"",
+      "summary_ko": "메르츠 총리는 처음엔 지크문트 이름을 언급하지 않은 인스타그램 영상만 냈으나 이후 지크문트에게 서한을 보냈다.",
+      "url": "https://www.n-tv.de/politik/Merz-wendet-sich-per-Brief-an-AfD-Ministerpraesident-Siegmund-id31624767.html",
+      "published": "2026-12-09T04:09:22+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-merz-reaction",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "EM-Sieg mit großen Aussetzern: Fahrlässige Handballerinnen verwirren sogar den Bundestrainer",
+      "title_ko": "독일 여자 핸드볼, 실수 속 유로 승리…감독도 당혹",
+      "summary_ko": "독일 여자 핸드볼팀이 슬로바키아를 꺾고 기대에 부응했지만 중간에 고전했다. 본선 라운드에서는 더 꾸준함이 필요하다.",
+      "url": "https://www.n-tv.de/sport/Fahrlaessige-Handballerinnen-verwirren-sogar-den-Bundestrainer-id31624841.html",
+      "published": "2026-12-09T03:40:41+09:00",
+      "tags": [],
+      "event": "women-handball-euro",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Verrat an den Werten der CDU“ – Mit diesem Brief fordert Hoppermann den Parteiaustritt Mohrings",
+      "title_ko": "\"CDU 가치에 대한 배신\"…호퍼만 사무총장, 서한으로 모링 탈당 요구",
+      "summary_ko": "CDU 사무총장 프란치스카 호퍼만이 마이크 모링에게 탈당을 요구하고 출당 절차를 준비하고 있다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b185ea2b5206dfde861651d/schreiben-der-generalsekretaerin-verrat-an-den-werten-der-cdu-mit-diesem-brief-fordert-hoppermann-den-parteiaustritt-mohrings.html",
+      "published": "2026-12-09T05:56:40+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-mohring-cdu-expulsion",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Keine Anhaltspunkte dafür, dass irgendjemand aus der Unionsfraktion dort anders abgestimmt hätte“",
+      "title_ko": "프라이 \"연합 원내 누구도 다르게 투표했다는 근거 없다\"",
+      "summary_ko": "연합(CDU/CSU) 원내대표 토르스텐 프라이는 CDU 의원이 지크문트에게 투표했다고 보지 않으며, AfD와 BSW가 함께 투표해도 44표가 나온다고 말했다.",
+      "url": "https://www.welt.de/politik/deutschland/video6b186c5ee1dfb4489f2d9d34/sachsen-anhalt-keine-anhaltspunkte-dafuer-dass-irgendjemand-aus-der-unionsfraktion-dort-anders-abgestimmt-haette.html",
+      "published": "2026-12-09T05:54:26+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-defector-vote-dispute",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Sie können nicht einfach eine solche Vermutung aufstellen“ – Merz widerspricht Überläufer-Theorie",
+      "title_ko": "메르츠, '이탈표' 주장 반박 \"그런 추측을 함부로 해선 안 된다\"",
+      "summary_ko": "지크문트는 2차 투표에서 44표로 절대과반을 얻었다. 메르츠 총리는 ZDF에서 AfD 후보가 CDU 표를 받았다는 추측을 부인했다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-gruene-beantragen-bundesweites-demokratie-notfallprogramm-journalistin-wird-regierungssprecherin-liveticker.html",
+      "published": "2026-12-09T05:53:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-defector-vote-dispute",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Es war sehr turbulent“ – Siegmund ist erster AfD-Ministerpräsident",
+      "title_ko": "\"매우 혼란스러웠다\"…지크문트, 첫 AfD 주총리",
+      "summary_ko": "WELT 정치부 기자들이 방해 시위, 눈물, 화재경보가 이어진 마그데부르크의 하루를 전했다.",
+      "url": "https://www.welt.de/politik/deutschland/video6b1866bae1dfb4489f2d9ca6/sachsen-anhalt-es-war-sehr-turbulent-siegmund-ist-erster-afd-ministerpraesident.html",
+      "published": "2026-12-09T05:35:42+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Diejenigen, die Herrn Siegmund ins Amt verholfen haben, sind feige“",
+      "title_ko": "\"지크문트를 당선시킨 이들은 비겁하다\"",
+      "summary_ko": "WELT 토크 특집에서 정치 컨설턴트와 SPD·AfD·CDU 정치인들이 지크문트의 주총리 선출을 토론했다.",
+      "url": "https://www.welt.de/mediathek/talk/politik/welt-talk/video6b185fc4b5206dfde8616536/welt-talk-spezial-diejenigen-die-herrn-siegmund-ins-amt-verholfen-haben-sind-feige.html",
+      "published": "2026-12-09T05:25:04+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Macron kündigt acht weitere Atomkraftwerke bis 2050 an",
+      "title_ko": "마크롱, 2050년까지 원전 8기 추가 건설 발표",
+      "summary_ko": "마크롱 대통령이 원자로 8기를 새로 짓겠다고 밝혔다. 다만 내륙 예정지는 폭염·물 부족 심화로 위험 요소가 될 수 있다.",
+      "url": "https://www.welt.de/wirtschaft/article6b185d1f2bda5d489883161b/frankreich-macron-kuendigt-acht-weitere-atomkraftwerke-bis-2050-an.html",
+      "published": "2026-12-09T05:12:00+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "france-new-nuclear-plants",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Karl trifft kurz nach der Pause und schenkt den Bayern wieder Hoffnung",
+      "title_ko": "카를 후반 초반 골로 바이에른에 다시 희망",
+      "summary_ko": "바이에른 뮌헨은 챔피언스리그 16강 직행을 위해 슬라비아 프라하를 이겨야 한다. 경기 라이브티커.",
+      "url": "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1854fe2bda5d489883158b/champions-league-karl-trifft-kurz-nach-der-pause-und-schenkt-den-bayern-wieder-hoffnung.html",
+      "published": "2026-12-09T04:36:49+09:00",
+      "tags": [],
+      "event": "bayern-slavia-prague-ucl",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Nvidia-Chips für China – US-Justiz fahndet nach mutmaßlichem Drahtzieher",
+      "title_ko": "중국행 엔비디아 칩 밀수…미 사법당국, 주모자 추적",
+      "summary_ko": "52세 중국인이 위장회사를 통해 수출 제한을 우회한 혐의를 받고 있으며, 중국 방산업계와 연결된 것으로 보인다.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b1855722bda5d4898831597/schmuggelnetzwerk-nvidia-chips-fuer-china-us-justiz-fahndet-nach-mutmasslichem-drahtzieher.html",
+      "published": "2026-12-09T04:35:34+09:00",
+      "tags": [
+        "industry",
+        "geopolitics",
+        "legislation"
+      ],
+      "event": "nvidia-chip-smuggling-china",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Wall Street: US-Börsen finden neuen Halt – Tesla-Aktie aber verliert weiter an Wert",
+      "title_ko": "월가: 미 증시 반등, 테슬라 주가는 계속 하락",
+      "summary_ko": "화요일 장 초반 기술주가 소폭 반등했고 매그니피센트7 대부분이 상승했으나 한 종목은 예외였다.",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-finden-neuen-halt-tesla-aktie-aber-verliert-weiter/100276054.html",
+      "published": "2026-12-09T05:26:00+09:00",
+      "tags": [
+        "stocks"
+      ],
+      "event": "wall-street-market-report",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Sachsen-Anhalt: „Bestreite die Vermutung“: Von möglichen Überläufern will Bundeskanzler Merz nichts wissen",
+      "title_ko": "메르츠 \"추측을 부인한다\"…이탈표 가능성 일축",
+      "summary_ko": "작센안할트 CDU는 이탈 가능성 의원들을 강하게 비판하는 반면, 총리는 이 문제를 추측으로 치부했다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-von-moeglichen-ueberlaeufern-will-friedrich-merz-nichts-wissen/100276098.html",
+      "published": "2026-12-09T05:15:33+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-defector-vote-dispute",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "+++ Sachsen-Anhalt +++: Siegmund will Migrationspolitik ändern: „Ausreichung von Sozialleistungen neu ordnen“",
+      "title_ko": "지크문트 \"사회복지 급여 지급 재정비\"…이민정책 변경 예고",
+      "summary_ko": "뉴스블로그: CDU 전 주대표 모링이 AfD 정부 합류를 옹호했고 CDU 지도부는 출당 절차를 시작했다. 베를린에서 수백 명이 시위했다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-siegmund-will-migrationspolitik-des-landes-aendern/100137034.html",
+      "published": "2026-12-09T05:15:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-siegmund-policy-priorities",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Pressestimmen: „Das Desaster beginnt von Neuem“ – ausländische Reaktionen zur Siegmund-Wahl",
+      "title_ko": "해외 언론 반응: \"재앙이 다시 시작된다\"",
+      "summary_ko": "울리히 지크문트가 독일 첫 AfD 주총리가 된 데 대해 해외 언론과 정치인들이 강한 반응을 보였다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-reaktionen-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
+      "published": "2026-12-09T04:06:05+09:00",
+      "tags": [
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Autoindustrie: Volkswagen will kurzfristig rund 7500 Stellen abbauen und senkt die Umsatzprognose für 2026",
+      "title_ko": "폭스바겐, 단기간 약 7,500명 감원·2026년 매출 전망 하향",
+      "summary_ko": "VW는 핵심 브랜드 VW와 아우디 중심으로 인력 감축을 가속한다. 에버렌스 지분 매각 예상으로 현금흐름은 개선되지만 영업 마진은 줄고 있다.",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/vw-volkswagen-will-kurzfristig-7500-jobs-abbauen-umsatzprognose-sinkt/100276145.html",
+      "published": "2026-12-09T03:37:27+09:00",
+      "tags": [
+        "industry",
+        "business",
+        "forecast"
+      ],
+      "event": "volkswagen-job-cuts-guidance",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Deep Read: Wie der mächtigste Banker der Schweiz seinen letzten Milliarden-Poker verlor",
+      "title_ko": "스위스 최고 실력 은행가의 마지막 수십억 도박은 어떻게 실패했나",
+      "summary_ko": "UBS CEO 세르조 에르모티는 크레디스위스 구제 후 자본규제 강화를 두고 정부와 맞섰다가 패했다.",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/ubs-wie-der-maechtigste-banker-der-schweiz-seinen-letzten-milliarden-poker-verlor/100274345.html",
+      "published": "2026-12-09T02:34:16+09:00",
+      "tags": [
+        "business",
+        "legislation"
+      ],
+      "event": "ubs-capital-rules-dispute",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Künstliche Intelligenz: Eine „Katastrophe“ verhindern: Microsoft-Präsident Brad Smith legt Aktionsplan gegen KI-Risiken vor",
+      "title_ko": "마이크로소프트 사장 브래드 스미스, AI 위험 대응 행동계획 제시",
+      "summary_ko": "스미스는 AI 발전 속도가 국가의 국민 안전 보장 능력보다 빠르다고 경고하며 대응 계획을 내놨다.",
+      "url": "https://www.handelsblatt.com/technik/it-internet/ki-microsoft-praesident-brad-smith-legt-aktionsplan-gegen-ki-risiken-vor/100275438.html",
+      "published": "2026-12-09T02:33:34+09:00",
+      "tags": [
+        "industry",
+        "legislation"
+      ],
+      "event": "microsoft-ai-risk-plan",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Banken: Größte deutsche Sparkasse besetzt den Spitzenposten neu",
+      "title_ko": "독일 최대 저축은행, 최고경영자 교체",
+      "summary_ko": "올라프 외스터헬베크가 2027년 1월 1일 함부르크 저축은행 대표에 취임한다. 이 은행은 총자산 570억 유로로 독일 최대 저축은행이다.",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-groesste-deutsche-sparkasse-besetzt-den-spitzenposten-neu/100276091.html",
+      "published": "2026-12-09T02:06:01+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "haspa-ceo-change",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Ski-Star Lindsey Vonn entfernt ihre Fäden nach Unfall selbst",
+      "title_ko": "스키 스타 린지 본, 사고 후 실밥 스스로 제거",
+      "summary_ko": "올림픽 낙상 후 여러 차례 수술을 받은 본은 의욕을 잃지 않았고 새 직업도 염두에 두고 있다.",
+      "url": "https://www.spiegel.de/panorama/leute/ski-star-lindsey-vonn-entfernt-ihre-faeden-nach-unfall-selbst-a-8d55bdd7-df78-470a-a3f4-61d5b136e928#ref=rss",
+      "published": "2026-12-09T06:09:00+09:00",
+      "tags": [],
+      "event": "lindsey-vonn-recovery",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Sachsen-Anhalt: Ende des demokratischen Schutzwalls – AfD-Brandmauer bricht - SPIEGEL TV",
+      "title_ko": "작센안할트: 민주주의 방벽의 종말—AfD '방화벽' 붕괴 (SPIEGEL TV)",
+      "summary_ko": "작센안할트 AfD와의 '방화벽'이 2차 투표에서 무너졌다. 이탈 의원 5명의 표가 이를 가능하게 했다고 보도.",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ende-des-demokratischen-schutzwalls-afd-brandmauer-bricht-spiegel-tv-a-e2b2d857-f32f-4290-b812-7aec2272828d#ref=rss",
+      "published": "2026-12-09T05:52:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-defector-vote-dispute",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Siegmund-Wahl: So wurde deutschlandweit gegen rechts demonstriert",
+      "title_ko": "지크문트 선출: 독일 전역의 반극우 시위",
+      "summary_ko": "마그데부르크에서는 주총리실 건물에 하켄크로이츠가 투사됐고, 헤센에서는 촛불, 베를린에서는 작센안할트 대표부 앞에 시위대가 모였다.",
+      "url": "https://www.spiegel.de/politik/siegmund-wahl-so-wurde-deutschlandweit-gegen-rechts-demonstriert-a-a3edc7bd-64bc-40f4-a461-5ac2b1bf18b2#ref=rss",
+      "published": "2026-12-09T05:38:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-protests",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Comic-Ikone Frank Miller ist tot",
+      "title_ko": "만화 거장 프랭크 밀러 별세",
+      "summary_ko": "'배트맨: 다크 나이트 리턴즈', '300', '씬 시티'를 그린 프랭크 밀러가 69세로 숨졌다.",
+      "url": "https://www.spiegel.de/panorama/comic-ikone-frank-miller-ist-tot-a-a1b29a03-b84e-49ab-8b63-e33a407bee40#ref=rss",
+      "published": "2026-12-09T04:57:00+09:00",
+      "tags": [],
+      "event": "frank-miller-death",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Schach-WM: Weltmeister Gukesh verliert das Gefühl für die Gefahr, dann ereilt ihn der Horror",
+      "title_ko": "체스 세계선수권: 구케시, 위기 감각 잃고 참패",
+      "summary_ko": "자보히르 신다로프가 화려한 퀸 희생으로 승리해 타이틀에 다가섰다.",
+      "url": "https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-verliert-das-gefuehl-fuer-die-gefahr-dann-ereilt-ihn-der-horror-a-06012eb8-a16d-4554-aace-347f01da8782#ref=rss",
+      "published": "2026-12-09T04:56:00+09:00",
+      "tags": [],
+      "event": "chess-world-championship",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Sachsen-Anhalt und die AfD: Brennt jetzt wirklich die Demokratie oder ist alles nur ein Fehlalarm?",
+      "title_ko": "작센안할트와 AfD: 민주주의가 정말 불타는가, 오경보인가?",
+      "summary_ko": "작센안할트 주의회에서 화재경보가 '방화벽'의 종말을 덮었고, 관계자들은 익숙한 행태로 돌아갔다는 분석.",
+      "url": "https://www.spiegel.de/kultur/sachsen-anhalt-und-die-afd-brennt-jetzt-wirklich-die-demokratie-oder-ist-alles-nur-ein-fehlalarm-a-7689a44f-f39b-41fd-9151-780b1f3cfd94#ref=rss",
+      "published": "2026-12-09T04:40:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Sachsen-Anhalt: Störaktionen bei Siegmund-Wahl mit Punksongs und Alarmen",
+      "title_ko": "작센안할트: 지크문트 선거 중 펑크송·경보로 방해 시위",
+      "summary_ko": "선거 도중 휴대용 스피커, 화재경보, 펑크송으로 여러 차례 중단됐고 CDU 소속 전임 주총리 스벤 슐체는 감정에 북받쳤다.",
+      "url": "https://www.spiegel.de/politik/sachsen-anhalt-stoeraktionen-bei-siegmund-wahl-mit-punksongs-und-alarmen-a-30a8add3-4fc0-4dd7-8411-0002fe2327c4#ref=rss",
+      "published": "2026-12-09T04:40:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Ulrich Siegmund-Wahl in Sachsen-Anhalt: Für Friedrich Merz kommt es knüppeldick",
+      "title_ko": "지크문트 선출로 메르츠에게 악재 겹쳐",
+      "summary_ko": "연금개혁 연기, 자당에 대한 AfD 협력 의혹, 연정 파트너의 불만이 주총리 선거일에 한꺼번에 몰렸다.",
+      "url": "https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-fuer-friedrich-merz-kommt-es-knueppeldick-a-67194afc-023b-4c3d-932c-531ded63e059#ref=rss",
+      "published": "2026-12-09T04:39:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-merz-reaction",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Weltgeschichte: Wie konnte Rom so lange überleben?",
+      "title_ko": "세계사: 로마는 어떻게 그리 오래 살아남았나",
+      "summary_ko": "르네 파일쉬프터가 로마제국이 천 년 넘게 존속한 이유를 다룬 역사 개관서를 냈다.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/warum-hatte-das-roemische-reich-einen-so-langen-atem-accg-201733314.html",
+      "published": "2026-12-09T05:57:18+09:00",
+      "tags": [],
+      "event": "book-review-roman-empire",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Nvidia-Affäre: US-Ermittler: Megaspeed ermöglichte Chip-Schmuggel nach China",
+      "title_ko": "엔비디아 사건: 미 수사당국 \"메가스피드가 중국 칩 밀수 가능케 해\"",
+      "summary_ko": "미 수사당국은 싱가포르 기업 메가스피드가 클라우드 업체를 가장해 엔비디아 칩 수출 통제를 우회했다고 공식 밝혔다.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-ermittler-megaspeed-ermoeglichte-chip-schmuggel-nach-china-201757594.html",
+      "published": "2026-12-09T05:54:27+09:00",
+      "tags": [
+        "industry",
+        "geopolitics",
+        "legislation"
+      ],
+      "event": "nvidia-chip-smuggling-china",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Schach-WM: Sindarow macht am 21. Geburtstag wichtigen Schritt zum Titel",
+      "title_ko": "체스 세계선수권: 신다로프, 21번째 생일에 타이틀 향해 한 걸음",
+      "summary_ko": "도전자 신다로프가 생일에 구케시를 꺾어 타이틀까지 0.5점만 남겼다.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/schach-wm-jawochir-sindarow-gewinnt-an-seinem-21-geburtstag-und-steht-kurz-vor-dem-wm-titel-201757597.html",
+      "published": "2026-12-09T05:39:50+09:00",
+      "tags": [],
+      "event": "chess-world-championship",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Zur Wahl Siegmunds: Der Tag von Magdeburg",
+      "title_ko": "지크문트 선출: 마그데부르크의 날",
+      "summary_ko": "AfD가 국가 내부에 들어왔으며 앞으로 작센안할트를 통해 연방 차원에도 참여하게 됐다는 논평.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/die-afd-ist-im-inneren-des-staates-angekommen-201756622.html",
+      "published": "2026-12-09T05:01:14+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Wahl von Siegmund: Die AfD sieht sich auf dem Durchmarsch",
+      "title_ko": "지크문트 선출: AfD는 거침없는 진격을 자신",
+      "summary_ko": "지크문트 선출 후 전임 주총리는 자기 원내교섭단체의 배신자들을 비난했다.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/nach-siegmund-wahl-sieht-sich-afd-auf-dem-durchmarsch-201756770.html",
+      "published": "2026-12-09T04:58:07+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Zuletzt vor 18 Jahren: DHB-Team zieht mit 6:0 Punkten in EM-Hauptrunde ein",
+      "title_ko": "독일 여자 핸드볼, 18년 만에 6:0 승점으로 유로 본선 라운드 진출",
+      "summary_ko": "2008년 이후 처음으로 무패로 본선 라운드에 올랐다. 슬로바키아를 무난히 이겼지만 이전 경기력에는 못 미쳤다.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/dhb-handballerinnen-erstmals-seit-2008-mit-6-0-punkten-in-die-em-hauptrunde-201757472.html",
+      "published": "2026-12-09T04:21:42+09:00",
+      "tags": [],
+      "event": "women-handball-euro",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Höchststand seit 2012: Firmeninsolvenzen treffen 305.000 Beschäftigte",
+      "title_ko": "기업 파산 2012년 이후 최고…근로자 30만5천 명 영향",
+      "summary_ko": "장기 위기로 전통 제조 대기업뿐 아니라 인력 집약 서비스업과 백화점도 압박받고 있으며, 경기부양책만으로는 하강을 막기 어렵다는 분석.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/firmeninsolvenzen-auf-hoechststand-seit-2012-305-000-beschaeftigte-betroffen-201754850.html",
+      "published": "2026-12-09T04:01:16+09:00",
+      "tags": [
+        "business",
+        "industry"
+      ],
+      "event": "germany-corporate-insolvencies",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Peter Kurth: Das ist Siegmunds „Superminister“ in Sachsen-Anhalt",
+      "title_ko": "페터 쿠르트: 지크문트의 '슈퍼장관'",
+      "summary_ko": "첫 AfD 주정부가 취임 선서를 했다. 재무부 수장 인선에서 두 가지 의외가 있었다.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/peter-kurth-wird-finanz-und-wirtschaftsminister-in-sachsen-anhalt-wer-ist-siegmunds-superminister-201756710.html",
+      "published": "2026-12-09T03:32:05+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-cabinet",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Sachsen-Anhalt: Das sind die Minister in Siegmunds Kabinett",
+      "title_ko": "작센안할트: 지크문트 내각 장관들",
+      "summary_ko": "첫 AfD 주총리가 주요 직책을 모두 남성으로 채웠다. 이들에 대해 알려진 내용.",
+      "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-kabinett-2026-li.3593076",
+      "published": "2026-12-09T05:30:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-cabinet",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Bundesrats-Initiative: Länder wollen Erfolgsaussichten für AfD-Verbot prüfen",
+      "title_ko": "연방상원 이니셔티브: 주정부들, AfD 금지 성공 가능성 검토",
+      "summary_ko": "작업반이 위헌정당 금지 신청의 승산과 다른 조치 가능성을 검토한다. 모든 주가 동참하지는 않는다.",
+      "url": "https://www.sueddeutsche.de/politik/afd-verbotsverfahren-bundesrat-bund-laender-arbeitsgruppe-li.3592851",
+      "published": "2026-12-09T05:10:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-ban-review",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Newsblog zu Sachsen-Anhalt: CDU-Führung leitet einstimmig Parteiausschluss von Mike Mohring ein",
+      "title_ko": "CDU 지도부, 만장일치로 마이크 모링 출당 절차 개시",
+      "summary_ko": "모링은 AfD 주총리 지크문트 아래 재무차관이 될 예정이다. 모링 본인은 당에 남고 싶다고 밝혔다.",
+      "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-mohring-cdu-bundesvorstand-parteiausschlussverfahren-merz-li.3591920",
+      "published": "2026-12-09T04:40:40+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-mohring-cdu-expulsion",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "AfD: Erster rechtsextremer Ministerpräsident seit 1945",
+      "title_ko": "AfD: 1945년 이후 첫 극우 주총리",
+      "summary_ko": "AfD가 지크문트를 앞세워 작센안할트 정부를 맡았다. 전후 독일사의 단절이며 마그데부르크에서는 혼란스러운 장면이 벌어졌다.",
+      "url": "https://www.sueddeutsche.de/politik/ulrich-siegmund-afd-sachsen-anhalt-ministerpraesident-rechtsextremismus-li.3592383",
+      "published": "2026-12-09T04:30:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "CDU: Erst spricht Merz von einer Zäsur, dann geht er über zur Tagesordnung",
+      "title_ko": "CDU: 메르츠, '단절'을 말한 뒤 일상으로 복귀",
+      "summary_ko": "AfD가 작센안할트를 통치하게 됐지만 연합 측은 충격 속에서 사태의 심각성을 제대로 느끼지 못하는 듯하다는 논평.",
+      "url": "https://www.sueddeutsche.de/politik/cdu-reaktion-ministerpraesidentenwahl-sachsen-anhalt-li.3593023",
+      "published": "2026-12-09T02:30:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-merz-reaction",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Podcast „Auf den Punkt“: Erster AfD-Ministerpräsident: Protest, Trotz und Tränen in Magdeburg",
+      "title_ko": "팟캐스트 '아우프 덴 풍크트': 첫 AfD 주총리—마그데부르크의 시위·반발·눈물",
+      "summary_ko": "지크문트가 작센안할트 주총리가 됐다. 마그데부르크 현장 인상과 분석.",
+      "url": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-afd-sachsen-anhalt-ulrich-siegmund-li.3592510",
+      "published": "2026-12-09T01:09:11+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-pm-election",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "USA: Ocasio-Cortez kündigt Kandidatur für Schumers Senatssitz 2028 an",
+      "title_ko": "미국: 오카시오코르테스, 2028년 슈머 상원 의석 출마 선언",
+      "summary_ko": "이번 발표로 대선 출마 추측이 끝났다. 공식 선거운동은 연휴 이후 시작한다.",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-ocasio-cortez-chuck-schumer-senat-li.3588754",
+      "published": "2026-12-09T00:49:58+09:00",
+      "tags": [],
+      "event": "aoc-senate-candidacy",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Tech-Konzern: So sieht der neue Apple-Standort in München aus",
+      "title_ko": "애플 뮌헨 신규 거점 모습 공개",
+      "summary_ko": "존 터너스 CEO가 바이에른을 방문해 공사 현장에서 마르쿠스 죄더 주총리를 만났다. 새 기술센터 첫 설계안이 공개됐고 추가 계획도 있다.",
+      "url": "https://www.sueddeutsche.de/muenchen/muenchen-apple-zentrum-ternus-besuch-li.3593074",
+      "published": "2026-12-09T00:19:49+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "apple-munich-center",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Sachsen-Anhalt: Merz weist Verdacht gegen CDU-Abgeordnete zurück",
+      "title_ko": "작센안할트: 메르츠, CDU 의원 이탈 의혹 부인",
+      "summary_ko": "메르츠 총리가 CDU 의원들이 지크문트에게 투표했을 수 있다는 의혹을 부인했다. 새 내각은 이미 주의회에서 취임 선서를 했다.",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live",
+      "published": "2026-12-09T06:06:39+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-defector-vote-dispute",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Wahl in Sachsen-Anhalt: Ulrich Matthes: Gegen Demokratiefeinde solidarisieren",
+      "title_ko": "작센안할트 선거: 배우 울리히 마테스 \"민주주의의 적에 맞서 연대하자\"",
+      "summary_ko": "배우 울리히 마테스가 민주주의의 적에 맞선 연대를 촉구했다 (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/08/ulrich-matthes-gegen-demokratiefeinde-solidarisieren",
+      "published": "2026-12-09T06:05:13+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-protests",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Handball-EM der Frauen: Deutsche Handballerinnen siegen bei EM zum dritten Mal in Folge",
+      "title_ko": "여자 핸드볼 유로: 독일, 3연승",
+      "summary_ko": "독일 여자 핸드볼팀이 공동 개최국 슬로바키아를 11골 차로 이기며 조별리그를 전승으로 마쳤다.",
+      "url": "https://www.zeit.de/sport/2026-12/handball-em-frauen-deutschland-slowakei-markus-gaugisch",
+      "published": "2026-12-09T06:05:08+09:00",
+      "tags": [],
+      "event": "women-handball-euro",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Mike Mohring: CDU-Vorstand leitet Parteiausschluss von Mike Mohring ein",
+      "title_ko": "CDU 지도부, 마이크 모링 출당 절차 개시",
+      "summary_ko": "CDU 지도부가 모링 출당을 신청했다. 메르츠 총리는 \"AfD 정부에 들어가는 사람은 우리 당에 있을 자리가 없다\"고 말했다.",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/cdu-vorstand-leitet-parteiausschluss-von-mike-mohring-ein",
+      "published": "2026-12-09T05:50:38+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-afd-mohring-cdu-expulsion",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Mächtiger Knall: Explosion in Mehrfamilienhaus: Ein Toter gefunden",
+      "title_ko": "다세대주택 폭발…1명 사망",
+      "summary_ko": "다세대주택에서 폭발이 발생해 1명이 숨진 채 발견됐다 (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/08/mehrere-verletzte-bei-explosion-in-mehrfamilienhaus",
+      "published": "2026-12-09T05:50:25+09:00",
+      "tags": [],
+      "event": "apartment-explosion",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Lehrerausbildung: Lehrerausbildung: Landtag beschließt umstrittene Reform",
+      "title_ko": "주의회, 논란의 교원양성 개혁안 의결",
+      "summary_ko": "주의회가 논란이 된 교원양성 개혁안을 의결했다 (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/08/lehrerausbildung-landtag-beschliesst-umstrittene-reform",
+      "published": "2026-12-09T05:41:21+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "teacher-training-reform",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "saxony-anhalt-afd-pm-election",
+      "title_ko": "AfD 지크문트, 작센안할트 주총리 선출(첫 AfD 주정부)",
+      "sources": [
+        "ARD Tagesschau",
+        "ZDF heute",
+        "Deutsche Welle",
+        "WELT",
+        "Handelsblatt",
+        "Der Spiegel",
+        "FAZ",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 8
+    },
+    {
+      "event": "saxony-anhalt-afd-merz-reaction",
+      "title_ko": "메르츠·연방 정치권 반응",
+      "sources": [
+        "ARD Tagesschau",
+        "Deutsche Welle",
+        "n-tv",
+        "Der Spiegel",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 5
+    },
+    {
+      "event": "saxony-anhalt-afd-protests",
+      "title_ko": "AfD 주정부 반대 전국 시위",
+      "sources": [
+        "ARD Tagesschau",
+        "ZDF heute",
+        "Der Spiegel",
+        "Die Zeit"
+      ],
+      "count": 4
+    },
+    {
+      "event": "saxony-anhalt-afd-mohring-cdu-expulsion",
+      "title_ko": "모링 AfD 정부 합류와 CDU 출당 절차",
+      "sources": [
+        "ARD Tagesschau",
+        "WELT",
+        "Süddeutsche Zeitung",
+        "Die Zeit"
+      ],
+      "count": 4
+    },
+    {
+      "event": "saxony-anhalt-afd-defector-vote-dispute",
+      "title_ko": "CDU 이탈표 의혹 논란",
+      "sources": [
+        "WELT",
+        "Handelsblatt",
+        "Der Spiegel",
+        "Die Zeit"
+      ],
+      "count": 4
+    },
+    {
+      "event": "chess-world-championship",
+      "title_ko": "체스 세계선수권(신다로프 우위)",
+      "sources": [
+        "n-tv",
+        "Der Spiegel",
+        "FAZ"
+      ],
+      "count": 3
+    },
+    {
+      "event": "saxony-anhalt-afd-cabinet",
+      "title_ko": "지크문트 내각 인선",
+      "sources": [
+        "n-tv",
+        "FAZ",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 3
+    },
+    {
+      "event": "women-handball-euro",
+      "title_ko": "여자 핸드볼 유로 독일 전승",
+      "sources": [
+        "n-tv",
+        "FAZ",
+        "Die Zeit"
+      ],
+      "count": 3
+    },
+    {
+      "event": "saxony-anhalt-afd-siegmund-policy-priorities",
+      "title_ko": "지크문트 이민·사회급여 정책 예고",
+      "sources": [
+        "ARD Tagesschau",
+        "Handelsblatt"
+      ],
+      "count": 2
+    },
+    {
+      "event": "german-pension-reform-delay",
+      "title_ko": "연방 연금개혁 연기",
+      "sources": [
+        "ARD Tagesschau",
+        "n-tv"
+      ],
+      "count": 2
+    },
+    {
+      "event": "microsoft-ai-risk-plan",
+      "title_ko": "MS 사장 AI 위험 대응 계획·규제 촉구",
+      "sources": [
+        "n-tv",
+        "Handelsblatt"
+      ],
+      "count": 2
+    },
+    {
+      "event": "nvidia-chip-smuggling-china",
+      "title_ko": "엔비디아 칩 중국 밀수 수사",
+      "sources": [
+        "WELT",
+        "FAZ"
+      ],
+      "count": 2
+    },
+    {
+      "event": "tagesschau-program-page",
+      "title_ko": "타게스샤우 20시 뉴스 (기사 아님)",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ukraine-war-liveblog",
+      "title_ko": "우크라이나 전쟁 최신 소식 (라이브티커)",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "middle-east-liveblog",
+      "title_ko": "이란 전쟁과 중동 분쟁: 라이브블로그",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "deutsche-bank-russia-data-leak",
+      "title_ko": "도이체방크 러시아 거래 데이터 유출",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "frontal-program-page",
+      "title_ko": "프론탈: 작센안할트 주총리 선거 (기사 아님)",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "kaliningrad-isolation",
+      "title_ko": "러시아의 우크라이나 전쟁이 바꾼 칼리닌그라드의 삶",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "pakistan-afghanistan-airstrikes",
+      "title_ko": "파키스탄, 아프가니스탄 내 목표물 공습",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ethiopian-athlete-femicide",
+      "title_ko": "여성 살해 의혹: 에티오피아 육상선수 숨진 채 발견",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "nasa-telescope-images",
+      "title_ko": "\"그야말로 마법 같다\": NASA 망원경이 우주 이미지 전송",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "us-ambassador-israel-settler-violence",
+      "title_ko": "주이스라엘 미 대사 \"이스라엘, 정착민 테러리스트에 법 집행 안 해\"",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "berlin-child-exploitation-trial",
+      "title_ko": "베를린 재판: 아이를 사서 '하녀'로 착취한 혐의 여성",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "france-new-nuclear-plants",
+      "title_ko": "마크롱, 2050년까지 원전 8기 추가 건설 발표",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "bayern-slavia-prague-ucl",
+      "title_ko": "카를 후반 초반 골로 바이에른에 다시 희망",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "wall-street-market-report",
+      "title_ko": "월가: 미 증시 반등, 테슬라 주가는 계속 하락",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "volkswagen-job-cuts-guidance",
+      "title_ko": "폭스바겐, 단기간 약 7,500명 감원·2026년 매출 전망 하향",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ubs-capital-rules-dispute",
+      "title_ko": "스위스 최고 실력 은행가의 마지막 수십억 도박은 어떻게 실패했나",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "haspa-ceo-change",
+      "title_ko": "독일 최대 저축은행, 최고경영자 교체",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "lindsey-vonn-recovery",
+      "title_ko": "스키 스타 린지 본, 사고 후 실밥 스스로 제거",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "frank-miller-death",
+      "title_ko": "만화 거장 프랭크 밀러 별세",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "book-review-roman-empire",
+      "title_ko": "세계사: 로마는 어떻게 그리 오래 살아남았나",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "germany-corporate-insolvencies",
+      "title_ko": "기업 파산 2012년 이후 최고…근로자 30만5천 명 영향",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "afd-ban-review",
+      "title_ko": "연방상원 이니셔티브: 주정부들, AfD 금지 성공 가능성 검토",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "aoc-senate-candidacy",
+      "title_ko": "미국: 오카시오코르테스, 2028년 슈머 상원 의석 출마 선언",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "apple-munich-center",
+      "title_ko": "애플 뮌헨 신규 거점 모습 공개",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "apartment-explosion",
+      "title_ko": "다세대주택 폭발…1명 사망",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "teacher-training-reform",
+      "title_ko": "주의회, 논란의 교원양성 개혁안 의결",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    }
+  ],
+  "unavailable_sources": []
+}
