@@ -1,0 +1,880 @@
+{
+  "team": "fr",
+  "headlines": [
+    {
+      "source": "France 24",
+      "title_original": "Un drone français abattu dans l'espace aérien du Mali ? Attention à cette fausse vidéo de France 24",
+      "title_ko": "프랑스 드론이 말리 영공에서 격추됐다? France 24를 사칭한 가짜 영상 주의",
+      "summary_ko": "프랑스군 드론이 말리 영공에서 격추됐고 France 24가 이를 보도했다는 소문이 틱톡에 퍼졌으나 사실이 아니며, 채널과 국제 해설위원 브뤼노 다루의 신원이 도용됐다.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261211-un-drone-fran%C3%A7ais-abattu-dans-l-espace-a%C3%A9rien-du-mali-attention-%C3%A0-cette-fausse-vid%C3%A9o-de-france-24",
+      "published": "2026-12-12T05:48:14+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "france24-fake-mali-drone-video",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "L'Australie victime d'une vague inédite de cyberattaques amplifiées par l'IA",
+      "title_ko": "호주, AI로 증폭된 전례 없는 사이버공격 물결",
+      "summary_ko": "호주가 며칠째 전례 없는 규모의 사이버공격을 받고 있으며, 당국은 AI의 가속 역할을 지목하고 있고 사이버보안·데이터 보호의 고질적 허점도 드러났다.",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261211-cyberattaques-australie",
+      "published": "2026-12-12T05:37:36+09:00",
+      "tags": [
+        "industry",
+        "geopolitics"
+      ],
+      "event": "australia-ai-cyberattacks",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Aux États-Unis, une fusillade mortelle dans un centre islamique de Milwaukee",
+      "title_ko": "미국 밀워키 이슬람 센터에서 총격으로 사망자 발생",
+      "summary_ko": "위스콘신주 밀워키의 다와 이슬람 센터에서 총격이 발생해 용의자를 포함해 2명이 숨지고 1명이 다쳤다고 법집행 당국자가 밝혔으며, 경찰과 FBI가 출동했다.",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+      "published": "2026-12-12T05:27:13+09:00",
+      "tags": [],
+      "event": "milwaukee-islamic-center-shooting",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
+      "title_ko": "이스라엘 새 정부, 헤즈볼라 시위, 프랑스 예산 심사(주간 프로그램)",
+      "summary_ko": "이번 주 프로그램은 이스라엘 새 정부를 이끄는 가디 아이젠코트, 레바논의 헤즈볼라 지지자와 정부 간 대치, 세바스티앵 르코르뉘 총리가 다시 헌법 조항을 동원하는 가운데 정치적 긴장을 낳고 있는 프랑스 사회보장 예산 심사를 다룬다.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais",
+      "published": "2026-12-12T04:24:48+09:00",
+      "tags": [
+        "geopolitics",
+        "legislation"
+      ],
+      "event": "israel-eisenkot-government",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Israël : Quel avenir politique pour Benjamin Netanyahu ?",
+      "title_ko": "이스라엘: 베냐민 네타냐후의 정치적 미래는?",
+      "summary_ko": "12월 10일 가디 아이젠코트가 이스라엘 15대 총리에 올라, 통산 19년 집권한 네타냐후가 권력에서 밀려났다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-isra%C3%ABl-quel-avenir-politique-pour-benjamin-netanyahu",
+      "published": "2026-12-12T03:42:05+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-eisenkot-government",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Crise du logement : une bombe sociale prête à exploser ?",
+      "title_ko": "주택 위기: 폭발 직전의 사회적 시한폭탄?",
+      "summary_ko": "스페인에서는 주택 위기가 페드로 산체스 정부 붕괴에 크게 기여했고 포르투갈에서도 과도한 임대료에 수천 명이 시위했으며, 프랑스 정부도 전례 없는 위기에 직면했으나 주택 법안은 의회에서 지지부진하다.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261211-crise-du-logement-une-bombe-sociale-pr%C3%AAte-%C3%A0-exploser",
+      "published": "2026-12-12T02:57:58+09:00",
+      "tags": [
+        "industry",
+        "legislation"
+      ],
+      "event": "europe-housing-crisis",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules",
+      "title_ko": "2027 여자 월드컵: 프랑스, 조별리그에서 아이슬란드·자메이카·카메룬과 대결",
+      "summary_ko": "브라질에서 열린 2027 여자 월드컵 조 추첨에서 로랑 보나데이 감독의 프랑스 대표팀이 아이슬란드, 자메이카, 카메룬과 같은 조에 편성됐다.",
+      "url": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil",
+      "published": "2026-12-12T02:40:21+09:00",
+      "tags": [],
+      "event": "womens-world-cup-2027-draw",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Emmanuel Macron en Martinique : Suivez notre édition spéciale sur une exploitation agricole à la Trinité",
+      "title_ko": "마크롱 대통령 마르티니크 방문: 라트리니테 농장 특별 생방송",
+      "summary_ko": "대통령이 12월 11일 마르티니크를 시작으로 3일간의 앤틸리스 순방에 나서 포르드프랑스와 라트리니테를 방문한다.",
+      "url": "https://la1ere.franceinfo.fr/martinique/direct-video-emmanuel-macron-arrive-en-martinique-pour-lancer-sa-tournee-aux-antilles-suivez-ses-deplacements-et-ses-annonces-1766321.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-12T06:07:56+09:00",
+      "tags": [],
+      "event": "macron-antilles-visit",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Dans les Hautes-Pyrénées, quatre plaintes déposées contre une enseignante de maternelle, soupçonnée de viols et de violence",
+      "title_ko": "오트피레네서 유치원 교사, 성폭행·폭력 혐의로 고소 4건",
+      "summary_ko": "ICI 베아른 비고르가 수집한 증언에 따르면 타르브 북부 한 마을에서 근무한 이 교사는 2025-2026학년도에 원생을 체벌하고 여아 3명을 성폭행한 혐의를 받는다.",
+      "url": "https://www.franceinfo.fr/faits-divers/dans-les-hautes-pyrenees-quatre-plaintes-deposees-contre-une-enseignante-de-maternelle-soupconnee-de-viols-et-de-violence_8325888.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-12T05:28:11+09:00",
+      "tags": [],
+      "event": "hautes-pyrenees-teacher-abuse",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Réécoutez notre reportage avec le dernier infirmier libéral d'une zone prioritaire en Dordogne, lauréat 2026 du prix Varenne dans la catégorie radio",
+      "title_ko": "도르도뉴 의료 취약지역의 마지막 개업 간호사 르포, 2026 바렌 상 라디오 부문 수상",
+      "summary_ko": "인구 300명 마을 마제롤의 63세 개업 간호사 도미니크 퀴라가 이 농촌 지역 주민과 의료 체계를 잇는 거의 유일한 연결고리라는 내용이다.",
+      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-deserts-medicaux-on-est-tout-seul-et-on-se-debrouille-tout-seul-deplore-le-dernier-infirmier-liberal-d-une-zone-prioritaire-en-dordogne_7657267.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-12T05:26:16+09:00",
+      "tags": [],
+      "event": "dordogne-rural-nurse-report",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "\"On ne fait que ça, il faut finir avant la fin de l'année\" : une loi contraint les communes à supprimer les places de stationnement situées avant un passage piéton",
+      "title_ko": "\"연말까지 끝내야 한다\": 횡단보도 앞 주차면 철거를 의무화한 법",
+      "summary_ko": "횡단보도 인근 주차면 수천 곳이 연말까지 도심에서 사라져야 하지만 몽펠리에 등 많은 지자체가 늦어지고 있다.",
+      "url": "https://www.franceinfo.fr/societe/securite-routiere/on-ne-fait-que-ca-il-faut-finir-avant-la-fin-de-l-annee-une-loi-contraint-les-communes-a-supprimer-les-places-de-stationnement-situees-avant-un-passage-pieton_8325858.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-12T04:51:03+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "crosswalk-parking-removal-law",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Des frappes israéliennes font 10 morts dans la bande de Gaza, au lendemain de l'investiture du successeur de Benyamin Nétanyahou, Gadi Eisenkot",
+      "title_ko": "네타냐후 후임 아이젠코트 취임 다음 날 이스라엘 공습으로 가자지구 10명 사망",
+      "summary_ko": "팔레스타인 민방위는 6세 여아 사망을 알렸고 이스라엘군은 해당 사건을 인지하지 못했다고 밝혔다.",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-huit-morts-dans-la-bande-de-gaza-au-lendemain-de-l-investiture-du-successeur-de-benyamin-netanyahou-gadi-eisenkot_8325834.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-12T04:45:49+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-eisenkot-government",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "\"Toute la chaîne de protection est défaillante\" : anatomie du scandale du périscolaire",
+      "title_ko": "\"보호 체계 전체가 실패\": 방과후 돌봄 스캔들 해부",
+      "summary_ko": "파리에서 요원 2명이 추가 정직되는 등 방과후 돌봄 스캔들 연루 지도교사가 280명을 넘었고 이 중 108명은 아동 성폭력 의혹을 받는다. 피해 부모와 단체는 절차 지연을 비판한다.",
+      "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/toute-la-chaine-de-protection-est-defaillante-anatomie-du-scandale-du-periscolaire_8325852.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-12T04:45:47+09:00",
+      "tags": [],
+      "event": "paris-periscolaire-scandal",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "\"À 22 ans, perdre la vie pour une chose pareille... \" : un millier de personnes ont rendu hommage à Valentin Rey, tué à Nîmes à l'arme blanche",
+      "title_ko": "\"22살에 이런 일로 목숨을\": 님에서 흉기에 숨진 발랑탱 레이 추모에 약 1천 명",
+      "summary_ko": "12월 11일 가르주 랑글라드에서 장례에 앞서 공개 추모가 열렸으며, 지난 주말 님 도심에서 숨진 22세 청년의 부친은 프랑스가 폭력에 '병들었다'고 말했다.",
+      "url": "https://www.franceinfo.fr/faits-divers/a-22-ans-perdre-la-vie-pour-une-chose-pareille-un-millier-de-personnes-ont-rendu-hommage-a-valentin-rey-tue-a-nimes-a-l-arme-blanche_8325840.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-12T04:21:59+09:00",
+      "tags": [],
+      "event": "nimes-valentin-rey-killing",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "La Russie propose deux périodes de cessez-le-feu en Ukraine pour les fêtes de fin d'année, et un important échange de prisonniers",
+      "title_ko": "러시아, 연말연시 우크라이나 휴전 2차례와 대규모 포로 교환 제안",
+      "summary_ko": "트럼프 미 대통령은 푸틴이 12월 31일~1월 1일, 정교회 성탄절인 1월 6~7일 휴전에 동의했다고 밝혔으며 12월 25일 전후 휴전도 검토되고 있다.",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-12T04:08:56+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-holiday-truce-prisoner-swap",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "\"On a ce poids émotionnel fort qui va nous éteindre\" : une psychologue explique la différence entre une dépression et un burn-out",
+      "title_ko": "\"우리를 꺼뜨리는 강한 감정적 무게\": 심리학자가 설명하는 우울증과 번아웃의 차이",
+      "summary_ko": "심리학자가 우울증과 번아웃의 차이를 설명했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb0ZjcW5YZW5ZYWhFSmljM1RNVGRSZTJVWl9pVDBjN3VDX3ZQOElpMndZQ0hhSXN0VkJIYV94QjJ1WjNxUjR3M05zamFsd1Q3c0hLeFhCZ2ptV1dLWFFtMnAwOExWSEFPdGNPODJVTzlXbU56dkFoOG1CRFIzbkFoZTBYejEtQ1ZNNXNPcm1fY0VYWHgtelAwYURac0YzUTRkVlhBX2hOb0VsWlRkVFhoN0FNeXVUbVFRLVpmRmRTR3NQWURMYUFuS2NEeVFMSnhEMzdlNXpnems4VWlfX2cwa2p2Rk96UkFXZ2tJWHdrMTc0VjB1dWQ0WGRzbw?oc=5",
+      "published": "2026-12-12T06:00:22+09:00",
+      "tags": [],
+      "event": "depression-burnout-explainer",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Bally Bagayoko entendu par le parquet financier pour des soupçons d'emploi fictif à la RATP",
+      "title_ko": "발리 바가요코, RATP 허위 고용 의혹으로 금융검찰 조사",
+      "summary_ko": "발리 바가요코가 RATP(파리교통공사) 허위 고용 의혹으로 금융검찰의 조사를 받았다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTUYzcGNVc2J6VE5aQU9kRmc1c0lYX05TM2JfLU00SHRsYTdhWVdkYXZsVGdxMkM3Y0xPVmd4d3g0eGlNYkh6d1hNNjBuY042Z1JhSzBPdGVkYlYwUnRaVmlUNGhieHFOQTNxWEwwZVVpOU1OM3JWcGpHZ2lkRFAybDZQa0hPVjRXdUJMQmJzNDNuX2h2b2Z3Ni02SHRubkdaR083bVF1Q04xckYwNU9hU3Y5RUNFS2F4YmFidkQ5NzRXVGdGczhoVXNWLVlLS2Fra21oNU5ZQXZZV2NBb2RNdEhB?oc=5",
+      "published": "2026-12-12T05:38:32+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "bagayoko-ratp-fictitious-job-probe",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "États-Unis : deux chiens policiers prêtent serment avec leurs empreintes",
+      "title_ko": "미국: 경찰견 두 마리, 발자국으로 선서",
+      "summary_ko": "미국에서 경찰견 두 마리가 발자국으로 선서했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONkh4NmZ4U2dQN2tCcHZ5a1ZGQk53bElrcUZpOUNpRVpUR0Q0Y0UyX0I1LXhNeUFnYTJYTFdGN0lDX2hPQ1FXM1RPN19YZ19ZVjZEOXBUblNqRU1nVVpZWnVtTlJMZ2x4Ty1ocnFMY0RGYTBMLTl5ajFxak5qb3ZEOEtQbkFINDRfVkF0MGNEcjVTMXQweGJhT001bW41VnpJM1NrN3FUUTllMjRpUGtXcDhLVXBmUVFoa3pCa2pCdHA0bVBmcW5qajlfVXl2UmZzaW8tWlV3?oc=5",
+      "published": "2026-12-12T05:30:16+09:00",
+      "tags": [],
+      "event": "us-police-dogs-oath",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "L'arrivée d'Emmanuel Macron à Fort-de-France",
+      "title_ko": "마크롱 대통령 포르드프랑스 도착",
+      "summary_ko": "마크롱 대통령이 포르드프랑스에 도착했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYzR3ZUJ1bUU3eDAybWlLVm4zc01HTmZoUzVkdVZEeXhsNWlSeVZmcHJtckxKc29DSHZsdTlyVmd4SDM0VWVzWEVDcU1qWE1aSk9wTkNDT3k4TDZFU1FVeFNlQ05YaXU0dTJZQlJuenlOVV96SDdQbVFldTlGeUFLS3ZadkFlOTFtanZRanA3dGRMc0dmLVZBaXhxZzhQQWsxeTBfZTY0M1prazVuZ3Q5Q2lyZw?oc=5",
+      "published": "2026-12-12T05:15:12+09:00",
+      "tags": [],
+      "event": "macron-antilles-visit",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "\"Peux-tu trouver la Planète 9 ?\" : en moins de 5 heures, l'IA Claude repère une planète naine encore inconnue",
+      "title_ko": "\"플래닛 9를 찾을 수 있나?\": AI 클로드, 5시간도 안 돼 미지의 왜행성 발견",
+      "summary_ko": "AI 클로드가 5시간이 채 안 되어 알려지지 않은 왜행성을 찾아냈다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSG0zcGZYWlRlckFxVk1fWm9kUHFmdlNDSlYtbEFTd2IzcFI3RkpmR2kzaHRTVm5nOXl3eHBBQkJWbm5HUFcyNkFlSkRUalJ2LTNERnRpcU9CMjdHWENVRFl6Uloybkt2SUUyRUhxR0h3dWlHbHJMb3N2ODFVLWRLcEtLSWhNdnBOV1VHcjNkMW1XdWEtakR2bVNROHd5elE2UXlOVFhudWZGQmpUM2JxdE1xY3NtYmJENkZmXzY5QThndzJIT0dIOEdyb2Q5bXdlQzBKYmFqX0ZSNVo1bWVhYkNqQlpRQ0RuRXpKMWZOd0Yyd283TDlzZUVxcU9qTUlP?oc=5",
+      "published": "2026-12-12T04:57:33+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "claude-ai-dwarf-planet-discovery",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Lumineux et même clignotant : voici le nouveau passage piétons",
+      "title_ko": "빛나고 깜빡이기까지: 새로운 횡단보도",
+      "summary_ko": "빛나고 깜빡이는 새로운 횡단보도가 등장했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM0xWbXVXLWVVbkQ1NVB2bURFaVN4QWxBU2J3ZUx4QzdmUGZkZVBtNDBTendWd0ZHYzFWcjJnd2wzSHBJTGtjcWNHZkZjWnFZRDdYSWowVU9TTjlaTVNzZzZoRzdXYjEyUW5HTWlLLUgxVHBwRTBWdU1mSGpwdkU1a3g2c0VXX2ExTFZ5RlRrSkVvcGVFMWtmTjc4WEx5cWY1NnJQYzlEN3hqS09pTzFTX2FBWm5URWJMUG5uTDZRRk5TcnJXUnRpdVdkNmRPRkdwbEE?oc=5",
+      "published": "2026-12-12T04:45:19+09:00",
+      "tags": [],
+      "event": "luminous-crosswalk",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Hugo Lloris, légende des Bleus et champion du monde en 2018, tire sa révérence",
+      "title_ko": "2018 월드컵 우승 주역 위고 요리스, 은퇴",
+      "summary_ko": "프랑스 대표팀의 전설이자 2018 월드컵 우승자 위고 요리스가 은퇴한다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWHVROWwzaUFMTm5qRDlWbTRQV1Y3ZkNmVjJEMEIyUjFObWdPcDc1SGxrQ2NFcWl4Ui1ia2tmMEVyWVZZSlcyYTg1dGNjNE1UOW9Sbld6OVFQTTN1LVI1cGZIT0ZiZ0ZRVk5XSmRzNHdYZFBVRHBoWjZqcUJwVXpET19FZ19qWlA5TVdfWXNTUnlfRHpuaXgyNkpZaDhJZTdfWGJGMWU5djZpQQ?oc=5",
+      "published": "2026-12-12T04:28:31+09:00",
+      "tags": [],
+      "event": "hugo-lloris-retirement",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "VÉRIF' - La Russie gagne-t-elle du terrain plus rapidement qu'avant en Ukraine, comme l'affirme Vladimir Poutine",
+      "title_ko": "팩트체크: 푸틴 주장대로 러시아가 우크라이나에서 이전보다 빠르게 영토를 확보하고 있나",
+      "summary_ko": "푸틴은 러시아가 우크라이나에서 이전보다 빠르게 영토를 확보하고 있다고 주장했으며 TF1 Info가 이를 검증했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxORlRFX2Z0SThCLVg0U0c0MFdHT3UxcWdmYnFuQTN5Qkt6SVlsVjFCYTBwUS1CU3NsRFNXMzBacHJ2NWhNM2RGYXZjU1YzNDAwZ0VSZk45VTNnMTc3aWQxbEx4UEdZUDdhekpJVUY0bzh2cmFvS2RYblJQaDJoN1g1OXUtYml3M1MzdE9wZU9IcG5SeDJVY1ktajRSdHBRRkVPRUlWbUhwSE5sbWt5RHFBMzF3M1QzRlo0YW5mYnJudWhLYlBYa1JZLUQyZXltbk1UM2Z6RklhWG9pWkFHQ0pHc1RuN3FRaUhScG1mNHRsaF8yQmRJUzlESDh4NGdhTmFFeVQyazRvZ3FjUVJCa21LVENheFJ0RGpfSkE?oc=5",
+      "published": "2026-12-12T03:40:40+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-ukraine-territorial-gains-factcheck",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Emmanuel Macron appelle à ce que Volodymyr Zelensky soit invité au sommet du G20 en Floride",
+      "title_ko": "마크롱, 플로리다 G20 정상회의에 젤렌스키 초청 촉구",
+      "summary_ko": "젤렌스키 우크라이나 대통령이 월·화요일 마이애미에서 열리는 G20 정상회의에 초청받지 못했으며, 엘리제궁은 이를 유감으로 여기고 남아프리카공화국의 불참도 개탄했다.",
+      "url": "https://www.bfmtv.com/international/emmanuel-macron-appelle-a-ce-que-volodymyr-zelensky-soit-invite-au-sommet-du-g20-en-floride_AD-202612110853.html",
+      "published": "2026-12-12T06:08:53+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "g20-miami-zelensky-not-invited",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Prix des carburants: \"Les nouvelles sont plutôt bonnes\", selon Michel-Édouard Leclerc, président du comité stratégique des centres E. Leclerc",
+      "title_ko": "연료 가격: 미셸-에두아르 르클레르 \"소식은 비교적 좋다\"",
+      "summary_ko": "E.르클레르 전략위원회 의장 미셸-에두아르 르클레르가 12월 11일 BFMTV에 출연해 연료 가격 관련 소식이 비교적 좋다고 말했다.",
+      "url": "https://www.bfmtv.com/societe/video-prix-des-carburants-les-nouvelles-sont-plutot-bonnes-selon-michel-edouard-leclerc-president-du-comite-strategique-des-centres-e-leclerc_VN-202612110856.html",
+      "published": "2026-12-12T06:07:15+09:00",
+      "tags": [
+        "industry",
+        "forecast"
+      ],
+      "event": "leclerc-bfmtv-interview",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Hausse des prix: \"Les industriels sont planqués derrière leurs associations patronales\", affirme Michel-Édouard Leclerc, président du comité stratégique des centres E. Leclerc",
+      "title_ko": "물가 상승: 르클레르 \"제조업체들은 경영자단체 뒤에 숨어 있다\"",
+      "summary_ko": "E.르클레르 전략위원회 의장 미셸-에두아르 르클레르가 12월 11일 BFMTV에 출연해 물가 상승과 관련해 제조업체들을 비판했다.",
+      "url": "https://www.bfmtv.com/societe/video-hausse-des-prix-les-industriels-sont-planques-derriere-leurs-associations-patronales-affirme-michel-edouard-leclerc-president-du-comite-strategique-des-centres-e-leclerc_VN-202612110848.html",
+      "published": "2026-12-12T05:54:42+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "leclerc-bfmtv-interview",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "\"J’étais le seul Afro-Américain\": Barack Obama raconte ses débuts au Sénat",
+      "title_ko": "\"나는 유일한 흑인이었다\": 버락 오바마, 상원 시절 초기 회고",
+      "summary_ko": "오바마 전 미국 대통령이 12월 11일 시카고 민주주의 포럼에서 연설하며 상원 첫 시절을 회고했다.",
+      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-j-etais-le-seul-afro-americain-barack-obama-raconte-ses-debuts-au-senat_VN-202612110845.html",
+      "published": "2026-12-12T05:51:43+09:00",
+      "tags": [],
+      "event": "obama-democracy-forum",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "La semaine de Marc - Vendredi 11 décembre",
+      "title_ko": "마르크의 한 주 - 12월 11일 금요일(기사 아님)",
+      "summary_ko": "BFMTV 프로그램 'C'est Votre Argent'(진행 마르크 피오렌티노)의 주간 코너로, 자산운용·경제 전문가들이 출연했다.",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/c-est-votre-argent/video-la-semaine-de-marc-vendredi-11-decembre_VN-202612110852.html",
+      "published": "2026-12-12T05:51:34+09:00",
+      "tags": [],
+      "event": "bfmtv-semaine-de-marc-program",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "\"Les prix de l'alimentaire ont augmenté de 22% en France, depuis 2022\", assure Michel-Édouard Leclerc, président du comité stratégique des centres E. Leclerc",
+      "title_ko": "르클레르 \"프랑스 식품 가격 2022년 이후 22% 상승\"",
+      "summary_ko": "E.르클레르 전략위원회 의장 미셸-에두아르 르클레르가 12월 11일 BFMTV에 출연해 2022년 이후 프랑스 식품 가격이 22% 올랐다고 주장했다(단일 출처 주장).",
+      "url": "https://www.bfmtv.com/societe/video-les-prix-de-l-alimentaire-ont-augmente-de-22-en-france-depuis-2022-assure-michel-edouard-leclerc-president-du-comite-strategique-des-centres-e-leclerc_VN-202612110843.html",
+      "published": "2026-12-12T05:49:00+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "leclerc-bfmtv-interview",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Édouard Philippe répond à David Lisnard qu\"un débat entre des candidats\" n'est pas \"la Star Ac'\"",
+      "title_ko": "에두아르 필리프, 다비드 리스나르에 \"후보 토론은 '스타 아카데미'가 아니다\"",
+      "summary_ko": "오리종 소속 대선 후보 에두아르 필리프가 12월 11일 BFMTV에 출연해 유럽의 미래와 우크라이나 전쟁, 푸틴에 대해서도 언급했다.",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-des-candidats-n-est-pas-la-star-ac_VN-202612110850.html",
+      "published": "2026-12-12T05:44:46+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "philippe-lisnard-debate-row",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Consommation: \"Il y a une anxiété\", selon Michel-Édouard Leclerc, président du comité stratégique des centres E. Leclerc",
+      "title_ko": "소비: 르클레르 \"불안감이 있다\"",
+      "summary_ko": "E.르클레르 전략위원회 의장 미셸-에두아르 르클레르가 12월 11일 BFMTV에 출연해 소비자 불안을 언급했다.",
+      "url": "https://www.bfmtv.com/societe/video-consommation-il-y-a-une-anxiete-selon-michel-edouard-leclerc-president-du-comite-strategique-des-centres-e-leclerc_VN-202612110841.html",
+      "published": "2026-12-12T05:43:52+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "leclerc-bfmtv-interview",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Le vapotage bientôt taxé dans toute l’Europe",
+      "title_ko": "전자담배, 곧 유럽 전역에서 과세",
+      "summary_ko": "12월 11일 유럽 세제 조화 합의가 이뤄졌으며, EU 집행위와 27개 회원국은 암 퇴치 계획의 일환으로 2040년까지 소비를 거의 0으로 줄이기 위해 세금을 활용해야 한다고 본다.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
+      "published": "2026-12-12T04:24:25+09:00",
+      "tags": [
+        "legislation",
+        "industry"
+      ],
+      "event": "eu-vaping-tax-agreement",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
+      "title_ko": "2027 월드컵: 프랑스 여자 대표팀, 아이슬란드·자메이카·카메룬과 무난한 조 편성",
+      "summary_ko": "여러 대회째 8강을 넘지 못한 프랑스 여자 대표팀이 12월 11일 리우데자네이루 추첨에서 F조 최강 후보로 편성됐다. 대회는 2027년 여름 브라질에서 열린다.",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
+      "published": "2026-12-12T04:10:13+09:00",
+      "tags": [],
+      "event": "womens-world-cup-2027-draw",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
+      "title_ko": "도지사 권한 강화, 국사원(Conseil d'Etat)에 제소",
+      "summary_ko": "최고행정법원이 12월 11일 바이루 정부가 2025년 확정한 개혁에 대한 UNSA 공무원노조의 소송을 심리했으며, 공공보고관은 기각 의견을 냈다.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
+      "published": "2026-12-12T03:43:32+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "prefects-powers-conseil-etat",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Le maire de Saint-Denis, Bally Bagayoko, entendu dans l’enquête du Parquet national financier sur son emploi à la RATP",
+      "title_ko": "생드니 시장 발리 바가요코, RATP 고용 관련 국가금융검찰 수사로 조사",
+      "summary_ko": "소식통에 따르면 일드프랑스의 다른 선출직 여러 명도 RATP 허위 고용 의혹 수사 대상이 될 수 있다.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-saint-denis-bally-bagayoko-entendu-dans-l-enquete-du-parquet-national-financier-sur-son-emploi-a-la-ratp_6820766_823448.html",
+      "published": "2026-12-12T03:39:25+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "bagayoko-ratp-fictitious-job-probe",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+      "title_ko": "키이우 도심 차량 폭탄 테러로 우크라이나 군인 4명 사망",
+      "summary_ko": "12월 11일 테러 사망자 4명 중 준장 1명과 현역 장교 2명이 포함됐으며, 우크라이나 보안국(SBU)은 러시아 소행으로 지목했다.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
+      "published": "2026-12-12T03:32:34+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "kyiv-car-bomb",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
+      "title_ko": "라포스트: 시장들 우편 서비스 축소 반대, 협상 교착",
+      "summary_ko": "예산 삭감 영향을 받은 라포스트는 이용률에 따라 지자체 우체국 보조금을 조정하고 시장의 거부권을 축소하려 하며, 선출직들은 당초 계획대로 2026년 내 협상 타결을 거부하고 있다.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
+      "published": "2026-12-12T03:04:55+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "la-poste-mayors-negotiations",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Face à la Chine, l’Europe peine à faire entendre ses doléances, malgré ses efforts diplomatiques",
+      "title_ko": "중국 앞에서 유럽, 외교 노력에도 불만 전달에 고전",
+      "summary_ko": "일주일 사이 투스크 폴란드 총리와 독일·프랑스 외무장관이 베이징을 찾아 러시아 위협과 중국 수출이 유럽 산업에 주는 압박을 제기했으며, 중국산 제품 유입을 제한할 보호 조치도 준비 중이다.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/face-a-la-chine-l-europe-peine-a-faire-entendre-ses-doleances-malgre-ses-efforts-diplomatiques_6820753_3210.html",
+      "published": "2026-12-12T02:55:42+09:00",
+      "tags": [
+        "geopolitics",
+        "industry"
+      ],
+      "event": "europe-china-trade-diplomacy",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Accusé de viols, l’avocat Juan Branco obtient un non-lieu",
+      "title_ko": "성폭행 혐의 변호사 후안 브랑코, 면소 결정",
+      "summary_ko": "파리 예심판사가 12월 11일 대선 후보이기도 한 브랑코 변호사에 대한 기소를 종결했으며, 고소인 3명의 변호인단은 항소했다.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/11/accuse-de-viols-l-avocat-juan-branco-obtient-un-non-lieu_6820750_3224.html",
+      "published": "2026-12-12T02:50:07+09:00",
+      "tags": [],
+      "event": "juan-branco-dismissal",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "« Le marché a changé » : derrière le rachat de M6 par TF1, la bataille des écrans publicitaires s'intensifie avec YouTube",
+      "title_ko": "\"시장이 바뀌었다\": TF1의 M6 인수 뒤 유튜브와의 광고 화면 경쟁 격화",
+      "summary_ko": "TF1의 M6 인수를 계기로 유튜브와의 광고 화면 경쟁이 격화되고 있다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ29Mbk5WMkFVSkxPWGVyU3hHa054Z1JuM0Q2aUEzMVA4TTRuQlczYU5ESzlFTFBaRnJraVVLWmZLRTRYRzI3WUtjYWZsSGxCbDZ2Nm45dHd1azNKcWJrd2FFTU03Nm8tT05BTmZaY1NJd29kMUdlQmhNVjZURDhNTHhuWGJYUEJfbUplVUFlVURjbGFDakxfZWoyemtyeTV5ckE4ZFkwWXJQUGtCaEloTFRRMHpPOWt0SG5wMGp0NXIxck01SUVjV19qc1pUQTdpLTQ5WjJDRHpDOF8wekpkOF9ORFI0SjJtZzVKU1pBMVFkUkZHQ0RR?oc=5",
+      "published": "2026-12-12T03:35:18+09:00",
+      "tags": [
+        "business",
+        "industry"
+      ],
+      "event": "tf1-m6-acquisition",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Guerre en Ukraine : Trump assure avoir négocié deux trêves pour les fêtes de fin d'année et un échange massif de prisonniers avec Poutine",
+      "title_ko": "우크라이나 전쟁: 트럼프 \"푸틴과 연말 휴전 2차례·대규모 포로 교환 협상\"",
+      "summary_ko": "트럼프가 푸틴과 연말연시 휴전 두 차례와 대규모 포로 교환을 협상했다고 주장했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNbm1acUctVlE0NVNNaU03bWRiRkt6bG5nY0pBcDJEUThmVnQyMUFocFpibV9wMndxZHo4U3NTQUZsXzgyZHd2ODZqNXo2a29aa3Q2MVpSMjNlZmF3UldwRzktRkxKbkxGT0hUMnk3QmNxMFNhdklNZk5GTEVpRHFId05jcXhGOE5BbXVRT2hnb1hJa0ZaQVZPdUN2eFppUzdaZDQ5eHpRMWU4M3AySHJjMEdJU01NRnlwWFJSeUpZZFBUV1REeDlIb3FTRWV6NTJXTjdLR0oyWEdzaWhtLUM3bVVrN3hYZElwX3FRdXhYaVYybktEYko5UnpQTUpRTG5naTFvTEMwUGZ6cUU2SHZ2bjNjWi1TMnBtYjZxbG9Vdw?oc=5",
+      "published": "2026-12-12T03:28:43+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-holiday-truce-prisoner-swap",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Comment QGIS a changé la vie de milliers de cartographes",
+      "title_ko": "QGIS는 어떻게 수천 명 지도제작자의 삶을 바꿨나",
+      "summary_ko": "QGIS가 수천 명의 지도제작자의 일하는 방식을 바꿨다는 내용이다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0FibFhtOEhMRHBtdHdpcWdvUl85N1A3X1dVdXpmRkdTMTR5SnJ3cnlTU2xUWlhoblNIYVVBbENnZEVDMnRfcThjdkhBVnNvM2hPaUFTNEtUczVPU0ZRUjJMVWdaYVluZGNLWUZ2SjR1M0RyYW15dXM5eTJsdnJJdU96b1lGMFdrZG0tSGFMMzhVWjQ0ZkxUdGEwM0R6MnZ2VHZwTjU4YWx0bE1LeS1OV2JFTnNMSlc4MmVnUg?oc=5",
+      "published": "2026-12-12T03:21:05+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "qgis-cartography",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Immobilier : Altarea prêt à céder ses activités de syndic et de gestion locative à Citya",
+      "title_ko": "부동산: 알타레아, 건물관리·임대관리 사업을 시티아에 매각 준비",
+      "summary_ko": "알타레아가 건물관리(신디크)·임대관리 사업을 시티아에 매각할 준비가 됐다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQzFtNkVHVUFUUHB3QjJuTk93UzFmRnp3MkFmelBveHZRcmtQOEZsYjhrcFlZZkRONGpRaWJWMnRmT0hLY0NlZVZzZThiSl9BcFdaTjJWb1U3MW94dG9fZ2U4b0RBUTl2bnRKR0pmWlAxU01XMEpUSE1uTnEtT09MdmJrZm1CdFpwWm5mVnJEcGJzUGd2SWZjRHZqV1Z0bnFiY3ZSQ0VDZzVleWpOc1c3U1dfb3AyVmdydEhYakEyNHc0RndKbFdQSWwtYnhUNVpiekRxNlhpVE9yUjlrc0htWHBKZ2hKUmc?oc=5",
+      "published": "2026-12-12T02:41:44+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "altarea-citya-sale",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "« Marier TF1 et M6, une bonne idée » : 7/10, la note de la semaine par Dominique Seux",
+      "title_ko": "\"TF1·M6 결합은 좋은 생각\": 도미니크 쇠의 이번 주 평점 7/10",
+      "summary_ko": "도미니크 쇠가 TF1과 M6의 결합을 긍정 평가하며 7/10점을 줬다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUzZoVldOTmZEZHlyZFgyYkNDaWR5aUQ5Y2laZ1lJaFg5QnEwTzBrQ3RkLW5rUUlZdVpzQzJoWW12SC1maFJNN2JXVzRTN0lsaVZYUmVfMGRBV0FYMmxKcEx0TjM4T212cW5pV3laLXozQmIwN3hzVldVV3A5cnBNUmo1Z2N0T2paQnJsRVZsNU1SblNqZmtBYUY5SjVXRlV3VmJUX2xWNkllTTdBaG5mWEU3Z1hwVXUyaFF1QkFPV2NKR3VheUlNSzNBR0N1RHloRWxJ?oc=5",
+      "published": "2026-12-12T02:33:30+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "tf1-m6-acquisition",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Le retour de Puigdemont marque la fin de la tentation séparatiste : les cercles économiques catalans misent sur un redémarrage",
+      "title_ko": "푸지데몬 귀환은 분리독립 유혹의 종말: 카탈루냐 경제계 재도약 기대",
+      "summary_ko": "푸지데몬의 귀환이 분리독립 시도의 종말을 의미한다는 시각 속에 카탈루냐 경제계가 재도약을 기대한다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOX0x4ZmFURkhBRDM1QnVBcTRpc1RWUU1MdENIbS1FazZ4RDJ2S0x1bFhhMVE2RmhrUG1pajZyY1J4NTc5WjI2d2hOdGUzY0tHeUNWLXJodUFXbjBERHRZNUs0U2VWMGRuZGVPYWw3S1BzeThrd1dqMjFPdExaZmtUZW4waVdwOS1JQndzN2J4R2U3TGpta0pqakRZYVJwNnRHVGFGeXp2SVJpamRlN0VwZU4tU0k2MWV3eE5Bc1ZXLXExbVFqeWJfU2ZvRXNUWDhvODhYdUcweW1Ncnh1MjlWUlB5d0lnUjhYYlc3ZWdxRkZhVGF5dnc2Z0JjcnJrdw?oc=5",
+      "published": "2026-12-12T02:24:48+09:00",
+      "tags": [
+        "geopolitics",
+        "business"
+      ],
+      "event": "puigdemont-return-catalonia",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "En France, ING veut renforcer ses positions dans la banque d'investissement et de financement",
+      "title_ko": "ING, 프랑스에서 기업·투자은행 입지 강화 추진",
+      "summary_ko": "ING가 프랑스에서 기업금융·투자은행 부문 입지를 강화하려 한다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTk1sc0liM3J0UzBoSzdjaEl2QlNRTnYtSFlvZmJOQkstd0VwTDlhLXliOHdzdWtQTU5mN1hPMHhWVHFhN0dfdnNWMnpLTHh6VkVZX0IxLU10elJUVGRUTnp3T1dKSnJOcjkta09JQ3VqWnN0bGxwS09ZSEZHYWpxaE5pQVBNUTYxcmNjU2JVQ09HY0phdTZlSUpNc3FmdC1rTTVCZTBGYW1mNmZ0Q29yaGU5V1dxMFpRa25PVkpFV2wyQkU1T1BPN003MldINmhGbTlTT2I1bjRHdjViYVVpTUIwWUhrVzJpczE3V2Vn?oc=5",
+      "published": "2026-12-12T02:21:30+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "ing-france-cib-expansion",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Belambra fait le pari de la propriété pour sa nouvelle phase d'expansion",
+      "title_ko": "벨람브라, 새 확장 단계에서 부동산 소유 전략에 베팅",
+      "summary_ko": "벨람브라가 새 확장 단계에서 시설 소유 전략을 택했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNejRCNW5jSEZzUkJ0b2ZNVGlQcWd5alFsS01pNk5JVW9uTnhhV1FYSEtodHJMZlJoMG9zZTdMWU0wZjYwenJRMTZWaElnZlFsYkFNSFlkRUVoN2t6dEh1WkZ2bTZLSlhSY2ZpOTF6ZG1kTHNPd1hOcHpyZlBNUE5meHE5aWQ0a2VxZDAyeTI5NXhOQ3l0dGRfcU1ueXpscmFTbzhNV1NkMlV4NmpHQS0xR2FyZ1B4dWhRRWdvV3B4S0VSRFRfV2h4WWRIY3JMNzNuTVM3clVmbTg?oc=5",
+      "published": "2026-12-12T02:12:58+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "belambra-expansion",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "EN DIRECT - Non-censure annoncée du RN : «La perspective d’une crise financière est, à cette heure, écartée», salue Sébastien Lecornu",
+      "title_ko": "[생중계] RN 불신임 않기로: 르코르뉘 \"금융위기 전망은 현재로선 해소\"",
+      "summary_ko": "국민연합(RN) 예산 담당 장필리프 탕기가 정부 국가예산에 대해 불신임할 이유가 없다고 밝혀, 다음 주 말까지 예산안 최종 채택의 길이 열렸다.",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-et-jean-luc-melenchon-attendus-aux-antilles-marine-le-pen-a-la-reunion-et-mayotte-20261211",
+      "published": "2026-12-12T06:13:03+09:00",
+      "tags": [
+        "legislation",
+        "forecast"
+      ],
+      "event": "france-budget-2027-censure",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Euro de handball : l’équipe de France débute le tour principal par une large victoire contre les Pays-Bas",
+      "title_ko": "유럽 핸드볼 선수권: 프랑스 여자팀, 본선 라운드 첫 경기서 네덜란드에 대승",
+      "summary_ko": "프랑스 여자 대표팀이 12월 11일 폴란드에서 열린 유럽선수권 본선 라운드 첫 경기에서 네덜란드를 크게 이겼다.",
+      "url": "https://www.lefigaro.fr/sports/handball/euro-de-handball-l-equipe-de-france-debute-le-tour-principal-par-une-large-victoire-contre-les-pays-bas-20261211",
+      "published": "2026-12-12T06:11:32+09:00",
+      "tags": [],
+      "event": "handball-euro-france-netherlands",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Toulouse : quatre hommes mis en examen pour le meurtre d’un jeune de 20 ans près d’un point de deal en janvier",
+      "title_ko": "툴루즈: 1월 마약 거래 장소 인근 20세 청년 살해 혐의로 4명 기소",
+      "summary_ko": "이 중 3명은 마약법 위반 등 전과가 있고, 범행 당시 미성년자였던 1명은 전과가 없다고 다비드 샤르마츠 검사가 밝혔다.",
+      "url": "https://www.lefigaro.fr/flash-actu/toulouse-quatre-hommes-mis-en-examen-pour-le-meurtre-d-un-jeune-de-20-ans-pres-d-un-point-de-deal-en-janvier-20261211",
+      "published": "2026-12-12T06:10:39+09:00",
+      "tags": [],
+      "event": "toulouse-murder-indictment",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "États-Unis : «Plusieurs victimes» dans une fusillade dans un centre islamique de Milwaukee",
+      "title_ko": "미국: 밀워키 이슬람 센터 총격으로 '여러 명 피해'",
+      "summary_ko": "밀워키 경찰은 이메일을 통해 이슬람 다와 센터 현장에 대규모 경찰력이 배치됐다고 밝혔다.",
+      "url": "https://www.lefigaro.fr/international/etats-unis-plusieurs-victimes-dans-une-fusillade-dans-un-centre-islamique-de-milwaukee-20261211",
+      "published": "2026-12-12T06:09:58+09:00",
+      "tags": [],
+      "event": "milwaukee-islamic-center-shooting",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "La Chine s’est-elle posée sur un éclat de Lune ?",
+      "title_ko": "중국이 착륙한 곳은 달의 파편일까?",
+      "summary_ko": "중국 탐사선 톈원 2호가 지금까지 탐사된 가장 작은 소행성에 착륙했으며, 이 소행성은 충돌로 떨어져 나온 달 암석 조각일 수 있다.",
+      "url": "https://www.lefigaro.fr/sciences/la-chine-s-est-elle-posee-sur-un-eclat-de-lune-20261211",
+      "published": "2026-12-12T05:30:28+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "tianwen2-asteroid-landing",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "«Milei a mis son pays à genoux» : ce que révèle vraiment la dépréciation du peso argentin brandie par Clémence Guetté",
+      "title_ko": "\"밀레이가 나라를 무릎 꿇렸다\": 클레망스 게테가 내세운 아르헨티나 페소 가치 하락의 실상",
+      "summary_ko": "아르헨티나 페소는 6개월간 달러 대비 약 12% 하락했으며, LFI 의원 게테가 이를 근거로 경쟁자 다비드 리스나르의 자유주의 공약을 간접 비판했다. 르피가로가 수치를 검증했다.",
+      "url": "https://www.lefigaro.fr/conjoncture/milei-a-mis-son-pays-a-genoux-ce-que-revele-vraiment-la-depreciation-du-peso-argentin-brandie-par-clemence-guette-20261211",
+      "published": "2026-12-12T04:45:00+09:00",
+      "tags": [
+        "monetary"
+      ],
+      "event": "argentine-peso-guette-factcheck",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Macron «ne croit pas» à la victoire de Lisnard, mais… Les indiscrets du Figaro",
+      "title_ko": "마크롱은 리스나르 승리를 '믿지 않지만'… 르피가로 정치 비화",
+      "summary_ko": "르피가로 편집국이 매주 정치 막후를 소개하는 코너로, 마크롱이 리스나르의 승리를 믿지 않는다는 내용이 담겼다.",
+      "url": "https://www.lefigaro.fr/politique/macron-ne-croit-pas-a-la-victoire-de-lisnard-mais-les-indiscrets-du-figaro-20261211",
+      "published": "2026-12-12T04:30:00+09:00",
+      "tags": [],
+      "event": "figaro-political-indiscretions",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "« Ce n’est plus la compétence qui prime désormais » : les purges redoublent alors que Xi Jinping prépare son quatrième mandat",
+      "title_ko": "\"이제는 능력이 우선이 아니다\": 시진핑 4연임 준비 속 숙청 가속",
+      "summary_ko": "천지닝 상하이 당서기의 낙마는 2027년 당대회를 앞두고 내부 권력투쟁이 격화되고 있음을 보여주며, 경제는 부진하다.",
+      "url": "https://www.lefigaro.fr/international/ce-n-est-plus-la-competence-qui-prime-desormais-les-purges-redoublent-alors-que-xi-jinping-prepare-son-quatrieme-mandat-20261211",
+      "published": "2026-12-12T04:23:18+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "china-purges-xi-fourth-term",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "EMF, pour toujours en 1991",
+      "title_ko": "EMF, 영원히 1991년에",
+      "summary_ko": "영국 밴드 EMF 박스세트가 발매됐다.",
+      "url": "https://www.liberation.fr/culture/musique/emf-pour-toujours-en-1991-20261211_FJHV7NCYHZCGFG4QEM6MPCRKZY/",
+      "published": "2026-12-12T05:51:00+09:00",
+      "tags": [],
+      "event": "emf-boxset",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Budget : le risque de censure s’éloigne, Sébastien Lecornu estime que la «crise financière» aussi",
+      "title_ko": "예산: 불신임 위험 멀어져, 르코르뉘 \"금융위기\"도 멀어졌다고 평가",
+      "summary_ko": "RN은 12월 11일 저녁 은퇴자 세금 공제에 관한 정부 타협안이면 불신임하지 않고 2027년 예산 통과를 허용하기에 충분하다고 판단했다.",
+      "url": "https://www.liberation.fr/international/moyen-orient/en-direct-examens-des-motions-de-censure-et-nouveaux-493-suivez-la-journee-chargee-du-gouvernement-lecornu-20261211_LJXKNDFWTJH6FD2D6LNAKVAXPM/",
+      "published": "2026-12-12T05:17:07+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "france-budget-2027-censure",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Poursuivi pour viols et agressions sexuelles sur trois femmes, l’avocat Juan Branco obtient un non-lieu",
+      "title_ko": "여성 3명 성폭행·성추행 혐의 후안 브랑코 변호사, 면소",
+      "summary_ko": "한 고소인의 변호인은 12월 11일 결정 직후 '즉시 항소했다'고 AFP에 밝히며 검찰 구형이 받아들여지지 않았다고 했다.",
+      "url": "https://www.liberation.fr/societe/police-justice/poursuivi-pour-viols-et-agressions-sexuelles-sur-trois-femmes-lavocat-juan-branco-obtient-un-non-lieu-20261211_OMLMX2MOMRHZRFC6P33OI5SD5A/",
+      "published": "2026-12-12T05:12:02+09:00",
+      "tags": [],
+      "event": "juan-branco-dismissal",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Bally Bagayoko entendu par la justice sur son emploi à la RATP",
+      "title_ko": "발리 바가요코, RATP 고용 관련 사법 조사",
+      "summary_ko": "생드니 시장이 12월 11일 8월 개시된 국가금융검찰의 '공금 횡령, 장물 은닉, 부당 징수' 수사와 관련해 조사를 받았다.",
+      "url": "https://www.liberation.fr/societe/police-justice/bally-bagayoko-entendu-par-la-justice-sur-son-emploi-a-la-ratp-20261211_KYZAIJTPFZDH5FOJ3JDJA5UFXY/",
+      "published": "2026-12-12T05:03:28+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "bagayoko-ratp-fictitious-job-probe",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "David Khalfa : «Il ne faut pas présenter Eisenkot comme un pacifiste»",
+      "title_ko": "다비드 칼파 \"아이젠코트를 평화주의자로 그려선 안 된다\"",
+      "summary_ko": "이스라엘 총리 교체는 일부 '변화'를 가져오겠지만 혁명을 기대해선 안 된다고 이스라엘 전문가가 분석했다.",
+      "url": "https://www.liberation.fr/international/moyen-orient/david-khalfa-il-ne-faut-pas-presenter-eisenkot-comme-un-pacifiste-20261211_IUDXHMMYBBHN5ERN7ZNRABFYZA/",
+      "published": "2026-12-12T04:56:27+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-eisenkot-government",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Netflix décroche les droits de diffusion aux Etats-Unis des Coupes du monde de foot 2030 et 2034",
+      "title_ko": "넷플릭스, 2030·2034 월드컵 미국 중계권 획득",
+      "summary_ko": "이미 2027·2031 여자 월드컵 중계권을 가진 넷플릭스는 모든 요금제에서 경기를 볼 수 있다고 밝혔으며, 계약 규모는 약 40억 달러로 알려졌다.",
+      "url": "https://www.liberation.fr/economie/medias/netflix-decroche-les-droits-de-diffusion-aux-etats-unis-des-coupes-du-monde-de-foot-2030-et-2034-20261211_NQ57CRGFLJDB7D4NKBFXBUHTGU/",
+      "published": "2026-12-12T04:40:54+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "netflix-world-cup-us-rights",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "En Ardèche, la Confédération paysanne victime des ponctions du département LR : «On ne peut pas faire de chantage aux indemnités»",
+      "title_ko": "아르데슈: LR 도의회의 보조금 삭감에 농민연맹 반발 \"보상금으로 협박 말라\"",
+      "summary_ko": "도의회가 2년 새 농업회의소 보조금을 40% 줄였으며, 좌파 성향 농민노조의 선거 승리 이후 내려진 LR 소속 의장의 결정은 '민주주의 부정'으로 비판받는다.",
+      "url": "https://www.liberation.fr/environnement/agriculture/en-ardeche-la-confederation-paysanne-victime-des-ponctions-du-departement-lr-on-ne-peut-pas-faire-de-chantage-aux-indemnites-20261211_TLPDBF7NQBBPHL5FJITULWKRHI/",
+      "published": "2026-12-12T04:30:00+09:00",
+      "tags": [],
+      "event": "ardeche-agriculture-subsidy-cut",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Salomé Saqué annonce mettre en pause son activité professionnelle pour «raisons de santé»",
+      "title_ko": "살로메 사케, 건강상 이유로 활동 중단 발표",
+      "summary_ko": "온라인 매체 Blast 기자이자 France Inter 칼럼니스트인 사케가 12월 9일 인스타그램에서 당분간 일을 중단한다고 밝혔다.",
+      "url": "https://www.liberation.fr/economie/medias/salome-saque-annonce-mettre-en-pause-son-activite-professionnelle-pour-raisons-de-sante-20261211_AAIA52NKZJCOJGM7DSOYBMSRJM/",
+      "published": "2026-12-12T04:26:12+09:00",
+      "tags": [],
+      "event": "salome-saque-health-pause",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "israel-eisenkot-government",
+      "title_ko": "이스라엘 새 정부, 헤즈볼라 시위, 프랑스 예산 심사(주간 프로그램)",
+      "sources": [
+        "France 24",
+        "franceinfo (France 2)",
+        "Libération"
+      ],
+      "count": 3
+    },
+    {
+      "event": "bagayoko-ratp-fictitious-job-probe",
+      "title_ko": "발리 바가요코, RATP 허위 고용 의혹으로 금융검찰 조사",
+      "sources": [
+        "TF1 Info",
+        "Le Monde",
+        "Libération"
+      ],
+      "count": 3
+    },
+    {
+      "event": "milwaukee-islamic-center-shooting",
+      "title_ko": "미국 밀워키 이슬람 센터에서 총격으로 사망자 발생",
+      "sources": [
+        "France 24",
+        "Le Figaro"
+      ],
+      "count": 2
+    },
+    {
+      "event": "womens-world-cup-2027-draw",
+      "title_ko": "2027 여자 월드컵: 프랑스, 조별리그에서 아이슬란드·자메이카·카메룬과 대결",
+      "sources": [
+        "France 24",
+        "Le Monde"
+      ],
+      "count": 2
+    },
+    {
+      "event": "macron-antilles-visit",
+      "title_ko": "마크롱 대통령 마르티니크 방문: 라트리니테 농장 특별 생방송",
+      "sources": [
+        "franceinfo (France 2)",
+        "TF1 Info"
+      ],
+      "count": 2
+    },
+    {
+      "event": "ukraine-holiday-truce-prisoner-swap",
+      "title_ko": "러시아, 연말연시 우크라이나 휴전 2차례와 대규모 포로 교환 제안",
+      "sources": [
+        "franceinfo (France 2)",
+        "Les Echos"
+      ],
+      "count": 2
+    },
+    {
+      "event": "juan-branco-dismissal",
+      "title_ko": "성폭행 혐의 변호사 후안 브랑코, 면소 결정",
+      "sources": [
+        "Le Monde",
+        "Libération"
+      ],
+      "count": 2
+    },
+    {
+      "event": "france-budget-2027-censure",
+      "title_ko": "[생중계] RN 불신임 않기로: 르코르뉘 \"금융위기 전망은 현재로선 해소\"",
+      "sources": [
+        "Le Figaro",
+        "Libération"
+      ],
+      "count": 2
+    },
+    {
+      "event": "leclerc-bfmtv-interview",
+      "title_ko": "연료 가격: 미셸-에두아르 르클레르 \"소식은 비교적 좋다\"",
+      "sources": [
+        "BFMTV"
+      ],
+      "count": 1
+    },
+    {
+      "event": "tf1-m6-acquisition",
+      "title_ko": "\"시장이 바뀌었다\": TF1의 M6 인수 뒤 유튜브와의 광고 화면 경쟁 격화",
+      "sources": [
+        "Les Echos"
+      ],
+      "count": 1
+    }
+  ],
+  "unavailable_sources": []
+}
