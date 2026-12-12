@@ -1,0 +1,1363 @@
+{
+  "team": "de",
+  "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Verheerende Explosionsserie in einer Sprengstofffabrik in Serbien",
+      "title_ko": "세르비아 폭약 공장에서 대형 연쇄 폭발",
+      "summary_ko": "세르비아의 한 폭약 공장에서 연쇄 폭발이 발생했다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesthemen/video-1700314.html",
+      "published": "2026-12-13T06:03:55+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "serbia-baric-munitions-explosion",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Bei bundesweiten Kundgebungen setzen Zehntausende ein Zeichen gegen die AfD",
+      "title_ko": "전국 집회에서 수만 명이 AfD 반대 의사 표시",
+      "summary_ko": "전국 집회에서 수만 명이 AfD에 반대하는 의사를 표시했다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesthemen/video-1700316.html",
+      "published": "2026-12-13T06:03:54+09:00",
+      "tags": [],
+      "event": "afd-protests-after-siegmund-election",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Moritz Rödle, ARD Berlin, zur Diskussion über die Besetzung der Doppelspitze bei der SPD",
+      "title_ko": "ARD 베를린 모리츠 뢰들, SPD 공동대표 인선 논의에 대해",
+      "summary_ko": "SPD 공동대표(더블 헤드) 인선 논의에 관한 ARD 베를린 특파원 해설 영상. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesthemen/video-1700318.html",
+      "published": "2026-12-13T06:03:53+09:00",
+      "tags": [],
+      "event": "spd-co-leadership-race",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+      "title_ko": "전국 시위: 수만 명이 AfD 위헌 심사 절차 요구",
+      "summary_ko": "비와 추위에도 전국 40개 도시에서 수만 명이 AfD 반대와 정당 금지 절차 개시를 요구하며 시위했다. 다수 도시에서 예상보다 훨씬 많은 인원이 모였고 시위는 대체로 평화로웠다.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+      "published": "2026-12-13T05:35:34+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-protests-after-siegmund-election",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau in 100 Sekunden",
+      "title_ko": "tagesschau 100초 뉴스 (기사 아님)",
+      "summary_ko": "ARD 단신 뉴스 프로그램 영상 페이지. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1700306.html",
+      "published": "2026-12-13T05:09:55+09:00",
+      "tags": [],
+      "event": "tagesschau-100-sekunden-program",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Mehrere Fluggesellschaften werden Ziel von Cybervorfällen",
+      "title_ko": "여러 항공사가 사이버 사고의 표적이 돼",
+      "summary_ko": "여러 항공사가 사이버 공격·사고의 표적이 됐다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700288.html",
+      "published": "2026-12-13T04:36:53+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "cyberattacks-airlines-ukaea",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Katalanischer Separatistenführer Puigdemont aus belgischem Exil nach Spanien zurückgekehrt,",
+      "title_ko": "카탈루냐 분리주의 지도자 푸지데몬, 벨기에 망명 끝내고 스페인 귀국",
+      "summary_ko": "카탈루냐 분리주의 지도자 카를레스 푸지데몬이 벨기에 망명지에서 스페인으로 돌아왔다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700286.html",
+      "published": "2026-12-13T04:36:12+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "puigdemont-returns-to-spain",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Putin soll laut Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt haben",
+      "title_ko": "트럼프 \"푸틴, 우크라이나전 한시적 휴전 두 차례에 동의\"",
+      "summary_ko": "트럼프에 따르면 푸틴이 우크라이나 전쟁에서 기한을 정한 휴전 두 차례에 동의했다고 한다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700284.html",
+      "published": "2026-12-13T04:34:51+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-holiday-ceasefire",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Explosion in Serbien: Tote und Verletzte",
+      "title_ko": "세르비아 폭발: 사상자 발생",
+      "summary_ko": "무기·폭약 공장 폭발이 바리치를 뒤흔들었다. 당국에 따르면 최소 11명이 숨지고 1,600명 이상이 다쳤으며 원인은 불명이다.",
+      "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html",
+      "published": "2026-12-13T05:25:00+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "serbia-baric-munitions-explosion",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Aktuelles zum Krieg in der Ukraine",
+      "title_ko": "우크라이나 전쟁 최신 소식(라이브 블로그)",
+      "summary_ko": "2022년 2월부터 이어진 러시아의 우크라이나 침공 전쟁 관련 실시간 업데이트 페이지.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "published": "2026-12-13T05:15:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-war-liveblog",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Was Smart Stores in der Stadt und auf dem Land bieten",
+      "title_ko": "도시와 농촌에서 '스마트 스토어'가 제공하는 것",
+      "summary_ko": "직원 없이 언제든 장을 볼 수 있는 무인 자동화 매장의 중요성이 커지고 있으며, 도시·농촌 생활물자 공급에서의 역할을 다룬다.",
+      "url": "https://www.zdfheute.de/wirtschaft/einkaufen-supermarkt-alternative-smart-store-automatenladen-nahversorgung-100.html",
+      "published": "2026-12-13T04:48:00+09:00",
+      "tags": [
+        "business",
+        "industry"
+      ],
+      "event": "smart-stores-unmanned-retail",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Gladbach verpasst Heimsieg gegen Frankfurt",
+      "title_ko": "묀헨글라트바흐, 프랑크푸르트 상대 홈 승리 놓쳐",
+      "summary_ko": "분데스리가 저녁 경기에서 글라트바흐가 프랑크푸르트와 2:2로 비겼다. 두 차례 앞섰으나 시즌 2승째에는 실패했다.",
+      "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-borussia-moenchengladbach-eintracht-frankfurt-tore-ergebnis-100.html",
+      "published": "2026-12-13T04:39:00+09:00",
+      "tags": [],
+      "event": "bundesliga-gladbach-frankfurt-draw",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Sorgen auf beiden Seiten: Deutsch-polnische Buslinie vor Aus",
+      "title_ko": "독일-폴란드 국경 버스 노선 폐지 위기",
+      "summary_ko": "2012년부터 프랑크푸르트(오데르)와 폴란드 스우비체를 잇던 정기 버스 노선의 재원이 더 이상 확보되지 않았다.",
+      "url": "https://www.zdfheute.de/politik/deutschland/deutschland-polen-verkehr-bus-frankfurt-oder-100.html",
+      "published": "2026-12-13T04:32:00+09:00",
+      "tags": [],
+      "event": "frankfurt-oder-slubice-bus-line",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Haftalltag in Deutschland: Arbeit ist im Knast ein Privileg",
+      "title_ko": "독일 수감 생활: 교도소에서 노동은 특권",
+      "summary_ko": "'종신형'이 곧 사망 시까지 수감은 아니지만 최소 15년은 복역한다. 베를린 테겔 교도소 수감자들의 일상을 다룬다.",
+      "url": "https://www.zdfheute.de/panorama/gefaengnis-deutschland-haftalltag-lebenslang-100.html",
+      "published": "2026-12-13T04:17:00+09:00",
+      "tags": [],
+      "event": "germany-prison-life-feature",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Vertriebene, Tote und Luftangriffe auf dem Lehrplan",
+      "title_ko": "피란민·사망자, 교과 과정이 된 공습 — 수단 전쟁",
+      "summary_ko": "2025년 RSF 민병대가 알파시르를 점령해 민간인 수천 명을 살해했다. 수백만 명이 피란 중인 가운데 외국 행위자들이 분쟁을 부추기고 있다.",
+      "url": "https://www.zdfheute.de/politik/ausland/sudan-krieg-rsf-al-faschir-100.html",
+      "published": "2026-12-13T04:00:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "sudan-war-rsf",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Sabotage in Serbien? Was bekannt ist - und was nicht",
+      "title_ko": "세르비아 사보타주 가능성? 알려진 것과 알려지지 않은 것",
+      "summary_ko": "세르비아 폭약 공장 폭발 원인은 여전히 불명이나, 사보타주에 관한 초기 추측이 나오고 있다.",
+      "url": "https://www.zdfheute.de/politik/ausland/explosion-serbien-sabotage-100.html",
+      "published": "2026-12-13T03:54:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "serbia-baric-munitions-explosion",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Barič: Liegt Serbiens Rüstungsindustrie in Schutt und Asche?",
+      "title_ko": "바리치: 세르비아 방위산업은 잿더미가 됐나",
+      "summary_ko": "베오그라드 인근 바리치의 탄약공장 '프르바 이스크라' 폭발이 세르비아의 주요 산업인 방위산업에 영향을 미친다. 주요 문답 정리.",
+      "url": "https://www.dw.com/de/barič-liegt-serbiens-rüstungsindustrie-in-schutt-und-asche/a-80209279?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-13T02:11:00+09:00",
+      "tags": [
+        "industry",
+        "geopolitics"
+      ],
+      "event": "serbia-baric-munitions-explosion",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+      "title_ko": "세르비아 탄약공장 폭발로 사상자 발생",
+      "summary_ko": "바리치 무기공장 폭발 후 건물 파괴, 주택 화재, 병원 과밀로 비상사태가 이어지고 있다. 원인은 아직 불명이다.",
+      "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-13T00:30:00+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "serbia-baric-munitions-explosion",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Cyberangriffe auf zahlreiche Fluglinien",
+      "title_ko": "다수 항공사에 사이버 공격",
+      "summary_ko": "파이낸셜타임스에 따르면 수십만 명의 승객 데이터가 유출됐을 수 있다. 영국 원자력청(UKAEA)도 공격 표적이었다.",
+      "url": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-13T00:27:00+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "cyberattacks-airlines-ukaea",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "USA schlittern an Haushaltssperre vorbei",
+      "title_ko": "미국, 셧다운 가까스로 모면",
+      "summary_ko": "셧다운이 났다면 성탄 연휴 성수기 공항에 혼란이 빚어졌을 것이나 이는 피했다. 다만 장기 예산 확보를 둘러싼 공방은 남아 있다.",
+      "url": "https://www.dw.com/de/usa-schlittern-an-haushaltssperre-vorbei/a-80208474?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-12T23:09:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "us-government-shutdown-averted",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Feuerpausen im Ukraine-Krieg rücken näher",
+      "title_ko": "우크라이나 전쟁 휴전 가까워져",
+      "summary_ko": "러시아와 우크라이나 모두 연휴 기간 휴전에 열린 태도를 보였으나 구체적 합의는 아직 없다. 트럼프 미 대통령이 양국 정상과 통화했다.",
+      "url": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-12T20:39:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-holiday-ceasefire",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "News kompakt: Explosionen an Sprengstofffabrik in Serbien",
+      "title_ko": "뉴스 요약: 세르비아 폭약 공장 폭발",
+      "summary_ko": "세르비아 소도시 바리치 폭발로 최소 300명이 병원으로 이송됐다. 러시아와 우크라이나는 연휴 휴전에 응할 준비가 돼 있다(DW 뉴스 요약).",
+      "url": "https://www.dw.com/de/news-kompakt-explosionen-an-sprengstofffabrik-in-serbien/a-80207094?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-12T17:20:00+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "serbia-baric-munitions-explosion",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Iran: Sepideh Gholian über staatliche Gewalt und Repression",
+      "title_ko": "이란: 세피데 골리안이 말하는 국가 폭력과 탄압",
+      "summary_ko": "인권운동가 세피데 골리안은 DW 인터뷰에서 이슬람공화국이 죽음을 일상화하고 희생자를 숫자로만 축소하려 한다고 말했다.",
+      "url": "https://www.dw.com/de/iran-sepideh-gholian-über-staatliche-gewalt-und-repression/a-80189760?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-12T16:15:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "iran-repression-gholian-interview",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Organspende: Warum Deutschland mögliche Spender ausschließt",
+      "title_ko": "장기기증: 독일은 왜 잠재 기증자를 배제하나",
+      "summary_ko": "독일에서는 뇌사 판정이 가능할 때만 장기기증이 허용되며 심정지 사망 후 기증은 금지된다. 다른 나라는 이를 허용해 더 많은 생명을 구한다.",
+      "url": "https://www.dw.com/de/organspende-warum-deutschland-mögliche-spender-ausschließt/a-80189876?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-12T14:55:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "germany-organ-donation-rules",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Schlagabtausch der (Ex-)Profis: Matthäus knöpft sich \"kleines Kind\" Undav erneut vor",
+      "title_ko": "전·현직 선수 설전: 마테우스, '어린애' 운다브 재차 비판",
+      "summary_ko": "VfB 슈투트가르트 주장 첫 시즌이 부진한 데니스 운다브를 TV 해설가 로타어 마테우스가 강하게 비판했고 운다브의 반응에도 다시 응수했다.",
+      "url": "https://www.n-tv.de/sport/fussball/Matthaeus-knoepft-sich-kleines-Kind-Undav-erneut-vor-id31639833.html",
+      "published": "2026-12-13T06:09:15+09:00",
+      "tags": [],
+      "event": "matthaeus-undav-dispute",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Tod den Arabern\"-Rufe: Netanjahu-Lager blockiert wichtige Verkehrsader in Tel Aviv",
+      "title_ko": "'아랍인에게 죽음을' 구호: 네타냐후 지지층, 텔아비브 주요 도로 봉쇄",
+      "summary_ko": "낙선한 네타냐후 전 총리가 새 총리 아이젠코트와 그 연대 세력에 맞서 지지층을 동원했다. 시위 중 일부 선동적 구호가 나왔고, 반대 측은 증오에 항의했다.",
+      "url": "https://www.n-tv.de/politik/Netanjahu-Lager-blockiert-wichtige-Verkehrsader-in-Tel-Aviv-id31639807.html",
+      "published": "2026-12-13T05:38:34+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-tel-aviv-protests-new-government",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Auch Manchester City patzt: Wirtz und Liverpool kassieren nächsten Nackenschlag",
+      "title_ko": "맨시티도 주춤: 비르츠와 리버풀, 또 타격",
+      "summary_ko": "아스널 추격 팀들이 제자리걸음했다. 이번 프리미어리그 라운드에서 리버풀과 맨체스터 시티 모두 승리하지 못했다.",
+      "url": "https://www.n-tv.de/sport/fussball/Wirtz-und-Liverpool-kassieren-naechsten-Nackenschlag-id31639785.html",
+      "published": "2026-12-13T05:02:14+09:00",
+      "tags": [],
+      "event": "premier-league-liverpool-city-stumble",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Prominente OBs werben für Jung: Leipzigs Bürgermeister bekommt Rückendeckung für SPD-Co-Vorsitz",
+      "title_ko": "유명 시장들 융 지지: 라이프치히 시장, SPD 공동대표 후보로 힘 받아",
+      "summary_ko": "마누엘라 슈베지히는 SPD 공동대표 출마에 폭넓은 지지를 받고 있으나 나머지 한 자리는 열려 있다. 당원·지방정치인 그룹이 20년째 라이프치히 시장인 부르크하르트 융을 거론했다.",
+      "url": "https://www.n-tv.de/politik/Leipzigs-Buergermeister-bekommt-Rueckendeckung-fuer-SPD-Co-Vorsitz-id31639768.html",
+      "published": "2026-12-13T05:01:51+09:00",
+      "tags": [],
+      "event": "spd-co-leadership-race",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Borussia verspielt Führungen: Gladbach bleibt trotz 17-jährigem Wunderkind auf Platz 18 hängen",
+      "title_ko": "두 번 리드 날린 글라트바흐, 17세 신동에도 18위 머물러",
+      "summary_ko": "분데스리가 토요일 저녁 경기에서 글라트바흐는 리드에도 승리를 추가하지 못했고 프랑크푸르트는 무패 흐름을 이어갔다.",
+      "url": "https://www.n-tv.de/sport/Gladbach-bleibt-trotz-17-jaehrigem-Wunderkind-auf-Platz-18-haengen-id31639749.html",
+      "published": "2026-12-13T04:23:33+09:00",
+      "tags": [],
+      "event": "bundesliga-gladbach-frankfurt-draw",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Noch im Mutterleib verletzt\": Baby aus Bauch von getöteter Schwangerer im Gazastreifen gerettet",
+      "title_ko": "'태중에서 부상': 가자지구 숨진 임신부 배 속에서 아기 구조",
+      "summary_ko": "이스라엘 새 정부 출범 첫 이틀간 가자지구 공격으로 최소 15명의 팔레스타인인이 숨졌다. 그중 한 공격으로 남성과 만삭 아내가 숨졌고 아기는 배 속에서 구조됐다.",
+      "url": "https://www.n-tv.de/politik/Baby-aus-Bauch-von-getoeteter-Schwangerer-im-Gazastreifen-gerettet-id31639715.html",
+      "published": "2026-12-13T04:07:30+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "gaza-baby-rescued-from-killed-mother",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Muss seinen Arsch hochheben\": Grünen-Chef Banaszak vermisst die CDU bei Protest gegen AfD",
+      "title_ko": "녹색당 대표 바나작 \"CDU는 AfD 반대 시위에 안 보여\"",
+      "summary_ko": "울리히 지크문트가 전국 첫 AfD 주총리로 선출된 뒤 수천 명이 거리로 나왔다. 베를린에서 녹색당 대표 바나작은 보수도 파시즘에 맞서야 한다고 말했다.",
+      "url": "https://www.n-tv.de/politik/Gruenen-Chef-Banaszak-vermisst-die-CDU-bei-Protest-gegen-AfD-id31639679.html",
+      "published": "2026-12-13T04:06:40+09:00",
+      "tags": [],
+      "event": "afd-protests-after-siegmund-election",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Brandgefahr und Sicherheit: Lichterketten im Freien: Was es dabei unbedingt zu beachten gilt",
+      "title_ko": "야외 전구 장식: 반드시 주의할 점",
+      "summary_ko": "발코니·테라스·정원 조명 장식이 위험해지지 않도록 적절한 방수 등급, 손상 없는 케이블 등이 중요하다는 생활 정보.",
+      "url": "https://www.n-tv.de/ratgeber/Lichterketten-im-Freien-Was-es-dabei-unbedingt-zu-beachten-gilt-id31632213.html",
+      "published": "2026-12-13T03:23:47+09:00",
+      "tags": [],
+      "event": "outdoor-christmas-lights-safety",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Die Kohle hätte ich jetzt gerne“ – Til Schweiger verlor acht Millionen Euro mit Restaurant",
+      "title_ko": "\"그 돈 지금 있었으면\" — 틸 슈바이거, 식당으로 800만 유로 손실",
+      "summary_ko": "배우 틸 슈바이거가 2016년 함부르크에 연 식당 'Barefood Deli'에서 물러난 뒤 재정적 손실에 대해 이야기했다.",
+      "url": "https://www.welt.de/vermischtes/article6b1dae598324fcf23b74231d/schauspieler-und-regisseur-die-kohle-haette-ich-jetzt-gerne-til-schweiger-verlor-acht-millionen-euro-mit-restaurant.html",
+      "published": "2026-12-13T05:34:33+09:00",
+      "tags": [],
+      "event": "til-schweiger-restaurant-loss",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Ron Prosor wird Israels Botschafter in den USA – Eisenkot will Beziehungen zu Washington vertiefen",
+      "title_ko": "론 프로소르, 주미 이스라엘 대사로 — 아이젠코트 \"미국과 관계 심화\"",
+      "summary_ko": "4년 넘게 베를린에 주재한 론 프로소르 이스라엘 대사가 미국으로 옮긴다. 정권 교체 후 사임한 예히엘 라이터의 후임이다.",
+      "url": "https://www.welt.de/politik/article6b1daa78c406446a2f004817/nach-regierungswechsel-ron-prosor-wird-israels-botschafter-in-den-usa-eisenkot-will-beziehungen-zu-washington-vertiefen.html",
+      "published": "2026-12-13T05:16:46+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "prosor-named-israel-ambassador-to-us",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Schwerer Sturz – Minutenlang wird der Ski-Star im Schnee behandelt",
+      "title_ko": "큰 부상 — 스키 스타, 수 분간 설원에서 치료",
+      "summary_ko": "프랑스 대회전 경기에서 노르웨이의 티몬 하우간이 결승선 직전 넘어져 안전망에 부딪혀 후송됐다. 오스트리아 선수도 중상을 입었다.",
+      "url": "https://www.welt.de/sport/wintersport/article6b1d2f78c7eb3296e00ebb94/ski-alpin-norweger-minutenlang-im-schnee-behandelt-schwere-verletzung-bei-oesterreicher.html",
+      "published": "2026-12-13T03:09:00+09:00",
+      "tags": [],
+      "event": "ski-alpine-haugan-crash",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Kommunen wollen Leipzigs Oberbürgermeister Jung an SPD-Spitze neben Schwesig",
+      "title_ko": "지자체장들, 라이프치히 시장 융을 슈베지히와 함께 SPD 지도부로 추대",
+      "summary_ko": "여러 SPD 시장들이 독일도시협의회 회장 부르크하르트 융을 공동대표로 지지할 예정이다. 폴리티코에 따르면 융은 수락할 의향이 있다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b1d83d9c406446a2f0045b8/parteifuehrung-kommunen-wollen-leipzigs-oberbuergermeister-jung-an-spd-spitze-neben-schwesig.html",
+      "published": "2026-12-13T02:52:49+09:00",
+      "tags": [],
+      "event": "spd-co-leadership-race",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "BVB gelingt ein Novum – „Es hat sich ganz komisch angefühlt“",
+      "title_ko": "도르트문트, 사상 첫 기록 — \"아주 묘한 기분\"",
+      "summary_ko": "도르트문트가 아우크스부르크전 승리로 데이터 집계 이래 첫 기록을 세웠다. 요이 페이르만이 결정적 역할을 했다.",
+      "url": "https://www.welt.de/sport/fussball/bundesliga/borussia-dortmund/article6b1d670b1430456d72de93b9/borussia-dortmund-bvb-gelingt-ein-novum-es-hat-sich-ganz-komisch-angefuehlt.html",
+      "published": "2026-12-13T02:36:21+09:00",
+      "tags": [],
+      "event": "bundesliga-dortmund-augsburg",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Befreiungsschlag verpasst – Schlusslicht Gladbach verspielt zwei Führungen",
+      "title_ko": "탈출 실패 — 최하위 글라트바흐, 두 번 리드 날려",
+      "summary_ko": "글라트바흐는 강등권 경쟁에서 프랑크푸르트에 지지는 않았지만 승점 1점이 큰 도움이 되지 못했다. 바엘 모햐의 멋진 단독 돌파도 부족했다.",
+      "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-kein-befreiungsschlag-schlusslicht-verspielt-zwei-fuehrungen.html",
+      "published": "2026-12-13T02:13:52+09:00",
+      "tags": [],
+      "event": "bundesliga-gladbach-frankfurt-draw",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Ihre Verluste sind immens“ – Wadephul warnt vor „schlimmem Winter“ auch für Russlands Armee",
+      "title_ko": "바데풀 \"러시아군 손실 막대\" — 러시아군에도 '혹독한 겨울' 경고",
+      "summary_ko": "독일 정부는 우크라이나와 러시아군 모두 힘든 겨울을 맞을 것으로 본다. 요한 바데풀 외무장관은 러시아의 큰 손실을 언급하면서도 외교 노력을 고수하는 이유를 설명했다.",
+      "url": "https://www.welt.de/politik/article6b1d7983c406446a2f0044f1/krieg-in-der-ukraine-ihre-verluste-sind-immens-wadephul-warnt-vor-schlimmem-winter-auch-fuer-russlands-armee.html",
+      "published": "2026-12-13T02:07:57+09:00",
+      "tags": [
+        "geopolitics",
+        "forecast"
+      ],
+      "event": "wadephul-ukraine-winter-warning",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Stabile Minderheitsregierungen sind eine Illusion",
+      "title_ko": "안정적 소수 정부는 환상이다(논평)",
+      "summary_ko": "스페인·프랑스·네덜란드 사례처럼 의회 과반 없이는 성공적으로 통치할 수 없다는 논평.",
+      "url": "https://www.welt.de/debatte/article6b194657e8c087e9c41e0e34/demokratie-stabile-minderheitsregierungen-sind-eine-illusion.html",
+      "published": "2026-12-13T01:18:17+09:00",
+      "tags": [],
+      "event": "opinion-minority-governments",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Technologie: „Man muss Thiel breiter sehen“ – warum so viele Tech-Bros an den Weltuntergang glauben",
+      "title_ko": "기술: \"틸을 더 넓게 봐야\" — 왜 테크 거물들은 종말을 믿나",
+      "summary_ko": "피터 틸, 일론 머스크, 신자유지상주의자들의 이데올로기 이면의 사상사와 그 오류를 다룬다.",
+      "url": "https://www.handelsblatt.com/technik/technologie-das-ist-der-vordenker-hinter-peter-thiel-und-anderen-tech-bros/100239876.html",
+      "published": "2026-12-13T02:10:12+09:00",
+      "tags": [],
+      "event": "tech-billionaires-ideology-feature",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "+++ Bundespolitik +++: Nach Wahl Siegmunds: Tausende demonstrieren deutschlandweit gegen die AfD",
+      "title_ko": "연방정치 뉴스블로그: 지크문트 선출 후 전국 수천 명 AfD 반대 시위",
+      "summary_ko": "베어보크, 러시아의 AfD 재정 지원 언급 / 라르스 클링바일 SPD 대표 재출마 안 해 / 1월 주거보조금 인상 무산 (뉴스블로그 요약).",
+      "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-tausende-demonstrieren-deutschlandweit-gegen-die-afd/100137034.html",
+      "published": "2026-12-13T00:38:42+09:00",
+      "tags": [
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "afd-protests-after-siegmund-election",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Traditionsmarke: Warum Rose Bikes wächst, während der Fahrradmarkt schrumpft",
+      "title_ko": "전통 브랜드: 자전거 시장 위축 속 로즈 바이크는 왜 성장하나",
+      "summary_ko": "로즈 바이크는 매년 성장하는 유일한 독일 자전거 제조사로, 강한 커뮤니티·신규 매장·유튜브 프로 사이클리스트가 비결이다.",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/rose-bikes-warum-das-traditionsunternehmen-waechst-und-der-fahrradmarkt-gleichzeitig-schrumpft/100277130.html",
+      "published": "2026-12-13T00:00:00+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "rose-bikes-growth",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Explosion: Serbien: 1600 Verletzte und 11 Tote bei Explosion in Munitionsfabrik",
+      "title_ko": "세르비아 탄약공장 폭발로 1,600명 부상·11명 사망",
+      "summary_ko": "폭발음이 베오그라드까지 들렸고 인근 주택이 무너졌다. 구조대가 잔해를 수색 중이며 사망자는 늘 수 있다.",
+      "url": "https://www.handelsblatt.com/politik/international/explosion-serbien-1600-verletzte-und-11-tote-bei-explosion-in-munitionsfabrik/100277264.html",
+      "published": "2026-12-12T23:57:12+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "serbia-baric-munitions-explosion",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Regierungskrise: Haushalt gescheitert – Belgiens Regierung tritt zurück",
+      "title_ko": "정부 위기: 예산 실패 — 벨기에 정부 총사퇴",
+      "summary_ko": "5개 정당이 수개월간 내년 예산에 합의하지 못하자 총리와 국왕이 결단을 내렸다.",
+      "url": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277298.html",
+      "published": "2026-12-12T23:45:43+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "belgium-government-resigns-budget",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Die Welt in Bildern: Blickfang",
+      "title_ko": "세계의 사진: 블릭팡 (기사 아님)",
+      "summary_ko": "한델스블라트 사진 갤러리 섹션 페이지. (제목 기준)",
+      "url": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
+      "published": "2026-12-12T23:02:00+09:00",
+      "tags": [],
+      "event": "handelsblatt-photo-gallery-section",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Deutschland: „Der Erfolg der AfD ist möglich, weil andere versagt haben“",
+      "title_ko": "\"AfD의 성공은 다른 이들이 실패했기에 가능했다\"",
+      "summary_ko": "프린스턴대 정치학자 얀-베르너 뮐러가 메르츠가 거부한 역사적 역할, 연방정부의 나쁜 인상이 AfD에 유리하게 작용하는 이유를 설명한다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/deutschland-der-erfolg-der-afd-ist-moeglich-weil-andere-versagt-haben/100275931.html",
+      "published": "2026-12-12T23:00:00+09:00",
+      "tags": [],
+      "event": "afd-rise-analysis-mueller",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Europa: Italien blockiert Reform des EU-Emissionshandels",
+      "title_ko": "유럽: 이탈리아, EU 배출권거래제 개편 저지",
+      "summary_ko": "EU 집행위는 배출권거래제를 연장하고 2040년까지 순배출 90% 감축 목표에 맞추려 했으나 이탈리아가 막고 있다.",
+      "url": "https://www.handelsblatt.com/politik/international/europa-italien-blockiert-reform-des-eu-emissionshandels/100277295.html",
+      "published": "2026-12-12T22:56:07+09:00",
+      "tags": [
+        "legislation",
+        "industry"
+      ],
+      "event": "eu-ets-reform-italy-blocks",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Oliver Wnuk: »Ich finde Weihnachten als Fest häufig enttäuschend«",
+      "title_ko": "올리버 브누크: \"성탄절은 자주 실망스럽다\"",
+      "summary_ko": "배우 올리버 브누크가 성탄절과 연말에 대한 생각을 밝혔다.",
+      "url": "https://www.spiegel.de/panorama/leute/oliver-wnuk-ich-finde-weihnachten-als-fest-haeufig-enttaeuschend-a-c63a3a1e-163e-4cc8-bc35-0cf71bfa9740#ref=rss",
+      "published": "2026-12-13T05:03:00+09:00",
+      "tags": [],
+      "event": "oliver-wnuk-interview",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Großbritannien: Atomenergiebehörde meldet Hackerangriff",
+      "title_ko": "영국: 원자력청, 해킹 공격 신고",
+      "summary_ko": "영국의 한 핵연구 시설에서 IT 사고가 발생했고 장애가 계속되고 있다고 한다. 시설 운영은 안전하다고 전해진다.",
+      "url": "https://www.spiegel.de/netzwelt/netzpolitik/grossbritannien-atomenergiebehoerde-meldet-hackerangriff-a-4fe06459-5a4a-4b0a-bbdd-4f13a6ce8c37#ref=rss",
+      "published": "2026-12-13T04:57:00+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "cyberattacks-airlines-ukaea",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Bundesliga: Wael Mohya trifft sensationell – Gladbach bleibt nach Remis gegen Frankfurt Tabellenletzter",
+      "title_ko": "분데스리가: 바엘 모햐 환상골 — 글라트바흐, 프랑크푸르트와 비겨 최하위 유지",
+      "summary_ko": "글라트바흐가 18위에 머물렀다. 유망주 모햐의 골에도 홈 승리에 실패했다.",
+      "url": "https://www.spiegel.de/sport/fussball/bundesliga-wael-mohya-trifft-sensationell-gladbach-bleibt-nach-remis-gegen-frankfurt-tabellenletzter-a-b6536412-d8f3-4df1-b684-706e5f0a683b#ref=rss",
+      "published": "2026-12-13T04:40:00+09:00",
+      "tags": [],
+      "event": "bundesliga-gladbach-frankfurt-draw",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Gazastreifen: Fötus aus Bauch von getöteter Mutter gerettet",
+      "title_ko": "가자지구: 숨진 산모 배 속 태아 구조",
+      "summary_ko": "의료진이 숨진 임신부의 배에서 태아를 꺼내 소생시켰으며 신생아는 위독한 상태다.",
+      "url": "https://www.spiegel.de/ausland/gazastreifen-foetus-aus-bauch-von-getoeteter-mutter-gerettet-a-8bdd5b0a-c859-4aab-afdd-05d7a0c2a52c#ref=rss",
+      "published": "2026-12-13T04:24:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "gaza-baby-rescued-from-killed-mother",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Trumps G20-Einladungsliste sorgt für Ärger – Abendessen mit Xi geplant",
+      "title_ko": "트럼프의 G20 초청 명단 논란 — 시진핑과 만찬 계획",
+      "summary_ko": "마이애미 G20 정상회의를 앞두고 푸틴은 초청되고 젤렌스키는 제외된 트럼프의 초청 방침이 비판받고 있다. 시진핑은 특별 대우를 받는다.",
+      "url": "https://www.spiegel.de/ausland/trumps-g20-einladungsliste-sorgt-fuer-aerger-abendessen-mit-xi-geplant-a-86d32a22-204b-403a-a3e1-c0f627bfd5ce#ref=rss",
+      "published": "2026-12-13T04:17:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "g20-miami-trump-invitations-xi-dinner",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Ron Prosor: Israels Botschafter in Deutschland wird in die USA befördert",
+      "title_ko": "론 프로소르: 주독 이스라엘 대사, 주미 대사로 승진",
+      "summary_ko": "독일에 우호적이면서도 비판을 아끼지 않았던 론 프로소르 대사가 미국으로 파견된다.",
+      "url": "https://www.spiegel.de/ausland/ron-prosor-israels-botschafter-in-deutschland-wird-in-die-usa-befoerdert-a-c17cf057-b6d2-45c5-a55c-2ab6a613ab88#ref=rss",
+      "published": "2026-12-13T04:04:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "prosor-named-israel-ambassador-to-us",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "AfD und Rechtsextremismus: Wie Polen auf Deutschland und Sachsen-Anhalt blickt",
+      "title_ko": "AfD와 극우: 폴란드는 독일과 작센안할트를 어떻게 보나",
+      "summary_ko": "폴란드는 오래 독일을 본받으려 했으나 이제는 동정의 시선으로 본다고 슈피겔 동유럽 전문가 얀 풀이 말했다. AfD 부상은 뿌리 깊은 불신을 일깨운다.",
+      "url": "https://www.spiegel.de/ausland/afd-und-rechtsextremismus-wie-polen-auf-deutschland-und-sachsen-anhalt-blickt-a-619aa40f-ed7d-4d6b-bb37-ebf407ae84a7#ref=rss",
+      "published": "2026-12-13T03:57:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "afd-rise-poland-view",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Hannover: Baby-Ausstellung von Ei Arakawa-Nash – Was denken Sie so über Leihmütter?",
+      "title_ko": "하노버: 아라카와-내쉬의 아기 전시 — 대리모를 어떻게 생각하나",
+      "summary_ko": "베네치아 비엔날레에서 관객이 아기 인형을 돌보게 했던 작가 아라카와-내쉬의 작품이 독일에 온다.",
+      "url": "https://www.spiegel.de/kultur/hannover-baby-ausstellung-von-ei-arakawa-nash-was-denken-sie-so-ueber-leihmuetter-a-c66a1bb2-e09f-494a-b021-da1bef5ecbb7#ref=rss",
+      "published": "2026-12-13T03:56:00+09:00",
+      "tags": [],
+      "event": "arakawa-nash-baby-exhibition",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Linker Bürgermeister: „Glücklich wie ein Jude in Sarcelles“, das ist vorbei",
+      "title_ko": "\"사르셀의 유대인처럼 행복하다\"는 옛말",
+      "summary_ko": "파리 북쪽 소도시 사르셀에서 유대인·무슬림·기독교인의 공존은 오래전 끝났고 유대인들의 불안이 커지고 있다.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/sarcelles-wie-eine-juedische-gemeinde-in-frankreich-um-ihre-zukunft-fuerchtet-201270513.html",
+      "published": "2026-12-13T05:57:04+09:00",
+      "tags": [],
+      "event": "sarcelles-jewish-community-fear",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "2:2 im Abendspiel: Der befreiende Jubelschrei bleibt aus",
+      "title_ko": "2:2 저녁 경기: 해방의 환호는 없었다",
+      "summary_ko": "글라트바흐는 더 이상 위기 축구를 하지 않지만 두 번의 리드를 놓쳐 강한 프랑크푸르트와 함께 아쉬움을 삼켰다.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/borussia-moenchengladbach-und-eintracht-frankfurt-mit-remis-in-bundesliga-201720319.html",
+      "published": "2026-12-13T05:46:00+09:00",
+      "tags": [],
+      "event": "bundesliga-gladbach-frankfurt-draw",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "In Beaver Creek: Deutsche Abfahrerinnen wieder mit Rückstand auf Podestplätze",
+      "title_ko": "비버크리크: 독일 여자 활강 선수들 또 시상대 밖",
+      "summary_ko": "엠마 아이허와 키라 바이들레-빙켈만이 알파인 월드컵 두 번째 활강에서도 시상대 경쟁에 끼지 못했다. 마지막 시즌의 오스트리아 선수가 정상을 지켰다.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/emma-aicher-wird-beim-ski-abfahrtsrennen-in-beaver-creek-siebte-201770492.html",
+      "published": "2026-12-13T05:19:03+09:00",
+      "tags": [],
+      "event": "ski-alpine-beaver-creek-downhill",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Rap in Frankfurt: Wenn Jugendliche ihren Schmerz besingen",
+      "title_ko": "프랑크푸르트 랩 프로젝트: 청소년들이 아픔을 노래하다",
+      "summary_ko": "프랑크푸르트 공연에서 젊은 신인 래퍼들의 무대를 소개한다.",
+      "url": "https://www.faz.net/aktuell/rhein-main/kultur/rap-projekt-in-frankfurt-wenn-jugendliche-ihren-schmerz-in-musik-verwandeln-accg-201752025.html",
+      "published": "2026-12-13T05:00:00+09:00",
+      "tags": [],
+      "event": "frankfurt-youth-rap-project",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "NBA-Coach Iisalo: Basketball mit einer Prise extra scharf",
+      "title_ko": "NBA 감독 이살로: 매운맛 농구",
+      "summary_ko": "전 분데스리가 감독 투오마스 이살로가 멤피스 그리즐리스를 리그에서 가장 거칠고 저비용인 팀 중 하나로 이끌고 있다.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/nba-team-memphis-grizzlies-spielt-dank-thomas-iisalo-extra-scharf-201760859.html",
+      "published": "2026-12-13T03:57:03+09:00",
+      "tags": [],
+      "event": "nba-iisalo-grizzlies",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Die Macht der Superreichen: Was Luther Techmilliardären sagen würde",
+      "title_ko": "초부유층의 권력: 루터라면 테크 억만장자에게 뭐라 할까",
+      "summary_ko": "기부의 가장 유명한 옹호자 워런 버핏이 사망했다. 그의 '기빙 플레지'는 초부유층이 돈과 이별하기 얼마나 어려운지도 보여준다는 논평.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/was-martin-luther-tech-milliardaeren-ueber-reichtum-und-macht-sagen-wuerde-201753892.html",
+      "published": "2026-12-13T03:50:37+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "superrich-giving-luther-essay",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "USA unter Trump: Trump will Xi nach G-20-Gipfel zu Abendessen empfangen",
+      "title_ko": "트럼프 치하 미국: 트럼프, G20 후 시진핑 만찬 초청 예정",
+      "summary_ko": "미국 정치 라이브티커. 트럼프가 한국과의 군사훈련을 축소한다는 내용도 담겼다.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-praesident-will-xi-nach-g-20-gipfel-zu-abendessen-empfangen-i-faz-19444916.html",
+      "published": "2026-12-13T03:43:22+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "g20-miami-trump-invitations-xi-dinner",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Liveblog Nahost: Botschafter Ron Prosor wechselt von Deutschland in die USA",
+      "title_ko": "중동 라이브블로그: 론 프로소르 대사, 독일에서 미국으로",
+      "summary_ko": "아이젠코트 \"프로소르가 미국과의 파트너십 강화할 것\" / 이스라엘 새 총리, 타협 없는 방어 천명 / 정부, 정착민 폭력에 강경 대응 방침 (라이브블로그 요약).",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-botschafter-ron-prosor-wechselt-von-deutschland-in-die-usa-faz-200583539.html",
+      "published": "2026-12-13T03:20:40+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "prosor-named-israel-ambassador-to-us",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Bundesliga: Wieder strauchelt Gladbach in der Schlussphase",
+      "title_ko": "분데스리가: 글라트바흐 또 막판에 휘청",
+      "summary_ko": "경기 전 팬들이 팀에 거친 말을 쏟아냈지만 프랑크푸르트전 2:2로 기대한 반전은 없었다.",
+      "url": "https://www.sueddeutsche.de/sport/bundesliga-gladbach-frankfurt-tabelle-tore-li.3595237",
+      "published": "2026-12-13T04:56:14+09:00",
+      "tags": [],
+      "event": "bundesliga-gladbach-frankfurt-draw",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Serbien: Elf Tote und fast 1800 Verletzte bei Explosion in Munitionsfabrik",
+      "title_ko": "세르비아: 탄약공장 폭발로 11명 사망·약 1,800명 부상",
+      "summary_ko": "사망자 여러 명과 대규모 부상자가 발생했다. 브라티슬라브 가시치 국방장관은 사보타주 가능성을 배제하지 않았다.",
+      "url": "https://www.sueddeutsche.de/politik/explosion-sprengstofffabrik-belgrad-serbien-prva-iskra-li.3595143",
+      "published": "2026-12-13T02:26:21+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "serbia-baric-munitions-explosion",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Bundesliga: Dortmund siegt absurd effizient",
+      "title_ko": "분데스리가: 도르트문트, 극강의 효율로 승리",
+      "summary_ko": "도르트문트가 아우크스부르크를 4:2로 꺾고 선두를 지켰다. 쾰른은 라이프치히를 완파했고 엘버스베르크는 유럽대항전 진출권에 근접했다.",
+      "url": "https://www.sueddeutsche.de/sport/bundesliga-spieltag-bvb-stuttgart-tore-tabelle-li.3595189",
+      "published": "2026-12-13T01:45:55+09:00",
+      "tags": [],
+      "event": "bundesliga-dortmund-augsburg",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Demonstrationen in München: „Die AfD geht gar nicht“",
+      "title_ko": "뮌헨 시위: \"AfD는 절대 안 돼\"",
+      "summary_ko": "혹한 속 수천 명이 거리로 나와 AfD와 파시즘에 반대하며 평화적으로 시위했다.",
+      "url": "https://www.sueddeutsche.de/muenchen/muenchen-demo-zeit-zum-handeln-pruef-demo-gen-z-regelt-geschwister-scholl-platz-koenigsplatz-li.3594180",
+      "published": "2026-12-13T01:45:00+09:00",
+      "tags": [],
+      "event": "afd-protests-after-siegmund-election",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Kein ICE mehr in Garmisch-Partenkirchen: Letzte Abfahrt aus dem Urlaubsort",
+      "title_ko": "가르미슈-파르텐키르헨에 더는 ICE 안 선다: 휴양지 마지막 출발",
+      "summary_ko": "최근 주말에만 정차하던 ICE가 이제 완전히 끊겼다. 관광업계는 위상 손실을 아쉬워한다.",
+      "url": "https://www.sueddeutsche.de/bayern/garmisch-partenkirchen-ice-deutsche-bahn-glosse-2026-li.3594620",
+      "published": "2026-12-13T00:58:08+09:00",
+      "tags": [],
+      "event": "garmisch-ice-service-ends",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Belgien: Haushalt gescheitert – Regierung tritt zurück",
+      "title_ko": "벨기에: 예산 실패 — 정부 총사퇴",
+      "summary_ko": "연정 구성부터 어려웠던 5개 정당이 수개월간 예산에 합의하지 못해 총리와 국왕이 결단을 내렸다.",
+      "url": "https://www.sueddeutsche.de/politik/belgien-regierung-ruecktritt-li.3595190",
+      "published": "2026-12-13T00:38:17+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "belgium-government-resigns-budget",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Bundesweite Proteste: Dutzende Demos gegen die AfD und für die Prüfung eines Verbotsverfahrens",
+      "title_ko": "전국 시위: AfD 반대·금지 절차 심사 촉구 시위 수십 건",
+      "summary_ko": "지크문트 선출 후 수십 개 도시에서 수천 명이 부분적으로 극우인 이 정당에 반대하고 민주주의를 지지하며 시위했다.",
+      "url": "https://www.sueddeutsche.de/politik/afd-proteste-ulrich-siegmund-sachsen-anhalt-verbotsverfahren-li.3595171",
+      "published": "2026-12-13T00:26:40+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-protests-after-siegmund-election",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Serbien: Explosionen in Munitionsfabrik: Mindestens elf Tote und 1600 Verletzte",
+      "title_ko": "세르비아 탄약공장 폭발: 최소 11명 사망·1,600명 부상",
+      "summary_ko": "베오그라드 인근 시설 폭발음이 수 km 밖까지 들렸고 주변 주택이 불탔다. 보도에 따르면 국방장관은 사보타주를 배제하지 않았다.",
+      "url": "https://www.sueddeutsche.de/panorama/serbien-explosion-munitionsfabrik-baric-verletzte-tote-li.3595094",
+      "published": "2026-12-12T22:39:37+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "serbia-baric-munitions-explosion",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Fußball-Bundesliga: Matthäus über Streit mit Undav: Reagiert wie «kleines Kind»",
+      "title_ko": "분데스리가: 마테우스, 운다브와의 설전에 \"어린애처럼 반응\"",
+      "summary_ko": "마테우스가 운다브와의 설전에 대해 그가 어린애처럼 반응한다고 말했다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/12/matthaeus-ueber-streit-mit-undav-reagiert-wie-kleines-kind",
+      "published": "2026-12-13T05:55:27+09:00",
+      "tags": [],
+      "event": "matthaeus-undav-dispute",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Feuerwehreinsatz: Lastwagen mit Feuerwerkskörpern brennt in Bremen",
+      "title_ko": "브레멘서 불꽃놀이 화약 실은 트럭 화재",
+      "summary_ko": "브레멘에서 불꽃놀이 화약을 실은 트럭에 불이 나 소방대가 출동했다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/12/lastwagen-mit-feuerwerkskoerpern-brennt-in-bremen",
+      "published": "2026-12-13T05:37:08+09:00",
+      "tags": [],
+      "event": "bremen-fireworks-truck-fire",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Proteste in Tel Aviv: Tausende protestieren für und gegen neue Regierung in Israel",
+      "title_ko": "텔아비브 시위: 이스라엘 새 정부 찬반 수천 명 시위",
+      "summary_ko": "텔아비브에서 아이젠코트 신임 총리 지지자와 네타냐후 전 총리 지지자들이 시위했다. 경찰청장은 폭력 자제를 촉구했다.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu-regierung-israel-gxe",
+      "published": "2026-12-13T05:30:23+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-tel-aviv-protests-new-government",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Demo in Bremen: Protest gegen Wahl in Sachsen-Anhalt vorzeitig beendet",
+      "title_ko": "브레멘 시위: 작센안할트 선거 항의 시위 조기 종료",
+      "summary_ko": "브레멘에서 작센안할트(주총리) 선출에 항의하는 시위가 예정보다 일찍 끝났다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/12/protest-gegen-wahl-in-sachsen-anhalt-vorzeitig-beendet",
+      "published": "2026-12-13T05:25:02+09:00",
+      "tags": [],
+      "event": "afd-protests-after-siegmund-election",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Suche nach neuer SPD-Führung: Mehrere SPD-OBs wollen Burkhard Jung als SPD-Co-Vorsitzenden",
+      "title_ko": "SPD 새 지도부 물색: SPD 시장 여럿, 부르크하르트 융 공동대표 추대",
+      "summary_ko": "여러 SPD 시장들이 부르크하르트 융을 SPD 공동대표로 원한다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/12/mehrere-spd-obs-wollen-burkhard-jung-als-spd-co-vorsitzenden",
+      "published": "2026-12-13T05:20:17+09:00",
+      "tags": [],
+      "event": "spd-co-leadership-race",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Machtwechsel in Israel: Demonstrationen für und gegen neue Regierung in Israel",
+      "title_ko": "이스라엘 정권 교체: 새 정부 찬반 시위",
+      "summary_ko": "이스라엘에서 새 정부를 지지·반대하는 시위가 열렸다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/12/demonstrationen-fuer-und-gegen-neue-regierung-in-israel",
+      "published": "2026-12-13T05:18:55+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-tel-aviv-protests-new-government",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Demonstrationen gegen die AfD: Es braucht neue Formen des Protests? Erst mal braucht es diesen hier",
+      "title_ko": "AfD 반대 시위: 새로운 형태의 시위가 필요? 우선 이 시위부터 필요하다(논평)",
+      "summary_ko": "이번 주말 아무도 AfD 반대 시위에 나서지 않았다면 민주주의에 어떤 신호가 됐을지 묻는 논평.",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/demonstrationen-berlin-afd-siegmund-banaszak-neubauer",
+      "published": "2026-12-13T05:14:46+09:00",
+      "tags": [],
+      "event": "afd-protests-after-siegmund-election",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Mann festgenommen: Polizeieinsatz nach mutmaßlichem Schuss in Restaurant",
+      "title_ko": "식당 내 총격 추정 사건으로 경찰 출동, 남성 체포",
+      "summary_ko": "식당에서 총격으로 추정되는 사건이 발생해 경찰이 출동했고 한 남성이 체포됐다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/12/polizeieinsatz-nach-mutmasslichem-schuss-in-restaurant",
+      "published": "2026-12-13T05:11:09+09:00",
+      "tags": [],
+      "event": "restaurant-shot-police-arrest",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "bundesliga-gladbach-frankfurt-draw",
+      "title_ko": "묀헨글라트바흐, 프랑크푸르트 상대 홈 승리 놓쳐",
+      "sources": [
+        "ZDF heute",
+        "n-tv",
+        "WELT",
+        "Der Spiegel",
+        "FAZ",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 6
+    },
+    {
+      "event": "serbia-baric-munitions-explosion",
+      "title_ko": "세르비아 폭약 공장에서 대형 연쇄 폭발",
+      "sources": [
+        "ARD Tagesschau",
+        "ZDF heute",
+        "Deutsche Welle",
+        "Handelsblatt",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 9
+    },
+    {
+      "event": "afd-protests-after-siegmund-election",
+      "title_ko": "전국 집회에서 수만 명이 AfD 반대 의사 표시",
+      "sources": [
+        "ARD Tagesschau",
+        "n-tv",
+        "Handelsblatt",
+        "Süddeutsche Zeitung",
+        "Die Zeit"
+      ],
+      "count": 8
+    },
+    {
+      "event": "spd-co-leadership-race",
+      "title_ko": "ARD 베를린 모리츠 뢰들, SPD 공동대표 인선 논의에 대해",
+      "sources": [
+        "ARD Tagesschau",
+        "n-tv",
+        "WELT",
+        "Die Zeit"
+      ],
+      "count": 4
+    },
+    {
+      "event": "cyberattacks-airlines-ukaea",
+      "title_ko": "여러 항공사가 사이버 사고의 표적이 돼",
+      "sources": [
+        "ARD Tagesschau",
+        "Deutsche Welle",
+        "Der Spiegel"
+      ],
+      "count": 3
+    },
+    {
+      "event": "prosor-named-israel-ambassador-to-us",
+      "title_ko": "론 프로소르, 주미 이스라엘 대사로 — 아이젠코트 \"미국과 관계 심화\"",
+      "sources": [
+        "WELT",
+        "Der Spiegel",
+        "FAZ"
+      ],
+      "count": 3
+    },
+    {
+      "event": "israel-tel-aviv-protests-new-government",
+      "title_ko": "'아랍인에게 죽음을' 구호: 네타냐후 지지층, 텔아비브 주요 도로 봉쇄",
+      "sources": [
+        "n-tv",
+        "Die Zeit"
+      ],
+      "count": 3
+    },
+    {
+      "event": "ukraine-holiday-ceasefire",
+      "title_ko": "트럼프 \"푸틴, 우크라이나전 한시적 휴전 두 차례에 동의\"",
+      "sources": [
+        "ARD Tagesschau",
+        "Deutsche Welle"
+      ],
+      "count": 2
+    },
+    {
+      "event": "matthaeus-undav-dispute",
+      "title_ko": "전·현직 선수 설전: 마테우스, '어린애' 운다브 재차 비판",
+      "sources": [
+        "n-tv",
+        "Die Zeit"
+      ],
+      "count": 2
+    },
+    {
+      "event": "gaza-baby-rescued-from-killed-mother",
+      "title_ko": "'태중에서 부상': 가자지구 숨진 임신부 배 속에서 아기 구조",
+      "sources": [
+        "n-tv",
+        "Der Spiegel"
+      ],
+      "count": 2
+    },
+    {
+      "event": "bundesliga-dortmund-augsburg",
+      "title_ko": "도르트문트, 사상 첫 기록 — \"아주 묘한 기분\"",
+      "sources": [
+        "WELT",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 2
+    },
+    {
+      "event": "belgium-government-resigns-budget",
+      "title_ko": "정부 위기: 예산 실패 — 벨기에 정부 총사퇴",
+      "sources": [
+        "Handelsblatt",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 2
+    },
+    {
+      "event": "g20-miami-trump-invitations-xi-dinner",
+      "title_ko": "트럼프의 G20 초청 명단 논란 — 시진핑과 만찬 계획",
+      "sources": [
+        "Der Spiegel",
+        "FAZ"
+      ],
+      "count": 2
+    },
+    {
+      "event": "tagesschau-100-sekunden-program",
+      "title_ko": "tagesschau 100초 뉴스",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "puigdemont-returns-to-spain",
+      "title_ko": "카탈루냐 분리주의 지도자 푸지데몬, 벨기에 망명 끝내고 스페인 귀국",
+      "sources": [
+        "ARD Tagesschau"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ukraine-war-liveblog",
+      "title_ko": "우크라이나 전쟁 최신 소식(라이브 블로그)",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "smart-stores-unmanned-retail",
+      "title_ko": "도시와 농촌에서 '스마트 스토어'가 제공하는 것",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "frankfurt-oder-slubice-bus-line",
+      "title_ko": "독일-폴란드 국경 버스 노선 폐지 위기",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "germany-prison-life-feature",
+      "title_ko": "독일 수감 생활: 교도소에서 노동은 특권",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "sudan-war-rsf",
+      "title_ko": "피란민·사망자, 교과 과정이 된 공습 — 수단 전쟁",
+      "sources": [
+        "ZDF heute"
+      ],
+      "count": 1
+    },
+    {
+      "event": "us-government-shutdown-averted",
+      "title_ko": "미국, 셧다운 가까스로 모면",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "iran-repression-gholian-interview",
+      "title_ko": "이란: 세피데 골리안이 말하는 국가 폭력과 탄압",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "germany-organ-donation-rules",
+      "title_ko": "장기기증: 독일은 왜 잠재 기증자를 배제하나",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "count": 1
+    },
+    {
+      "event": "premier-league-liverpool-city-stumble",
+      "title_ko": "맨시티도 주춤: 비르츠와 리버풀, 또 타격",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "outdoor-christmas-lights-safety",
+      "title_ko": "야외 전구 장식: 반드시 주의할 점",
+      "sources": [
+        "n-tv"
+      ],
+      "count": 1
+    },
+    {
+      "event": "til-schweiger-restaurant-loss",
+      "title_ko": "\"그 돈 지금 있었으면\" — 틸 슈바이거, 식당으로 800만 유로 손실",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ski-alpine-haugan-crash",
+      "title_ko": "큰 부상 — 스키 스타, 수 분간 설원에서 치료",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "wadephul-ukraine-winter-warning",
+      "title_ko": "바데풀 \"러시아군 손실 막대\" — 러시아군에도 '혹독한 겨울' 경고",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "opinion-minority-governments",
+      "title_ko": "안정적 소수 정부는 환상이다(논평)",
+      "sources": [
+        "WELT"
+      ],
+      "count": 1
+    },
+    {
+      "event": "tech-billionaires-ideology-feature",
+      "title_ko": "기술: \"틸을 더 넓게 봐야\" — 왜 테크 거물들은 종말을 믿나",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "rose-bikes-growth",
+      "title_ko": "전통 브랜드: 자전거 시장 위축 속 로즈 바이크는 왜 성장하나",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "handelsblatt-photo-gallery-section",
+      "title_ko": "세계의 사진: 블릭팡",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "afd-rise-analysis-mueller",
+      "title_ko": "\"AfD의 성공은 다른 이들이 실패했기에 가능했다\"",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "eu-ets-reform-italy-blocks",
+      "title_ko": "유럽: 이탈리아, EU 배출권거래제 개편 저지",
+      "sources": [
+        "Handelsblatt"
+      ],
+      "count": 1
+    },
+    {
+      "event": "oliver-wnuk-interview",
+      "title_ko": "올리버 브누크: \"성탄절은 자주 실망스럽다\"",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "afd-rise-poland-view",
+      "title_ko": "AfD와 극우: 폴란드는 독일과 작센안할트를 어떻게 보나",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "arakawa-nash-baby-exhibition",
+      "title_ko": "하노버: 아라카와-내쉬의 아기 전시 — 대리모를 어떻게 생각하나",
+      "sources": [
+        "Der Spiegel"
+      ],
+      "count": 1
+    },
+    {
+      "event": "sarcelles-jewish-community-fear",
+      "title_ko": "\"사르셀의 유대인처럼 행복하다\"는 옛말",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "ski-alpine-beaver-creek-downhill",
+      "title_ko": "비버크리크: 독일 여자 활강 선수들 또 시상대 밖",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "frankfurt-youth-rap-project",
+      "title_ko": "프랑크푸르트 랩 프로젝트: 청소년들이 아픔을 노래하다",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "nba-iisalo-grizzlies",
+      "title_ko": "NBA 감독 이살로: 매운맛 농구",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "superrich-giving-luther-essay",
+      "title_ko": "초부유층의 권력: 루터라면 테크 억만장자에게 뭐라 할까",
+      "sources": [
+        "FAZ"
+      ],
+      "count": 1
+    },
+    {
+      "event": "garmisch-ice-service-ends",
+      "title_ko": "가르미슈-파르텐키르헨에 더는 ICE 안 선다: 휴양지 마지막 출발",
+      "sources": [
+        "Süddeutsche Zeitung"
+      ],
+      "count": 1
+    },
+    {
+      "event": "bremen-fireworks-truck-fire",
+      "title_ko": "브레멘서 불꽃놀이 화약 실은 트럭 화재",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    },
+    {
+      "event": "restaurant-shot-police-arrest",
+      "title_ko": "식당 내 총격 추정 사건으로 경찰 출동, 남성 체포",
+      "sources": [
+        "Die Zeit"
+      ],
+      "count": 1
+    }
+  ],
+  "unavailable_sources": []
+}
