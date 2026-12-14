@@ -1,11 +1,15 @@
 {
   "us": {
-    "headlines": 88,
-    "unavailable": []
+    "headlines": 80,
+    "unavailable": [
+      "AP"
+    ]
   },
   "kr": {
-    "headlines": 112,
-    "unavailable": []
+    "headlines": 104,
+    "unavailable": [
+      "YTN"
+    ]
   },
   "jp": {
     "headlines": 96,
@@ -18,7 +22,7 @@
     "unavailable": []
   },
   "uk": {
-    "headlines": 88,
+    "headlines": 85,
     "unavailable": []
   },
   "fr": {
@@ -26,9 +30,9 @@
     "unavailable": []
   },
   "il": {
-    "headlines": 49,
+    "headlines": 41,
     "unavailable": [
-      "N12 (Channel 12)"
+      "Times of Israel"
     ]
   },
   "ru": {
