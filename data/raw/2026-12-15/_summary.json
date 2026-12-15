@@ -8,8 +8,9 @@
     "unavailable": []
   },
   "jp": {
-    "headlines": 96,
+    "headlines": 88,
     "unavailable": [
+      "テレビ朝日",
       "Nikkei Asia"
     ]
   },
@@ -18,25 +19,30 @@
     "unavailable": []
   },
   "uk": {
-    "headlines": 84,
-    "unavailable": []
+    "headlines": 77,
+    "unavailable": [
+      "The Times"
+    ]
   },
   "fr": {
     "headlines": 64,
     "unavailable": []
   },
   "il": {
-    "headlines": 49,
+    "headlines": 41,
     "unavailable": [
-      "Kan (KAN News)"
+      "Kan (KAN News)",
+      "Times of Israel"
     ]
   },
   "ru": {
-    "headlines": 72,
-    "unavailable": []
+    "headlines": 64,
+    "unavailable": [
+      "Channel One (1tv)"
+    ]
   },
   "cn": {
-    "headlines": 48,
+    "headlines": 42,
     "unavailable": [
       "Global Times",
       "Caixin"
