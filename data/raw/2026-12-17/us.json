@@ -1,0 +1,801 @@
+{
+  "team": "us",
+  "team_name_ko": "미국팀",
+  "collected_at": "2026-12-17T06:12:45.270089+09:00",
+  "headlines": [
+    {
+      "source": "CNN",
+      "title_original": "19 editor- and expert-recommended small life upgrades to make your 2027 easier",
+      "summary_original": "19 editor- and expert-recommended small life upgrades to make your 2027 easier CNN",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWENvU0EwZzhXa3NNNEJXM0g1UTByaGVhY1Q4QThNTk52WUQ3RE42cXl2ZmNFUkJub0VjY0hxLVVpLV9VeExVMUF6eU9ETDZLX3RDRXVuRnhvc0lNUjZUY3FwMHJDTWF0aHRwZ1laU1l6ODljMHR1ZzVUREJfd1JZRmJDa1RmSDNoblVmRA?oc=5",
+      "published": "2026-12-17T06:02:21+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "Prosecutors question Maduro raid soldier accused of misusing classified info to make $400,000 on Polymarket",
+      "summary_original": "Prosecutors question Maduro raid soldier accused of misusing classified info to make $400,000 on Polymarket CNN",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUFacFdjNFVPSVludGxpN2I5ZjItWG5kdHJsU2Y4djZ4enk5QmRuZWdERkRPcTFVM1I3UFFSVE05S3ZORUJtdXJzLWcwUFBiQ01GRC1WeUMzbnZ2WUV1aTZTR09zbzZxTUlhN0Z0QjZGQzY1MFEySFlsTldHWHFFQWFEcEgxVURGUTFlYnNUVm9JaHFzclotd2FDY2pqUWd3WG5QcFd3MkJadw?oc=5",
+      "published": "2026-12-17T04:41:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "South Korean president shows off drawing from Italian PM’s daughter",
+      "summary_original": "South Korean president shows off drawing from Italian PM’s daughter CNN",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjFBV3EzVDdxT3FJd3F1SXV3dXFjaTl0M1luTk1zdlRKSS1lekxSejdncmw3Y1Z3Q1MyakhQdUkxRE9BWHJzQUI5VmdiZkp6YXpIOXVjb1E5U0t3REtQX215MC0yOFpOOElLRURoVExrR3JrOVJVS1VCamJzRFg5dkYxVHhxc0NuN0x4Z0NnM3g2b1ctRkNIMTgtUkJXdU9lWU82bTZEd3RleTMxVkNyR3RmWDhDS1JkTHc?oc=5",
+      "published": "2026-12-17T04:18:37+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "Rahm Emanuel responds to President Trump saying he’s ‘neutral’ on the war between Russia and Ukraine",
+      "summary_original": "Rahm Emanuel responds to President Trump saying he’s ‘neutral’ on the war between Russia and Ukraine CNN",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUy1JLW5kX01ZdTBoNlU1NjZobnFESGVoaFRHQlpmTFYweUVVMmFyWk5NbERGc0xXTWtUcWlHNjV4UHQ3cFdndlVHN0xnbzhEaVBEdFZleXJtU2NlenlJYUdTX3VQQXNaMUdDZ3N5ajlYcnlNOWlZalZIOTcxdUY3cFlrdngxSklrT1Jwem5wd1lISm1ZLTVOSWg0emZnemZlRVQyZFpsb1Mza2todUxab2tSVlVnSFNabmhEcUItNXdZaFhHbFY2aU1B?oc=5",
+      "published": "2026-12-17T03:34:02+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "‘Sucking up to Putin only gives Ukrainians more pain,’ warns Sen. Chris Van Hollen",
+      "summary_original": "‘Sucking up to Putin only gives Ukrainians more pain,’ warns Sen. Chris Van Hollen CNN",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1VUTy1nS29pVVRUNjdnVnlkVk1zQlcybkwyQWQ3YWZ2NWd1RlFraDFrcjJ3cUg4bjhwUGlqYk5nWGxNREhmaFg1aDVKSzBZT2FyUWdUcFdNcW4tZnhUYlM2dGJrTmc2T3p2NkhzUmRtbWpUdk8yUlowQkxkT1ZBQ0RxSnlXQ0xOUGRJSjFueFB0ZUk?oc=5",
+      "published": "2026-12-17T03:25:52+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "Trump’s angry comments about corruption betray a major GOP problem",
+      "summary_original": "Trump’s angry comments about corruption betray a major GOP problem CNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGt6X1RQRUw4S2FfUERVZGV4TzVNUFJ4Smk2R2FzZ3paME1aQUx0Nk5jZUc0NUpEWkw4QkRFWE0zYm51MG1sQkE4OU11UnUxTUlDZnZpRXFMVkF1WGFjeVJfRm5Damg3MnBBRWRUeVpFVFMzMDdmTVFUNFJGdTNNdXdPRGg?oc=5",
+      "published": "2026-12-17T03:19:38+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "Bucky Irving’s future unclear after social media posts indicate possible shocking retirement",
+      "summary_original": "Bucky Irving’s future unclear after social media posts indicate possible shocking retirement CNN",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FRWV1eURPdFdwNmZueFhrSk1IeFVSNkJaclExTjRhLUFsa200YURQcFZzVkI4TDdvRDRPMmFadEhnYktHNlBHdGM0SlBOZmpSemYwcFZyanRLMVhZUVZGbjBpM0g3Q0YtZVNWaVlwUkY4THBLZ3p5S0xB?oc=5",
+      "published": "2026-12-17T03:07:53+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "Border Patrol Agent Charged in Alex Pretti Killing",
+      "summary_original": "Border Patrol Agent Charged in Alex Pretti Killing CNN",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDJVcktFN1FFaUtvV1FTWC1EUngtcUw4R2N5b0Z2endWZGhxY0VkMERKWExjSEFRVE1OczRWVUx1YjBjWE95QnZjeHNXQjQ1d1RvWXBQWmNORFFxc2I5dEU3d29JelpyeGcyZWxVYzlVaEl3Nm93RmhWbENmUDlFV0M3UDNydVNLVWlyNUpFVkF5c1RMdzZwcng3c1h3Ulp4NThr?oc=5",
+      "published": "2026-12-17T02:38:56+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Best gifts for country music fans: Vinyl, band tees, concert tickets and more, starting at $15",
+      "summary_original": "Gift ideas for country music fans include Kenny Chesney's memoir, Chris Stapleton's \"Traveller\" vinyl and a Dolly Parton perfume for daily wear.",
+      "url": "https://www.foxnews.com/deals/gifts-for-country-music-fans",
+      "published": "2026-12-17T06:02:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Lexie Hull had such a good time on her bikini-filled honeymoon she's already thinking about a return trip",
+      "summary_original": "Indiana Fever guard Lexie Hull kicked off her Cabo San Lucas honeymoon with bikini backflips off a boat after tying the knot with Will Matthiessen.",
+      "url": "https://www.foxnews.com/outkick-sports/lexie-hull-bikini-filled-honeymoon-return-trip",
+      "published": "2026-12-17T05:59:34+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "MIKE DAVIS: Chuck Grassley reaches 300 judicial confirmations under Trump as Senate races to finish",
+      "summary_original": "Chuck Grassley notched the 300th judicial confirmation under Donald Trump, and Senate Republicans must confirm all remaining nominees before time runs out.",
+      "url": "https://www.foxnews.com/opinion/mike-davis-chuck-grassley-reaches-300-judicial-confirmations-trump-senate-races-finish",
+      "published": "2026-12-17T05:50:53+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Fans in awe of the field conditions for tonight's San Juan bowl, WNBA's Lexie Hull hits beach, Livvy goes off!",
+      "summary_original": "Middle Hump Day of December brings the TransPerfect San Juan Bowl to Hiram Bithorn Stadium, with a field so bad you'll think it's fake. It is not.",
+      "url": "https://www.foxnews.com/outkick-sports/fans-awe-field-conditions-tonight-san-juan-bowl-wnba-lexie-hull-hits-beach-livvy",
+      "published": "2026-12-17T05:44:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Cam Newton continues to shade Brock Purdy, says Shedeur Sanders has more upside than the Pro Bowler",
+      "summary_original": "Cam Newton claimed the San Francisco 49ers would still be 12-1 with Mac Jones or Shedeur Sanders, disputing Brock Purdy's MVP front-runner status.",
+      "url": "https://www.foxnews.com/outkick-sports/cam-newton-continues-shade-brock-purdy-says-shedeur-sanders-more-upside-pro-bowler",
+      "published": "2026-12-17T05:43:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Massive fire erupts at Texas chemical plant, prompting shelter-in-place activation",
+      "summary_original": "Flames and black smoke rose from the LyondellBasell Channelview facility near Houston Wednesday, triggering a Harris County shelter-in-place activation.",
+      "url": "https://www.foxnews.com/us/massive-fire-erupts-texas-chemical-plant-prompting-shelter-in-place-advisory",
+      "published": "2026-12-17T05:39:26+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Transgender activists target HBO 'Harry Potter' series premiere over JK Rowling's views",
+      "summary_original": "Protesters targeted the premiere of the new \"Harry Potter\" series over its author's statements, but J.K Rowling herself did not attend the event.",
+      "url": "https://www.foxnews.com/media/transgender-activists-target-hbo-harry-potter-series-premiere-over-jk-rowlings-views",
+      "published": "2026-12-17T05:37:50+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Turn your ceiling into a starry night with the galaxy projector thousands are buying",
+      "summary_original": "Transform your ceiling into a galaxy with the Hodans Northern Galaxy light projector, now $36. It has 33 lighting modes and a Bluetooth speaker.",
+      "url": "https://www.foxnews.com/deals/galaxy-projector-deal",
+      "published": "2026-12-17T05:31:53+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "New Epstein files bill set to become law, despite Trump inaction",
+      "summary_original": "The newly passed Epstein Files Transparency Act II is set to become law at midnight on Thursday, even if President Donald Trump declines to sign the legislation.",
+      "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+      "published": "2026-12-17T05:57:44+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "House ethics panel recommends censure or $600,000 fine for Rep. Henry Cuellar over ‘impermissible gifts’",
+      "summary_original": "An investigative group within the House Ethics Committee recommended that Rep.",
+      "url": "https://www.nbcnews.com/politics/congress/house-ethics-panel-recommends-censure-fine-henry-cuellar-rcna615007",
+      "published": "2026-12-17T05:44:27+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "21+ great gift card deals on Amazon from Regal, H&M, Bath & Body Works and more",
+      "summary_original": "Save on gift cards at Amazon from brands like Regal, H&M, Bath & Body Works and Buffalo Wild Wings, all of which make great stocking stuffers.",
+      "url": "https://www.nbcnews.com/select/shopping/gift-card-sale-amazon-2026-rcna615023",
+      "published": "2026-12-17T05:30:18+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "Florida carjacker said he was so drunk he thought he was still playing ‘GTA VI,’ police say",
+      "summary_original": "A drunken Florida man was caught by police allegedly attempting to carjack another person’s vehicle and later told authorities that he was doing so in an effort to re-enact “Grand Theft Auto VI.”",
+      "url": "https://www.nbcnews.com/news/us-news/florida-carjacker-said-was-drunk-thought-was-still-playing-gta-vi-poli-rcna615000",
+      "published": "2026-12-17T05:18:44+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "Florida carjacker said he was so drunk he thought he was still playing ‘GTA VI,’ police say",
+      "summary_original": "A drunken Florida man was caught by police allegedly attempting to carjack another person’s vehicle and later told authorities that he was doing so in an effort to re-enact “Grand Theft Auto VI.”",
+      "url": "https://www.nbcnews.com/news/us-news/florida-carjacker-said-was-drunk-thought-was-still-playing-gta-vi-poli-rcna615000",
+      "published": "2026-12-17T05:18:44+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "Fed’s bank regulator says preventing AI cyber attacks is ‘top of our focus’",
+      "summary_original": "Federal Reserve regulator Michelle Bowman said combatting AI-driven cyberattacks is now one of the central bank’s top issues.",
+      "url": "https://www.nbcnews.com/business/economy/fed-bowman-preventing-ai-cyber-attacks-top-focus-rcna614908",
+      "published": "2026-12-17T04:45:23+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says",
+      "summary_original": "Loved ones of a San Francisco educator who was fatally shot by an off-duty law enforcement officer during a road rage confrontation acknowledged Tuesday that she struggled with her mental health — but insisted that what she needed was someone “to de-escalate the situation” and “not kill her. “ San Francisco police released dashcam video from the car of Olivia Kim Quinn, 50, who was killed by a sin",
+      "url": "https://www.nbcnews.com/news/us-news/victim-road-rage-shooting-struggled-psychological-challenges-rcna614977",
+      "published": "2026-12-17T04:20:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says",
+      "summary_original": "Loved ones of a San Francisco educator who was fatally shot by an off-duty law enforcement officer during a road rage confrontation acknowledged Tuesday that she struggled with her mental health — but insisted that what she needed was someone “to de-escalate the situation” and “not kill her. “ San Francisco police released dashcam video from the car of Olivia Kim Quinn, 50, who was killed by a sin",
+      "url": "https://www.nbcnews.com/news/us-news/victim-road-rage-shooting-struggled-psychological-challenges-rcna614977",
+      "published": "2026-12-17T04:20:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "High-yield savings accounts: Best rates and top picks of December 2026",
+      "summary_original": "Today's high-yield savings accounts offer hefty returns on your deposits. Here's where your money belongs now.",
+      "url": "https://www.cbsnews.com/moneywatch/banking/best-high-yield-savings-account/",
+      "published": "2026-12-17T06:09:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Ethics panel finds Rep. Cuellar accepted \"impermissible gifts\"",
+      "summary_original": "A subcommittee recommended that the Texas Democrat be censured and fined more than $600,000.",
+      "url": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/",
+      "published": "2026-12-17T05:59:26+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "4 states sue AI companies to halt \"high-risk AI models\"",
+      "summary_original": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
+      "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+      "published": "2026-12-17T05:44:29+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "National Park Service will allow visitors to carry guns into public facilities",
+      "summary_original": "Gun owners can now legally carry their firearms into public facilities at national parks, as long as the parks are located in areas where state and local laws would allow it.",
+      "url": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/",
+      "published": "2026-12-17T05:20:57+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Momentum builds in Congress for new farm bill",
+      "summary_original": "Farmers may finally be getting a new farm bill this week as the Senate looks to take up legislation approved by the House last week. CBS News' Lana Zak reports.",
+      "url": "https://www.cbsnews.com/video/momentum-builds-in-congress-for-new-farm-bill/",
+      "published": "2026-12-17T05:11:52+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Woman fired over Charlie Kirk posts reaches $400,000 settlement",
+      "summary_original": "Pam Owens, 79, was among many people who lost their jobs or faced other backlash due to comments or posts they made in the wake of Kirk's death.",
+      "url": "https://www.cbsnews.com/news/tennessee-woman-fired-charlie-kirk-posts-settlement/",
+      "published": "2026-12-17T04:39:32+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "4 states sue AI companies to stop \"high-risk\" models",
+      "summary_original": "A bipartisan group of four state attorneys general sued Anthropic, OpenAI and others on Wednesday seeking to block development of \"high-risk\" AI models until they're verifiably safe. CBS News' Nicole Sganga reports.",
+      "url": "https://www.cbsnews.com/video/4-states-sue-ai-companies-to-block-out-of-control-models/",
+      "published": "2026-12-17T04:10:03+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Trump says he believes Putin wants to make a deal to end Ukraine war, Zelenskyy does not",
+      "summary_original": "President Trump on Tuesday said he believed Russian President Vladimir Putin wants to make a deal to end the war in Ukraine, but that he doesn't believe Ukrainian President Volodymyr Zelenskyy wants to make a deal. CBS News' Weijia Jiang reports.",
+      "url": "https://www.cbsnews.com/video/trump-says-putin-wants-to-make-a-deal-to-end-ukraine-war-zelenskyy-does-not/",
+      "published": "2026-12-17T03:58:58+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "NTSB details Learjet's deadly 50,000 feet per minute nosedive in Florida",
+      "summary_original": "The National Transportation Safety Board released a preliminary report on Wednesday on its investigation into a devastating Learjet crash in Florida.",
+      "url": "https://abcnews.com/US/ntsb-details-learjets-deadly-50000-feet-minute-nosedive/story?id=138969764",
+      "published": "2026-12-17T05:43:07+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "$200M in stolen Nvidia chips recovered in California, police say",
+      "summary_original": "Two men were arrested in connection with the alleged theft, police said.",
+      "url": "https://abcnews.com/US/200-million-nvidia-chips-recovered-california-police/story?id=138968436",
+      "published": "2026-12-17T04:50:14+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+      "summary_original": "Alaska authorities say they found no evidence that laws were broken as part of their criminal investigation surrounding the state’s U.S. Senate election",
+      "url": "https://abcnews.com/Politics/wireStory/alaska-officials-close-investigation-us-senate-race-find-138982429",
+      "published": "2026-12-17T04:07:25+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "Nvidia's Jensen Huang under investigation by NY attorney general: Sources",
+      "summary_original": "The investigation is civil, not criminal, the sources said.",
+      "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119",
+      "published": "2026-12-17T03:43:43+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "Soldier on trial for Polymarket bets concedes he received classified information",
+      "summary_original": "Gannon Van Dyke, on trial after betting on Polymarket about the operation that ousted Nicolas Maduro, conceded that he received classified information about the raid.",
+      "url": "https://abcnews.com/US/soldier-trial-polymarket-bets-concedes-received-classified-information/story?id=138975859",
+      "published": "2026-12-17T02:37:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "Trump tells Xi that US is willing to export more chips to China: Chinese state media",
+      "summary_original": "The White House has not released its own readout of the Trump-Xi meeting.",
+      "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+      "published": "2026-12-17T02:16:26+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
+      "summary_original": "Ukraine and Russia agreed to the largest exchange since the war began.",
+      "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
+      "published": "2026-12-17T01:47:44+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "WATCH: Texas Tech's Thomas Castellanos ruled ineligible to play",
+      "summary_original": "Lara Spencer analyzes the player eligibility situation of Texas Tech quarterback Thomas Castellanos and what that'll mean for the team in its upcoming playoff game.",
+      "url": "https://abcnews.com/video/138968864/",
+      "published": "2026-12-17T01:31:47+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Charles Schwab's thinkorswim trading platform experiencing outage",
+      "summary_original": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
+      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "published": "2026-12-17T06:06:02+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds: Live updates",
+      "summary_original": "The Dow Jones Industrial Average and Nasdaq Composite lost their 2026 gains in Tuesday's trading session.",
+      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+      "published": "2026-12-17T06:04:24+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+      "summary_original": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
+      "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+      "published": "2026-12-17T06:00:15+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Options Action: A massive trade just happened in Anthropic",
+      "summary_original": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
+      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+      "published": "2026-12-17T05:56:25+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Apple announces $8.5 billion deal with Micron for memory",
+      "summary_original": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "published": "2026-12-17T05:48:55+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Howard Lutnick will testify Thursday. He's already started answering questions",
+      "summary_original": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
+      "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+      "published": "2026-12-17T05:42:53+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "summary_original": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "published": "2026-12-17T05:33:59+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+      "summary_original": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+      "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "published": "2026-12-17T05:33:01+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Where Bruce Richards Is Finding Opportunities in Credit",
+      "summary_original": "Bruce Richards, managing partner and head of CVC Marathon, discusses credit markets and investment opportunities, highlighting unusually wide dispersion in returns across direct lending, asset-based lending and opportunistic credit. He speaks with Romaine Bostick on \"Bloomberg The Close.\" (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/where-bruce-richards-is-finding-opportunities-in-credit-video",
+      "published": "2026-12-17T05:59:33+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "CarMax Privately Sells Non-Prime Auto Loans in Debut Transaction",
+      "summary_original": "CarMax Inc. sold $200 million of non-prime auto loans to a single investor last month, in a private deal that allows the used-car retailer to finance more loans to lower-credit-quality customers as it’s looking to boost the business.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/carmax-privately-sells-non-prime-auto-loans-in-debut-transaction",
+      "published": "2026-12-17T05:58:40+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Bruce Richards Sees 'Winner-Take-All' Market",
+      "summary_original": "Bruce Richards, managing partner and head of CVC Marathon, says market dispersion is creating opportunities in opportunistic credit, but success depends heavily on choosing the right manager. He speaks with Romaine Bostick on \"Bloomberg The Close.\" (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/bruce-richards-sees-winner-take-all-market-video",
+      "published": "2026-12-17T05:52:19+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Illiquidity Risk Underappreciated in Alts: Yoseloff",
+      "summary_original": "Tony Yoseloff, CIO and managing partner of Davidson Kempner, joins Dani Burger on “Bloomberg Deals.” They discuss the firm’s recent report on liquidity concerns tied to alternatives. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/illiquidity-risk-underappreciated-in-alts-yoseloff-video",
+      "published": "2026-12-17T05:48:21+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "New York AG James Launches Probe of Nvidia and Huang Scandal",
+      "summary_original": "New York Attorney General Letitia James has launched an investigation into what Nvidia Corp.’s board knew about Chief Executive Officer Jensen Huang’s relationship with a woman reportedly suspected of being a Chinese intelligence asset, according to a person familiar with the matter.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal",
+      "published": "2026-12-17T05:29:12+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "US Sentinel Nuclear Missile Program Delayed by Five Years",
+      "summary_original": "The Pentagon’s new intercontinental ballistic missile program won’t be rolled out until the early-to-mid 2030s, roughly five years later than scheduled, the Air Force said on Wednesday.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years",
+      "published": "2026-12-17T05:23:27+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "It's Not a Great Time to Bring Companies to Market, Says Barclays' Turturici",
+      "summary_original": "Jamie Turturici, head of TMT equity capital markets at Barclays, joins Dani Burger on “Bloomberg Deals.” They discuss the IPO environment heading into 2027. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/market-volatility-complicates-ipo-decisions-turturici-video",
+      "published": "2026-12-17T05:11:59+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Vail Resorts Board Says It’s Reviewing Shareholder Vote Results",
+      "summary_original": "Bloomberg’s Mengqi Sun joins Dani Burger on “Bloomberg Deals.” Vail Resorts’ board of directors said it’s reviewing initial election results showing the company had fended off a challenge to the current board by activist investor Oasis Management because that tally didn’t include the votes of a large shareholder. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/vail-resorts-board-reviews-shareholder-vote-results-video",
+      "published": "2026-12-17T05:06:01+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+      "summary_original": "Google says it will let schools using its search tool opt out of AI following a $1B settlement AP News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5",
+      "published": "2026-12-17T05:12:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "FBI says it’s investigating officer who shocked a 70-year-old woman with a Taser",
+      "summary_original": "FBI says it’s investigating officer who shocked a 70-year-old woman with a Taser AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEpxbWJaLXI1a3JGY2NsT1RJS25wTGw1TXRRdHJjdnRUVTBuR0phY3U2LTQtTXdXYjNveVBkb05MaUV1UFloRC1ieE9pdGNuNmdCWW51OU9Bd3BTeXhwVU1yQ3VjVTFRbldKM2g4Qzc3NGxYcG01bjRndkZYRVhuRjBtWkM0OVdUTG0yTDJIbGpHVENTZ0g5TFRIakJ4eGdkcnM2UzFrb0xQUQ?oc=5",
+      "published": "2026-12-17T05:05:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report",
+      "summary_original": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report AP News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV2Rmb0RsTEx6ZmdBb3ZSM3cxVzRqaUhfUEVROEFXQ1FuNjNoaHZfLUZ5eVBwMU1tYXNTb0psbmU4OTJSaThQVVc0U2gybDREQzNaZGtlTWdENEx5X18tOFkyeWQ0Y0diWFhSN3dMcUZqWnlYZ3NCZHhwczU3Q09DcGpwRVRjdjQ1ek1lcDA4TXBndGJjR21rY2ZodFdmZFhHY0NlVkhla1NpeXYzMEZJV05R?oc=5",
+      "published": "2026-12-17T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
+      "summary_original": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in AP News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZXWndMc0wybm80bHoydjg2TERZbDFkWmdfVE5UZ0xaTGFYZElWMEpnb2lnVHFCbUI1bHVudkJCekNsZktISmJHd3U4bndVNjRvcGt3Y0l3bjZKNWtFYXFmZEZHdWhJLXBfdGR5QkJ1cjdPNUU1RVVWNlZZT2EwNC1aOXd6aHhkYk41M0JBTzlDcF9QZVZTWGg2N0V6TFEyS1BUa2JaSWkwNFpa?oc=5",
+      "published": "2026-12-17T04:44:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+      "summary_original": "Alaska officials close investigation into US Senate race, find no criminal laws broken AP News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSExGMEtYaTlnZ01JY3pHZF9TT1VNSnRfWWI3Z3VqcFFCemktdkZkMzRTMThDSUFNcktZMThjakRGNWZ6SzE4V0p3QzVHNXJ6WDR5ejVJbzVPWXF5YkZLUHhQTGl2bnAyZTBDWmd2VE1EMWxXSXN2RUdjekdldmNJUXNzLTA4SlJiWVVsUUtEbHZiRG9MWFVpNzRmQQ?oc=5",
+      "published": "2026-12-17T04:44:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "The New York attorney general is investigating Nvidia, a source tells AP",
+      "summary_original": "The New York attorney general is investigating Nvidia, a source tells AP AP News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVdIU2pQTnBKMTdvTFc2S2RGQVozUC1xV2tKd0VtYzE2TF9BV0RNRVB2WFFSNTZIUHR1VFNxZkxYVHM0LU95YjVjQURyMmtRc29mdEtzbndTRWtzU1Z0dV9vTVpvNFpySUVHY19TazlWVE51SzAzbDVYb2NDRElvWUdGRGhzREtjWDJWdHZsTlZOOEk?oc=5",
+      "published": "2026-12-17T04:20:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Incoming Democrats could shake up state support for Trump’s mass deportation push",
+      "summary_original": "Incoming Democrats could shake up state support for Trump’s mass deportation push AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQODM2UGFicXpkR0Mzbkx3ZjJac0NjLUdSbXZFZ2NqS3RoclhxQlZuRm51bzUtSnNLTE1LNWpGSG5PU2xwcllTOUpHOGUtQVQwV1RrbS0taDZnV2NTMmFEMklsR2xJcDU0akdWXzdGTElkbWU2dmJER09TQkQ2RVhVeml5Sy1DSnpsOWcwUW80R1lZdGN6b1lCOUNRaU56MWtERzFvVHBubEFTQQ?oc=5",
+      "published": "2026-12-17T04:16:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Tampa Bay Buccaneers running back Bucky Irving says on social media he's 'closing a chapter'",
+      "summary_original": "Tampa Bay Buccaneers running back Bucky Irving says on social media he's 'closing a chapter' AP News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNelVSRmlCWGs2Z3BZLURqR2tLSllkQU9PMmowbDJYWWdsZkY1cUQ2YjgzOGozdDY0SUpoTnlZUVV5Uk1WZGdRaFNLSlNIMFhqclRmQjYyd0pyQm9sdjluc0Uyc1kyTjNUT29EZktqcXdQcERFNUZ6UnpjUVNEZGtMazlWbUZoTWZBOFllUWpEUGZ2VXhaTHc?oc=5",
+      "published": "2026-12-17T04:03:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+      "summary_original": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "published": "2026-12-17T06:10:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "Mitch McConnell Ruined the Senate He Adored",
+      "summary_original": "Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next elections.",
+      "url": "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html",
+      "published": "2026-12-17T06:05:19+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "summary_original": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "published": "2026-12-17T05:56:02+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
+      "summary_original": "A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
+      "published": "2026-12-17T05:52:12+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+      "summary_original": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "published": "2026-12-17T05:51:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration",
+      "summary_original": "Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.",
+      "url": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
+      "published": "2026-12-17T05:39:23+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "Video May Bolster Agent’s Self-Defense Claim in Shooting of Olivia Kim Quinn",
+      "summary_original": "Dashcam video showing a woman driving erratically and screaming seemed to have quieted some voices demanding charges against the off-duty agent who killed her in San Francisco.",
+      "url": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
+      "published": "2026-12-17T05:31:32+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
+      "summary_original": "The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.",
+      "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+      "published": "2026-12-17T05:24:46+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Opinion | The Man Who Saved Canada",
+      "summary_original": "Opinion | The Man Who Saved Canada WSJ",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc09PeGQ5dU1yQ2Y0WnhwMXkxdTJuMm1VbmdmN2JnN0FUQ3NkMmdHUHBzMU9VS3o2U2VoNXRNWGlyV0JnQXNQbE1mTFE2TFplZmlFeUdIRWdrX0luQ1NXZ09OdXpvcWZCQVRsdU5qMTdQb3ZNVDJWTXRVcFk4ZFMzeG9sVGdfc1Z5MTBZT25EQnU?oc=5",
+      "published": "2026-12-17T06:04:33+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "The New Fast-Food War: McDonald’s vs. Its Own Franchisees",
+      "summary_original": "The New Fast-Food War: McDonald’s vs. Its Own Franchisees WSJ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTV9QMmJWc0tpTm42NzY2YmVFc1l3UklNYWZTbWdVWTlyM3lReHBKRHhzUmQ4bVhqM0JXMUxpWlNhSDBhV1pKMVJSdE1SU1d1RU5tT0o1YlZsTGdHNzQ5Mmpka2ZtRnhCb0FHaURJSUJXc3dDeWNMb3J2RFJGd1JTMw?oc=5",
+      "published": "2026-12-17T06:01:41+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "I Tried the Pricey Gear Promising a Good Night’s Sleep",
+      "summary_original": "I Tried the Pricey Gear Promising a Good Night’s Sleep WSJ",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oZ3NGa3NQalhkTzU2UFc1RFRLMzJpNUxSTmMzT01vWVp4NDluajlldm9wTmlrZk9qMEprTHJqUUNXbHJDMDBrWFNQS2JWaF9fLWtCNkZSbTN2SkNVYWhBSjRmZ3VsNF9rUnJNQlA2NG5nZENFVnlOVjR0czg?oc=5",
+      "published": "2026-12-17T06:01:10+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Movie Theaters Cash In on ‘Dunesday’ With Record Merch and 24-Hour Screenings",
+      "summary_original": "Movie Theaters Cash In on ‘Dunesday’ With Record Merch and 24-Hour Screenings WSJ",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnpQMWNFbEFIRnBuVWthZ1pOUTBOa3FUMk9OdUN0bGM3ZWlNT3NrNFVwUzNTQl84NUdZYUNCTzF6QVo3RHd5bUg2VHo0US1nUE55SVV1VjZRTnR1VGgtNV80TmpCWWlqREtEeG1nR0YwZ2d4SVZaanQtNUZBTkhlcktYNENidmpEbGJCQ0FGVDVFX0trSzRiMEtlRlRVNzZzTzJDX0ZxWHlHdlJ5SUoycUpYZHg?oc=5",
+      "published": "2026-12-17T05:41:52+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
+      "summary_original": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTmJqcTFOdGlGSXVWbW9hdEtMTEtfb3BXNktFVjdsOUFQcm8zelFNb0VSOTI5RHRJQjhPMG9iUC1NbDU1WVRpbkVnbFJBMExXMUY0VDg0eDRVbEZtMDhJZzJNelVDNk9zZmgzVW15SV8zR3JLWVpGQUl3eDFyNXdkM2Y1MDV0R21qS1Rxd2tvRUluaDBab1FHbklIQzRsVjMycS11UTdNdGRhX2lVQ0x4NWdsSQ?oc=5",
+      "published": "2026-12-17T05:40:16+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
+      "summary_original": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War WSJ",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
+      "published": "2026-12-17T05:31:10+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "U.S. Stocks Rise as Tech Bounces Back",
+      "summary_original": "U.S. Stocks Rise as Tech Bounces Back WSJ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
+      "published": "2026-12-17T04:19:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
+      "summary_original": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
+      "published": "2026-12-17T04:14:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say",
+      "summary_original": "Lt. Gen. Patrick Frank, who held a leadership post at the time six U.S. soldiers were killed in a drone attack, was grilled by lawmakers from both parties during his confirmation hearing last week.",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
+      "published": "2026-12-17T05:15:26+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "At Trump’s G-20, Putin got a platform and Zelensky got the blame",
+      "summary_original": "By almost any measure, it was the worst Group of 20 summit for Ukraine since Russia’s full-scale invasion began in February 2022.",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/trumps-g-20-putin-got-platform-zelensky-got-blame/",
+      "published": "2026-12-17T05:07:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+      "summary_original": "Nvidia’s CEO seeks to downplay the Chinese military’s interest in restricted chips. Documents show it pursued them, including for a base home to experimental drones.",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/",
+      "published": "2026-12-17T01:18:59+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "At least 2 dead after Israel says it accidentally struck U.N. facility in Syria",
+      "summary_original": "The Syrian Foreign Ministry condemned the incident and called for the withdrawal of Israeli forces from Syrian territory.",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
+      "published": "2026-12-17T00:43:15+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Family of U.S. man who died after North Korean detention awarded $3M in frozen funds",
+      "summary_original": "Otto Warmbier's parents were awarded more than $500 million in 2018, but Pyongyang ignored orders to pay them, making frozen funds one of their few legal avenues for restitution.",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/otto-warmbier-parents-awarded-327m-frozen-north-korean-funds/",
+      "published": "2026-12-16T23:50:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "U.K. investigating leak of ambassador’s ‘angry bird’ Trump memo",
+      "summary_original": "Asked about the memo, President Donald Trump said his relationship with Russian President Vladimir Putin was “a positive, not a negative.”",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/uk-investigating-leak-ambassadors-angry-bird-trump-memo/",
+      "published": "2026-12-16T23:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Brazil rejects G-20 declaration, as Lula confronts Trump on climate policy",
+      "summary_original": "Brazil’s refusal to back the statement positioned President Luiz Inácio Lula da Silva, an avowed leftist, as a leading counterweight to Trump’s policies on the world stage.",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/",
+      "published": "2026-12-16T19:26:34+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Under Trump, child migrants are ordered deported at record speed and scale",
+      "summary_original": "Nearly 90 percent of children whose immigration cases were decided this year were ordered to leave, according to a Post analysis that shows a surge from the Biden administration.",
+      "url": "https://www.washingtonpost.com/immigration/2026/12/16/under-trump-child-migrants-ordered-deported-record-speed-scale/",
+      "published": "2026-12-16T19:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    }
+  ],
+  "unavailable_sources": [],
+  "errors": {}
+}
