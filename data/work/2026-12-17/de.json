@@ -1,0 +1,1094 @@
+{
+  "team": "de",
+  "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau in 100 Sekunden",
+      "title_ko": "tagesschau 100초 뉴스 (기사 아님)",
+      "summary_ko": "ARD 단신 영상 뉴스 프로그램 페이지 (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1702652.html",
+      "published": "2026-12-17T05:50:40+09:00",
+      "tags": [],
+      "event": "ard-tagesschau-100-seconds",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+      "title_ko": "VW 감독이사회, 미국 아우디 공장 건설 승인",
+      "summary_ko": "VW 감독이사회가 미국 내 아우디 공장 건설을 승인했다. 아우디는 세금·관세 경감과 정부 보조금을 기대하며, 블루메 VW CEO는 독일 내 모든 VW 공장의 존속 가능성도 시사했다.",
+      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+      "published": "2026-12-17T05:32:23+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "vw-audi-us-plant",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Handball-EM: Deutschland schlägt Niederlande und holt Gruppensieg",
+      "title_ko": "여자핸드볼 유로: 독일, 네덜란드 꺾고 조 1위",
+      "summary_ko": "독일 여자핸드볼 대표팀이 네덜란드를 31:29로 꺾고 7전 전승, 조 1위로 준결승에 진출했다.",
+      "url": "https://www.sportschau.de/handball/frauen-em/deutschland-holt-gruppensieg-und-geht-norwegen-aus-dem-weg,spielbericht-niederlande-deutschland-100.html",
+      "published": "2026-12-17T05:04:30+09:00",
+      "tags": [],
+      "event": "handball-women-euro-germany-semifinal",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Ukraine und Russland tauschen Hunderte weitere Kriegsgefangene aus",
+      "title_ko": "우크라이나·러시아, 전쟁포로 수백 명 추가 교환",
+      "summary_ko": "우크라이나와 러시아가 전쟁포로 수백 명을 추가로 교환했다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1702612.html",
+      "published": "2026-12-17T04:44:48+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-russia-pow-exchange",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Abschluss des G20-Gipfels",
+      "title_ko": "G20 정상회의 폐막",
+      "summary_ko": "G20 정상회의가 폐막했다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1702610.html",
+      "published": "2026-12-17T04:43:08+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "g20-summit-trump",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Heil soll mit Schwesig neues SPD-Spitzenduo bilden - Matthias Deiß, ARD Berlin",
+      "title_ko": "하일, 슈베지히와 SPD 새 공동대표 팀 구성 예정 (ARD 베를린 마티아스 다이스)",
+      "summary_ko": "후베르투스 하일이 마누엘라 슈베지히와 함께 SPD 새 공동대표를 맡을 예정이다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1702608.html",
+      "published": "2026-12-17T04:40:04+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Landtag in Sachsen-Anhalt votiert für Kündigungsantrag zu Medienstaatsverträgen",
+      "title_ko": "작센안할트 주의회, 미디어국가협약 해지 동의안 가결",
+      "summary_ko": "작센안할트 주의회가 미디어(방송)국가협약 해지 동의안에 찬성했다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1702606.html",
+      "published": "2026-12-17T04:38:38+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-broadcasting-treaty-termination",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau 20:00 Uhr",
+      "title_ko": "tagesschau 20시 뉴스",
+      "summary_ko": "작센안할트 주의회 방송협약 해지 가결, 하일·슈베지히 SPD 공동대표 구상, 트럼프 주최 G20 폐막, 우크라·러 포로 교환, EU·인도 FTA 서명, 디지털 운전면허 도입, 독일 여자핸드볼 유로 준결승 진출 등을 다룬 종합 뉴스.",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1702620.html",
+      "published": "2026-12-17T04:38:04+09:00",
+      "tags": [
+        "geopolitics",
+        "legislation",
+        "business"
+      ],
+      "event": "ard-tagesschau-20-bulletin",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Medienstaatsverträge: \"Es gibt keinen Ausstieg ohne Einstieg\"",
+      "title_ko": "미디어국가협약: \"진입 없이는 탈퇴도 없다\"",
+      "summary_ko": "작센안할트 주의회가 방송국가협약 해지를 승인했으나, 미디어법 학자 후베르투스 게르스도르프는 법적 한계가 있다고 설명했다.",
+      "url": "https://www.zdfheute.de/politik/deutschland/medienstaatsvertraege-afd-sachsen-anhalt-gersdorf-100.html",
+      "published": "2026-12-17T05:40:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-broadcasting-treaty-termination",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "\"Frau gegen Blau\" als Blaupause für den Bund?",
+      "title_ko": "'여성 대 청색(AfD)', 연방 차원의 청사진 되나?",
+      "summary_ko": "마누엘라 슈베지히가 시정연설에서 AfD와 명확히 선을 그었다. SPD 내부에서는 그녀가 당 대표로서도 우익 포퓰리스트 대응 해법을 찾길 기대한다.",
+      "url": "https://www.zdfheute.de/politik/deutschland/manuela-schwesig-regierungserklaerung-100.html",
+      "published": "2026-12-17T05:37:00+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Schwesig kandidiert mit Heil für SPD-Vorsitz",
+      "title_ko": "슈베지히, 하일과 함께 SPD 대표 출마",
+      "summary_ko": "마누엘라 슈베지히와 후베르투스 하일이 SPD 대표 후보팀으로, 저녁 SPD 간부회의와 연방이사회에 소개됐다.",
+      "url": "https://www.zdfheute.de/politik/deutschland/schwesig-heil-kandidatur-spd-vorsitz-100.html",
+      "published": "2026-12-17T05:27:00+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Aktuelles zum Krieg in der Ukraine",
+      "title_ko": "우크라이나 전쟁 최신 소식 (라이브 티커)",
+      "summary_ko": "2022년 2월부터 이어진 러시아의 우크라이나 침공 관련 전개를 실시간으로 전하는 라이브 티커.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "published": "2026-12-17T05:22:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-war-liveblog",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Gegen Angstgegner Barcelona: FC Bayern im Torrausch",
+      "title_ko": "천적 바르셀로나 상대로 FC 바이에른 골 폭풍",
+      "summary_ko": "여자 챔피언스리그 6라운드 FC 바이에른-FC 바르셀로나 경기 ZDF 중계.",
+      "url": "https://www.zdf.de/video/kurzfassungen/uefa-champions-league-der-frauen-highlights-100/fc-bayern-muenchen-fc-barcelona-livestream-spieltag-6-100",
+      "published": "2026-12-17T04:49:00+09:00",
+      "tags": [],
+      "event": "womens-cl-bayern-barcelona",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Gaugisch: \"Glück des Tüchtigen war bei uns\"",
+      "title_ko": "가우기슈 감독: \"노력한 자의 행운이 우리에게 있었다\"",
+      "summary_ko": "독일 여자핸드볼 대표팀 감독 마르쿠스 가우기슈의 네덜란드전 분석 및 선수 인터뷰.",
+      "url": "https://www.zdf.de/sport/handball-der-frauen/em-2026-niederlande-deutschland-analyse-interviews-100.html",
+      "published": "2026-12-17T04:23:00+09:00",
+      "tags": [],
+      "event": "handball-women-euro-germany-semifinal",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "title_ko": "이란 전쟁·중동 분쟁: 라이브 블로그",
+      "summary_ko": "중동 정세가 계속 긴장돼 공격이 반복되고 있으며 요르단강 서안 상황이 악화되고 있다.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "published": "2026-12-17T04:00:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "middle-east-iran-war-liveblog",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "DHB-Team schlägt Niederlande und holt Gruppensieg",
+      "title_ko": "독일 대표팀, 네덜란드 꺾고 조 1위",
+      "summary_ko": "독일 여자핸드볼이 유로 7전 전승으로 조 1위 준결승 진출, 상대는 헝가리.",
+      "url": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/em-2026-hauptrunde-niederlande-deutschland-zusammenfassung-highlights-100",
+      "published": "2026-12-17T03:37:00+09:00",
+      "tags": [],
+      "event": "handball-women-euro-germany-semifinal",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
+      "title_ko": "슈베지히·하일, 이 듀오가 SPD를 구할 수 있나?",
+      "summary_ko": "슈베지히와 하일이 SPD를 공동으로 이끌 예정이며, 하일은 베를린 당무를, 슈베지히는 정치 노선을 주도할 것으로 보인다.",
+      "url": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-17T05:56:00+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Indien und USA streben Handelsgleichgewicht an",
+      "title_ko": "인도·미국, 무역 균형 추구",
+      "summary_ko": "인도와 미국이 세부 내용이 공개되지 않은 잠정 무역협정을 발표했다. 인도 경제계는 기대와 함께 회의적 시각도 보인다.",
+      "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-17T04:55:00+09:00",
+      "tags": [
+        "geopolitics",
+        "business"
+      ],
+      "event": "india-us-interim-trade-deal",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Wann kommt das Böllerverbot zu Silvester in Deutschland?",
+      "title_ko": "독일 새해맞이 폭죽 금지는 언제?",
+      "summary_ko": "스위스 국민투표로 폭죽 금지가 통과된 뒤 독일에서도 금지 압력이 커지고 있다. 불꽃업계는 반대하고 의료진·경찰은 찬성한다.",
+      "url": "https://www.dw.com/de/wann-kommt-das-böllerverbot-zu-silvester-in-deutschland/a-80240942?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-17T02:21:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "germany-fireworks-ban-debate",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Sachsen-Anhalt: AfD will abschieben und kündigt Medienstaatsvertrag",
+      "title_ko": "작센안할트: AfD, 추방 추진하고 미디어국가협약 해지",
+      "summary_ko": "작센안할트 주총리 울리히 지크문트는 유화적 태도를 보이면서도 강경 이민정책과 공영방송에 대한 공세를 고수하고 있다.",
+      "url": "https://www.dw.com/de/sachsen-anhalt-afd-will-abschieben-und-kündigt-medienstaatsvertrag/a-80236100?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-17T02:12:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-broadcasting-treaty-termination",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Rumänien: Wie Kinder durch Ausbildung der Armut entkommen",
+      "title_ko": "루마니아: 직업교육으로 빈곤에서 벗어나는 아이들",
+      "summary_ko": "루마니아는 악명 높던 아동보호시설 체계를 대부분 폐지했으나 빈곤·학업중단이 여전히 수십만 아동을 위협하며, 구호단체 콘코르디아가 일부에게 새 기회를 열어주고 있다.",
+      "url": "https://www.dw.com/de/rumänien-wie-kinder-durch-ausbildung-der-armut-entkommen/a-80239666?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-17T00:03:00+09:00",
+      "tags": [],
+      "event": "romania-child-poverty",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "ICE-Beamter wegen Tötung von Alex Pretti angeklagt",
+      "title_ko": "ICE 요원, 알렉스 프레티 살해 혐의로 기소",
+      "summary_ko": "37세 알렉스 프레티를 사살한 미국 이민세관단속국 직원이 기소돼 수십 년 형에 처해질 수 있으나 실제 재판 여부는 불투명하다.",
+      "url": "https://www.dw.com/de/ice-beamter-wegen-tötung-von-alex-pretti-angeklagt/a-80241200?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-16T23:49:00+09:00",
+      "tags": [],
+      "event": "ice-officer-charged-pretti",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Trump vertieft Zerwürfnis mit Selenskyj nach G20-Gipfel",
+      "title_ko": "트럼프, G20 정상회의 후 젤렌스키와 갈등 심화",
+      "summary_ko": "폐막 선언문엔 언급이 없지만 우크라이나 전쟁이 G20 논의를 지배했고, 트럼프 대통령은 키이우에 대한 압박을 더 높였다.",
+      "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-16T21:23:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "g20-summit-trump",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Reiten und Hockey droht das Aus bei Olympia 2032",
+      "title_ko": "승마·하키, 2032 올림픽 퇴출 위기",
+      "summary_ko": "IOC가 브리즈번 2032 하계올림픽 종목에서 승마 등을 일단 제외했으며, 독일 메달 집계에 타격이 클 수 있다.",
+      "url": "https://www.dw.com/de/reiten-und-hockey-droht-das-aus-bei-olympia-2032/a-80239325?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-16T20:42:00+09:00",
+      "tags": [],
+      "event": "olympics-2032-sports-cut",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Erstmals sagt Ukrainer aus: Zeuge im Nordstream-Prozess: Habe Tauchergepäck auf Rügen abgeholt",
+      "title_ko": "노르트스트림 재판서 우크라이나인 첫 증언: \"뤼겐섬에서 잠수 장비를 받아왔다\"",
+      "summary_ko": "2022년 9월 노르트스트림 파이프라인 폭파 사건으로 전 우크라이나 장교가 독일 법정에 섰으며, 우크라이나인 증인 신문은 난항을 겪었다.",
+      "url": "https://www.n-tv.de/politik/Zeuge-im-Nordstream-Prozess-Habe-Tauchergepaeck-auf-Ruegen-abgeholt-id31653975.html",
+      "published": "2026-12-17T06:09:30+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "nordstream-trial",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Zweifache Verlängerung: Titelverteidiger Füchse Berlin gewinnt irren Pokal-Krimi",
+      "title_ko": "연장 2회: 디펜딩 챔피언 퓌흐세 베를린, 극적 컵대회 승리",
+      "summary_ko": "HC 에를랑겐이 연장 종료 3분 전 3골 앞섰으나 퓌흐세 베를린이 역전승했다.",
+      "url": "https://www.n-tv.de/sport/handball/Titelverteidiger-Fuechse-Berlin-gewinnt-irren-Pokal-Krimi-id31653974.html",
+      "published": "2026-12-17T06:06:41+09:00",
+      "tags": [],
+      "event": "handball-cup-fuechse-berlin",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Kritik an \"Kettensägenpolitik\": Argentiniens Wirtschaft rutscht in technische Rezession",
+      "title_ko": "'전기톱 정책' 비판: 아르헨티나 경제 기술적 경기침체 진입",
+      "summary_ko": "밀레이 대통령의 급진적 규제완화·긴축 노선에도 아르헨티나 GDP가 2분기 연속 감소했다.",
+      "url": "https://www.n-tv.de/politik/Argentiniens-Wirtschaft-rutscht-in-technische-Rezession-id31653947.html",
+      "published": "2026-12-17T05:25:06+09:00",
+      "tags": [
+        "forecast",
+        "geopolitics"
+      ],
+      "event": "argentina-technical-recession",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Von Parteigremien nominiert: Hubertus Heil soll neben Manuela Schwesig die SPD führen",
+      "title_ko": "당 기구 지명: 하일, 슈베지히와 함께 SPD 이끈다",
+      "summary_ko": "SPD가 새 출발을 위해 슈베지히와 함께 당을 이끌 인물로 전 연방장관 후베르투스 하일을 지명했다.",
+      "url": "https://www.n-tv.de/politik/Hubertus-Heil-soll-neben-Manuela-Schwesig-die-SPD-fuehren-id31653931.html",
+      "published": "2026-12-17T05:23:29+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Gemäß den Richtlinien der Nato: Rumänische F-16-Kampfflugzeuge schießen Objekt ab",
+      "title_ko": "NATO 지침에 따라 루마니아 F-16, 비행체 격추",
+      "summary_ko": "루마니아에서 또 비행체 사건이 발생해 전투기가 2개를 추적, 1개를 격추했고 다른 1개는 레이더에서 사라졌다.",
+      "url": "https://www.n-tv.de/politik/Rumaenische-F-16-Kampfflugzeuge-schiessen-Objekt-ab-id31653865.html",
+      "published": "2026-12-17T04:46:09+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "romania-f16-object-shootdown",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Ich kann helfen\": Robert Lewandowski spricht über Bayern-Gerüchte",
+      "title_ko": "레반도프스키 \"도울 수 있다\" 바이에른 복귀설 언급",
+      "summary_ko": "FC 바이에른의 공격수 부족 소식에 미국에 있는 레반도프스키가 도울 의향을 내비쳤다.",
+      "url": "https://www.n-tv.de/sport/fussball/Robert-Lewandowski-spricht-ueber-Bayern-Geruechte-id31653851.html",
+      "published": "2026-12-17T04:44:29+09:00",
+      "tags": [],
+      "event": "lewandowski-bayern-rumors",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Gegen den Wunsch der Familie: Rechtspopulisten bei Gedenken an Holocaust-Überlebende lösen Empörung aus",
+      "title_ko": "유족 뜻 거슬러 홀로코스트 생존자 추모식에 극우 참석해 공분",
+      "summary_ko": "극우에 맞서온 아우슈비츠 생존자 지네트 콜랭카의 파리 국가추모식에 유족 반대에도 르펜 측 인사들이 참석하려 한다.",
+      "url": "https://www.n-tv.de/politik/Rechtspopulisten-bei-Gedenken-an-Holocaust-Ueberlebende-loesen-Empoerung-aus-id31653866.html",
+      "published": "2026-12-17T04:39:29+09:00",
+      "tags": [],
+      "event": "kolinka-memorial-far-right",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Umstrittener Linken-Politiker: Bürgermeisterkandidat Abed scheitert bei Wahl in Berlin-Neukölln",
+      "title_ko": "논란의 좌파당 아베드, 베를린 노이쾰른 구청장 선거서 낙선",
+      "summary_ko": "이스라엘 시장 관련 발언으로 반유대주의 비판을 받은 좌파당 아흐메드 아베드가 노이쾰른 구청장 선거에서 과반 지지를 얻지 못했다.",
+      "url": "https://www.n-tv.de/politik/Buergermeisterkandidat-Abed-scheitert-bei-Wahl-in-Berlin-Neukoelln-id31653791.html",
+      "published": "2026-12-17T04:24:13+09:00",
+      "tags": [],
+      "event": "berlin-neukoelln-mayor-abed",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Antifaschistischer Bürgermeister“ – Linken-Kandidat Ahmed Abed scheitert bei Bürgermeisterwahl",
+      "title_ko": "'반파시스트 구청장' 좌파당 아흐메드 아베드, 구청장 선거 낙선",
+      "summary_ko": "좌파당이 노이쾰른에서 크게 이겼지만 아베드 후보는 과반 확보에 실패했고, 이스라엘 관련 입장 논란이 선거를 덮었다.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b21521404944194581be3ef/berlin-neukoelln-antifaschistischer-buergermeister-linken-kandidat-ahmed-abed-scheitert-bei-buergermeisterwahl.html",
+      "published": "2026-12-17T05:42:01+09:00",
+      "tags": [],
+      "event": "berlin-neukoelln-mayor-abed",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Strack-Zimmermann darf in sozialen Medien nicht als „wirklich widerwärtige Kriegshexe“ bezeichnet werden",
+      "title_ko": "법원: 슈트라크-치머만을 SNS서 '역겨운 전쟁마녀'라 부르면 안 돼",
+      "summary_ko": "X에서 FDP 정치인 슈트라크-치머만을 '역겨운 전쟁마녀'라 칭한 발언을 함 고등법원이 형사상 모욕으로 판단했다.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b22ebe013d9c2a4b2c3e8f1/oberlandesgericht-hamm-strack-zimmermann-darf-in-sozialen-medien-nicht-als-wirklich-widerwaertige-kriegshexe-bezeichnet-werden.html",
+      "published": "2026-12-17T05:15:54+09:00",
+      "tags": [],
+      "event": "strack-zimmermann-insult-ruling",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Habeck kritisiert Reaktion von Bundeskanzler Merz nach Wahl von Siegmund",
+      "title_ko": "하베크, 지크문트 선출 후 메르츠 총리 반응 비판",
+      "summary_ko": "작센안할트 지크문트 주총리 선출에 CDU 표가 없었다는 메르츠 총리 판단에 하베크 전 부총리가 수긍하지 않고 비판했다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b22e60a03a87499c1e44230/sachsen-anhalt-habeck-kritisiert-reaktion-von-bundeskanzler-merz-nach-wahl-von-siegmund.html",
+      "published": "2026-12-17T05:08:34+09:00",
+      "tags": [],
+      "event": "siegmund-election-cdu-votes",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Ronald Pohle verlässt die sächsische CDU‑Fraktion – CDU und AfD haben künftig je 40 Abgeordnete",
+      "title_ko": "로날트 폴레, 작센 CDU 원내교섭단체 탈퇴…CDU·AfD 의석 40석 동률",
+      "summary_ko": "폴레 의원의 탈당으로 작센 주의회에서 CDU와 AfD가 각 40석으로 동률이 됐다.",
+      "url": "https://www.welt.de/politik/article6b22b5e910ac5a83e014b788/saechsische-landespolitik-ronald-pohle-verlaesst-die-saechsische-cdufraktion-cdu-und-afd-haben-kuenftig-je-40-abgeordnete.html",
+      "published": "2026-12-17T04:49:49+09:00",
+      "tags": [],
+      "event": "saxony-cdu-pohle-exit",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Der Todesstern der linken Dominanz",
+      "title_ko": "좌파 지배의 '데스스타' (칼럼)",
+      "summary_ko": "WELT 칼럼: 현재 형태의 공영방송은 필요 없으며, AfD·BSW의 방송국가협약 해지 추진이 존립 문제를 제기했다고 주장.",
+      "url": "https://www.welt.de/debatte/plus6b225a54f68742fe093f1751/oerr-der-todesstern-der-linken-dominanz.html",
+      "published": "2026-12-17T04:34:20+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-broadcasting-treaty-termination",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Das heitere Kandidatenraten in den letzten Wochen tat der Partei nicht gut“",
+      "title_ko": "\"최근 몇 주의 후보 맞추기 놀이는 당에 좋지 않았다\"",
+      "summary_ko": "SPD 정치인 랄프 슈테그너는 슈베지히와 함께 SPD를 이끌 하일을 노련한 당 정치인으로 평가하며 방향성과 힘 있는 지도부를 요구했다.",
+      "url": "https://www.welt.de/videos/video6b22de4c13d9c2a4b2c3e839/personal-debatte-in-der-spd-das-heitere-kandidatenraten-in-den-letzten-wochen-tat-der-partei-nicht-gut.html",
+      "published": "2026-12-17T04:29:37+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Tote bei versehentlichem Beschuss von UN-Mission – Israels Premier Eisenkot ordnet Untersuchung an",
+      "title_ko": "UN 임무단 오인 포격으로 사망자 발생…이스라엘 아이젠코트 총리 조사 지시",
+      "summary_ko": "골란고원에서 이스라엘군 사격으로 UN 평화유지군 여러 명이 사망·부상했고, 시리아는 '심각한 결과'를 경고했다.",
+      "url": "https://www.welt.de/politik/article6b22dcae2f70ce7336a3083a/israel-tote-bei-versehentlichem-beschuss-von-un-mission-eisenkot-ordnet-untersuchung-an.html",
+      "published": "2026-12-17T04:21:25+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-un-peacekeepers-syria",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Brauchen eine klare Linie in der Partei“",
+      "title_ko": "\"당에 분명한 노선이 필요하다\"",
+      "summary_ko": "노르트라인베스트팔렌 SPD 원내대표 요헨 오트는 당의 단결을 호소하며 하일 영입 제안을 지지했다.",
+      "url": "https://www.welt.de/videos/video6b22d86103a87499c1e4415a/personal-debatte-in-der-spd-brauchen-eine-klare-linie-in-der-partei.html",
+      "published": "2026-12-17T04:18:55+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Präsidium stimmt zu: Der Parteisoldat strebt an die Macht – Hubertus Heil soll SPD-Co-Chef werden",
+      "title_ko": "간부회의 승인: '당의 병사' 하일, SPD 공동대표로",
+      "summary_ko": "SPD 간부회의가 전 노동장관 하일을 슈베지히와 함께 지지율 침체 탈출을 이끌 공동대표로 승인했다. 전임자와의 관계는 긴장돼 있다.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/spd-der-parteisoldat-strebt-an-die-macht-heil-soll-co-chef-werden/100269930.html",
+      "published": "2026-12-17T05:45:48+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "US-Börsen: US-Börsen erholen sich – Apple-Deal lässt Micron-Aktien steigen",
+      "title_ko": "미국 증시 반등…애플 계약에 마이크론 주가 상승",
+      "summary_ko": "기술주가 월가 상승을 주도했다. 신화통신에 따르면 미·중이 반도체 협력에 합의했으며, 금리 상승 우려는 지속되고 있다.",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-erholen-sich-apple-deal-laesst-micron-aktien-steigen/100278287.html",
+      "published": "2026-12-17T05:42:00+09:00",
+      "tags": [
+        "stocks",
+        "industry",
+        "monetary",
+        "geopolitics"
+      ],
+      "event": "us-stocks-micron-apple",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "+++ Iran-Krieg +++: Tanker nach Beschuss vor Dschibuti gesunken – Vier weitere Schiffe in Straße von Hormus in Brand",
+      "title_ko": "이란 전쟁: 지부티 앞바다 유조선 피격 침몰, 호르무즈 해협 선박 4척 추가 화재",
+      "summary_ko": "뉴스블로그: 시리아 내 이스라엘 포격으로 UN 평화유지군 2명 사망, 이스라엘군은 UN 시설 오인 타격을 인정.",
+      "url": "https://www.handelsblatt.com/politik/international/iran-krieg-tanker-vor-dschibuti-gesunken-vier-weitere-schiffe-in-brand/100136895.html",
+      "published": "2026-12-17T04:22:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "iran-war-shipping-attacks",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "+++ Ukraine-Krieg +++: Dänemark sieht wachsende Gefahr durch Russland in der Ostsee",
+      "title_ko": "우크라이나 전쟁: 덴마크, 발트해 러시아 위협 증가 경고",
+      "summary_ko": "뉴스블로그: 젤렌스키, 폰데어라이엔·코스타와 통화; 하르키우 러시아 공격 사상자; 독일 정부는 그림자 선단 대응에 모호한 입장.",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-daenemark-sieht-wachsende-gefahr-durch-russland-in-der-ostsee/27982126.html",
+      "published": "2026-12-17T04:08:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-war-liveblog",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Staatsfonds-Managerin: Was würden Sie Anlegerinnen und Anlegern nun raten, Frau Mikus?",
+      "title_ko": "국부펀드 대표 미쿠스 \"지금 투자자에게 무엇을 권하나\"",
+      "summary_ko": "독일 유일의 국부펀드 KENFO 대표 안야 미쿠스가 위기에 강한 포트폴리오에 대해 설명하는 인터뷰.",
+      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-wann-platzt-die-ki-blase-frau-mikus/100274515.html",
+      "published": "2026-12-17T03:06:01+09:00",
+      "tags": [
+        "stocks",
+        "forecast"
+      ],
+      "event": "kenfo-mikus-interview",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Handel: EU und Indien besiegeln die „Mutter aller Abkommen“",
+      "title_ko": "EU·인도, '모든 협정의 어머니' 체결",
+      "summary_ko": "FTA로 유럽 수출기업은 연간 최대 40억 유로의 관세를 절감하며, 독일 3대 핵심 산업이 특히 수혜를 볼 전망이다.",
+      "url": "https://www.handelsblatt.com/politik/handel-eu-und-indien-besiegeln-die-mutter-aller-abkommen/100278040.html",
+      "published": "2026-12-17T02:53:35+09:00",
+      "tags": [
+        "geopolitics",
+        "business",
+        "industry"
+      ],
+      "event": "eu-india-fta",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Dax aktuell: Dax schließt erneut unter 25.000 Punkten – Rüstungs-Aktie größter Verlierer",
+      "title_ko": "DAX 다시 25,000선 아래 마감…방산주 최대 낙폭",
+      "summary_ko": "구매관리자지수 하락이 약세 증시를 짓눌렀으며, 유가는 비교적 낮은 수준에서 안정됐다.",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
+      "published": "2026-12-17T01:49:12+09:00",
+      "tags": [
+        "stocks",
+        "forecast"
+      ],
+      "event": "dax-close",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Geldanlage: KI-Aktien sind out – welche fünf Titel stattdessen gerade bei Hedgefonds besonders beliebt sind",
+      "title_ko": "AI주는 한물 — 헤지펀드가 선호하는 대안 5종목",
+      "summary_ko": "증시에 AI 회의론이 퍼지며 예측 가능한 사업모델이나 AI 외 성장 전망을 가진 기업이 인기다.",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-auf-diese-fuenf-aktien-setzen-hedgefonds-abseits-von-ki/100274084.html",
+      "published": "2026-12-17T01:37:20+09:00",
+      "tags": [
+        "stocks"
+      ],
+      "event": "hedgefunds-non-ai-stocks",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Israels Militär tötet offenbar versehentlich vier Uno-Soldaten",
+      "title_ko": "이스라엘군, 오인으로 UN 병사 4명 사살한 듯",
+      "summary_ko": "이스라엘 포탄이 시리아 남서부 UN 시설에 떨어져 사상자가 발생했으며 아이젠코트 총리가 조사를 발표했다.",
+      "url": "https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-vier-uno-soldaten-a-0b454838-cb4f-4686-bf0c-ef42aa07fe22#ref=rss",
+      "published": "2026-12-17T06:00:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-un-peacekeepers-syria",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Dan S. Sullivan und Dan J. Sullivan: Behörde sieht keine Verstöße bei Senatswahl in Alaska",
+      "title_ko": "알래스카 상원선거 '댄 S. 설리번·댄 J. 설리번' 위반 없음 판단",
+      "summary_ko": "동명이인 후보로 주목받은 알래스카 상원선거에 대해 당국이 위반 사항이 없다고 밝혔다.",
+      "url": "https://www.spiegel.de/ausland/dan-s-sullivan-und-dan-j-sullivan-behoerde-sieht-keine-verstoesse-bei-senatswahl-in-alaska-a-90300006-3f74-4223-9753-c822a1d67eee#ref=rss",
+      "published": "2026-12-17T05:50:00+09:00",
+      "tags": [],
+      "event": "alaska-senate-sullivan",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Handball-EM: DHB-Auswahl besiegt auch Niederlande – Halbfinale gegen Ungarn",
+      "title_ko": "여자핸드볼 유로: 독일, 네덜란드도 꺾고 준결승서 헝가리와",
+      "summary_ko": "24시간 내 두 번째 경기에서 독일은 후반 역전으로 네덜란드를 이겼다.",
+      "url": "https://www.spiegel.de/sport/handball/handball-em-dhb-auswahl-besiegt-auch-niederlande-halbfinale-gegen-ungarn-a-1bbfa82f-5878-4117-aa78-be2cc2ce894f#ref=rss",
+      "published": "2026-12-17T04:46:00+09:00",
+      "tags": [],
+      "event": "handball-women-euro-germany-semifinal",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "SPD: Machtkampf um Hubertus Heil als Co-Parteichef belastet Partei",
+      "title_ko": "SPD: 하일 공동대표 둘러싼 권력투쟁, 당에 부담",
+      "summary_ko": "SPD 기구가 하일을 슈베지히의 공동대표로 만장일치 추천했으나 앞선 격렬한 권력투쟁이 당에 오래 남을 전망이다.",
+      "url": "https://www.spiegel.de/politik/spd-machtkampf-um-hubertus-heil-als-co-parteichef-belastet-partei-a-082530cf-676d-480e-b3dd-d6d91051a62f#ref=rss",
+      "published": "2026-12-17T04:30:00+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Hohe Gaspreise: Müssen ärmere Haushalte die Heizung zurückdrehen?",
+      "title_ko": "높은 가스요금: 저소득 가구 난방 줄여야 하나?",
+      "summary_ko": "추운 겨울이면 가스가 너무 비싸져 저소득 소비자가 사용량을 크게 줄여야 할 수 있다고 경제부가 인정했다.",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/hohe-gaspreise-muessen-aermere-haushalte-die-heizung-zurueckdrehen-a-ca37888d-3ad8-4fc2-b226-f5074d273122#ref=rss",
+      "published": "2026-12-17T04:30:00+09:00",
+      "tags": [
+        "industry",
+        "forecast"
+      ],
+      "event": "germany-gas-prices-winter",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Deutsche Bahn räumt Chaos bei Fahrplanumstellung ein",
+      "title_ko": "도이체반, 시간표 개편 혼란 인정",
+      "summary_ko": "IT 문제로 자회사 InfraGo가 수백 편의 운행을 재계획해야 했고 제때 처리되지 못한 경우도 있었다.",
+      "url": "https://www.spiegel.de/wirtschaft/deutsche-bahn-raeumt-chaos-bei-fahrplanumstellung-ein-a-9de69982-b97a-4433-a6af-edd952a77f54#ref=rss",
+      "published": "2026-12-17T04:12:00+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "deutsche-bahn-timetable-chaos",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Nazi-Mitgliedskarteien lösen Ansturm auf deutsche Archive aus",
+      "title_ko": "나치 당원 기록, 독일 기록보관소에 문의 쇄도",
+      "summary_ko": "올해 나치 시대 가족사를 알아보려는 기록보관소 문의가 기록적으로 늘었으며 일부 지역은 7배 증가했다.",
+      "url": "https://www.spiegel.de/geschichte/nazi-mitgliedskarteien-loesen-ansturm-auf-deutsche-archive-aus-a-470e02d0-b424-4036-8c99-50ac70502098#ref=rss",
+      "published": "2026-12-17T03:32:00+09:00",
+      "tags": [],
+      "event": "nazi-archives-requests",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Sachsen-Anhalt: Stehen die Frauenhäuser wegen der Haushaltssperre vor dem Aus?",
+      "title_ko": "작센안할트: 예산 동결로 여성쉼터 폐쇄 위기?",
+      "summary_ko": "예산 동결로 작센안할트 19개 여성쉼터가 새해부터 위태로우며, AfD 소속 사회부 장관이 재정지원을 시사했다.",
+      "url": "https://www.spiegel.de/panorama/sachsen-anhalt-stehen-die-frauenhaeuser-wegen-der-haushaltssperre-vor-dem-aus-a-3b4e89aa-db44-47d3-908b-9fd47feb519e#ref=rss",
+      "published": "2026-12-17T03:28:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-womens-shelters-budget-freeze",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Deutschland Liveblog: Schwesig tritt mit Heil in Doppelspitze für SPD-Vorsitz an",
+      "title_ko": "독일 라이브블로그: 슈베지히, 하일과 SPD 공동대표 출마",
+      "summary_ko": "SPD 기구가 인선안 확인; 작센안할트 주의회 방송국가협약 해지 가결; MDR 비판.",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-schwesig-tritt-mit-heil-in-doppelspitze-fuer-spd-vorsitz-an-faz-110093143.html",
+      "published": "2026-12-17T05:41:11+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Arbeitskreis zur AfD: Tanz um das goldene Verbot",
+      "title_ko": "AfD 실무그룹: 금지라는 황금송아지 주위의 춤 (칼럼)",
+      "summary_ko": "FAZ 칼럼: AfD 금지 절차에 대한 큰 기대가 민주주의의 강점을 가리고 있다며 비판.",
+      "url": "https://www.faz.net/aktuell/politik/inland/afd-verbotsdebatte-selbstbezogener-kosmos-statt-politik-201780346.html",
+      "published": "2026-12-17T05:14:13+09:00",
+      "tags": [],
+      "event": "afd-ban-debate",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Verfassungsschutz: Verschweigt die AfD, was sie tun will, wenn sie an der Macht ist?",
+      "title_ko": "헌법수호청: AfD는 집권 시 할 일을 숨기나?",
+      "summary_ko": "헌법수호청은 AfD가 요구하는 것 이상을 원한다며 과소평가하지 말라고 주장했고, 새 서면이 이를 입증한다고 했다.",
+      "url": "https://www.faz.net/aktuell/politik/inland/verfassungsschutz-neue-belege-gegen-die-afd-201780952.html",
+      "published": "2026-12-17T05:12:07+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-ban-debate",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Völkerstrafrecht: Warum die Nürnberger Prozesse eine verpasste Gelegenheit waren",
+      "title_ko": "국제형법: 뉘른베르크 재판이 놓친 기회",
+      "summary_ko": "법사학자 로렌스 더글러스는 침략전쟁 금지와 잔학행위 방지 간 상충을 뉘른베르크 재판까지 거슬러 추적한다.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/lawrence-douglas-ueber-die-fehler-der-nuernberger-prozesse-201127201.html",
+      "published": "2026-12-17T04:56:28+09:00",
+      "tags": [],
+      "event": "nuremberg-trials-essay",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Neue Erkenntnisse: Wer ermordete Hrant Dink?",
+      "title_ko": "새 사실: 흐란트 딩크를 누가 살해했나?",
+      "summary_ko": "2007년 아르메니아계 튀르키예 언론인 딩크 살해 사건에 대해 새 조사가 엉뚱한 사람이 유죄 판결을 받았음을 시사했다.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/neue-erkenntnisse-in-der-tuerkei-zum-mord-an-hrant-dink-201781042.html",
+      "published": "2026-12-17T04:52:28+09:00",
+      "tags": [],
+      "event": "hrant-dink-murder",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Kino-Premiere: „Dune Teil 3“ – großes Budget, wenige Besucher?",
+      "title_ko": "'듄 3' 개봉: 막대한 예산, 적은 관객?",
+      "summary_ko": "제작비 2억 달러로 알려진 '듄 3'을 두고 팬데믹 이후 티켓 판매 부진 속 워너브러더스의 위험한 베팅인지 묻는다.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/dune-teil-3-warum-hohe-umsaetze-trotz-sinkender-ticketverkaeufe-moeglich-sind-201775256.html",
+      "published": "2026-12-17T04:11:44+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "dune-3-box-office",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Handball-Em der Frauen: Deutschland ist Gruppensieger und trifft im Halbfinale auf Ungarn",
+      "title_ko": "여자핸드볼 유로: 독일 조 1위, 준결승서 헝가리 상대",
+      "summary_ko": "독일이 24시간도 안 돼 네덜란드까지 꺾고 무패로 준결승에 올랐다.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/handball-em-deutschland-schlaegt-niederlande-und-trifft-auf-ungarn-201782792.html",
+      "published": "2026-12-17T03:45:40+09:00",
+      "tags": [],
+      "event": "handball-women-euro-germany-semifinal",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Europäische Raumfahrt: Europa muss auch im All die Wahl behalten können",
+      "title_ko": "유럽 우주개발: 우주에서도 선택권 지켜야",
+      "summary_ko": "미국이 유럽이 의존하던 우주 프로그램을 축소하자 ESA가 예산을 재배정했다. (칼럼)",
+      "url": "https://www.faz.net/aktuell/wirtschaft/esa-beschliesst-millionenbudget-fuer-eigene-astronautenfluege-ins-all-201780606.html",
+      "published": "2026-12-17T03:43:47+09:00",
+      "tags": [
+        "industry",
+        "geopolitics"
+      ],
+      "event": "esa-budget-reallocation",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Neue SPD-Doppelspitze: Hubi und Manu: Warum Schwesig nun auf Heil setzt",
+      "title_ko": "SPD 새 공동대표: 슈베지히가 하일을 택한 이유",
+      "summary_ko": "험난한 탐색 끝에 SPD 공동대표 윤곽이 잡혔다. 하일은 좌절한 당을 돌볼 시간이 있다는 점이 슈베지히와 다르다.",
+      "url": "https://www.sueddeutsche.de/politik/spd-doppelspitze-hubertus-heil-manuela-schwesig-li.3597078",
+      "published": "2026-12-17T05:30:00+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Öffentlich-rechtlicher Rundfunk: Das wird teuer, so oder so",
+      "title_ko": "공영방송: 어떻든 비용은 커진다",
+      "summary_ko": "AfD·BSW가 마그데부르크 주의회에서 공영방송 탈퇴를 위협하는 안에 찬성했다. 지크문트 주총리는 이들을 '허위정보'라 비판하면서도 신년사는 MDR에서 하겠다고 했다.",
+      "url": "https://www.sueddeutsche.de/medien/oeffentlich-rechtlicher-rundfunk-sachsen-anhalt-magdeburg-ulrich-siegmund-kuendigung-medienstaatsvertrag-li.3597085",
+      "published": "2026-12-17T03:54:19+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-broadcasting-treaty-termination",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Podcast: „Auf den Punkt“: Ist der öffentlich-rechtliche Rundfunk gegen die AfD gewappnet?",
+      "title_ko": "팟캐스트 '아우프 덴 풍크트': 공영방송은 AfD에 맞설 준비가 됐나?",
+      "summary_ko": "작센안할트 주의회가 미디어국가협약 해지를 의결했다. MDR과 다른 방송사에 미칠 영향을 다룬다.",
+      "url": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-afd-sachsen-anhalt-medienstaatsvertraege-oeffentlich-rechtlicher-rundfunk-li.3597387",
+      "published": "2026-12-17T00:43:18+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-broadcasting-treaty-termination",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Zollpolitik: EU und Indien unterzeichnen Freihandelsabkommen",
+      "title_ko": "관세정책: EU·인도 FTA 서명",
+      "summary_ko": "트럼프 G20에서 귀국길 모디 총리가 브뤼셀에 들러, 20년 만에 세계 최대급 자유무역지대 협정을 체결했다.",
+      "url": "https://www.sueddeutsche.de/politik/eu-indien-freihandelsabkommen-modi-von-der-leyen-li.3597064",
+      "published": "2026-12-17T00:11:39+09:00",
+      "tags": [
+        "geopolitics",
+        "business"
+      ],
+      "event": "eu-india-fta",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Streaming: Neue Gladiatoren im Kolosseum",
+      "title_ko": "스트리밍: 콜로세움의 새 검투사들",
+      "summary_ko": "유튜버 미스터비스트가 로마 콜로세움에서 게임쇼를 촬영하자 이탈리아 정치인들이 유산 훼손을 우려하고 있다.",
+      "url": "https://www.sueddeutsche.de/medien/mr-beast-kolosseum-rom-beast-games-staffel-3-li.3596602",
+      "published": "2026-12-17T00:04:18+09:00",
+      "tags": [],
+      "event": "mrbeast-colosseum",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Städtische Finanzen: „Die finanzielle Lage Münchens war noch nie so ernst wie heute“",
+      "title_ko": "시 재정: \"뮌헨 재정 상황이 이렇게 심각한 적은 없었다\"",
+      "summary_ko": "5시간 토론 끝에 뮌헨 시의회 '망고 연정'이 2027년 예산안을 의결했고 CSU는 돈을 태운다고 비판했다.",
+      "url": "https://www.sueddeutsche.de/muenchen/haushalt-muenchen-schulden-mango-koalition-dominik-krause-li.3596886",
+      "published": "2026-12-17T00:04:04+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "munich-budget-2027",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Newsblog zu Sachsen-Anhalt: Landtag in Sachsen-Anhalt spricht sich für Kündigung von Medienstaatsverträgen aus",
+      "title_ko": "작센안할트 뉴스블로그: 주의회, 미디어국가협약 해지 찬성",
+      "summary_ko": "AfD가 공영방송의 근본적 개편을 원하며 BSW가 이를 지지했다.",
+      "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-siegmund-mdr-li.3591920",
+      "published": "2026-12-17T00:01:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-broadcasting-treaty-termination",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Olympia: Das große olympische Zittern",
+      "title_ko": "올림픽: 거대한 올림픽 생존 경쟁",
+      "summary_ko": "승마·하키 등 18개 종목이 9개 자리를 놓고 다투며, IOC의 결정이 불투명하게 진행될 수 있다는 지적.",
+      "url": "https://www.sueddeutsche.de/sport/olympia-disziplinen-reitsport-hockey-zukunft-li.3597109",
+      "published": "2026-12-16T23:47:11+09:00",
+      "tags": [],
+      "event": "olympics-2032-sports-cut",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Basketball-Bundesliga: Alba Berlin gewinnt Nachholspiel in Braunschweig",
+      "title_ko": "농구 분데스리가: 알바 베를린, 브라운슈바이크 원정 순연 경기 승리",
+      "summary_ko": "알바 베를린이 브라운슈바이크에서 열린 순연 경기에서 이겼다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/16/alba-berlin-gewinnt-nachholspiel-in-braunschweig",
+      "published": "2026-12-17T06:06:01+09:00",
+      "tags": [],
+      "event": "bbl-alba-braunschweig",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Volleyball Champions League: Dresdner Volleyballerinnen in Novara ohne Chance",
+      "title_ko": "배구 챔피언스리그: 드레스덴 여자배구, 노바라 원정 완패",
+      "summary_ko": "드레스덴 여자배구팀이 노바라 원정에서 완패했다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/16/dresdner-volleyballerinnen-in-novara-ohne-chance",
+      "published": "2026-12-17T06:01:15+09:00",
+      "tags": [],
+      "event": "volleyball-dresden-novara",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Handball-Pokal: Füchse Berlin kämpfen sich nach Drama ins Final Four",
+      "title_ko": "핸드볼 컵: 퓌흐세 베를린, 접전 끝 파이널4 진출",
+      "summary_ko": "퓌흐세 베를린이 극적인 경기 끝에 컵대회 파이널4에 올랐다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/16/fuechse-berlin-kaempfen-sich-nach-drama-ins-final-four",
+      "published": "2026-12-17T05:59:44+09:00",
+      "tags": [],
+      "event": "handball-cup-fuechse-berlin",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Haushaltssperre: Wie geht es mit den Frauenhäusern in Sachsen-Anhalt weiter?",
+      "title_ko": "예산 동결: 작센안할트 여성쉼터의 향방은?",
+      "summary_ko": "예산 동결 속 작센안할트 여성쉼터의 향후가 문제되고 있다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/16/prien-frauenhaeuser-in-sachsen-anhalt-muessen-bleiben",
+      "published": "2026-12-17T05:58:34+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-womens-shelters-budget-freeze",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Haushaltssperre: Siegmund: «Wir stehen selbstverständlich zu Frauenhäusern»",
+      "title_ko": "예산 동결: 지크문트 \"우리는 당연히 여성쉼터를 지지한다\"",
+      "summary_ko": "지크문트 작센안할트 주총리가 여성쉼터를 지지한다고 밝혔다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/16/siegmund-wir-stehen-selbstverstaendlich-zu-frauenhaeusern",
+      "published": "2026-12-17T05:57:25+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "saxony-anhalt-womens-shelters-budget-freeze",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Personalaufstellung der SPD: Schwesig tritt mit Heil für SPD-Spitze an",
+      "title_ko": "SPD 인선: 슈베지히, 하일과 SPD 대표 출마",
+      "summary_ko": "슈베지히가 하일과 함께 SPD 대표에 출마한다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/16/wer-beerbt-bas-und-klingbeil-an-der-spd-spitze",
+      "published": "2026-12-17T05:54:30+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "SPD-Parteivorsitz: SPD-Gremien billigen Doppelkandidatur von Schwesig und Heil",
+      "title_ko": "SPD 대표: 당 기구, 슈베지히·하일 공동 출마 승인",
+      "summary_ko": "SPD 간부회의가 하일을 두 번째 당 대표 후보로 지명했고, 이미 지명된 슈베지히와 함께 출마한다.",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-parteivorsitz-manuela-schwesig-hubertus-heil-doppelspitze",
+      "published": "2026-12-17T05:51:48+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Parteien: Schwesig: Trete gemeinsam mit Hubertus Heil an",
+      "title_ko": "정당: 슈베지히 \"하일과 함께 출마\"",
+      "summary_ko": "슈베지히가 하일과 함께 출마한다고 밝혔다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/16/schwesig-trete-gemeinsam-mit-hubertus-heil-an",
+      "published": "2026-12-17T05:38:34+09:00",
+      "tags": [],
+      "event": "spd-leadership-schwesig-heil",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "spd-leadership-schwesig-heil",
+      "title_ko": "하일, 슈베지히와 SPD 새 공동대표 팀 구성 예정 (ARD 베를린 마티아스 다이스)",
+      "sources": [
+        "ARD Tagesschau",
+        "ZDF heute",
+        "Deutsche Welle",
+        "n-tv",
+        "WELT",
+        "Handelsblatt",
+        "Der Spiegel",
+        "FAZ",
+        "Süddeutsche Zeitung",
+        "Die Zeit"
+      ],
+      "count": 10
+    },
+    {
+      "event": "saxony-anhalt-broadcasting-treaty-termination",
+      "title_ko": "작센안할트 주의회, 미디어국가협약 해지 동의안 가결",
+      "sources": [
+        "ARD Tagesschau",
+        "ZDF heute",
+        "Deutsche Welle",
+        "WELT",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 5
+    },
+    {
+      "event": "handball-women-euro-germany-semifinal",
+      "title_ko": "여자핸드볼 유로: 독일, 네덜란드 꺾고 조 1위",
+      "sources": [
+        "ARD Tagesschau",
+        "ZDF heute",
+        "Der Spiegel",
+        "FAZ"
+      ],
+      "count": 4
+    },
+    {
+      "event": "g20-summit-trump",
+      "title_ko": "G20 정상회의 폐막",
+      "sources": [
+        "ARD Tagesschau",
+        "Deutsche Welle"
+      ],
+      "count": 2
+    },
+    {
+      "event": "ukraine-war-liveblog",
+      "title_ko": "우크라이나 전쟁 최신 소식 (라이브 티커)",
+      "sources": [
+        "ZDF heute",
+        "Handelsblatt"
+      ],
+      "count": 2
+    },
+    {
+      "event": "olympics-2032-sports-cut",
+      "title_ko": "승마·하키, 2032 올림픽 퇴출 위기",
+      "sources": [
+        "Deutsche Welle",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 2
+    },
+    {
+      "event": "handball-cup-fuechse-berlin",
+      "title_ko": "연장 2회: 디펜딩 챔피언 퓌흐세 베를린, 극적 컵대회 승리",
+      "sources": [
+        "n-tv",
+        "Die Zeit"
+      ],
+      "count": 2
+    },
+    {
+      "event": "berlin-neukoelln-mayor-abed",
+      "title_ko": "논란의 좌파당 아베드, 베를린 노이쾰른 구청장 선거서 낙선",
+      "sources": [
+        "n-tv",
+        "WELT"
+      ],
+      "count": 2
+    },
+    {
+      "event": "israel-un-peacekeepers-syria",
+      "title_ko": "UN 임무단 오인 포격으로 사망자 발생…이스라엘 아이젠코트 총리 조사 지시",
+      "sources": [
+        "WELT",
+        "Der Spiegel"
+      ],
+      "count": 2
+    },
+    {
+      "event": "eu-india-fta",
+      "title_ko": "EU·인도, '모든 협정의 어머니' 체결",
+      "sources": [
+        "Handelsblatt",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 2
+    },
+    {
+      "event": "saxony-anhalt-womens-shelters-budget-freeze",
+      "title_ko": "작센안할트: 예산 동결로 여성쉼터 폐쇄 위기?",
+      "sources": [
+        "Der Spiegel",
+        "Die Zeit"
+      ],
+      "count": 2
+    }
+  ],
+  "unavailable_sources": []
+}
