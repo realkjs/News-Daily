@@ -1,0 +1,1110 @@
+{
+  "team": "de",
+  "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau in 100 Sekunden",
+      "title_ko": "타게스샤우 100초 뉴스 (기사 아님)",
+      "summary_ko": "100초 요약 뉴스 영상 페이지로, 원자료에 개별 기사 내용이 없다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1703312.html",
+      "published": "2026-12-18T06:00:37+09:00",
+      "tags": [],
+      "event": "tagesschau-100s-video",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Mecklenburg-Vorpommern: Untersuchungsausschuss gegen AfD",
+      "title_ko": "메클렌부르크포어포메른: AfD 대상 조사위원회 설치",
+      "summary_ko": "메클렌부르크포어포메른 주의회 AfD 교섭단체가 세금을 당 용도로 전용했는지 의회 조사위원회가 조사에 착수했다.",
+      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/koalition-in-mv-beschliesst-untersuchungs-ausschuss-gegen-die-afd,untersuchungsausschuss-126.html",
+      "published": "2026-12-18T04:55:59+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "mv-afd-investigation-committee",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "tagesschau 20:00 Uhr",
+      "title_ko": "타게스샤우 20시 뉴스",
+      "summary_ko": "연방의회 세입자 보호 강화, 쇼이어 전 장관 위증 유죄, 슈베지히·하일 SPD 공동대표 출마, ECB 기준금리 인상·인플레이션 전망 상향, 미 의회 엡스타인 거부권 무효화, EU 집행위의 틱톡 19억 유로 과징금 등을 다룬 종합 뉴스.",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703286.html",
+      "published": "2026-12-18T04:54:04+09:00",
+      "tags": [
+        "monetary",
+        "legislation"
+      ],
+      "event": "tagesschau-evening-bulletin",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+      "title_ko": "미 상원도 트럼프의 엡스타인 거부권 무효화",
+      "summary_ko": "하원에 이어 상원도 트럼프 대통령의 거부권을 뒤집어, 고 제프리 엡스타인 스캔들 추가 규명을 위한 법률이 발효될 수 있게 됐다.",
+      "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
+      "published": "2026-12-18T04:22:08+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Ex-Verkehrminister Scheuer wegen Falschaussage verurteilt",
+      "title_ko": "쇼이어 전 교통장관, 위증으로 유죄 판결",
+      "summary_ko": "안드레아스 쇼이어 전 교통장관이 위증 혐의로 유죄 판결을 받았다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703266.html",
+      "published": "2026-12-18T04:19:43+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "scheuer-maut-perjury-verdict",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Bundestag stärkt Schutz von Mietern",
+      "title_ko": "연방의회, 세입자 보호 강화",
+      "summary_ko": "연방의회가 세입자 보호를 강화했다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703264.html",
+      "published": "2026-12-18T04:19:09+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "bundestag-tenant-protection",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "EZB erhöht Leitzins auf 2,75 Prozent",
+      "title_ko": "ECB, 기준금리 2.75%로 인상",
+      "summary_ko": "유럽중앙은행이 기준금리를 2.75%로 인상했다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703270.html",
+      "published": "2026-12-18T04:18:40+09:00",
+      "tags": [
+        "monetary"
+      ],
+      "event": "ecb-rate-hike",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Vorschlag für die neue SPD-Doppelspitze steht: Schwesig und Heil treten zusammen an",
+      "title_ko": "SPD 새 공동대표 후보 확정: 슈베지히와 하일 공동 출마",
+      "summary_ko": "마누엘라 슈베지히와 후베르투스 하일이 SPD 공동대표에 함께 출마한다. (제목 기준)",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703268.html",
+      "published": "2026-12-18T04:18:35+09:00",
+      "tags": [],
+      "event": "spd-schwesig-heil-leadership",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Israel und Deutschland besiegeln Milliarden-Rüstungsdeal",
+      "title_ko": "이스라엘·독일, 수십억 규모 무기 거래 체결",
+      "summary_ko": "이스라엘과 독일이 수십억(유로) 규모 무기 계약을 맺었다. 연방군에 지대지 미사일과 훈련용 미사일을 공급하는 내용이다.",
+      "url": "https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html",
+      "published": "2026-12-18T06:04:00+09:00",
+      "tags": [
+        "geopolitics",
+        "industry"
+      ],
+      "event": "germany-israel-arms-deal",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Hündin Freya rührt Selenskyj zu Tränen",
+      "title_ko": "강아지 프레야 이야기에 젤렌스키 눈물",
+      "summary_ko": "젤렌스키가 2026년 가장 기억에 남는 순간으로 연대의 상징으로 받은 강아지 프레야를 회상하며 눈물을 보였다.",
+      "url": "https://www.zdfheute.de/video/panorama-selenskyj-erinnerung-huendin-video-100.html",
+      "published": "2026-12-18T05:02:00+09:00",
+      "tags": [],
+      "event": "zelensky-dog-freya",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "\"Advent-Express\" begeistert Fahrgäste",
+      "title_ko": "'어드벤트 익스프레스', 승객들 매료",
+      "summary_ko": "헝가리 미슈콜츠에서 노면전차가 복고풍 크리스마스 '오리엔트 특급'으로 꾸며져 승객들의 호응을 얻고 있다.",
+      "url": "https://www.zdfheute.de/video/panorama-advent-express-ungarn-video-100.html",
+      "published": "2026-12-18T04:40:00+09:00",
+      "tags": [],
+      "event": "miskolc-advent-tram",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Dietmar Hopp beendet sein Engagement bei TSG Hoffenheim",
+      "title_ko": "디트마어 호프, TSG 호펜하임에서 손 뗀다",
+      "summary_ko": "호프가 남은 TSG 호펜하임 지분을 구단에 반환해 더 이상 최대 지분 보유자가 아니게 된다. 다만 마지막 출자를 예고했다.",
+      "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-dietmar-hopp-beendet-engagement-bei-tsg-hoffenheim-100.html",
+      "published": "2026-12-18T04:14:00+09:00",
+      "tags": [],
+      "event": "hopp-hoffenheim-exit",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "US-Kongress kippt Trumps Veto gegen Epstein-Gesetz",
+      "title_ko": "미 의회, 트럼프의 엡스타인법 거부권 뒤집어",
+      "summary_ko": "하원에 이어 상원도 엡스타인 스캔들 추가 규명 법안에 대한 트럼프의 거부권을 무효화했다.",
+      "url": "https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html",
+      "published": "2026-12-18T04:05:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "title_ko": "이란 전쟁·중동 분쟁: 라이브블로그",
+      "summary_ko": "중동 정세가 계속 긴장된 가운데 공격이 이어지고 있으며 요르단강 서안 상황이 악화되고 있다는 라이브블로그.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "published": "2026-12-18T03:54:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "iran-israel-war-liveblog",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Trump schwatzt Amtskollegen G20-Souvenir auf",
+      "title_ko": "트럼프, G20 기념품을 에르도안에게 떠안겨",
+      "summary_ko": "G20 정상회의에서 에르도안 터키 대통령이 '터키' 명패를 챙겼으며, 트럼프가 그렇게 하라고 명시적으로 권했다.",
+      "url": "https://www.zdfheute.de/video/erdogan-trump-schild-video-100.html",
+      "published": "2026-12-18T03:28:00+09:00",
+      "tags": [],
+      "event": "trump-erdogan-g20-sign",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Ülle Madise: \"Russland möchte ganz Europa\"",
+      "title_ko": "윌레 마디세 에스토니아 대통령: \"러시아는 유럽 전체를 원한다\"",
+      "summary_ko": "마디세 대통령은 나토와 유럽이 강하게 유지되면 러시아의 유럽 공격 가능성은 낮다고 보면서 모스크바의 위협을 설명했다.",
+      "url": "https://www.zdfheute.de/politik/ausland/estland-praesidentin-russland-bedrohung-nato-europa-100.html",
+      "published": "2026-12-18T02:36:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "estonia-president-russia-threat",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Guterres-Nachfolge: Wie aus einem geordneten Prozess ein Krimi wurde",
+      "title_ko": "구테흐스 후임 인선: 질서 있던 절차가 어떻게 스릴러가 됐나",
+      "summary_ko": "구테흐스 유엔 사무총장 퇴임 2주도 안 남은 시점까지 후임이 정해지지 않았다. 순탄치 않았던 인선 과정을 돌아본다.",
+      "url": "https://www.dw.com/de/guterres-nachfolge-wie-aus-einem-geordneten-prozess-ein-krimi-wurde/a-80254828?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-18T05:58:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "un-secretary-general-succession",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Trump scheitert mit Veto gegen Epstein-Gesetz",
+      "title_ko": "트럼프, 엡스타인법 거부권 실패",
+      "summary_ko": "하원에 이어 상원도 거부권을 무효화해, 정부는 엡스타인 관련 문서를 추가로 공개해야 한다.",
+      "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-18T04:10:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Al Jazeera Balkans: Comeback im Internet statt im Fernsehen",
+      "title_ko": "알자지라 발칸, TV 대신 온라인으로 복귀",
+      "summary_ko": "알자지라 발칸이 디지털 매체로 돌아왔다. 전문가들은 소셜미디어가 TV 방송을 대체할 수 있을지 회의적이다.",
+      "url": "https://www.dw.com/de/al-jazeera-balkans-comeback-im-internet-statt-im-fernsehen/a-80254672?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-18T00:31:00+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "al-jazeera-balkans-relaunch",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "MLS-Finale: Für Müller und die Whitecaps geht es um mehr als den Titel",
+      "title_ko": "MLS 결승: 뮐러와 화이트캡스에 우승 이상의 의미",
+      "summary_ko": "토마스 뮐러의 밴쿠버가 2년 연속 MLS 결승에 올랐지만, 팬들은 구단을 잃을 수 있다는 우려를 안고 있다.",
+      "url": "https://www.dw.com/de/mls-finale-für-müller-und-die-whitecaps-geht-es-um-mehr-als-den-titel/a-80253268?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-18T00:01:00+09:00",
+      "tags": [],
+      "event": "mls-final-whitecaps",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Ex-Minister wegen Lüge in Maut-Untersuchung zu Haftstraße verurteilt",
+      "title_ko": "전 장관, 통행료 조사 위증으로 징역형",
+      "summary_ko": "안드레아스 쇼이어(CSU) 전 교통장관이 실패한 승용차 통행료 사업과 관련해 거짓말을 한 혐의로 징역 6개월, 집행유예를 선고받았다.",
+      "url": "https://www.dw.com/de/ex-minister-wegen-lüge-in-maut-untersuchung-zu-haftstraße-verurteilt/a-80253233?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-18T00:00:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "scheuer-maut-perjury-verdict",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "EU verhängt Milliardenstrafe gegen Tiktok",
+      "title_ko": "EU, 틱톡에 수십억 유로 과징금",
+      "summary_ko": "EU 집행위는 틱톡이 중독 유발 요소를 없애야 한다고 밝혔다. 5월까지 실행 계획이 없으면 하루 수백만 유로의 이행강제금이 부과될 수 있다.",
+      "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-17T23:35:00+09:00",
+      "tags": [
+        "legislation",
+        "business"
+      ],
+      "event": "eu-tiktok-fine",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "Philippinen: Vizepräsidentin Duterte des Amtes enthoben",
+      "title_ko": "필리핀: 두테르테 부통령 탄핵·파면",
+      "summary_ko": "로드리고 두테르테 전 대통령의 딸인 사라 두테르테 부통령이 파면돼 2028년 대선 출마 구상이 무산됐다.",
+      "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-17T20:29:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "philippines-duterte-impeachment",
+      "state_media": false
+    },
+    {
+      "source": "Deutsche Welle",
+      "title_original": "EU und AES - Neuer Anlauf für Diplomatie?",
+      "title_ko": "EU와 사헬국가동맹(AES): 외교 재시동?",
+      "summary_ko": "수년간의 외교 갈등 후 EU가 사헬국가동맹 국가들과 대화 재개를 시도하고 있으나 의견이 엇갈린다는 분석.",
+      "url": "https://www.dw.com/de/eu-und-aes-neuer-anlauf-für-diplomatie/a-80228772?maca=de-rss-de-all-1119-rdf",
+      "published": "2026-12-17T20:26:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "eu-sahel-aes-diplomacy",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Paul Krohne bei WM-Debüt raus: Zum ersten Mal nimmt das Darts-Drama kein gutes Ende",
+      "title_ko": "다트 세계선수권: 파울 크로네, 데뷔전서 탈락",
+      "summary_ko": "런던 다트 세계선수권에서 독일 선수로는 처음 탈락자가 나왔다. 크로네는 2:0으로 앞서다 역전패했다.",
+      "url": "https://www.n-tv.de/sport/darts/Zum-ersten-Mal-nimmt-das-Darts-Drama-kein-gutes-Ende-id31658368.html",
+      "published": "2026-12-18T05:43:17+09:00",
+      "tags": [],
+      "event": "darts-wc-krohne-out",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Vielleicht zu früh aufgeatmet\": Israels Verteidigungsminister gibt Top-Posten an rechtsextreme Politikerin",
+      "title_ko": "이스라엘 국방장관, 극우 정치인에 요직 맡겨",
+      "summary_ko": "에이센코트 총리가 국제적 이미지 개선을 원하는 가운데, 국방장관은 불법 정착촌 확대를 추진하며 논란이 되는 인사로 임기를 시작했다.",
+      "url": "https://www.n-tv.de/politik/Israels-Verteidigungsminister-gibt-Top-Posten-an-rechtsextreme-Politikerin-id31658353.html",
+      "published": "2026-12-18T05:25:50+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-defense-minister-appointment",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Viele Verletzungen des Luftraums: Moldau kauft mit EU-Geldern Flugabwehr",
+      "title_ko": "영공 침범 잇따라: 몰도바, EU 자금으로 방공체계 구매",
+      "summary_ko": "몰도바가 잦은 미사일·드론 영공 침범에 대응해 EU 자금으로 스웨덴산 방공체계를 구매한다.",
+      "url": "https://www.n-tv.de/politik/Moldau-kauft-mit-EU-Geldern-Flugabwehr-id31658021.html",
+      "published": "2026-12-18T05:17:50+09:00",
+      "tags": [
+        "geopolitics",
+        "industry"
+      ],
+      "event": "moldova-air-defense-eu-funds",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Einfach etwas zu viel'\": Jan Hofer sagt auf Rat seines Arztes hin alle Tour-Termine für 2027 ab",
+      "title_ko": "얀 호퍼, 의사 권고로 2027년 투어 일정 전면 취소",
+      "summary_ko": "전 앵커 얀 호퍼가 의사 권고에 따라 내년 공연 22회를 모두 취소했다.",
+      "url": "https://www.n-tv.de/leute/Jan-Hofer-sagt-alle-seine-Tour-Termine-fuer-2027-ab-id31658298.html",
+      "published": "2026-12-18T05:16:53+09:00",
+      "tags": [],
+      "event": "jan-hofer-tour-cancel",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Einsatz über Hautkrebs hinaus: Impfstoff von Moderna und Merck & Co. zeigt Wirkung bei Blasenkrebs",
+      "title_ko": "모더나·머크 mRNA 암백신, 방광암에도 효과",
+      "summary_ko": "흑색종 효과가 알려진 모더나·머크의 mRNA 암백신이 방광암에서도 성과를 냈다고 양사가 발표했으나, 애널리스트들은 다소 회의적이다.",
+      "url": "https://www.n-tv.de/wissen/Impfstoff-von-Moderna-und-Merck-Co-zeigt-Wirkung-bei-Blasenkrebs-id31657555.html",
+      "published": "2026-12-18T05:07:21+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "moderna-merck-cancer-vaccine",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Kontakte zu AfD-Politikern: Wie Rechtsextremist Martin Sellner in Sachsen-Anhalt seine Präsenz aufbaut",
+      "title_ko": "극우 활동가 마르틴 젤너, 작센안할트에서 거점 구축",
+      "summary_ko": "AfD 주정부 출범 직후 오스트리아 극우 활동가 젤너가 작센안할트를 방문해 마그데부르크에 상설 거점을 세우겠다고 밝혔다. AfD와의 접촉이 긴밀해지는 모습이다.",
+      "url": "https://www.n-tv.de/politik/Wie-Rechtsextremist-Martin-Sellner-in-Sachsen-Anhalt-seine-Praesenz-aufbaut-id31658343.html",
+      "published": "2026-12-18T05:03:34+09:00",
+      "tags": [],
+      "event": "sellner-saxony-anhalt",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Brauchen eher mehr als weniger\": Schwierigste Probleme gelöst - macht KI Mathematiker überflüssig?",
+      "title_ko": "난제 해결한 AI, 수학자를 대체하나?",
+      "summary_ko": "올해 AI가 오래된 수학 난제들을 풀어내면서 수학자의 역할에 의문이 제기되고 있다.",
+      "url": "https://www.n-tv.de/wissen/Schwierigste-Probleme-geloest-macht-KI-Mathematiker-ueberfluessig-id31654917.html",
+      "published": "2026-12-18T04:09:15+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "ai-solves-math-problems",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "1400 Vorführungen bundesweit: \"Avengers: Doomsday\" gelingt bester Kinostart eines Films seit der Corona-Pandemie",
+      "title_ko": "'어벤져스: 둠스데이', 코로나 이후 최고 개봉 성적",
+      "summary_ko": "'어벤져스: 둠스데이'가 독일에서 코로나 팬데믹 이후 최고의 개봉 성적을 냈고 인접국에서도 흥행 중이다.",
+      "url": "https://www.n-tv.de/leute/Avengers-Doomsday-gelingt-Rekord-zum-Kinostart-id31658177.html",
+      "published": "2026-12-18T03:51:13+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "avengers-doomsday-box-office",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Schachmatt“ – Für Trump eine Klatsche, für J.D. Vance ein Problem",
+      "title_ko": "'외통수' — 트럼프엔 망신, J.D. 밴스엔 부담",
+      "summary_ko": "트럼프의 거부권이 의회에서 뒤집힌 것은 대통령에게 굴욕이자 민주당 다수 의회의 예고편이며, 밴스에게도 부담이라는 분석.",
+      "url": "https://www.welt.de/politik/ausland/plus6b2446b1c696b5361dcb3099/epstein-veto-schachmatt-fuer-trump-eine-klatsche-fuer-j-d-vance-ein-problem.html",
+      "published": "2026-12-18T06:06:37+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Man kennt sich, man grüßt sich“ – „Hells Angels“-Chef umarmt AfD-Politiker auf Wahlparty",
+      "title_ko": "'헬스엔젤스' 두목, AfD 정치인과 선거 파티서 포옹",
+      "summary_ko": "보안당국이 조직범죄로 분류하는 헬스엔젤스와 작센안할트 AfD 사이에 연결이 있다고 ARD가 보도했다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b244261c07b4235d0164dc7/sachsen-anhalt-hells-angels-chef-umarmt-afd-politiker-sebastian-koch-auf-wahlparty.html",
+      "published": "2026-12-18T05:43:25+09:00",
+      "tags": [],
+      "event": "hells-angels-afd-saxony-anhalt",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Provozieren Sie Russland nicht“ – Putin kündigt Ausbau der Atomstreitkräfte an und warnt den Westen",
+      "title_ko": "푸틴, 핵전력 증강 발표하며 \"러시아를 자극하지 말라\" 경고",
+      "summary_ko": "푸틴은 핵전력 현대화를 최우선 과제로 꼽고, 러시아가 유럽 나토 회원국 공격을 계획한다는 서방 주장을 '헛소리'라고 일축했다.",
+      "url": "https://www.welt.de/politik/ausland/article6b2436e8c07b4235d0164d34/putin-kuendigt-ausbau-der-atomstreitkraefte-an-und-warnt-provozieren-sie-russland-nicht.html",
+      "published": "2026-12-18T05:06:06+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "putin-nuclear-forces-expansion",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Dobrindt legt Gegenplan zum AfD-Verbot vor – und will sechs Richter einsetzen",
+      "title_ko": "도브린트, AfD 금지 대안 제시… 판사 6인 위원회 구상",
+      "summary_ko": "도브린트 내무장관은 독립 판사 위원회가 정당의 헌법 충실성을 평가하도록 하자고 제안했다. 정보기관 밖에서 정당을 평가할 절차가 없다는 이유다.",
+      "url": "https://www.welt.de/politik/deutschland/article6b242bf2c07b4235d0164c76/dobrindt-legt-gegenplan-zum-afd-verbot-vor-und-will-sechs-richter-einsetzen.html",
+      "published": "2026-12-18T04:32:54+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-ban-debate",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Das ist der Kreislauf des Sozialismus“ – Linke fordert Recht auf Wohnen, Union und AfD empört",
+      "title_ko": "좌파당 '주거권' 개헌 요구에 기민연·AfD 반발",
+      "summary_ko": "독일 내 노숙인이 50만 명을 넘는 가운데 좌파당이 주거권을 기본법에 명시하자고 하자 기민·기사연합과 AfD가 사회주의라고 반발했다.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b22a7d82f70ce7336a30381/debatte-im-bundestag-das-ist-der-kreislauf-des-sozialismus-linke-fordert-recht-auf-wohnen-union-und-afd-empoert.html",
+      "published": "2026-12-18T04:22:55+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "left-party-right-to-housing",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Der Verfassungsschutz ist immer politisch gelenkt. Die sind nicht neutral“",
+      "title_ko": "\"헌법수호청은 항상 정치적으로 조종된다\"",
+      "summary_ko": "치체로 칼럼니스트 브로트코르프는 AfD 금지 검토용 연방·주 실무그룹이 시간·돈 낭비라며, 필요한 정보는 이미 있다고 비판했다.",
+      "url": "https://www.welt.de/videos/video6b242fdbcc24995e991e6dad/debatte-um-afd-verbotsverfahren-der-verfassungsschutz-ist-immer-politisch-gelenkt-die-sind-nicht-neutral.html",
+      "published": "2026-12-18T04:03:09+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-ban-debate",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Diese Chips sind zum Teil in chinesischen Waffen- und Satellitensystemen aufgetreten“",
+      "title_ko": "\"이 칩들 일부가 중국 무기·위성 시스템에서 발견됐다\"",
+      "summary_ko": "엔비디아 젠슨 황 CEO를 둘러싼 추가 의혹과 중국 밀수 의혹이 그의 신뢰성과 미 정부의 인지 여부에 의문을 키운다고 전문가 산드라 나비디가 말했다.",
+      "url": "https://www.welt.de/videos/video6b242ceccc24995e991e6d7c/nvidia-skandal-diese-chips-sind-zum-teil-in-chinesischen-waffen-und-satellitensystemen-aufgetreten.html",
+      "published": "2026-12-18T03:53:22+09:00",
+      "tags": [
+        "geopolitics",
+        "industry"
+      ],
+      "event": "nvidia-china-chip-smuggling",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Müssen Zähne zeigen und dürfen Moskau kein leichtes Spiel bieten“",
+      "title_ko": "\"이빨을 보여야… 모스크바에 쉬운 상대가 돼선 안 돼\"",
+      "summary_ko": "안드리 멜니크 우크라이나 유엔대사는 독일이 러시아 그림자 함대 선박을 멈춰 세우고 불법 운송물을 압수해야 한다고 촉구했다.",
+      "url": "https://www.welt.de/videos/video6b242adec07b4235d0164c66/russische-schattenflotte-muessen-zaehne-zeigen-und-duerfen-moskau-kein-leichtes-spiel-bieten.html",
+      "published": "2026-12-18T03:39:30+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-shadow-fleet",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Nvidia-Affäre: US-Handelsminister Lutnick weist Vorwürfe zurück – und beschuldigt Finanzminister Bessent",
+      "title_ko": "엔비디아 사건: 러트닉 상무장관, 혐의 부인하며 베선트 재무장관 탓",
+      "summary_ko": "상원이 엔비디아 칩 중국 밀수를 정부 인사들이 묵인했는지 따진 청문회에서 러트닉은 타인을 비판하고 새로운 기소를 예고했다.",
+      "url": "https://www.handelsblatt.com/politik/international/nvidia-affaere-us-handelsminister-lutnick-weist-vorwuerfe-zurueck/100274230.html",
+      "published": "2026-12-18T06:01:44+09:00",
+      "tags": [
+        "geopolitics",
+        "industry"
+      ],
+      "event": "nvidia-china-chip-smuggling",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "US-Börsen: US-Börsen im Aufwind – kommt die „Weihnachtsrally“ doch noch?",
+      "title_ko": "미 증시 상승세… '산타 랠리' 오나?",
+      "summary_ko": "최근 하락 후 월가에서 이틀 연속 매수세가 이어지며 나스닥이 4% 넘게 올랐고 엔비디아는 12% 급등했다.",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kursrally-an-der-wall-street-nasdaq-springt-um-vier-prozent/100278631.html",
+      "published": "2026-12-18T05:51:00+09:00",
+      "tags": [
+        "stocks"
+      ],
+      "event": "us-stock-rally-nvidia",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "+++ Ukraine-Krieg +++: Selenskyj wirbt um Zusammenarbeit mit Eisenkot",
+      "title_ko": "우크라이나 전쟁 뉴스블로그: 젤렌스키, 에이센코트와 협력 모색",
+      "summary_ko": "뉴스블로그 주요 항목: 푸틴의 러시아 핵전력 현대화 발표, 루마니아의 러시아 추정 사보타주 저지.",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-wirbt-um-zusammenarbeit-mit-eisenkot/27982126.html",
+      "published": "2026-12-18T05:22:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-war-newsblog",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Kommentar: Trump steht vor einem unkalkulierbaren Risiko",
+      "title_ko": "논평: 트럼프, 예측 불가한 위험에 직면",
+      "summary_ko": "의회가 압도적 다수로 대통령 거부권을 무효화해 엡스타인 문서가 공개된다. 논평은 '트럼프의 황혼'이 시작됐다고 본다.",
+      "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-verheerende-niederlage-im-kongress-trumps-macht-schwindet/100278764.html",
+      "published": "2026-12-18T05:13:48+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "USA: Beide Kongresskammern überstimmen Trumps Epstein-Veto – Gesetz tritt in Kraft",
+      "title_ko": "미국: 양원, 트럼프의 엡스타인 거부권 무효화… 법 발효",
+      "summary_ko": "엡스타인 스캔들 규명 법안에 트럼프가 거부권을 행사했으나 하원과 상원이 이를 뒤집어 법이 발효된다.",
+      "url": "https://www.handelsblatt.com/politik/international/usa-beide-kongresskammern-ueberstimmen-trumps-epstein-veto/100278493.html",
+      "published": "2026-12-18T05:01:09+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Deep Read: Die Bilanz des „Mr. Bertelsmann“ – Rekordumsatz und ein großer Fehler",
+      "title_ko": "'미스터 베르텔스만'의 성적표: 사상 최대 매출과 큰 실수",
+      "summary_ko": "토마스 라베가 15년 만에 베르텔스만을 떠난다. 마지막 해에 30억 유로 규모 거래를 성사시켰다.",
+      "url": "https://www.handelsblatt.com/unternehmen/it-medien/medien-die-bilanz-des-mr.-bertelsmann-rekordumsatz-und-ein-grosser-fehler/100272989.html",
+      "published": "2026-12-18T03:10:47+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "bertelsmann-rabe-departure",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Autobauer: Verkaufsverbot für Mercedes in den USA vorerst abgewendet",
+      "title_ko": "메르세데스, 미국 판매 금지 일단 모면",
+      "summary_ko": "중국계 대주주 때문에 판매 금지 위기였던 메르세데스는 미 의회가 관련 법을 완화하면서 위기를 넘겼고, 오히려 수혜를 볼 수도 있다.",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-verkaufsverbot-fuer-mercedes-in-den-usa-vorerst-abgewendet/100278532.html",
+      "published": "2026-12-18T02:06:50+09:00",
+      "tags": [
+        "industry",
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "mercedes-us-sales-ban",
+      "state_media": false
+    },
+    {
+      "source": "Handelsblatt",
+      "title_original": "Dax aktuell: Dax schließt über 25.000 Punkte – Tech-Aktien im Plus",
+      "title_ko": "닥스, 25,000선 위에서 마감… 기술주 상승",
+      "summary_ko": "닥스 지수가 25,000선을 회복했다. 예상대로였던 ECB 금리 인상도 걸림돌이 되지 않았고 연말 랠리 기대가 이어진다.",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html",
+      "published": "2026-12-18T01:59:23+09:00",
+      "tags": [
+        "stocks",
+        "monetary"
+      ],
+      "event": "dax-close-25000",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Torsten Sträter über Krebs: »Deine Wünsche werden kleiner, wenn du schlimm Krebs hast«",
+      "title_ko": "토르스텐 슈트레터 \"암에 심하게 걸리면 소원이 작아진다\"",
+      "summary_ko": "약 1년 전 암 진단을 받은 코미디언 슈트레터는 현재 완치됐지만 병으로 큰 타격을 받았다고 말했다.",
+      "url": "https://www.spiegel.de/panorama/leute/torsten-straeter-ueber-krebs-deine-wuensche-werden-kleiner-wenn-du-schlimm-krebs-hast-a-d22b985c-127c-4734-9ea1-4094a2360996#ref=rss",
+      "published": "2026-12-18T06:01:00+09:00",
+      "tags": [],
+      "event": "torsten-straeter-cancer",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Igor Levit: »Angst vor der AfD? Ich habe Angst vor Grippe« - SPIEGEL-Spitzengespräch",
+      "title_ko": "이고르 레비트: \"AfD가 두렵냐고? 독감이 더 두렵다\"",
+      "summary_ko": "피아니스트 레비트가 슈피겔 대담에서 독일 내 반유대주의를 이야기하고 민주 정당들의 비겁함을 비판했다.",
+      "url": "https://www.spiegel.de/politik/deutschland/igor-levit-angst-vor-der-afd-ich-habe-angst-vor-grippe-spiegel-spitzengespraech-a-9747c6bf-72e5-479b-96ec-506f7af13810#ref=rss",
+      "published": "2026-12-18T05:00:00+09:00",
+      "tags": [],
+      "event": "igor-levit-interview",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Großbritannien: Andy Burnham plant Abschaffung des Oberhauses",
+      "title_ko": "영국: 앤디 버넘, 상원 폐지 계획",
+      "summary_ko": "영국 총리 버넘의 10년 계획은 철도 요금 인하·사회주택 확대 등을 담았고, 700년 된 상원 폐지를 발표했다.",
+      "url": "https://www.spiegel.de/ausland/grossbritannien-andy-burnham-plant-abschaffung-des-oberhauses-a-527cc2ec-e9a4-431e-9287-22e1fb53fff0#ref=rss",
+      "published": "2026-12-18T04:46:00+09:00",
+      "tags": [
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "uk-burnham-lords-abolition",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Donald Trump feuert Uno-Vizebotschafterin Tammy Bruce",
+      "title_ko": "트럼프, 태미 브루스 유엔 부대사 해임",
+      "summary_ko": "트럼프가 측근 그룹의 또 다른 여성을 해임했다. 새 대변인과의 갈등이 이유로 보인다.",
+      "url": "https://www.spiegel.de/ausland/donald-trump-feuert-uno-vizebotschafterin-tammy-bruce-a-b4f53789-04bd-441c-9fe5-2c2711acf2f2#ref=rss",
+      "published": "2026-12-18T04:32:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "tammy-bruce-fired",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Arnold Schwarzenegger: Österreichs Post veröffentlicht Sonderbriefmarke",
+      "title_ko": "아널드 슈워제네거 기념우표, 오스트리아 우정청 발행",
+      "summary_ko": "곧 80세가 되는 슈워제네거를 기념해 오스트리아 우정청이 특별 우표를 발행한다.",
+      "url": "https://www.spiegel.de/panorama/leute/arnold-schwarzenegger-oesterreichs-post-veroeffentlicht-sonderbriefmarke-a-d48f9102-6660-43c6-9cf5-5fba46e1b573#ref=rss",
+      "published": "2026-12-18T04:03:00+09:00",
+      "tags": [],
+      "event": "schwarzenegger-stamp",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Alexander Dobrindt: Innenminister schlägt neues Vorgehen bei Prüfung von AfD-Verbotsantrag vor",
+      "title_ko": "도브린트 내무장관, AfD 금지 청구 검토에 새 방식 제안",
+      "summary_ko": "일부 주는 연방·주 실무그룹이 AfD 금지 청구를 검토하길 원하나, 보도에 따르면 도브린트가 다른 방안을 제시했다.",
+      "url": "https://www.spiegel.de/politik/deutschland/alexander-dobrindt-innenminister-schlaegt-neues-vorgehen-bei-pruefung-von-afd-verbotsantrag-vor-a-23071cf1-ed48-4f4c-8127-c7f75a95db10#ref=rss",
+      "published": "2026-12-18T03:52:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-ban-debate",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Epstein-Akten :Auch US-Senat überstimmt Trumps Epstein-Veto",
+      "title_ko": "엡스타인 문서: 미 상원도 트럼프 거부권 무효화",
+      "summary_ko": "엡스타인 관련 문서 추가 공개 법안에 대한 트럼프의 거부권이 상원에서도 뒤집혀 법이 발효될 수 있게 됐다.",
+      "url": "https://www.spiegel.de/ausland/epstein-akten-auch-us-senat-ueberstimmt-trumps-epstein-veto-a-5020c62e-5eae-430f-a9e4-3da733ba7abd#ref=rss",
+      "published": "2026-12-18T03:49:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Flüchtlinge aus Syrien: Bundesamt für Migration prüft Verschärfung der Asylkriterien für Syrer",
+      "title_ko": "시리아 난민: 연방이민난민청, 시리아인 망명 기준 강화 검토",
+      "summary_ko": "지금까지는 범죄를 저지른 시리아인 송환이 중심이었으나, 연방청이 두 집단의 보호 지위 박탈을 추가로 검토하는 것으로 알려졌다.",
+      "url": "https://www.spiegel.de/politik/fluechtlinge-aus-syrien-bundesamt-fuer-migration-prueft-verschaerfung-der-asylkriterien-fuer-syrer-a-92ed1dc8-462b-4e32-8f43-e26a8d611a67#ref=rss",
+      "published": "2026-12-18T03:43:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "bamf-syria-asylum-tightening",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Nach 2:0-Führung: Deutscher Neuling bei Darts-WM raus",
+      "title_ko": "2:0 리드 뒤 역전패: 독일 신예, 다트 세계선수권 탈락",
+      "summary_ko": "뮌스터 출신 파울 크로네가 데뷔 무대에서 탈락하며 런던에서의 독일 연승 행진이 끝났다.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/deutscher-paul-krohne-scheidet-bei-darts-wm-in-london-aus-201786905.html",
+      "published": "2026-12-18T05:32:02+09:00",
+      "tags": [],
+      "event": "darts-wc-krohne-out",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Aktienkurse: Nvidia springt um mehr als zehn Prozent",
+      "title_ko": "엔비디아 10% 넘게 급등",
+      "summary_ko": "미 증시가 상승세를 이어갔다. 반도체주가 이틀 연속 강세였고 나스닥은 3.9% 올랐다.",
+      "url": "https://www.faz.net/aktuell/finanzen/boersen-maerkte/nvidia-springt-um-mehr-als-zehn-prozent-nasdaq-legt-3-9-prozent-zu-201786867.html",
+      "published": "2026-12-18T05:12:43+09:00",
+      "tags": [
+        "stocks"
+      ],
+      "event": "us-stock-rally-nvidia",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Vorfall am Donnerstag: Polizei überwältigt Mast-Kletterer auf Gelände des FC Bayern",
+      "title_ko": "FC 바이에른 훈련장 철탑에 오른 남성, 경찰이 제압",
+      "summary_ko": "뮌헨 제베너 거리 훈련장에서 철탑에 오른 26세 남성을 저녁에 경찰이 제압했다.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/mast-kletterer-auf-gelaende-des-fc-bayern-muenchen-ueberwaeltigt-201786863.html",
+      "published": "2026-12-18T04:52:01+09:00",
+      "tags": [],
+      "event": "fc-bayern-mast-climber",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Hoffenheims Mäzen: Hopp gibt Hoffenheim Anteile zurück",
+      "title_ko": "호펜하임 후원자 호프, 지분 반환",
+      "summary_ko": "디트마어 호프가 TSG 호펜하임에서 완전히 물러나며 마지막으로 수백만 유로를 지원한다.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/dietmar-hopp-zieht-sich-bei-tsg-hoffenheim-in-bundesliga-zurueck-201786855.html",
+      "published": "2026-12-18T04:50:19+09:00",
+      "tags": [],
+      "event": "hopp-hoffenheim-exit",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Hochschultransfer: Wichtige Signale für Gründer",
+      "title_ko": "헤센 대학법 개정안, 창업에 중요한 신호",
+      "summary_ko": "새 대학법 초안이 연구 성과의 사업화를 돕는 여러 조항을 담아 스타트업을 촉진할 것이라는 평가.",
+      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/hochschulgesetz-in-hessen-entwurf-wird-start-ups-voranbringen-201784394.html",
+      "published": "2026-12-18T04:38:16+09:00",
+      "tags": [
+        "legislation",
+        "industry"
+      ],
+      "event": "hesse-university-law-startups",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Veto gegen epstein-gesetz: Trumps krachende Niederlage",
+      "title_ko": "엡스타인법 거부권: 트럼프의 참패",
+      "summary_ko": "트럼프의 엡스타인 투명성법 거부권 시도가 하원과 상원의 공화당 의원들 손에 무산됐다. 당내 영향력이 줄고 있다.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/niederlage-fuer-trump-epstein-veto-scheitert-an-republikanern-201786699.html",
+      "published": "2026-12-18T04:20:17+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Wirtschaftspodcast: Was bedeutet chinesischer Designklau für europäische Autos?",
+      "title_ko": "경제 팟캐스트: 중국의 디자인 도용, 유럽 자동차에 무슨 의미?",
+      "summary_ko": "FAZ 자동차 팟캐스트 첫 회는 올해의 차와 랜드로버의 BYD 상대 소송 승소를 다룬다.",
+      "url": "https://www.faz.net/podcasts/wirtschaftspodcast/welche-auswirkungen-hat-chinesischer-designklau-fuer-europaeische-autos-201786818.html",
+      "published": "2026-12-18T04:09:12+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "china-car-design-copying",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "USA unter Trump: Kongress überstimmt Trumps Epstein-Veto",
+      "title_ko": "트럼프 치하 미국: 의회, 트럼프 엡스타인 거부권 무효화",
+      "summary_ko": "미국 정치 라이브티커. 트럼프가 한국과의 군사훈련 규모를 축소한다는 내용도 포함됐다.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kongress-ueberstimmt-trumps-epstein-veto-faz-19444916.html",
+      "published": "2026-12-18T04:08:19+09:00",
+      "tags": [
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Nvidia-Affäre: Ich war's nicht",
+      "title_ko": "엔비디아 사건: '난 아니다'",
+      "summary_ko": "엔비디아 칩 중국 밀수 사건 중심에 선 러트닉 상무장관이 상원 질의에서 모든 책임을 부인했다.",
+      "url": "https://www.sueddeutsche.de/politik/nvidia-handelsminister-lutnick-verantwortung-li.3597938",
+      "published": "2026-12-18T05:35:35+09:00",
+      "tags": [
+        "geopolitics",
+        "industry"
+      ],
+      "event": "nvidia-china-chip-smuggling",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Epstein-Files: Sogar die eigenen Leute fertigen Donald Trump ab",
+      "title_ko": "엡스타인 파일: 자기 편에게도 외면당한 트럼프",
+      "summary_ko": "엡스타인 문서 공개법에 대한 트럼프의 거부권을 하원과 상원이 거의 만장일치로 뒤집었으며 공화당 의원 대부분도 동참했다.",
+      "url": "https://www.sueddeutsche.de/politik/usa-trump-kongress-niederlage-epstein-files-li.3597751",
+      "published": "2026-12-18T05:12:24+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "USA: Auch US-Senat überstimmt Trumps Veto: Epstein-Gesetz in Kraft",
+      "title_ko": "미국: 상원도 거부권 무효화… 엡스타인법 발효",
+      "summary_ko": "트럼프가 발효 직전 법안을 거부권으로 막으려 했으나 하원에 이어 상원도 이를 뒤집었다.",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-gesetz-veto-repraesentatenhaus-senat-ueberstimmt-li.3593852",
+      "published": "2026-12-18T04:05:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-veto-override",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Augsburg könnte Vorreiter in Süddeutschland werden: Keine Haft für Schwarzfahren?",
+      "title_ko": "아우크스부르크, 무임승차 징역형 없애나",
+      "summary_ko": "아우크스부르크가 징역형을 피하기 위해 무임승차자 고발을 계속할지 논의 중이며, 많은 지역 공공교통 운영사는 반대한다.",
+      "url": "https://www.sueddeutsche.de/bayern/augsburg-schwarzfahren-haft-stadtwerke-entkriminalisierung-li.3595741",
+      "published": "2026-12-18T03:03:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "augsburg-fare-evasion",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Bundespolitik: Prominente fordern: AfD-Verbotsverfahren sofort vorbereiten",
+      "title_ko": "유명인들 \"AfD 금지 절차 즉시 준비하라\"",
+      "summary_ko": "하페 케르켈링, 다니엘 브륄 등이 연방상원과 연방정부에 공개서한을 보내 헌법재판소가 신속히 심사할 수 있게 하라고 요구했다.",
+      "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-prominente-offener-brief-afd-verbotsverfahren-li.3587609",
+      "published": "2026-12-18T02:40:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "afd-ban-debate",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Medien: MDR-Intendant Ludwig: 1000 Arbeitsplätze bedroht bei Austritt Sachsen-Anhalts",
+      "title_ko": "MDR 사장 \"작센안할트 탈퇴 시 일자리 1,000개 위협\"",
+      "summary_ko": "작센안할트가 탈퇴하면 MDR은 지역 보도 임무가 사라져 정리해고가 불가피하다고 루트비히 사장이 밝혔다.",
+      "url": "https://www.sueddeutsche.de/medien/mdr-sachsen-anhalt-arbeitsplaetze-austritt-rundfunk-li.3598076",
+      "published": "2026-12-18T01:55:25+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "mdr-saxony-anhalt-exit",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Andreas Scheuer: Sein Verhalten beschädigt so viel mehr als nur seinen Namen",
+      "title_ko": "논평: 쇼이어의 행동은 자기 이름 이상을 훼손했다",
+      "summary_ko": "베를린 제1지방법원이 연방의회에서 거짓말한 혐의로 전 장관에게 유죄를 선고했다는 논평.",
+      "url": "https://www.sueddeutsche.de/meinung/andreas-scheuer-pkw-maut-prozess-urteil-kommentar-li.3597260",
+      "published": "2026-12-18T00:52:24+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "scheuer-maut-perjury-verdict",
+      "state_media": false
+    },
+    {
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Podcast: „Auf den Punkt“: Schwesig + Heil = Aufbruch: Geht die Rechnung der SPD auf?",
+      "title_ko": "팟캐스트: 슈베지히+하일=새 출발? SPD의 셈법은 통할까",
+      "summary_ko": "슈베지히가 전 노동장관 하일과 함께 SPD를 이끌려 하며, 역할 분담이 이미 윤곽을 드러냈다.",
+      "url": "https://www.sueddeutsche.de/politik/sz-podcast-spd-manuela-schwesig-hubertus-heil-doppelspitze-li.3597719",
+      "published": "2026-12-18T00:39:32+09:00",
+      "tags": [],
+      "event": "spd-schwesig-heil-leadership",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Militäranlagen in Gefahr: Rumäniens Geheimdienst: Russische Sabotageversuche vereitelt",
+      "title_ko": "루마니아 정보기관: 러시아 사보타주 시도 저지",
+      "summary_ko": "루마니아 정보기관이 군사시설을 겨냥한 러시아의 사보타주 시도를 저지했다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/17/rumaeniens-geheimdienst-russische-sabotageversuche-vereitelt",
+      "published": "2026-12-18T06:00:49+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "romania-russian-sabotage",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Argentinien: Hausarrest von argentinischer Ex-Präsidentin de Kirchner gelockert",
+      "title_ko": "아르헨티나: 크리스티나 페르난데스 데 키르치네르 전 대통령 가택연금 완화",
+      "summary_ko": "2025년부터 부패 혐의로 가택연금 중인 키르치네르 전 대통령의 형이 항소법원에서 완화됐다.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/cristina-fernandez-de-kirchner-hausarrest-argentinien-praesidentin",
+      "published": "2026-12-18T05:59:11+09:00",
+      "tags": [],
+      "event": "argentina-kirchner-house-arrest",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Rechtsstreit wegen Leertickets: OLG hebt Urteil in Causa Bayern gegen Viagogo auf",
+      "title_ko": "빈 티켓 소송: 고등법원, 바이에른 대 비아고고 판결 파기",
+      "summary_ko": "고등법원(OLG)이 '빈 티켓' 관련 바이에른 대 비아고고 사건의 판결을 파기했다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/17/olg-hebt-urteil-in-causa-bayern-gegen-viagogo-auf",
+      "published": "2026-12-18T05:55:31+09:00",
+      "tags": [
+        "legislation",
+        "business"
+      ],
+      "event": "bayern-viagogo-ruling",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Unfälle: Fußgänger bei Unfall in Demmin schwer verletzt",
+      "title_ko": "뎀민 교통사고로 보행자 중상",
+      "summary_ko": "뎀민에서 교통사고로 보행자가 중상을 입었다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/17/fussgaenger-bei-unfall-in-demmin-schwer-verletzt",
+      "published": "2026-12-18T05:53:47+09:00",
+      "tags": [],
+      "event": "demmin-pedestrian-accident",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Auto: EU-Staaten vertagen Entscheidung zu Verbrenner-Aus",
+      "title_ko": "EU 회원국, 내연기관차 퇴출 결정 연기",
+      "summary_ko": "EU 회원국들이 내연기관차 퇴출에 관한 결정을 연기했다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/17/eu-staaten-vertagen-entscheidung-zu-verbrenner-aus",
+      "published": "2026-12-18T05:41:47+09:00",
+      "tags": [
+        "industry",
+        "legislation"
+      ],
+      "event": "eu-combustion-engine-ban",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Fahndung: Größerer Polizeieinsatz im Rhein-Lahn-Kreis",
+      "title_ko": "라인-란 군에서 대규모 경찰 작전",
+      "summary_ko": "라인-란 군에서 수배 관련 대규모 경찰 작전이 벌어졌다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/17/groesserer-polizeieinsatz-im-rhein-lahn-kreis",
+      "published": "2026-12-18T05:39:18+09:00",
+      "tags": [],
+      "event": "rhein-lahn-police-operation",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Tammy Bruce: Donald Trump entlässt stellvertretende UN-Botschafterin Bruce",
+      "title_ko": "트럼프, 태미 브루스 유엔 부대사 해임",
+      "summary_ko": "브루스가 유엔 직책에서 물러나야 한다. 보도에 따르면 마이크 왈츠 전 유엔대사와 갈등이 있었다.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/tammy-bruce-donald-trump-un-vereinte-nationen",
+      "published": "2026-12-18T05:36:31+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "tammy-bruce-fired",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Fanta4: «Der letzte Bus»: Die Fantastischen Vier auf Abschiedstour",
+      "title_ko": "판타스티셰 피어, 고별 투어 '마지막 버스'",
+      "summary_ko": "독일 힙합 그룹 판타스티셰 피어가 고별 투어에 나선다. (제목 기준)",
+      "url": "https://www.zeit.de/news/2026-12/17/der-letzte-bus-die-fantastischen-vier-auf-abschiedstour",
+      "published": "2026-12-18T05:29:57+09:00",
+      "tags": [],
+      "event": "fanta4-farewell-tour",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "epstein-veto-override",
+      "title_ko": "미 의회, 트럼프의 엡스타인법 거부권 무효화",
+      "sources": [
+        "ARD Tagesschau",
+        "ZDF heute",
+        "Deutsche Welle",
+        "WELT",
+        "Handelsblatt",
+        "Der Spiegel",
+        "FAZ",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 8
+    },
+    {
+      "event": "scheuer-maut-perjury-verdict",
+      "title_ko": "쇼이어 전 교통장관 위증 유죄",
+      "sources": [
+        "ARD Tagesschau",
+        "Deutsche Welle",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 3
+    },
+    {
+      "event": "afd-ban-debate",
+      "title_ko": "AfD 금지 절차 논쟁 (도브린트 판사위원회안·공개서한)",
+      "sources": [
+        "WELT",
+        "Der Spiegel",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 3
+    },
+    {
+      "event": "nvidia-china-chip-smuggling",
+      "title_ko": "엔비디아 칩 중국 밀수 의혹·러트닉 상무장관 청문회",
+      "sources": [
+        "WELT",
+        "Handelsblatt",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 3
+    },
+    {
+      "event": "spd-schwesig-heil-leadership",
+      "title_ko": "SPD 슈베지히·하일 공동대표 출마",
+      "sources": [
+        "ARD Tagesschau",
+        "Süddeutsche Zeitung"
+      ],
+      "count": 2
+    },
+    {
+      "event": "hopp-hoffenheim-exit",
+      "title_ko": "호프, 호펜하임 지분 반환",
+      "sources": [
+        "ZDF heute",
+        "FAZ"
+      ],
+      "count": 2
+    },
+    {
+      "event": "darts-wc-krohne-out",
+      "title_ko": "다트 세계선수권 크로네 탈락",
+      "sources": [
+        "n-tv",
+        "FAZ"
+      ],
+      "count": 2
+    },
+    {
+      "event": "us-stock-rally-nvidia",
+      "title_ko": "미 증시 반등·엔비디아 급등",
+      "sources": [
+        "Handelsblatt",
+        "FAZ"
+      ],
+      "count": 2
+    },
+    {
+      "event": "tammy-bruce-fired",
+      "title_ko": "트럼프, 태미 브루스 유엔 부대사 해임",
+      "sources": [
+        "Der Spiegel",
+        "Die Zeit"
+      ],
+      "count": 2
+    }
+  ],
+  "unavailable_sources": []
+}
