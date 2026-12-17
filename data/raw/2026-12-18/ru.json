@@ -1,8 +1,17 @@
 {
   "team": "ru",
   "team_name_ko": "러시아팀",
-  "collected_at": "2026-12-18T06:12:56.483081+09:00",
+  "collected_at": "2026-12-18T08:07:22.109099+09:00",
   "headlines": [
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "«Молодые ветра»: открытый разговор с молодежью",
+      "summary_original": "«Молодые ветра»: открытый разговор с молодежью Первый канал",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1POEhabnpPaHVlQkdBSDdzZFdrdG9TS3V5RzRYM0NTc2lkNGNuV2dpRG1oMHkzOWp1ZlV4dEV1anpQd3A5MklPYjhWUUVyS182SVJvMFpLSHlrVndN?oc=5",
+      "published": "2026-12-18T05:48:30+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
     {
       "source": "Channel One (1tv)",
       "title_original": "В Русском музее в Петербурге открылась юбилейная выставка иллюстратора Ивана Билибина",
@@ -67,11 +76,38 @@
       "state_media": true
     },
     {
-      "source": "Channel One (1tv)",
-      "title_original": "Главные заявления Владимира Путина на расширенном заседании коллегии Минобороны",
-      "summary_original": "Главные заявления Владимира Путина на расширенном заседании коллегии Минобороны Первый канал",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nQ05pVmtBNzk5aXlVRlBDN1pUbkhTeC0tTGxtN2FYenpTUDlOWk1MWHBGS25iUUxPRTNJWGNpWVM1LXgyVm93NlI0dmE4NDNLSlNR?oc=5",
-      "published": "2026-12-18T03:02:00+09:00",
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "В Санкт-Петербурге продлили ограничения на работу для мигрантов",
+      "summary_original": "В Санкт-Петербурге продлили ограничения на работу для мигрантов vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXJyaDBGRUF6M0ZEY0lib0xNUWVZNVA0eXFleUVNNGRZZ2hTZ0ZJdHJXTDNISEFGZTd2T1FmLVBGQzVsWHlpR0ZCSklqNm0yZXNPYjdZVGdwc1h6b3p5VXZpa3NKeXkzQzBPdWdEY0JLWmlkcERNVi1pQUxrYVYzMkFSUlVKcnZlTENRcHZEV0luRldQ?oc=5",
+      "published": "2026-12-18T07:08:55+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "В Туле умер старейший в России лапундер",
+      "summary_original": "В Туле умер старейший в России лапундер vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uMUZLeDBVd3dKZVBlVl9kTmdZc2UxQWxpbnJDOWV5b09BOWs4WTV4bjZNMjZoS0xzd3A4SE9hT3l3RW9vQjRua2trZUQyMmhQeUk0RkVNNVpHSkNfOEZGdDFqb3Nsd3RXVFBSUUFOLWd2UQ?oc=5",
+      "published": "2026-12-18T06:15:08+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Трамп заявил о разочаровании в собственном выдвиженце в главы ФРС Уорше",
+      "summary_original": "Трамп заявил о разочаровании в собственном выдвиженце в главы ФРС Уорше vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY3lpVFFSajJfYVRqU1J6YjBrRDB5Mk55SjBrNW5NNGpkdHk5TFIwdVU3NUhmTFNyRG5IaUJONTZWZjd4b0dvZ0Q2amVRc003TWlPOHptSTFudEdqamhHd3l2dWlLRXAtRXhMOGdWQy1TLVBGLW1CZGdoRkZWMldUbGExN1dTOEVwU3Y1WUFpVEpLZjhwaGphTzNhcGxTTjMt?oc=5",
+      "published": "2026-12-18T06:01:29+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Киев окружают блокпостами ТЦК",
+      "summary_original": "Киев окружают блокпостами ТЦК vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTcFlUb0JwZC1nckVxS1lIdkVjSG1kN3BpRk1uR2VpaF9vcmZaSVJ4VHltUzdEcjRMVU9JcXNtMzlvd0JmX2w4dVlXMmFWTmRHX0JRUHEwOTFyY3pKN0MwbHZ0Q1d5dw?oc=5",
+      "published": "2026-12-18T04:49:25+09:00",
       "via": "google_news",
       "state_media": true
     },
@@ -104,192 +140,192 @@
     },
     {
       "source": "Rossiya 24 (Vesti)",
-      "title_original": "Два снегохода провалились под лед на Волге в Самарской области, погиб человек",
-      "summary_original": "Два снегохода провалились под лед на Волге в Самарской области, погиб человек vesti.ru",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlJiRUd4azd5cElIQl9LX09NWHRESXVGRUN2ajdoUWd4Ny1RRlhIZzJ3a2hGdFRpRGZQWFZMTXc5S1NLVkNSUU5ja0R6RnhWSzlkcDRhNTFHa2JWSTkwTkxWTll3SGFnSTdKTU80QTlLUklldHgzMUs3VkhSbmYwc3RPTnhXT0lJd3pXaUV2cTgxT1FkRUMxRmF6dHFLNGhHWmRn?oc=5",
-      "published": "2026-12-18T03:35:35+09:00",
-      "via": "google_news",
-      "state_media": true
-    },
-    {
-      "source": "Rossiya 24 (Vesti)",
-      "title_original": "В Москве в районе Шоссе Энтузиастов произошло массовое ДТП",
-      "summary_original": "В Москве в районе Шоссе Энтузиастов произошло массовое ДТП vesti.ru",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbGFBRjVXU2hDbnlNRU1lRmVoNFFGeFZ6UV9GS1JLRWNYRWRIUy1FVXE5bVQxY0ZmNVFHME1NV0p4VzNZN2JLV1FjQkhNWDYxNVQxVkNXS21DYkJpTkJqa3BxNjFDY2xIMVJSa2xlbGN5YUQ0djF4NHI3Qm1kcHpCdVU0WlNTQkNhb0RIVDdR?oc=5",
-      "published": "2026-12-18T03:33:16+09:00",
-      "via": "google_news",
-      "state_media": true
-    },
-    {
-      "source": "Rossiya 24 (Vesti)",
-      "title_original": "Дептранс Москвы посоветовал пересесть на метро 18 декабря из-за пробок",
-      "summary_original": "Дептранс Москвы посоветовал пересесть на метро 18 декабря из-за пробок vesti.ru",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTkUwSWhZbjRfclp2T3dWX1gxN2RZeFdKX0ZSY2FjWnphbngzY1l0ejBjSGtWaURvd2xkTkhvZF9maXlDOUZfcmYxSUhVNTRpakNRSmpXdllNdm1JYmg2YWhNa3RpV3BXOW5RbkQxTl9sUDB2LW95bnl2RTJGdXVzQWw3S2R6TDRLN3RkTGU2eFBDQkxtRTVaLUV3?oc=5",
-      "published": "2026-12-18T03:28:03+09:00",
-      "via": "google_news",
-      "state_media": true
-    },
-    {
-      "source": "Rossiya 24 (Vesti)",
-      "title_original": "Авария на теплотрассе в Иваново оставила без отопления более 15 тыс. человек",
-      "summary_original": "Авария на теплотрассе в Иваново оставила без отопления более 15 тыс. человек vesti.ru",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjlNcFN1T3ZXQnk1YzR0N0EwLV9EaldRQUlIbENkMHNwNFhKZTlyTzFjRnk2dlowSThkbWRpWjF6X0I4cXNsVW1LM0FlbXBWQjM0Y2JWaDE4dkktZXdudXptUW5XaDY2THJEcEFIQnJ2YmVteTVPS3lTcXk5V2hnNVZ0empSdE1vWWlVZ3NGMTRQQUI5cFFnaTJMYXBqbXBsZjBvbQ?oc=5",
-      "published": "2026-12-18T02:43:55+09:00",
-      "via": "google_news",
-      "state_media": true
-    },
-    {
-      "source": "Rossiya 24 (Vesti)",
-      "title_original": "Овечкин не захотел участвовать в Матче всех звезд НХЛ",
-      "summary_original": "Овечкин не захотел участвовать в Матче всех звезд НХЛ vesti.ru",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnFzNFFKTWdaQkhUcTlVbmpQdFRVVThYdWFyYTVCVDdkOXhvUWFSTlBRS1Q5Wk5BYk5kdktUUUswN0MwSEtXM1lFY2I2dVgxVHlDa2ZCUlVnbDBfV09zVDh4emFzX3lPQ3R1RnV2d2J1NnJRS3psRzdQTE1CSDE4TTNNTUNKVWtXVVE?oc=5",
-      "published": "2026-12-18T02:36:53+09:00",
+      "title_original": "На въездах в Киев образовались пробки из-за проверок ТЦК",
+      "summary_original": "На въездах в Киев образовались пробки из-за проверок ТЦК vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUJGVm55YjF2X0Y2cF9SeUktaXJlZkFfYXQ0SlVaVVZzcWthempRR2o5Z1R4akNZV1pWQ1lTSW5FV1I4SjMybVdfSlJDbDBCSUItaHNJaGxFS0x3U1pPM0VHSUo4dWlNR0ttcVQyT2ZVdzVOSUVWN2tkSE5nak9wZVRzN2lHUQ?oc=5",
+      "published": "2026-12-18T03:37:06+09:00",
       "via": "google_news",
       "state_media": true
     },
     {
       "source": "TASS",
-      "title_original": "Названы регионы России с риском распространения комаров - переносчиков денге",
-      "summary_original": "",
-      "url": "https://tass.ru/nauka/28429975",
-      "published": "2026-12-18T06:07:53+09:00",
+      "title_original": "Волонтеры раскрыли размер премии сотрудников ТЦК за мобилизованных",
+      "summary_original": "Руководитель организации \"Щит матерей\" сообщил, что выплаты отдельным работникам могут достигать $5 тыс.",
+      "url": "https://tass.ru/obschestvo/28430049",
+      "published": "2026-12-18T08:02:37+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "TASS",
-      "title_original": "Галузин: Молдавия форсированно переоснащает армию и заключает документы с Киевом",
+      "title_original": "Марочко: роботокомплексы ВСУ начали плохо работать из-за морозов",
       "summary_original": "",
-      "url": "https://tass.ru/politika/28429971",
-      "published": "2026-12-18T06:05:39+09:00",
+      "url": "https://tass.ru/armiya-i-opk/28430047",
+      "published": "2026-12-18T08:01:35+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "TASS",
-      "title_original": "Кипр впервые участвовал в военной миссии ЕС Irini в Средиземноморье",
-      "summary_original": "Республика была представлена патрульным кораблем Ioannides, группой специального назначения и вертолетом AW139",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28429969",
-      "published": "2026-12-18T06:04:28+09:00",
+      "title_original": "Правительство Ливана не будет выводить своих сторонников на улицы",
+      "summary_original": "Премьер-министр республики Наваф Салам отметил, что правительство страны смогло успокоить народ и избежать уличной конфронтации",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28430045",
+      "published": "2026-12-18T07:58:36+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "TASS",
-      "title_original": "В Санкт-Петербурге покажут премьеру спектакля \"Ревизор / В ожидании\"",
-      "summary_original": "В новой постановке соединили персонажей \"Ревизора\" и \"Мертвых душ\"",
-      "url": "https://tass.ru/kultura/28429951",
-      "published": "2026-12-18T06:04:20+09:00",
+      "title_original": "Эксперт Щелочкова: учебные материалы должны включать индивидуальный подход",
+      "summary_original": "",
+      "url": "https://tass.ru/obschestvo/28430037",
+      "published": "2026-12-18T07:58:31+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "TASS",
-      "title_original": "Роспотребнадзор изъял 2 тонны сырья без маркировки у производителя БАДов",
-      "summary_original": "Предприятие опечатали, материалы проверки ведомство направило в суд",
-      "url": "https://tass.ru/obschestvo/28429961",
-      "published": "2026-12-18T06:04:07+09:00",
+      "title_original": "На Камчатке за неделю произошло более 20 землетрясений",
+      "summary_original": "",
+      "url": "https://tass.ru/proisshestviya/28430043",
+      "published": "2026-12-18T07:55:30+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "TASS",
-      "title_original": "Роспотребнадзор сообщил о блокировке 60 тыс. площадок по продаже запрещенных БАД",
+      "title_original": "Условия домашнего ареста экс-президента Аргентины Фернандес де Киршнер смягчили",
       "summary_original": "",
-      "url": "https://tass.ru/obschestvo/28429965",
-      "published": "2026-12-18T06:03:17+09:00",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28430041",
+      "published": "2026-12-18T07:52:48+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "TASS",
-      "title_original": "Якушев назвал факторы исторической победы «Единой России» на выборах в ГД",
-      "summary_original": "Ими стали консолидация общества, включенность президента России Владимира Путина в избирательную кампанию, заявил секретарь генсовета партии",
-      "url": "https://tass.ru/politika/28429957",
-      "published": "2026-12-18T06:02:54+09:00",
+      "title_original": "В Санкт-Петербурге обновлен суточный рекорд по количеству осадков",
+      "summary_original": "Предыдущий наибольший показатель отмечался 17 декабря 1982 года",
+      "url": "https://tass.ru/obschestvo/28430039",
+      "published": "2026-12-18T07:50:15+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "TASS",
-      "title_original": "ФСБ опубликовала архивы о главе контрразведки в начале войны Федотове",
-      "summary_original": "",
-      "url": "https://tass.ru/obschestvo/28429967",
-      "published": "2026-12-18T06:02:38+09:00",
+      "title_original": "В РФ призвали автоматически возвращать деньги за билеты при отмене концерта",
+      "summary_original": "Средства должны возвращаться на счет не позднее следующего рабочего дня после официальной отмены, считает депутат Мосгордумы от фракции \"Новые люди\" Александр Даванков",
+      "url": "https://tass.ru/obschestvo/28430035",
+      "published": "2026-12-18T07:47:28+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "RIA Novosti",
-      "title_original": "Якушев рассказал о депутатах-участниках СВО",
+      "title_original": "Эндрик заявил о желании уйти из \"Реала\" зимой",
       "summary_original": "",
-      "url": "https://ria.ru/20261218/jakushev-2139316697.html",
-      "published": "2026-12-18T06:12:36+09:00",
+      "url": "https://ria.ru/20261218/endrik-2139323737.html",
+      "published": "2026-12-18T07:55:51+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "RIA Novosti",
-      "title_original": "В России заблокировали более 60 тысяч площадок с запрещенными БАД",
+      "title_original": "Верховный суд отказался пересматривать приговор Блиновской",
       "summary_original": "",
-      "url": "https://ria.ru/20261218/bad-2139316550.html",
-      "published": "2026-12-18T06:12:21+09:00",
+      "url": "https://ria.ru/20261218/blinovskaya-2139323553.html",
+      "published": "2026-12-18T07:48:21+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "RIA Novosti",
-      "title_original": "Врач рассказал, как снизить риск травм при катании на тюбингах",
+      "title_original": "Блогеры Кадрол и Фатич внесены в базу украинского сайта \"Миротворец\"",
       "summary_original": "",
-      "url": "https://ria.ru/20261218/tyubingi-2139316292.html",
-      "published": "2026-12-18T06:10:48+09:00",
+      "url": "https://ria.ru/20261218/ukraina-2139323412.html",
+      "published": "2026-12-18T07:47:12+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "RIA Novosti",
-      "title_original": "Необходимо добиться адаптации всех участников СВО, заявил Якушев",
+      "title_original": "ЕГЭ дает выпускникам возможность поступить в любой вуз в России",
       "summary_original": "",
-      "url": "https://ria.ru/20261218/jakushev-2139316113.html",
-      "published": "2026-12-18T06:09:30+09:00",
+      "url": "https://ria.ru/20261218/ege-2139323160.html",
+      "published": "2026-12-18T07:43:41+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "RIA Novosti",
-      "title_original": "С экс-президента Аргентины сняли электронный браслет",
+      "title_original": "В Рособрнадзоре рассказали, что будет, если выложить вариант ЕГЭ в сеть",
       "summary_original": "",
-      "url": "https://ria.ru/20261218/argentina-2139315937.html",
-      "published": "2026-12-18T06:08:38+09:00",
+      "url": "https://ria.ru/20261218/ege-2139322834.html",
+      "published": "2026-12-18T07:38:35+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "RIA Novosti",
-      "title_original": "В Москве на производстве БАД изъяли две тонны сырья без маркировки",
+      "title_original": "Врач рассказала, почему нужно носить солнцезащитные очки зимой",
       "summary_original": "",
-      "url": "https://ria.ru/20261218/rospotrebnadzor-2139315735.html",
-      "published": "2026-12-18T06:04:50+09:00",
+      "url": "https://ria.ru/20261218/oftalmolog-2139322983.html",
+      "published": "2026-12-18T07:38:34+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "RIA Novosti",
-      "title_original": "В Днепропетровске ввели экстренные отключения света",
+      "title_original": "В США рассказали, до чего удары ВС России довели Зеленского",
       "summary_original": "",
-      "url": "https://ria.ru/20261217/dnepropetrovsk-2139315539.html",
-      "published": "2026-12-18T05:57:46+09:00",
+      "url": "https://ria.ru/20261218/ukraina-2139322580.html",
+      "published": "2026-12-18T07:35:55+09:00",
       "via": "rss",
       "state_media": true
     },
     {
       "source": "RIA Novosti",
-      "title_original": "Трамп заявил, что ему не потребуется прибегать к помилованию Латника",
+      "title_original": "В АдГ предрекли Германии энергетический кризис",
       "summary_original": "",
-      "url": "https://ria.ru/20261217/tramp-2139315246.html",
-      "published": "2026-12-18T05:46:17+09:00",
+      "url": "https://ria.ru/20261218/germanija-2139322395.html",
+      "published": "2026-12-18T07:31:03+09:00",
       "via": "rss",
       "state_media": true
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Пострадавшие по делу Эпштейна подали иски к Минюсту США после преодоления вето Трампа",
+      "summary_original": "Несколько пострадавших по делу финансиста Джеффри Эпштейна подали иски к Министерству юстиции США вскоре после того, как Конгресс преодолел вето президента Дональда Трампа на законопроект о дополнительном раскрытии материалов дела, сообщает The Hill.",
+      "url": "https://www.interfax.ru/world/1136379",
+      "published": "2026-12-18T07:57:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Трамп считает преждевременным обсуждать кандидата в президенты США от республиканцев",
+      "summary_original": "Президент США Дональд Трамп заявил, что не считает нужным уже сейчас определять, кто был бы наилучшим кандидатом в президенты от республиканской партии после него.",
+      "url": "https://www.interfax.ru/world/1136378",
+      "published": "2026-12-18T07:17:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Айзенкот отметил важность военного сотрудничества с США для безопасности региона",
+      "summary_original": "Новый премьер-министр Израиля Гади Айзенкот провел встречу с главой Центрального командования ВС США (CENTCOM) адмиралом Брэдом Купером, в ходе которой обсуждались проблемы безопасности на Ближнем Востоке, сообщила канцелярия израильского премьера.",
+      "url": "https://www.interfax.ru/world/1136377",
+      "published": "2026-12-18T06:47:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Министр обороны Израиля и глава CENTCOM обсудили ситуацию вокруг Ирана",
+      "summary_original": "Министр обороны Израиля Авигдор Либерман сообщил, что провел первую рабочую встречу с главой Центрального командования ВС США (CENTCOM) адмиралом Брэдом Купером в Иерусалиме, в ходе которой они обсудили ситуацию вокруг Ирана и региональную стабильность.\"Я поблагодарил его за глубокую приверженность безопасности Израиля, за его лидерство в недавних кампаниях против Ирана и за отличное сотрудничеств",
+      "url": "https://www.interfax.ru/world/1136376",
+      "published": "2026-12-18T06:15:00+09:00",
+      "via": "rss",
+      "state_media": false
     },
     {
       "source": "Interfax",
@@ -324,42 +360,6 @@
       "summary_original": "В МИД РФ заявили, что нынешнее состояние отношений между Москвой и Токио является результатом действий Японии, однако Россия остается открытой к диалогу.\"Все то, о чём сегодня сокрушается японская сторона, - результат её собственных недальновидных шагов, стремления \"не выбиваться\" из общего западного строя даже вопреки своим же национальным интересам.",
       "url": "https://www.interfax.ru/russia/1136373",
       "published": "2026-12-18T04:42:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Interfax",
-      "title_original": "Сбой в движении поездов произошел на МЦД-4 из-за остановки состава",
-      "summary_original": "Пригородные поезда дальних маршрутов Горьковского направления Московской железной дороги (МЖД) и четвертой линии Московских центральных диаметров (МЦД-4) в сторону области задерживаются из-за остановки состава по техническим причинам, сообщили \"Интерфаксу\" в пресс-службе магистрали.\"Сегодня в 21:22 на участке \"Кусково - Реутово\" МЦД-4 по техническим причинам сделал вынужденную остановку пригородны",
-      "url": "https://www.interfax.ru/moscow/1136372",
-      "published": "2026-12-18T04:41:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Interfax",
-      "title_original": "Сенат США отклонил вето Трампа на новые публикации файлов Эпштейна",
-      "summary_original": "Сенат (верхняя палата) Конгресса США в четверг подавляющим большинством голосов отклонил вето американского президента Дональда Трампа на публикацию новых материалов по делу покойного финансиста Джеффри Эпштейна, сообщает The New York Times.",
-      "url": "https://www.interfax.ru/world/1136371",
-      "published": "2026-12-18T04:05:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Interfax",
-      "title_original": "Главком ВКС повышен в звании до генерала армии",
-      "summary_original": "Главнокомандующему Воздушно-космическими силами России Александру Чайко присвоено воинское звание генерал армии, следует из информации, разменной на сайте Минобороны РФ.",
-      "url": "https://www.interfax.ru/russia/1136370",
-      "published": "2026-12-18T03:20:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Interfax",
-      "title_original": "Танкер подвергся удару в Ормузском проливе",
-      "summary_original": "В танкер, шедший через Ормузский пролив, попал снаряд неизвестного происхождения, сообщает в четверг Управление морских торговых операций Великобритании (UKMTO).\"UKMTO получило сообщение об инциденте в Ормузском проливе.",
-      "url": "https://www.interfax.ru/world/1136369",
-      "published": "2026-12-18T02:56:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -437,6 +437,15 @@
     },
     {
       "source": "Meduza (독립·망명)",
+      "title_original": "Журналистка сообщила, что в Латвию не впустили режиссера Адольфа Шапиро",
+      "summary_original": "В Латвию не впустили режиссера Адольфа Шапиро, сообщила в фейсбуке главный редактор латвийского журнала «Открытый город» Татьяна Фаст.",
+      "url": "https://meduza.io/news/2026/12/18/zhurnalistka-soobschila-chto-v-latviyu-ne-vpustili-rezhissera-adolfa-shapiro",
+      "published": "2026-12-18T06:20:56+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
       "title_original": "«Они не смогут купить квартиру и взять ипотеку. Вряд ли у них будет даже машина». Глава ВЦИОМ — о молодых россиянах",
       "summary_original": "Гендиректор государственного Всероссийского центра изучения общественного мнения (ВЦИОМ) Валерий Федоров заявил, что нынешняя российская молодежь станет первым поколением без собственности.",
       "url": "https://meduza.io/news/2026/12/17/oni-ne-smogut-kupit-kvartiru-i-vzyat-ipoteku-vryad-li-u-nih-budet-dazhe-mashina-glava-vtsiom-o-molodyh-rossiyanah",
@@ -499,11 +508,38 @@
       "state_media": false
     },
     {
-      "source": "Meduza (독립·망명)",
-      "title_original": "Orlen — крупнейшая энергетическая компания Польши — подверглась кибератаке «с востока». Ей пришлось закрыть все свои АЗС в Литве",
-      "summary_original": "Польский энергетический концерн Orlen сообщил, что подвергся «серьезной кибератаке». Представитель компании заявил Reuters, что атака была «вероятно, с востока». По информации изданий Business Insider Polska и Rzeczpospolita, за ней стоят российские хакеры.",
-      "url": "https://meduza.io/news/2026/12/17/orlen-krupneyshaya-energeticheskaya-kompaniya-polshi-podverglas-kiberatake-s-vostoka-ey-prishlos-zakryt-vse-svoi-azs-v-litve",
-      "published": "2026-12-18T00:50:53+09:00",
+      "source": "Vedomosti",
+      "title_original": "Галузин: Молдавия форсированно переоснащает армию и ужесточает риторику",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1421862-galuzin-moldaviya-forsirovanno",
+      "published": "2026-12-18T06:59:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Трамп поддержал идею совместного выдвижения Рубио и Вэнса на выборах",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1421861-tramp-podderzhal-ideyu",
+      "published": "2026-12-18T06:55:22+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Трамп ожидает продления торгового перемирия между США и Китаем",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1421860-tramp-ozhidaet-prodleniya",
+      "published": "2026-12-18T06:36:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Трамп: военная помощь Украине ослабила армию США",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1421859-tramp-voennaya-pomosch",
+      "published": "2026-12-18T06:20:16+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -544,110 +580,74 @@
       "state_media": false
     },
     {
-      "source": "Vedomosti",
-      "title_original": "Медведев назвал участников спецоперации «закоренелыми врагами» европейских элит",
-      "summary_original": "",
-      "url": "https://www.vedomosti.ru/politics/news/2026/12/17/1421851-medvedev-nazval-uchastnikov",
-      "published": "2026-12-18T05:06:49+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Vedomosti",
-      "title_original": "Конгресс США одобрил продление запрета на китайские автомобили до 2042 года",
-      "summary_original": "",
-      "url": "https://www.vedomosti.ru/politics/news/2026/12/17/1421849-kongress-ssha-odobril-prodlenie",
-      "published": "2026-12-18T04:50:01+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Vedomosti",
-      "title_original": "Путин провел встречу с главой Калмыкии Бату Хасиковым",
-      "summary_original": "",
-      "url": "https://www.vedomosti.ru/politics/news/2026/12/17/1421838-putin-provel-vstrechu",
-      "published": "2026-12-18T04:25:56+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Vedomosti",
-      "title_original": "Бразилия пригласила российскую делегацию на инаугурацию Лулы да Силвы",
-      "summary_original": "",
-      "url": "https://www.vedomosti.ru/politics/news/2026/12/17/1421833-braziliya-priglasila",
-      "published": "2026-12-18T04:20:10+09:00",
+      "source": "RBC",
+      "title_original": "Сицилия одобрила выплаты по €500 в месяц молодежи за отказ от переезда",
+      "summary_original": "Власти итальянской Сицилии одобрили программу ежемесячных выплат в размере €500 молодым людям, которые решат остаться жить на острове.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b2469eb197a400503d56857",
+      "published": "2026-12-18T08:04:39+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "RBC",
-      "title_original": "Эксперты предсказали рост физического ущерба от хактивистов с ИИ",
-      "summary_original": "В 2027 году хактивисты будут чаще проводить атаки, способные нанести физический ущерб инфраструктуре разных отраслей, прогнозируют эксперты центра исследования киберугроз Solar 4RAYS группы компаний «Солар».",
-      "url": "https://www.rbc.ru/rbcfreenews/6b2409178ce5c6b542047232",
-      "published": "2026-12-18T06:00:27+09:00",
+      "title_original": "Верховный суд отказал в пересмотре приговора Елене Блиновской",
+      "summary_original": "Верховный суд России отказал в передаче кассационной жалобы на приговор блогеру Елене Блиновской, следует из судебных материалов, оказавшихся в распоряжении «РИА Новости».",
+      "url": "https://www.rbc.ru/society/18/12/2026/6b2467abc4b9ca15da6c0d52",
+      "published": "2026-12-18T07:56:51+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "RBC",
-      "title_original": "Переводы в Грузию по «Золотой короне» вновь стали недоступны",
-      "summary_original": "В прошлом месяце переводы в Грузию возобновились после почти четырехмесячного перерыва. В декабре ЕС расширил санкции против бывшего оператора «Золотой короны»",
-      "url": "https://www.rbc.ru/finances/17/12/2026/6b24458b7f964f2b72f6b7bb",
-      "published": "2026-12-18T05:56:41+09:00",
+      "title_original": "Жертвы Эпштейна подали иски против Минюста США",
+      "summary_original": "Несколько жертв насилия со стороны финансиста Джеффри Эпштейна инициировали судебные разбирательства против Министерства юстиции США (DOJ).",
+      "url": "https://www.rbc.ru/politics/18/12/2026/6b246281fda5354c80bea60e",
+      "published": "2026-12-18T07:34:58+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "RBC",
-      "title_original": "В США нашли стоящее вертикально на дне озера судно. Видео",
-      "summary_original": "Деревянную грузовую шхуну Tom Boy, затонувшую 146 лет назад, обнаружили на дне озера Верхнего вблизи города Маркетт в американском штате Мичиган.",
-      "url": "https://www.rbc.ru/rbcfreenews/6b24431395169373bdcd29fe",
-      "published": "2026-12-18T05:43:59+09:00",
+      "title_original": "The Economist предрек возвращение браков по расчету из-за развития ИИ",
+      "summary_original": "Развитие искусственного интеллекта (ИИ) и полная автоматизация экономики могут привести к возвращению браков по расчету.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b245c87afcc15b6194e627a",
+      "published": "2026-12-18T07:26:45+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "RBC",
-      "title_original": "В Великобритании раскрыли первое впечатление офиса Тони Блэра о Путине",
-      "summary_original": "После первого телефонного разговора в 1999 году в канцелярии тогдашнего британского премьера Тони Блэра охарактеризовали Путина как «четкого, делового и чуткого к проблемам Запада»",
-      "url": "https://www.rbc.ru/politics/17/12/2026/6b2409e22998a93afe1662cf",
-      "published": "2026-12-18T05:37:32+09:00",
+      "title_original": "Politico узнало о тревоге партнеров Киева после слов Зеленского о Трампе",
+      "summary_original": "Критика президентом Украины американского лидера Дональда Трампа вызывает тревогу у некоторых союзников Rbtdf: они опасаются, что Владимир Зеленский рискует настроить против себя того, в чьих руках «по-прежнему сосредоточена огромная власть», пишет Politico.",
+      "url": "https://www.rbc.ru/politics/18/12/2026/6b245da899cdd4d9fdabb531",
+      "published": "2026-12-18T07:08:46+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "RBC",
-      "title_original": "Медведев назвал хорошим известием визовый запрет ЕС для участников боев",
-      "summary_original": "Запрет Евросоюза на выдачу виз действующим и бывшим участникам военной операции на Украине является хорошим известием, заявил заместитель председателя Совета безопасности России Дмитрий Медведев.",
-      "url": "https://www.rbc.ru/rbcfreenews/6b243c61b62d0b9a31ed9085",
-      "published": "2026-12-18T05:06:15+09:00",
+      "title_original": "Бельский предложил создать в Петербурге сеть электротакси",
+      "summary_original": "Председатель законодательного собрания Санкт-Петербурга Александр Бельский поручил главе парламентской комиссии по транспорту и развитию транспортной инфраструктуры Алексею Цивилеву проработать вопрос создания в городе сети электротакси, сообщил спикер городского парламента в «Максе».",
+      "url": "https://www.rbc.ru/rbcfreenews/6b245603c1cf48e63f315f40",
+      "published": "2026-12-18T06:47:15+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "RBC",
-      "title_original": "Эксперт Минздрава оценил эффективность осельтамивира при тяжелом гриппе",
-      "summary_original": "Эксперт Минздравп опровергли данные о бесполезности осельтамивира при гриппе. По словам Владимира Чуланова, препарат работает, а интерпретации исследования The Lancet ошибочны, эффект зависит от времени начала приема",
-      "url": "https://www.rbc.ru/society/17/12/2026/6b243a3683776b32721268d2",
-      "published": "2026-12-18T04:49:11+09:00",
+      "title_original": "JP узнала, что Израиль расширяет экспорт оборонной продукции Украине",
+      "summary_original": "Израиль наращивает экспорт оборонной продукции Украине, выдавая больше лицензий, пишет The Jerusalem Post. Россия осуждает военную помощь Киеву",
+      "url": "https://www.rbc.ru/politics/18/12/2026/6b2449f7b62d0b9a31ed9093",
+      "published": "2026-12-18T06:27:32+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "RBC",
-      "title_original": "В сенате США пообещали проверить сделки Кушнера и Уиткоффа",
-      "summary_original": "Зампредседателя комитета сената США по разведке демократ Марк Уорнер, который в следующем году возглавит комитет, заявил о намерении выяснить, представляют ли зарубежные сделки зятя американского президента Джареда Кушнера и спецпосланника Стива Уиткоффа угрозу с точки зрения контрразведки, сообщает Reuters.",
-      "url": "https://www.rbc.ru/politics/17/12/2026/6b241c53a57774475824927d",
-      "published": "2026-12-18T04:41:39+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "RBC",
-      "title_original": "Лукашенко рассказал о звонке Зеленскому в первый день военной операции",
-      "summary_original": "Президент Белоруссии Александр Лукашенко рассказал, что в первый день российской военной операции на Украине позвонил Владимиру Зеленскому по просьбе своего сына Николая.",
-      "url": "https://www.rbc.ru/rbcfreenews/6b242ef2fda5354c80bea5ca",
-      "published": "2026-12-18T04:26:03+09:00",
+      "title_original": "Глава Palantir рассказал о предпочтении нанимать уволенных другими",
+      "summary_original": "Гендиректор американской технологической компании Palantir Алекс Карп заявил, что предпочитает нанимать людей с нестандартным мышлением, которых нередко увольняют в других организациях.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b244d32b27c08b3b732f782",
+      "published": "2026-12-18T06:22:08+09:00",
       "via": "rss",
       "state_media": false
     }
