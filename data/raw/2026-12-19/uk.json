@@ -1,0 +1,805 @@
+{
+  "team": "uk",
+  "team_name_ko": "영국팀",
+  "collected_at": "2026-12-19T06:12:58.750672+09:00",
+  "headlines": [
+    {
+      "source": "BBC",
+      "title_original": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+      "summary_original": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T06:12:38+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
+      "summary_original": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T05:19:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "summary_original": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T05:14:31+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Government publishes data on foreign national convictions after legal challenge",
+      "summary_original": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T04:55:04+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary_original": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T04:55:02+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Fresh talks on future of Chagos Islands set for new year",
+      "summary_original": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T04:50:41+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "A day later, England show glimpses of new era",
+      "summary_original": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T04:41:25+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Debutant Coates, 20, beats two-time winner Wright",
+      "summary_original": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T03:26:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "German states back motion which could lead to ban of far-right AfD party",
+      "summary_original": "Germany’s upper house of parliament has backed a non-binding motion which could lead to a ban on the far-right Alternative for Germany (AfD) party.",
+      "url": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
+      "published": "2026-12-19T00:46:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Wife of Sir Ranulph Fiennes has power of attorney suspended",
+      "summary_original": "The wife of adventurer Sir Ranulph Fiennes has had her power of attorney suspended.",
+      "url": "https://news.sky.com/story/wife-of-adventurer-sir-ranulph-fiennes-has-power-of-attorney-suspended-13625340",
+      "published": "2026-12-19T00:01:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Government grid freeze could delay major projects for years",
+      "summary_original": "The government has paused issuing new electricity grid connections, raising the prospect that major infrastructure projects could be pushed back by years.",
+      "url": "https://news.sky.com/story/government-grid-pause-could-delay-major-projects-by-years-13625322",
+      "published": "2026-12-18T23:06:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Elizabeth Holmes launches new bid for prison release",
+      "summary_original": "Elizabeth Holmes - the disgraced Theranos founder who was jailed for defrauding investors in her blood-testing start-up - is seeking to have her conviction vacated.",
+      "url": "https://news.sky.com/story/elizabeth-holmes-launches-new-bid-for-prison-release-13625289",
+      "published": "2026-12-18T20:31:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "California votes to become first state to ban 'toxic kitchens'",
+      "summary_original": "California looks set to become the first US state to effectively ban quartz kitchen tops.",
+      "url": "https://news.sky.com/story/california-votes-to-become-first-state-to-ban-toxic-kitchens-13625286",
+      "published": "2026-12-18T20:30:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Bank-led coalition backs CMA plan to challenge Apple Pay dominance",
+      "summary_original": "A coalition led by the UK's biggest banks is urging the competition regulator to step up efforts to challenge Apple's dominance of digital wallets among British consumers.",
+      "url": "https://news.sky.com/story/bank-led-coalition-backs-cma-plan-to-challenge-apple-pay-dominance-13625232",
+      "published": "2026-12-18T18:20:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Meta's legal challenge against Ofcom fails",
+      "summary_original": "Meta's legal challenge over how Britain's media ​regulator ⁠calculates ⁠fees and potential ‌fines has been dismissed.",
+      "url": "https://news.sky.com/story/metas-legal-challenge-against-ofcom-fails-13625228",
+      "published": "2026-12-18T18:12:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Ex-England captain charged with assaulting police officer",
+      "summary_original": "Former England football captain Paul Ince has been charged with assaulting a police officer and motoring offences.",
+      "url": "https://news.sky.com/story/former-england-footballer-paul-ince-charged-with-assaulting-police-officer-13625204",
+      "published": "2026-12-18T16:16:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "The South West hospice going above and beyond",
+      "summary_original": "The South West hospice going above and beyond ITVX",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcm1GREItWk9qTzFwSC1kd3NKUTRQOXFvSEhtVjhKaldLWENmR1lLTDJMdkd0ZVBCSGhjNzRlcEExYnJKb0VKcmdWX2lJUWZCTW1uMERSZXN5YUI0UFlld3ZjYlJaMThvT01EbU5sYzQyUGM0dnhJWmc5WGlWQ2FqbDg0ZGdXTnBvVnFiRA?oc=5",
+      "published": "2026-12-19T05:49:46+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Chloe Mitchell verdict: Family's relief turns to anger",
+      "summary_original": "Chloe Mitchell verdict: Family's relief turns to anger ITVX",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU1yazBaLVFha25hSHN1elZmVWR3OGUwX1kwSWFUcjI4NWlMUWJ2ZzlhTHdsNGRmRnpDVHdkWDJkYmkzZV80NzVMLXBJYm5RVFlOOU5KTFlSeDhQZmVwc2ZZLWF5X3M2SVVVbmdhX3JhUG9XRTBxS3lRYWVTM2M2MnJvZG82dzZ1bG1iTG9pbWVodTg3S3c?oc=5",
+      "published": "2026-12-19T04:30:39+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Girl, nine, among three hurt in carnival ride incident as woman fights for life",
+      "summary_original": "Girl, nine, among three hurt in carnival ride incident as woman fights for life ITVX",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0JUZHZFY0d1ZjRpTHpwLW5EQVpRQ0s1aWFRbEI1LURvYmdsem1RT000LWR6QUhiQUN5OHN1YkVSSHY4Y2k2NzZhNzlJX183dks1NFh4c29iTkRCNUczTmdlWGwyclJKcmtVWjBfZU9DVUF5MlJRc1BFOUFqQ1UwVjljYmRJNmlEaGxwQnVIR01KWGpSc0FqaTZfLTNkajc2QTF1XzV0QVBoWU0zN21rVllCdw?oc=5",
+      "published": "2026-12-19T04:30:15+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Catch up on ITV News Central (West Midlands) - Friday 18th December",
+      "summary_original": "Catch up on ITV News Central (West Midlands) - Friday 18th December ITVX",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajdPQk9TMkI1T1hLTnFiOHJRWjJrWk1qLThua3lBOHZXcWJkVjd1cC1WcmNMbHBUMW90eEFodm9jenR4ZGpnMzB2aVpUQWxNOVZPVWFNeXJwOThXVW82dXNfLTExc2ZnSVQ2MHFPeG1uRG5nQm1kdXVXWTA2LUNfVFBaVVE0Q0szMXhFSHVudTBzdEhHNXZmYmdFVl9YcmswRXBxVQ?oc=5",
+      "published": "2026-12-19T04:30:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Catch up on ITV News Central (East Midlands) - Friday 18th December",
+      "summary_original": "Catch up on ITV News Central (East Midlands) - Friday 18th December ITVX",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVFiZlZCcUxyQ2ZGd1psOVl2d0szd3p4blNsYnYtcFFnRkRySmFDVy12UUxBMkdEUjZicWd4MmM5SUt6RnFEaURENU03UklSclNmZnREVmtJMFZmd0llR3g3bHlkMF94M1NVMjdQMFNaZjdLMF8yR2hyMmJVaTAwM0ZFdHpiX2s1cnZQTWZxdFBYTUxwSGU3VzN0eFpfRGRGRWdaZg?oc=5",
+      "published": "2026-12-19T04:19:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Win a Unicorn SEER Autoscoring Light Ring, Dartboard, Surround and a set of Darts!",
+      "summary_original": "Win a Unicorn SEER Autoscoring Light Ring, Dartboard, Surround and a set of Darts! ITVX",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzNaNzBEdlhwMUljQ001TFlDWFlFUTVhbkV2S3BBbkRhS2FzWmhacng1U3JXWWdoc3Jvb0lSWVlTaXdpNnpURDdaN3Jzdjc4dTZPYmdzb0ExejJiY053WGtPWTBpdlNtaVktZVo4dzctMXhTVXlJU09oSXNmSVBvZi0yRzV2akdPZU1jUUhacGNTMk9ITEtOSkR0OC0zN0NNSVFIS0VZRlE2WDR6LUVVSWs1ekVGd2xndU9qNEFWak5iMGph?oc=5",
+      "published": "2026-12-19T04:17:13+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Oklahoma's Richard Glossip calls for end to death penalty | ITV News",
+      "summary_original": "Oklahoma's Richard Glossip calls for end to death penalty | ITV News ITVX",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlV1QmhJaGNKbFdJdjNscEkzQXhCQjNweWJpbmtBaWFtT1lfN3B0dW0yNVZ0WEs1dlJkVGM2Wkl3LS1keTYxd2dGTTQzU2g2WDZlYW9tNzR4d2tnX0ZXS0xvSkJzWWxsQnBuZFZhdGV3aU1oRzlxS29zUDZxVEt1dVZ4R3B5Qlg2WlpVSXhqNWxYNzczN0ZV?oc=5",
+      "published": "2026-12-19T04:17:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "ITV Win Latest Competitions",
+      "summary_original": "ITV Win Latest Competitions ITVX",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15VlIxZ2JTVExOU21zZUowQkpPTVVMNFR6enV0Q2Y4WlVVYlE4TVQ4RE95MTVTNTM1clRIQTFmb1RxNkduaGQzQ0FFbm15STczWWVKOXNNVURnX0dKZmNWQWVn?oc=5",
+      "published": "2026-12-19T03:36:57+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Watch Breastfeeding Beyond 2 Years Old: Dispatches",
+      "summary_original": "Watch Breastfeeding Beyond 2 Years Old: Dispatches Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3BwX2o0dEVOdE1iWDdSa3Y5TXZ5cVRROHNkMTFmRkVJSmRqQjdoUXoxYndicXNya01tMjVqTGVhTEV4dE9CM1ZQMW1FS1ItMWNtZ2NfbEQ0Z04xNkZXTk1PXzdmMktSRkE4czJEWURQWVNPaUJPNnRWal9FUlZ1RUNIcU1HQQ?oc=5",
+      "published": "2026-12-19T05:23:43+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "The Fresh Prince of Bel-Air",
+      "summary_original": "The Fresh Prince of Bel-Air Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmRZcVRrX0xlSHF1Wkw5VXBUcS1aOHc0LWlteTdWdEtKMnZuQWxlNGFiM2NpaU1nYklMY0oyT21Za21xa0Z5UURqam5XWWFQZTRXd2YxMm5oZzF4aU1rUmkxNWwyLWFJTk5SVWttWE9acDI4aWFXOS1GRlNNN0poU2M0dXhTdjdpRHdJ?oc=5",
+      "published": "2026-12-19T05:19:57+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Channel 4 News",
+      "summary_original": "Channel 4 News Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MR210cjRJOHVLSHJ0TkJxZzI4UlFsbGVGYnM5LW1YWGZsN0JoUFhSYjJyNjRkYXRGNXlNX0t6b0lZUXYyamtraGdfSWVWWmxyQ1BWY0RoMFREOEZZakRta2xkQlJrUXBBMFg3eHNwZzdIUTdESC03ZzVn?oc=5",
+      "published": "2026-12-19T05:15:42+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "The Darkness singer looks to save Suffolk village from coastal erosion threat",
+      "summary_original": "The Darkness singer looks to save Suffolk village from coastal erosion threat Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjVmYllKZVVLMU5jTGtyaU9VUllwX1UzZW9JdjJUZzV0bWZmTHpjR016bFZDNUlFMUlJMi1IQ2RkNzE4RmlFeGpzOXRfQWtUX3Z4R055NTNsbnp0YjZMdDZrSWhWNzhvWllSeF9IR2pFczBibWU3bUpsMUZEbkFmdFY4dWhNZFpIMWRQb0UySlFwQXRNZXRYcWJqM2RYNUp0Nnc3MjYzUkpWMVE?oc=5",
+      "published": "2026-12-19T04:57:25+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "brain",
+      "summary_original": "brain Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83X1RsN2VLcDNPU1Yxd3dIYlVXM002VHZGOXBCd1d2QjVVajA0UUk1LWxhT2llVDVKUV9EaldRRFh0TF9DYXRaMnB2U0hMdURRMmZJ?oc=5",
+      "published": "2026-12-19T04:55:38+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Why Burnham’s plan to abolish the House of Lords is becoming a headache",
+      "summary_original": "Why Burnham’s plan to abolish the House of Lords is becoming a headache Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0N5bGpKSF90U3pEZm5valdxM296eTgtTGRraEVxYk9ZVlFYMk1HNFFFekVQYnlCdnFKZ3pfeU5FNndLdlc1U3hDUkU1cW1jX0ZhbHJ5Tjk3RThiUE5lcGNMU2paeEZHblQyQWEzWDg3OHZ6NTUxWHhVRHF3ay04bzN2cUt6dFRzaVhTVXVRMWhaQ2s5QUdtY2l6TmxteE1HOVE?oc=5",
+      "published": "2026-12-19T04:50:32+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Former priest who raped women in ‘cult-like’ church jailed for 16 years",
+      "summary_original": "Former priest who raped women in ‘cult-like’ church jailed for 16 years Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQnJLcXFIdkhJX0lHRXNrT3RKUDdqdVQ2NEZxa0psM2JQdzl0VEcyRWdDdC1fNkhxRE8xcnRTNkQ5Zm9NMUxab0xQbThBcVlPU0NtZVFpVnlHUURrYmc4OU0tSDRXWjFjRjJEY19HNnhRY05PVFVqRThKQWMxajRSUW1QeGV5V0o5dWMzTEpOaGpmdFduMnRVSmx4dWhrcW44?oc=5",
+      "published": "2026-12-19T04:50:08+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Rotherham whistleblower accuses police of trying to silence her",
+      "summary_original": "Rotherham whistleblower accuses police of trying to silence her Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3h5NjJCc0pjaWE3bnZlQmctMTltekVjcDB4RmNYMDNHcEVNMnRmb3A4MUpkVVpVS1kxc0N6SnptWkdLZkVIV3h6Q2JELUlyZjV6TV9ibUpQc3BTMlp6WHdreS1acVR4SU9RcTh4NHA5bTBudnBuRjNjTy1zcjdRVU1wZXF1TUFGSkZ6bjl2SV9CSzRSWEwyWg?oc=5",
+      "published": "2026-12-19T04:50:08+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Three Black Sea ships struck by drones, Romania says",
+      "summary_original": "Three Black Sea ships struck by drones, Romania says Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
+      "published": "2026-12-19T05:28:26+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Oil set for weekly gain on Middle East tanker attacks",
+      "summary_original": "Oil set for weekly gain on Middle East tanker attacks Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+      "published": "2026-12-19T05:23:40+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Equities climb in broad rally but Micron warning weighs on semis",
+      "summary_original": "Equities climb in broad rally but Micron warning weighs on semis Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+      "published": "2026-12-19T05:12:49+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Iraq militia rejects weapons confiscations, defying prime minister",
+      "summary_original": "Iraq militia rejects weapons confiscations, defying prime minister Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
+      "published": "2026-12-19T05:04:18+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "US judge strikes down Trump policy of holding migrants at Guantanamo Bay",
+      "summary_original": "US judge strikes down Trump policy of holding migrants at Guantanamo Bay Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQm9yMHdBOGtieUgyQlZNNUNidDR0RVZ1Q2lBdHdOeXRWQ244WnJNWXk1VXF0dHFBakRzSjk3LUFWc3EwNnphaWk3aTFMWWc2QTg1UXYxd2UxZmFXMWhIdkpEQlVhcUxIdmVYYlRGcTlBTFZVQUtBcl9NT28zSHJ5T1dNQXJtMC1fcnNuT21mTTdCUkstZjB5Rkx1QmpwNnZEcnlpTm1GM1lZdkRxRmt0NnlUODNXWm9mb25Z?oc=5",
+      "published": "2026-12-19T04:57:21+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Turkey wants to dispose of Russian S-400s, defence minister says",
+      "summary_original": "Turkey wants to dispose of Russian S-400s, defence minister says Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
+      "published": "2026-12-19T04:44:40+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "UN Security Council backs phased UNIFIL exit from Lebanon",
+      "summary_original": "UN Security Council backs phased UNIFIL exit from Lebanon Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+      "published": "2026-12-19T04:37:30+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "summary_original": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+      "published": "2026-12-19T04:35:57+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+      "summary_original": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+      "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+      "published": "2026-12-19T05:44:52+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+      "summary_original": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
+      "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+      "published": "2026-12-19T05:10:32+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Ukraine’s ambassador to UK resigns from high-profile post",
+      "summary_original": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander",
+      "url": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
+      "published": "2026-12-19T04:36:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "US stocks extend gains after one-day surge",
+      "summary_original": "Wall Street reverses early losses to add to Thursday’s big rally",
+      "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+      "published": "2026-12-19T04:30:23+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Robinhood users trading with Grok AI can opt out of human controls",
+      "summary_original": "Retail-focused brokerages are competing to make AI available to traders",
+      "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+      "published": "2026-12-19T03:34:38+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "The twisted victory of globalisation",
+      "summary_original": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+      "url": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+      "published": "2026-12-19T01:00:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "FT People of the Year: Dario and Daniela Amodei",
+      "summary_original": "Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI",
+      "url": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
+      "published": "2026-12-18T22:00:10+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
+      "summary_original": "And it’s already causing some funding market stresses",
+      "url": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
+      "published": "2026-12-18T21:30:10+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
+      "summary_original": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes o",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "published": "2026-12-19T05:59:32+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Woman in life-threatening condition after injury on ride at Glasgow indoor carnival",
+      "summary_original": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A 44-year-old woman is in a life-threatening condition after being injured on a ride at an indoor carnival in Glasgow. A nine-year-old girl and 21-year-old woman are also in hospital after the incident at the Irn-Bru Carnival on Friday, which a witness described as “awful”. Continue reading.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+      "published": "2026-12-19T05:55:57+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Luigi Mangione says ‘nothing about what I did took strength’ as he awaits sentencing - live updates",
+      "summary_original": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+      "published": "2026-12-19T05:55:32+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "summary_original": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed ",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "published": "2026-12-19T05:48:02+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "DoJ charges five people in alleged scheme to sell US security clearances",
+      "summary_original": "Two US navy employees allegedly led a yearslong scheme selling high-level security clearances to over 1,000 people Prosecutors said on Thursday they had uncovered a “massive breach” of US national security that allowed people to pay for access to classified information and land jobs throughout the federal government. A pair of US navy employees led a years-long scheme selling high-level security c",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme",
+      "published": "2026-12-19T05:30:41+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+      "summary_original": "Nicolò Rovella scores twice in leaders’ emphatic 6-2 win Biancocelesti remain unbeaten after 16 matches Lazio tightened their grip on top spot in Serie A on Friday with a thumping 6-2 win at sixth-placed Frosinone . With the statement victory, Gennaro Gattuso’s side remained the only unbeaten team in Europe’s top five leagues. Despite being expected to struggle this season amid a fan boycott and t",
+      "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+      "published": "2026-12-19T05:30:34+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+      "summary_original": "I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world time Lead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown I just resigned from Google, where I led the interpretability team. AI interpretability, a field I helped build, is the study of how to read the “minds” – understand the reasoning – of AIs. A central",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "published": "2026-12-19T04:38:03+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "summary_original": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence ind",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "published": "2026-12-19T04:37:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Sonny Baker lives up to £2m price tag as England blow South Africa away",
+      "summary_original": "Sonny Baker lives up to £2m price tag as England blow South Africa away",
+      "url": "https://www.telegraph.co.uk/cricket/2026/12/18/south-africa-vs-england-live-score-latest-first-test-day-2/",
+      "published": "2026-12-19T02:32:31+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "WHO chief appeals for conflict truce at Ebola epicentre",
+      "summary_original": "As violence intensifies in the DRC, Dr Tedros Adhanom Ghebreyesus calls for a pause in hostilities to safely resume the outbreak response",
+      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/who-chief-appeals-for-conflict-truce-at-ebola-epicentre/",
+      "published": "2026-12-19T02:06:24+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Everton draw Man City after making first semi-final for 11 years",
+      "summary_original": "Everton draw Man City after making first semi-final for 11 years",
+      "url": "https://www.telegraph.co.uk/football/2026/12/17/fleetwood-vs-everton-live-score-latest-league-cup-quarters/",
+      "published": "2026-12-18T19:27:23+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Intelligence failings not to blame for Bondi terror, inquiry finds",
+      "summary_original": "Jewish Australians face ‘significant and continuing’ threat, royal commission into deadly shooting reveals",
+      "url": "https://www.telegraph.co.uk/world-news/2026/12/18/bondi-beach-terror-antisemitism-royal-commission-report/",
+      "published": "2026-12-18T12:48:10+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Fatal anthrax outbreak in Kenya linked to contaminated hippo meat",
+      "summary_original": "Five people have died and more than 150 people are unwell after consuming meat from a carcass found floating in a river",
+      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/kenya-anthrax-outbreak-linked-to-contaminated-hippo-meat/",
+      "published": "2026-12-18T01:09:49+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Bank of England keeps interest rates on hold",
+      "summary_original": "Bank of England keeps interest rates on hold",
+      "url": "https://www.telegraph.co.uk/business/2026/12/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/",
+      "published": "2026-12-18T00:34:40+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Deadlier than Ebola, yet barely anyone knows its name",
+      "summary_original": "As mortality rates go, this bacterium’s is incredibly high. So why is it not making the headlines?",
+      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/deadlier-than-ebola-yet-barely-anyone-knows-its-name/",
+      "published": "2026-12-18T00:22:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "What is the PJ.2.1 Covid strain? Symptoms and what to know as the variant hits the UK",
+      "summary_original": "Nicknamed ‘perijove’ – or Canadian Covid – the new mutation has begun to spread in Britain and the rest of Europe",
+      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/pj21-covid-strain-variant-symptoms-uk-outbreak-treatment/",
+      "published": "2026-12-17T19:57:31+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Ranulph Fiennes’s friends celebrate as wife loses power of attorney",
+      "summary_original": "Ranulph Fiennes’s friends celebrate as wife loses power of attorney The Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaDU4eVdlUGFPYzQxUXhlRHdwQjNEelNDWUJUQWFPQnN4NFZUUVRwVS1kWjB0YWhYYXIxYk11V2JOWHl5VlFmMDlsQzQyUzlTeU5FcGYwTU5adnBoQm82elRCVS14b05NQ0VSbmpzX1dabDB4elFIYVoxemw5Mi1mVjhnb184YU1tN2U0MlJXT3NIOXBsUkpCOGNDajNrZw?oc=5",
+      "published": "2026-12-19T05:10:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Ukraine’s ambassador to UK tenders resignation",
+      "summary_original": "Ukraine’s ambassador to UK tenders resignation The Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGt3M05lclZ2anM2TXZUblQ3ejRzVUhteHkxenpSSkRrVHVqMTRrUFI5ekFMOHFudTlydlAwNWZGYUVQZVBXemxlVVFPd2ltbTZES05IdnY2Z25FYTNKdTBJa1VrLXUwZmxkTFlJM3pDMmJFOFZDbkMyVC13c2RWUlBUNWFKc3BKUE1KUjNJNzJ3a2ZIOW15Z3NGNnJsMGlmRkNLOTF4ME1ZbXc?oc=5",
+      "published": "2026-12-19T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "‘There will always be a Tara-shaped hole in my heart’",
+      "summary_original": "‘There will always be a Tara-shaped hole in my heart’ The Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcGhCTE1kZEdueThjS3d2MGpKbnNhbDE3ZHJONkZETWV6UG5fMWh3V1NrSW5JVlRNalBZMEFzQnJmVWdrdERmRFFQY2JiSHl1RkRPWkg5d0tZdndXcEJSYzNRYVlZYVlJcDZnZzdzeFpiOTVnT2xldFhnTzhnTEQzSEZjOXlnbXh5WWd6a2JtY1RKLUFzVUZqdlY2emtjcE1rbTAxd1dKcFhwWWM?oc=5",
+      "published": "2026-12-19T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Somali migrant sues UK for not rescuing him after Channel disaster",
+      "summary_original": "Somali migrant sues UK for not rescuing him after Channel disaster The Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVl9fbkQ1TjhDNjgtVG53VVpFWWV4NVZUdEhoNnFMQkFFSU16WGZLX3NjTXFkS2NkVFE5SXZqRkU0bUFaS0RMQ0kxWVJ3WVZIS2o5MkpXczhOUktHVDdFN3MwZUZBT2dHb09BSEtacnNXejJOeXpZdERKRnI2YmpWMk9zLVFzUmM1d0UyR0pEcEhxXzlBR0dIVUw3aw?oc=5",
+      "published": "2026-12-19T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Young stars but false starts — does Andoni Iraola have squad for success?",
+      "summary_original": "Young stars but false starts — does Andoni Iraola have squad for success? The Times",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaDVVQ2VKdVE0TDFlTlpxa1o0Vm40UnZnWVpTVU9OT0ZwRW9WTEtLdjlHMW5pOXJyQXd2WFBWVXhmcmJwelhrbXlTWDZ0TGNZT3lGNGxoX1RJZWR5WGdMT2pnbG5vRTB2M1Z2V3RWWTVibTRROS13bEdGdzdKZHJYMEE5dkw3dDdZaFh2QkRWeGdCU0NCSUdmTmZMaFNfdHZlZ0hhVUJEOXA?oc=5",
+      "published": "2026-12-19T04:15:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "House of Lords revolt could stop Labour passing laws",
+      "summary_original": "House of Lords revolt could stop Labour passing laws The Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWlCem52TXRYcl9qcklDVTZCSmkzWUtNbXd3UGFSZEw1N2pHalBYUk9YQy1nTk1JRzFZUW1oZVRfOEpwWGtrMlFvNjBXSk9VUkpxY05ZQlNGMUFSZ0JDLVhJMnNLeVBCM3hXcFJPcXJhN1FyYjdVRko5bGZ4RXhHajFmVmhUN1hIbzdFME81WVRFTWlqaGhBY1o5dXM?oc=5",
+      "published": "2026-12-19T04:10:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Login",
+      "summary_original": "Login The Times",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9RZkhSTWx6cXlUN09xWU83NWdKZzhGR0xYSHBjakhaeTFFS29uQzRXMEFWTlAxaEIzV0xlY1dnNmU?oc=5",
+      "published": "2026-12-19T03:26:44+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "The Epstein files: what happens next?",
+      "summary_original": "The Epstein files: what happens next? The Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0pfTS1qOEd5dkxOaW8tcjVrLUNCaFkxc2F0QnRNeU1FRGY2Y1JONWM5Mm9wNDZwTzdJb2hEblFEYkNfQ2FVZUE0N3hBX0JnVHV1Tlo2U2RjeWVfeDlCTTlOekV3MDY5c3ZLZnBfRzBPak9uTWNaRzkzcHZoWGVqbXRidmpsUi1LS24yQzhieEJKb0pNNzBhV3dkdjQyd0tYdm5od29UMEh5QQ?oc=5",
+      "published": "2026-12-19T03:25:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Avengers: Doomsday is the worst film in Marvel history – review",
+      "summary_original": "Avengers: Doomsday is the worst film in Marvel history – review The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOGNhNGM0X0preVctc2xiSTE5bmRid3R6TEcwX1lhSFNFcVgwdk9iYzEycDdBUmpZWld3bXUyQnRkbm9fd01ObzFfN2ZiYWdaVTVFRWFDdGVRLVFIWEUwMEJMczRoTjZLdDF1VUpVeHhCVEc2QXhFU3NzV0ZvbVRYSFVZT0JQV3VrRXJRZFVoOWU1bGNUOXVkTFZPcjBEQzloV3lsUGZxQjJ3S05hVFNwck5SZFVtNlY4LTRLd2E5MzY3MmUzaDdKZndn?oc=5",
+      "published": "2026-12-19T04:43:44+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Luigi Mangione sent ‘apology letter’ to Brian Thompson’s family, tearful relatives reveal during murder sentencing",
+      "summary_original": "Luigi Mangione sent ‘apology letter’ to Brian Thompson’s family, tearful relatives reveal during murder sentencing The Independent",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXBKSnUzNDFKQXNoYUNCN1FySkxvSVI3SzFvQ3ZDbmxxVloxdWRTWFhURWw1REEwUWFQRWpKcEFXc2JKbnkzVGNQLVZSUlZ2QTF6RzZXcnpBY3JIbG5MSS0ySVBFejJqZ21WQjdHZzlxTHQxUjZNOUhBUWlnb2NRelgxLTQyQmJrLUtzek8yT2Z5ZDRzVmMzQ1oxeDhhSnNOZXFGaTN3?oc=5",
+      "published": "2026-12-19T04:42:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Trump may change a wary Rubio’s mind on running in 2028: report",
+      "summary_original": "Trump may change a wary Rubio’s mind on running in 2028: report The Independent",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT3J1Vmd2UThadk1rRnBVZkdNRktWLWMyQTRma2ZuYjJrZGlyZVg1bWxvNy1UTnB3V3M0cFdlM3pfNV9iUlhoS2dUdzVVLXptci10cGpPVlpZMkRoSW94ZWVXVlp0dmRFZjJlUkZrYjl1Q0RVcEFjajdfVVZtUXNhY0d4aGp2UEphbVBzakNLVXk2T2JPQnY4b1plUkZiUTJlR0g5SnM0NA?oc=5",
+      "published": "2026-12-19T04:17:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Ranulph Fiennes’s wife loses power of attorney amid concerns over explorer",
+      "summary_original": "Ranulph Fiennes’s wife loses power of attorney amid concerns over explorer The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSlc3S2hGZTVDQkdNN2dTT05ZRzBkZVdyX2lmU1lZRFNrX296SFNVcHphSkZSSHp0UU5iMnJsR0szVzZNdE83OERNdlBvVVhMTUhIWkdDa1JBOWl6VUFyV0pBMDRIaHVvaUU3eW4zcVVKVUtMaTdzaGZsOFl1WjhnbDVZYW9uaHdQaTBQRzdGdHBMWGZFTzlnRlIzNExfMkNiR1ZjREpLeTd6Y1U?oc=5",
+      "published": "2026-12-19T03:14:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Two teenagers jailed for life after murdering 15-year-old boy over broken phone screen",
+      "summary_original": "Two teenagers jailed for life after murdering 15-year-old boy over broken phone screen The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMllSQWQ3UlRvQlMzVWk3ZlVnNXlaNkhybUFVZ2ZVM3l0a2dKRGJjYlAzNkEyZTR2cHJ1NW81ZGl5NmppQ0dFdU9lZzk3X0Y1MklqcUhzY0FIYzhjLTdXOG9YenhCcC1uYVRtc25EcEMxWTBjRGhPX1UxTzhJWk50aWhVVEN4clN5bGRMdFA2NEFmTWNuOHZKTzhzR3VPT01DZ3c?oc=5",
+      "published": "2026-12-19T02:58:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Why is Trump making it look like he has something to hide over the Epstein Files?",
+      "summary_original": "Why is Trump making it look like he has something to hide over the Epstein Files? The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVg1S3lDcHN6eS1Rb2tmQzdJR1ZNXzNhYl9GdnBxb1ZIb2twejBCWFVlY3lJbm5PVUgxdHFSRk80LXVTd3BvVThMLXoyX1laSzBLTTZMSnBQR1R4UjJ4SEZqQkxRbmdMY3AxQXhrcGpGWnhLQXBkb05JRkpmYnN0NUlGbWFoQUJfM0ZsRXNOY1pTNmhiRlp0NENaU3QwNElKY0d4cllxUGdCdDF4Z3NFMExIWQ?oc=5",
+      "published": "2026-12-19T02:38:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "The fine print in the new Epstein files law that ties Trump’s hands",
+      "summary_original": "The fine print in the new Epstein files law that ties Trump’s hands The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUGlpZktyLU9SVjBOc2dPMjNTbWRjNzZCSldla0U4M1RXQlU5M24wdXh0X1NqUVNoc2pIMkswWlZVQjVaR3lxTFpSS2NxRlVzQ3p3cGFNc01lWU5KQThfUXYxSlJKMmU0R25JMXVETXB0TnlkTklwc3M0dUFTWEpxSWFobjU3X25tMXBlZS1GM0xqaFB1RVY2Z0JBOHdmNVRFdWZXZmVyS0FBakZSTnRCc2hFdHZtbFFra2J1Y3VfaDY1VGM?oc=5",
+      "published": "2026-12-19T02:35:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Iran hits eight oil tankers in biggest single-day assault on shipping since war began",
+      "summary_original": "Iran hits eight oil tankers in biggest single-day assault on shipping since war began The Independent",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObFdzY3pmMGRVMzhiWTBhRVhqRTVLbWhQbWhuVXdxZE1uN1R5ZGNzWm56bXdtWUl3OEpXX2hCcFpjYXg4aHoxVlBQY3pLVTBwb01zOXV4YVh1YzBaSy0zMmxzeHB1OUZHaHFXM0V6SDluSUpRTnNXNUxoLS15ZzVvcXlOZ0p1R2pPNUdjcURtYXhqeGlYZUdmdmUtUGoySE5nT1NwMQ?oc=5",
+      "published": "2026-12-19T02:35:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Holiday double issue",
+      "summary_original": "Holiday double issue The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54QUVhOXl1RUlXa2hGNTZrdnp5c1p3ZFdqWnhRQmZ3RExKT2RvcUZfUmhlM0ZabWVaRWlCVE1yNk5JeDJYWEhNUHQtekNLWmIybXc2clcxRXQ0aHFYcUZz?oc=5",
+      "published": "2026-12-19T06:08:04+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "The World in Brief: Putin calls for more troops on NATO borders; BoJ raises rates",
+      "summary_original": "The World in Brief: Putin calls for more troops on NATO borders; BoJ raises rates The Economist",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnVNUHFkeUg0bTBDcEQxY2lCTjFvdlRkbGM1Zm1LUU51R1ZyQjBBNVpESEpNekR2TU9fSXJaVzFjOHl3VVEzTGd1Sm5SNDFCeXZkc1VaSEhOZ3B4WnBhRmx2RFVzV0oydXVQMHRadkFzaXZVUWVpTURyZVZ1T1BuMEU5bEdDY2gwbDFLLVZRdUo2dXB1SWV3?oc=5",
+      "published": "2026-12-19T05:04:34+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Donald Trump’s Epstein problem isn’t going away",
+      "summary_original": "Donald Trump’s Epstein problem isn’t going away The Economist",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTG8zYnBPMWlxVU1PelVDN3dfNmExeEJDa2MyT1E5UnZoZE9kQ29tQ1BBMEd1S0VFemVPM2NGODdNMHdUeDYzM2UyX1lVZGRIRmNpeUxOV205UlRQbGhBd2hOY2o3V2EzTVZxMExLZUwxMTlla2RrazNzUGdyM25OM2pCWFVwYVd5MVZONzBoa3diVnZ4MHFFQ2xiSjc?oc=5",
+      "published": "2026-12-19T04:50:32+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Well Informed",
+      "summary_original": "Well Informed The Economist",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOHFDOURrWkNpRFA1X09ZUVdiYVVnUndQRDlQWnNNYWdTSUVpSW5pbU52QzQ5cEQ5Zi1jRnJuckdra19IbVRNSzQ1czlQNHlnUnZKNjA5VkR6UlhmMjFHNzhTSmo0Nk9LX2tBRGw5SGRvV0dFal9SWFpoOFh4bkx5SFhTbHprQ2NOR1BZMzktaEtabk0?oc=5",
+      "published": "2026-12-19T04:47:28+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Military terms - The Economist",
+      "summary_original": "Military terms - The Economist The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CVUM5Vlg4dWlncHBjU3dZZHd5M0ZPOTdTdWpFaC13NHZRUzVUWmRJNmFJazJaM3NJVnBwc3ZDU2JWVjUtM0x4QVVtX3J5THBzVVl4elZfRF8wWk0?oc=5",
+      "published": "2026-12-19T04:45:29+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "The year in review: the stories that defined 2026",
+      "summary_original": "The year in review: the stories that defined 2026 The Economist",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3phLUFMTWVwb0pidFlONEo2SHFHY2lyMjJyNlRoSW9xd2FjTDJtbE1kbEs2ZjRZYmE1SE5ONm9YdFMyRGh5TDFtNE14NUc3bms2bVprRXNvaVlvbGpLVW0tb0s4RDFPcUE0VVJYYmxiNXNBWUV1WlpUdmdULXdkTVI1US1RckJFT0RQTlAzM2MtUVhYTTdFRFNR?oc=5",
+      "published": "2026-12-19T04:31:40+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "The World in Brief: Congress overrides Epstein veto; Howard Lutnick under fire",
+      "summary_original": "The World in Brief: Congress overrides Epstein veto; Howard Lutnick under fire The Economist",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVRza0hnSUFTcG9kMmR1V0Z4NURjc24wdUNSU1kxaVp4cFVYYzJLbGduUEV6UFhydkpZUXdHYWlZcllLM2JSc3NnNnQ0TTAzTlNzbVUxVkc3UjMyazhMYU9CNjdtM0VUNGR2M3NTRzBMUGYtMmhhaXpxVUh0QVB1dG0wX0FoWHVrVzc4MV9JNmJFdktiSnBn?oc=5",
+      "published": "2026-12-19T03:46:11+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "War in Ukraine - The Economist",
+      "summary_original": "War in Ukraine - The Economist The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Zc2pSWV85OUZLaEliNkFXODlOZWU4NEtXU0RwbUJtRERhY210RVlibHpMV3o1ZnA5Y3lUdFZoWWpuVDNrVVRqRTBPd0RZZDV3OVZZcWpDenZzSms?oc=5",
+      "published": "2026-12-19T03:15:14+09:00",
+      "via": "google_news",
+      "state_media": false
+    }
+  ],
+  "unavailable_sources": [],
+  "errors": {
+    "The Independent": [
+      "rss 실패: ParseError: not well-formed (invalid token): line 1, column 0"
+    ]
+  }
+}
