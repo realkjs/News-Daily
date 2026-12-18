@@ -1,7 +1,9 @@
 {
   "us": {
-    "headlines": 88,
-    "unavailable": []
+    "headlines": 80,
+    "unavailable": [
+      "Wall Street Journal"
+    ]
   },
   "kr": {
     "headlines": 112,
@@ -18,7 +20,7 @@
     "unavailable": []
   },
   "uk": {
-    "headlines": 88,
+    "headlines": 87,
     "unavailable": []
   },
   "fr": {
@@ -26,7 +28,7 @@
     "unavailable": []
   },
   "il": {
-    "headlines": 49,
+    "headlines": 48,
     "unavailable": [
       "Kan (KAN News)"
     ]
