@@ -1,0 +1,990 @@
+{
+  "team": "ru",
+  "headlines": [
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Дзюдоисты сборной России взяли две бронзы на старте «Мастерса» в Душанбе",
+      "title_ko": "러시아 유도 대표팀, 두샨베 '마스터스' 첫날 동메달 2개",
+      "summary_ko": "국영 매체 메시지: 러시아 유도 대표팀이 두샨베 '마스터스' 대회 첫날 동메달 2개를 땄다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NdE9NYkx0akpOY1B6T3ZZOWNEWEt3dVV6TzhTc0x2SVJCN295RzBpcFhyQnJFSkphRU1Dbk5aRzVuVHY2TEFERXBTLVhkX0prbkY4?oc=5",
+      "published": "2026-12-19T03:48:00+09:00",
+      "tags": [],
+      "event": "judo-masters-dushanbe",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Из Подмосковья отправился 162-й гуманитарный конвой КПРФ для бойцов на передовой",
+      "title_ko": "모스크바주에서 공산당(KPRF) 162번째 전선 장병 지원 인도주의 수송대 출발",
+      "summary_ko": "국영 매체 메시지: 모스크바주에서 러시아 공산당의 162번째 전선 장병용 인도주의 수송대가 출발했다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yZHlWRTJjOEJVR2d5bkxJSVp3ZjQ2N3M4QXhCZTNsQTJCbTQ2TzBfaWplQUNHYVE5Mk1iLVNObl9xdFdMajNiSTFOQk5qRFBxbXFz?oc=5",
+      "published": "2026-12-19T03:36:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "kprf-humanitarian-convoy",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "На Украине в ходе массовых облав ТЦК задержали более тысячи человек за сутки",
+      "title_ko": "우크라이나, 징집센터(TCC) 대규모 단속으로 하루 1천여 명 구금",
+      "summary_ko": "국영 매체 메시지: 우크라이나에서 징집센터(TCC)의 대규모 단속으로 하루 동안 1천 명 이상이 구금됐다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xU1V3MXJKRDlVRUJoaGJhbk94cGp0dmc3c0JJb0hOcDQ4djh5bllhV1pBRnZvMUhOTFpWQXJzVXh4MENWd1BwSVBZM2cyeWlJdUFB?oc=5",
+      "published": "2026-12-19T03:33:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-tcc-mobilization-raids",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Задержанному в Кабардино-Балкарии за передачу данных СБУ грозит пожизненный срок",
+      "title_ko": "카바르디노-발카리아에서 SBU에 정보 넘긴 혐의 체포자, 종신형 가능성",
+      "summary_ko": "국영 매체 메시지: 카바르디노-발카리아에서 우크라이나 보안국(SBU)에 정보를 넘긴 혐의로 체포된 인물이 종신형에 처해질 수 있다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14UDMxdlZyWGttQ0s0TDY3SWVQd0IxSENTcVZVN1o4bkhaS2lZamdJVUxjbVVqcXUxNGZlaGFnc0x0b1U2dkNZcDRPREd2TmZ1WHlR?oc=5",
+      "published": "2026-12-19T03:32:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "kbr-sbu-espionage-case",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Минобороны опубликовало детали штурма города Орехов на Запорожском направлении",
+      "title_ko": "러시아 국방부, 자포리자 방면 오리히우(오레호프) 시 공격 세부 내용 공개",
+      "summary_ko": "국영 매체 메시지: 러시아 국방부가 자포리자 방면 오리히우 시 공격의 세부 내용을 공개했다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qcGtuTGdUMmV3bU8yWnJkak5qMGpZbjhHZXhPazdyQ0c0V0o2cG1pRjRrZkQ4MmJ6dmgyWkVwVGRqYm1UZjA3SDk3YURjWjhHNWFv?oc=5",
+      "published": "2026-12-19T03:23:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "orikhiv-assault",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Валерий Герасимов на брифинге для атташе оценил ситуацию на фронте и действия НАТО",
+      "title_ko": "게라시모프 총참모장, 무관 대상 브리핑서 전선 상황과 NATO 행동 평가",
+      "summary_ko": "국영 매체 메시지: 게라시모프 러시아군 총참모장이 외국 무관 대상 브리핑에서 전선 상황과 NATO의 행동을 평가했다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sZ3pFcXZwXzYwV0pldlcySVZ3ZlRHdW9hRjI3VDRrMmpYalF6alNKUFpxckYwMWl0VnlMRHhEc21sbjFLWmNoWnNwZG9Vb3N6VGxj?oc=5",
+      "published": "2026-12-19T03:18:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "gerasimov-attache-briefing-nato",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Выпуск программы «Время» в 21:00 от 18.12.2026",
+      "title_ko": "(기사 아님) 뉴스 프로그램 '브레먀' 21:00 방송분 (2026.12.18)",
+      "summary_ko": "국영 매체 메시지: 2026년 12월 18일 21시 '브레먀' 뉴스 프로그램 전체 방송분 페이지 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZc242b25vcjVlWVNYX2VzcDZBTVNEMDRvZ0h5ZjFXQy1pWlhMbGFNaG0wTkxfNk1DR1JjUDN3NDc1dTcyUkxJRU82YkVXWkZxY3hnQVdJYnJzZw?oc=5",
+      "published": "2026-12-19T03:15:44+09:00",
+      "tags": [],
+      "event": "vremya-broadcast-2026-12-18",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Евгений Семененко. Мужчины. Произвольная программа. Чемпионат России по фигурному катанию 2027",
+      "title_ko": "예브게니 세메넨코 남자 프리 프로그램 — 2027 러시아 피겨선수권",
+      "summary_ko": "국영 매체 메시지: 2027 러시아 피겨스케이팅 선수권 남자 프리 프로그램 예브게니 세메넨코 연기 영상 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQOGZIRWw2LXlqaGIxX3JTUThLQUZleHQ2cnpiM0t3cXQtcTkxVDRjdkxyeFBfTzZReTFGSkJYZW1QYnlONjRjb3Z3NER0NDhVcVZDVlJtMHZvaTVpYzhwSXM1dWR3WnRkMDk0akFxX0NNVUVOQm5YOElpZDkwVk5BT0FwY1E3eUFOQmlSTHJ0aUM2M1UtS2Vnc1Q5SFE1OVhzMGZLQnVtaHBHQ0JjZ1haNDJ3V1UzRThEUldqS0thZjJnbk4zMmRNblV0ZE9zODRHUV9YVmFQVUlUZVZNTGJXQ01aTWpwbU9MQkptRl9QeU9EWkVSbGpTTUZqeTM5dFREZGxVNXNR?oc=5",
+      "published": "2026-12-19T03:10:03+09:00",
+      "tags": [],
+      "event": "russia-figure-skating-championship",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Ракетная опасность объявлялась в 10 регионах Поволжья и Центральной России",
+      "title_ko": "볼가·중부 러시아 10개 지역에 미사일 위험 경보 발령",
+      "summary_ko": "국영 매체 메시지: 볼가 지역과 중부 러시아 10개 지역에 미사일 위험 경보가 발령됐었다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlZyYXhBYnJYMDRpUTNoa1MtU25xU3F0OGhrMTE2V3puMEFDXy03R1pwU3FsS2RUUHRvVy1OWUlMWWF0SjlzeGlUd3Z2WnNrZmtIR3BVTVhlajVUZUU3NzQ0MUdvcE93M3BmY3EwZy1ncmdqaVBHWldPcXlXRWFDdk94QjB0bTRSbUN3ZFBGWHMwR1FBdHNQU2pXYkstRkFk?oc=5",
+      "published": "2026-12-19T05:29:58+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-missile-danger-alerts",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Захарова заявила об урегулировании вопроса с утечкой сербского оружия на Украину",
+      "title_ko": "자하로바 \"세르비아 무기의 우크라이나 유출 문제 해결됐다\"",
+      "summary_ko": "국영 매체 메시지: 자하로바 러시아 외무부 대변인이 세르비아산 무기의 우크라이나 유출 문제가 해결됐다고 밝혔다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZExZd3lkdVRZbDdCTEFkdjg1RHN0WU9NVUxqZUFTeHBKUUVrdnNzVFF0ZFZQRUJ4bG9CYzFnVWQ3UkNDOTgtaDRCT0VnTlQ0MERoV2F2Z3ZBYno5UmlFY0x0SkVSMVZGNk5oSjZoeE1KakdTMzd1UEd0b1BndGtmSnlFWDZLbGNEWUJRU1YtQndTb3JzWmxHX3hLczN1QVFNZ29yTkI0bjVoci1rd0E?oc=5",
+      "published": "2026-12-19T04:54:38+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "serbian-arms-leak-ukraine",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "В Луцке на западе Украины частично пропал свет",
+      "title_ko": "우크라이나 서부 루츠크 일부 지역 정전",
+      "summary_ko": "국영 매체 메시지: 우크라이나 서부 루츠크 일부 지역에서 전기가 끊겼다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44aWZtdEVUd1o5bUpLNWxXcGgxOVhrT243dUhSNFVmb0hnUUg3TDA5a3ZWZUZ5SWZsNnpmc0tGb0hIOV9nRTU4WTg2NnpWV0VudmIxcU9GR1ZneWI3MEtJV0k0cjVVMXQtRkV4a2tRTzhqdFltTWVPU2tDZmQ?oc=5",
+      "published": "2026-12-19T04:44:03+09:00",
+      "tags": [],
+      "event": "ukraine-power-outages",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "При столкновении грузовика и легковушки под Нижневартовском погиб человек",
+      "title_ko": "니즈네바르톱스크 인근 트럭·승용차 충돌로 1명 사망",
+      "summary_ko": "국영 매체 메시지: 니즈네바르톱스크 인근에서 트럭과 승용차가 충돌해 1명이 숨졌다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1hLSjdOY3B3ck1DMVFKbjAwQ0EwT0VNaUFnV0xyNXZWSlYxSHRVaDdJN0RlamEtSkhEVjdfLVRCOGo1Qkc2emlRVm1ES0pWYUh1a0RIMHV4d2hSbkR2UTViSzN2MThmbVduQ2FOWkNsWEhKUHUxSTF2UVVTLVAwUWNEMFF0V2FDLWMzUTJQczZubmJaakFVQlhLTERjV2tQNlE?oc=5",
+      "published": "2026-12-19T03:48:07+09:00",
+      "tags": [],
+      "event": "nizhnevartovsk-road-accident",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Регулировать ИИ нужно по примеру ядерного сдерживания, заявила Ускова",
+      "title_ko": "우스코바 \"AI는 핵 억지처럼 규제해야\"",
+      "summary_ko": "국영 매체 메시지: 우스코바가 인공지능(AI)을 핵 억지 방식처럼 규제해야 한다고 말했다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2tiTDF2bTRLNFhGN0wyUUg4QXZ1alVZQVZhc3hiczZuUlc0YnJpU1AzazJtaFpqR0dnVFZXR0kzWkhyS08tQ1gzQkNpT1g1ZFE2NUR6WEtULUFaSktJNVlPS3BlZGp3UzdudU0zc3I0dnVOWGlSMXdUZlhhTzFOYURoeFU1VlFsTkV4S3RJMFgxcUNodURkLTdzMm8?oc=5",
+      "published": "2026-12-19T03:45:53+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "ai-regulation-nuclear-deterrence-uskova",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Две книги Симоньян попали в десятку лучших по итогам 2026 года",
+      "title_ko": "시모냔의 책 2권, 2026년 베스트 10 선정",
+      "summary_ko": "국영 매체 메시지: 마르가리타 시모냔의 책 2권이 2026년 결산 베스트 10에 들었다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZEdsbTlzSV93UHk5RS1OTGhWcV9NY0RCdHF6clJZa2YxbjZjSUJQV2toLXg2MGdVYktUb2VZUHEwakMySUtNdy1pRk9hc0VvUmxxeTcybkJtTjhBeGZ4MC1rQ2xCSTJSbmdqZlh1eGVBZF85SElMSnNMMjhuMVd1bTE4SVpyWXR2OUFicW9MMExEeGNu?oc=5",
+      "published": "2026-12-19T03:20:21+09:00",
+      "tags": [],
+      "event": "simonyan-books-top10",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Победителем чемпионата России по фигурному катанию стал Лазарев",
+      "title_ko": "라자레프, 러시아 피겨선수권 우승",
+      "summary_ko": "국영 매체 메시지: 라자레프가 러시아 피겨스케이팅 선수권에서 우승했다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVRCeDNLMENDUDk3dWZjVDgzdzloR0ZsWERETW96OXR5dDhEenNwZ0JDMW1UWlJ5YWFwUFY3MmFNUEFTR3RtS2xmOWd4cnFFbUV5MDNzXzF2VVpwdW1MV3ViSFZnTkRCTEgxWjE1WVdkNGl5dE5raFM1RVhfX2FoY01jc3QwOVJJbm1PNzI3b0F5cFk?oc=5",
+      "published": "2026-12-19T03:13:48+09:00",
+      "tags": [],
+      "event": "russia-figure-skating-championship",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "В России может появиться аналогичная Starlink группировка спутников",
+      "title_ko": "러시아에 스타링크 유사 위성군 생길 수도",
+      "summary_ko": "국영 매체 메시지: 러시아에 스타링크와 유사한 위성 군집이 등장할 수 있다고 전했다 (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm04eXROcllFcTd0eExjY3BkTTg5MDFsYTM2QjJiOTRJTnVSSWtVdGFfZnNPSi1zMzZrN3ZZUWF5bVFXOGs1NEl6M2VDdEVwXzFYRTFRaWFxTmt3SG9kamRwY0FLWnBJdmVkblI0ZEpMcWp5TVZwV0xWZEtYakhYWGJCdDRuTXN5VHFseW1JcXYzZzM1alptSlVSQQ?oc=5",
+      "published": "2026-12-19T02:55:16+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "russia-starlink-analog",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "FT: в МИД Украины признали, что отставка Залужного застала их врасплох",
+      "title_ko": "FT \"우크라이나 외무부, 잘루즈니 사임에 허를 찔렸다고 인정\"",
+      "summary_ko": "국영 매체 메시지: FT를 인용해 우크라이나 외무부가 잘루즈니 사임에 허를 찔렸다고 인정했다고 전했다 (제목 기준)",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28434235",
+      "published": "2026-12-19T06:09:57+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "zaluzhny-resignation",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Рейс \"Победы\" экстренно сел в Пулково из-за плохого самочувствия ребенка",
+      "title_ko": "포베다 항공편, 아이 건강 악화로 풀코보 공항 비상착륙",
+      "summary_ko": "국영 매체 메시지: 포베다 항공 여객기가 탑승 아동의 건강 악화로 풀코보 공항에 비상착륙했다고 전했다 (제목 기준)",
+      "url": "https://tass.ru/proisshestviya/28434231",
+      "published": "2026-12-19T06:08:52+09:00",
+      "tags": [],
+      "event": "pobeda-emergency-landing-pulkovo",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В подконтрольном Киеву городе Запорожье произошли взрывы",
+      "title_ko": "키이우 통제 하 자포리자 시에서 폭발",
+      "summary_ko": "국영 매체 메시지: 키이우 통제 하에 있는 자포리자 시에서 폭발이 발생했으며, 시에는 공습경보가 발령 중이라고 전했다.",
+      "url": "https://tass.ru/proisshestviya/28434227",
+      "published": "2026-12-19T06:07:46+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "zaporizhzhia-explosions",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В аэропорту Краснодара отменили ограничения",
+      "title_ko": "크라스노다르 공항 운항 제한 해제",
+      "summary_ko": "국영 매체 메시지: 크라스노다르 공항의 운항 제한이 해제됐다고 전했다 (제목 기준)",
+      "url": "https://tass.ru/ekonomika/28434223",
+      "published": "2026-12-19T06:07:10+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "krasnodar-airport-restrictions-lifted",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В Киеве объявили воздушную тревогу",
+      "title_ko": "키이우에 공습경보 발령",
+      "summary_ko": "국영 매체 메시지: 키이우에 공습경보가 발령됐으며 우크라이나 8개 주에서도 사이렌이 울리고 있다고 전했다.",
+      "url": "https://tass.ru/proisshestviya/28434225",
+      "published": "2026-12-19T06:07:07+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "kyiv-air-raid-alert",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В Петербурге на Дворцовой площади зажгли главную городскую новогоднюю елку",
+      "title_ko": "상트페테르부르크 궁전광장에 도시 대표 새해 트리 점등",
+      "summary_ko": "국영 매체 메시지: 상트페테르부르크 궁전광장에서 대표 새해 트리가 점등됐으며, 베글로프 주지사는 국내 최대 규모라고 밝혔다.",
+      "url": "https://tass.ru/obschestvo/28434199",
+      "published": "2026-12-19T06:05:36+09:00",
+      "tags": [],
+      "event": "spb-new-year-tree",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Галузин: в случае закрытия Литвой границы реакция РФ будет незамедлительной",
+      "title_ko": "갈루진 \"리투아니아가 국경 폐쇄 시 러시아 즉각 대응\"",
+      "summary_ko": "국영 매체 메시지: 갈루진 러시아 외무차관이 리투아니아가 국경을 폐쇄하면 러시아가 즉각 대응할 것이라고 말했다고 전했다 (제목 기준)",
+      "url": "https://tass.ru/politika/28434221",
+      "published": "2026-12-19T06:05:30+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "lithuania-border-closure-warning",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В цирке Петербурга покажут \"Ледяное сердце\" с морскими котиками и шимпанзе",
+      "title_ko": "상트페테르부르크 서커스, 물개·침팬지 출연 '얼음 심장' 공연",
+      "summary_ko": "국영 매체 메시지: 상트페테르부르크 서커스에서 물개와 침팬지가 출연하는 '얼음 심장' 공연을 선보인다고 전했다 (제목 기준)",
+      "url": "https://tass.ru/kultura/28434217",
+      "published": "2026-12-19T06:04:03+09:00",
+      "tags": [],
+      "event": "spb-circus-ice-heart",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "В аэропорту Краснодара сняли временные ограничения",
+      "title_ko": "크라스노다르 공항 임시 제한 해제",
+      "summary_ko": "국영 매체 메시지: 크라스노다르 공항의 임시 운항 제한이 해제됐다고 전했다 (제목 기준)",
+      "url": "https://ria.ru/20261219/aeroporty-2139646538.html",
+      "published": "2026-12-19T06:12:59+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "krasnodar-airport-restrictions-lifted",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "В Киеве объявили воздушную тревогу",
+      "title_ko": "키이우에 공습경보 발령",
+      "summary_ko": "국영 매체 메시지: 키이우에 공습경보가 발령됐다고 전했다 (제목 기준)",
+      "url": "https://ria.ru/20261219/ukraina-2139646442.html",
+      "published": "2026-12-19T06:10:42+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "kyiv-air-raid-alert",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "В аэропорту Ижевска ввели временные ограничения",
+      "title_ko": "이젭스크 공항에 임시 운항 제한",
+      "summary_ko": "국영 매체 메시지: 이젭스크 공항에 임시 운항 제한이 도입됐다고 전했다 (제목 기준)",
+      "url": "https://ria.ru/20261219/aeroporty-2139646290.html",
+      "published": "2026-12-19T06:10:23+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "russia-airport-restrictions",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Британца задавили на собственной свадьбе в Пакистане",
+      "title_ko": "영국인 남성, 파키스탄 자신의 결혼식에서 깔려 숨져",
+      "summary_ko": "국영 매체 메시지: 영국인 남성이 파키스탄에서 열린 자신의 결혼식에서 깔려 숨졌다고 전했다 (제목 기준)",
+      "url": "https://ria.ru/20261219/pakistan-2139645981.html",
+      "published": "2026-12-19T06:08:28+09:00",
+      "tags": [],
+      "event": "briton-wedding-death-pakistan",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "В Крыжополе произошел блэкаут",
+      "title_ko": "크리조필(우크라이나)에서 대정전",
+      "summary_ko": "국영 매체 메시지: 크리조필에서 블랙아웃(대정전)이 발생했다고 전했다 (제목 기준)",
+      "url": "https://ria.ru/20261219/kryzhopol-2139645819.html",
+      "published": "2026-12-19T06:07:42+09:00",
+      "tags": [],
+      "event": "ukraine-power-outages",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "\"Я не понимаю, что это\": ЧР сенсационно выиграл фигурист-юниор",
+      "title_ko": "\"이게 뭔지 모르겠다\": 주니어 피겨 선수, 러시아선수권 깜짝 우승",
+      "summary_ko": "국영 매체 메시지: 주니어 피겨 선수(라자레프)가 러시아 선수권에서 깜짝 우승했다고 전했다 (제목 기준)",
+      "url": "https://ria.ru/20261219/lazarev-2139645564.html",
+      "published": "2026-12-19T06:06:40+09:00",
+      "tags": [],
+      "event": "russia-figure-skating-championship",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Ассист Зуба не спас \"Оттаву\" от поражения в матче НХЛ с \"Чикаго\" в Германии",
+      "title_ko": "주브 어시스트에도 '오타와', 독일 NHL 경기서 '시카고'에 패배",
+      "summary_ko": "국영 매체 메시지: 주브의 어시스트에도 오타와가 독일에서 열린 NHL 경기에서 시카고에 졌다고 전했다 (제목 기준)",
+      "url": "https://ria.ru/20261219/khokkey-2139645397.html",
+      "published": "2026-12-19T06:05:04+09:00",
+      "tags": [],
+      "event": "nhl-ottawa-chicago-germany",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Российский рядовой уничтожил трех боевиков при штурме опорного пункта ВСУ",
+      "title_ko": "러시아 일병, 우크라이나군 거점 공격서 전투원 3명 제거",
+      "summary_ko": "국영 매체 메시지: 러시아군 일병이 우크라이나군 거점 공격 중 전투원 3명을 제거했다고 전했다 (제목 기준)",
+      "url": "https://ria.ru/20261219/vs-2139645048.html",
+      "published": "2026-12-19T06:02:46+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russian-soldier-assault-claim",
+      "state_media": true
+    },
+    {
+      "source": "Interfax",
+      "title_original": "ВМС Ирана заявили о подрыве еще одного танкера в Ормузском проливе",
+      "title_ko": "이란 해군 \"호르무즈 해협서 유조선 또 폭발\"",
+      "summary_ko": "이란 해군은 IRNA를 통해 또 다른 유조선이 호르무즈 해협에서 기뢰에 부딪혀 폭발·화재가 났다고 밝혔다.",
+      "url": "https://www.interfax.ru/world/1137624",
+      "published": "2026-12-19T05:58:00+09:00",
+      "tags": [
+        "geopolitics",
+        "industry"
+      ],
+      "event": "hormuz-tanker-mine-blast",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Оползень в Перу унес жизни 21 человека",
+      "title_ko": "페루 산사태로 21명 사망",
+      "summary_ko": "페루 안데스 우앙카벨리카 지역 산사태로 어린이·청소년을 포함해 21명이 숨졌다고 가디언을 인용해 전했다.",
+      "url": "https://www.interfax.ru/world/1137623",
+      "published": "2026-12-19T05:50:00+09:00",
+      "tags": [],
+      "event": "peru-landslide",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Три аэропорта в Татарстане приостановили прием и выпуск самолетов",
+      "title_ko": "타타르스탄 공항 3곳 항공기 이착륙 중단",
+      "summary_ko": "로사비아치야(연방항공청)에 따르면 부굴마·카잔·니즈네캄스크(베기셰보) 공항에 항공기 이착륙 임시 제한이 도입됐다.",
+      "url": "https://www.interfax.ru/russia/1137622",
+      "published": "2026-12-19T05:37:00+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "russia-airport-restrictions",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Румыния экстрадировала в Россию обвиняемого в нападениях коллектора",
+      "title_ko": "루마니아, 채권추심 관련 폭행 혐의자 러시아로 인도",
+      "summary_ko": "러시아 내무부 볼크 대변인은 조직적 채권 갈취와 폭행 혐의를 받는 러시아 국적자가 루마니아에서 러시아로 인도됐다고 밝혔다.",
+      "url": "https://www.interfax.ru/russia/1137621",
+      "published": "2026-12-19T05:03:00+09:00",
+      "tags": [],
+      "event": "romania-extradition-to-russia",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Аэропорт Саратова приостановил работу",
+      "title_ko": "사라토프 공항 운영 중단",
+      "summary_ko": "로사비아치야에 따르면 사라토프 가가린 공항에 항공기 이착륙 임시 제한이 도입됐다.",
+      "url": "https://www.interfax.ru/russia/1137620",
+      "published": "2026-12-19T04:52:00+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "russia-airport-restrictions",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Воробьев подписал закон о принятии актов Мособлдумой в двух чтениях",
+      "title_ko": "보로비요프 주지사, 모스크바주 두마 법안 2독회 심의 허용 법 서명",
+      "summary_ko": "보로비요프 모스크바주 주지사가 지역 법안을 2독회로 심의할 수 있도록 주 헌장을 개정하는 법에 서명했다.",
+      "url": "https://www.interfax.ru/russia/1137619",
+      "published": "2026-12-19T04:48:00+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "moscow-oblast-two-readings-law",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Новый премьер Израиля предупредил о недопустимости насилия на протестах в Тель-Авиве",
+      "title_ko": "이스라엘 새 총리, 텔아비브 시위 폭력 불허 경고",
+      "summary_ko": "이스라엘 가디 아이젠코트 총리가 토요일 예정된 텔아비브 시위에서 상황을 불안정하게 만들지 말라고 촉구했다.",
+      "url": "https://www.interfax.ru/world/1137618",
+      "published": "2026-12-19T04:22:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-tel-aviv-protests",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Владимир Путин осмотрел коллекцию струнных инструментов Большого театра",
+      "title_ko": "푸틴, 볼쇼이 극장 현악기 컬렉션 관람",
+      "summary_ko": "푸틴 대통령이 12월 18일 VTB 은행이 볼쇼이 극장에 사용권을 넘긴 17~18세기 현악기 컬렉션을 둘러봤다.",
+      "url": "https://www.interfax.ru/russia/1137617",
+      "published": "2026-12-19T04:13:00+09:00",
+      "tags": [],
+      "event": "putin-bolshoi-theatre-visit",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Вторая среди равных // Шансы Александры Игнатовой отобраться на ЧЕ по фигурному катанию не пострадали",
+      "title_ko": "동급 중 2위 — 이그나토바의 유럽선수권 출전 가능성 유지",
+      "summary_ko": "러시아 피겨선수권 둘째 날 여자 쇼트 프로그램 후 카밀라 넬류보바가 근소하게 선두, 유럽선수권 출전 유력 후보 알렉산드라 이그나토바가 뒤를 이었다.",
+      "url": "https://www.kommersant.ru/doc/9203036",
+      "published": "2026-12-19T02:54:13+09:00",
+      "tags": [],
+      "event": "russia-figure-skating-championship",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Ставку разминают к росту // ЦБ ужесточил сигнал о своих будущих действиях",
+      "title_ko": "러시아 중앙은행, 기준금리 14% 동결하며 향후 인상 신호 강화",
+      "summary_ko": "중앙은행이 기준금리를 14%로 동결했으나 인상 가능성을 명확히 시사해 올해 가장 매파적 결정으로 평가됐다. 인프라 공격으로 인한 '일시적 설비 이탈'에 따른 인플레이션 압력이 주된 이유이며, 2월 인상 결정도 배제되지 않았다고 전했다.",
+      "url": "https://www.kommersant.ru/doc/9203051",
+      "published": "2026-12-19T02:40:57+09:00",
+      "tags": [
+        "monetary",
+        "forecast"
+      ],
+      "event": "cbr-key-rate-hold-hawkish",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Стратеги и поклонники // Как на совете в Кремле все выяснялось, но так и не выяснилось",
+      "title_ko": "크렘린 전략발전·국가프로젝트 위원회 회의 르포",
+      "summary_ko": "푸틴 대통령이 12월 18일 전략발전·국가프로젝트 위원회 회의를 주재했으며, 코메르산트 특파원은 의례적으로 시작한 회의가 막판에 뜻밖에 날카로워졌다고 평했다.",
+      "url": "https://www.kommersant.ru/doc/9203010",
+      "published": "2026-12-19T02:23:55+09:00",
+      "tags": [],
+      "event": "kremlin-strategic-development-council",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Третьяковская галерея передала РПЦ Дмитровский крест",
+      "title_ko": "트레티야코프 미술관, 드미트로프 십자가를 러시아정교회에 이관",
+      "summary_ko": "13세기 드미트로프 십자가가 12월 18일 트레티야코프 미술관에서 러시아정교회에 무상 사용으로 넘겨져 드미트로프 우스펜스키 대성당에 설치됐다.",
+      "url": "https://www.kommersant.ru/doc/9203021",
+      "published": "2026-12-19T02:16:42+09:00",
+      "tags": [],
+      "event": "dmitrov-cross-church-transfer",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Инвесторы заглянули в будущее // Жесткие заявления регулятора обвалили индекс Московской биржи",
+      "title_ko": "중앙은행 강경 발언에 모스크바거래소 지수 급락",
+      "summary_ko": "중앙은행 이사회 결과에 투자자들이 부정적으로 반응해 모스크바거래소 지수가 1% 넘게 하락, 4개월 만의 최저치로 밀렸다. 금리 동결보다 나비울리나 총재의 인상 가능성 발언이 매도를 불렀다고 전했다.",
+      "url": "https://www.kommersant.ru/doc/9203040",
+      "published": "2026-12-19T01:54:35+09:00",
+      "tags": [
+        "stocks",
+        "monetary"
+      ],
+      "event": "moex-falls-after-cbr",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Путин увеличил штат Вооруженных сил после поручений о размещении новых частей",
+      "title_ko": "푸틴, 신규 부대 배치 지시 후 군 정원 확대",
+      "summary_ko": "푸틴 대통령이 2026년 들어 다섯 번째로 군 정원을 늘렸으며, 12월 18일 자 대통령령에 따라 총 244만3,830명(군인 155만2,700명)이 된다.",
+      "url": "https://www.kommersant.ru/doc/9202835",
+      "published": "2026-12-19T00:14:24+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-armed-forces-headcount-increase",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Трудности перевода с романного // Кристиан Люпа показал «Волшебную гору»",
+      "title_ko": "크리스티안 루파, 연극 '마의 산' 공연",
+      "summary_ko": "크라쿠프 '신곡' 연극제에서 폴란드 연출가 크리스티안 루파가 '마의 산'을 무대에 올렸으며, 평론가는 소설을 무대로 옮기는 새 경향을 보여줬다고 평했다.",
+      "url": "https://www.kommersant.ru/doc/9202921",
+      "published": "2026-12-19T00:08:19+09:00",
+      "tags": [],
+      "event": "lupa-magic-mountain",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Поло-меры // Российским ватерполисткам не дали доиграть Кубок мира из-за санкций Евросоюза",
+      "title_ko": "EU 제재로 러시아 여자 수구팀 월드컵 중도 퇴출",
+      "summary_ko": "EU 신규 제재로 세계수영연맹이 포르투갈 코임브라 월드컵에서 러시아 여자 수구 대표팀의 결정적 경기를 취소했다.",
+      "url": "https://www.kommersant.ru/doc/9202938",
+      "published": "2026-12-18T23:58:12+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "water-polo-world-cup-eu-sanctions",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "В России повысят минимальные цены на водку, коньяк и виски",
+      "title_ko": "러시아, 보드카·코냑·위스키 최저가격 인상",
+      "summary_ko": "러시아 재무부가 2027년 1월 1일부터 적용할 도수 28% 초과 주류의 새 최저 소매가격을 확정했다.",
+      "url": "https://meduza.io/news/2026/12/19/v-rossii-povysyat-minimalnye-tseny-na-vodku-konyak-i-viski",
+      "published": "2026-12-19T06:01:33+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "russia-alcohol-minimum-prices",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "В Германии создадут комиссию для изучения возможности запрета АдГ",
+      "title_ko": "독일, AfD 금지 검토 위원회 설치",
+      "summary_ko": "독일 연방참의원이 극우 정당 '독일을 위한 대안(AfD)' 금지 절차를 검토할 연방·주 공동 작업반 설치를 가결했다고 슈피겔을 인용해 전했다.",
+      "url": "https://meduza.io/news/2026/12/18/v-germanii-sozdadut-komissiyu-dlya-izucheniya-vozmozhnosti-zapreta-adg",
+      "published": "2026-12-19T04:45:10+09:00",
+      "tags": [
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "germany-afd-ban-commission",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Еврокомиссия обязала россиян при подаче на шенгенскую визу сообщать о том, что они не участвовали в войне с Украиной",
+      "title_ko": "EU 집행위, 러시아인 솅겐 비자 신청 시 우크라이나 전쟁 불참 사실 제출 의무화",
+      "summary_ko": "EU 집행위원회가 러시아 국민의 단기 솅겐 비자 신청 시 제출 서류 목록을 개정했다.",
+      "url": "https://meduza.io/news/2026/12/18/evrokomissiya-obyazala-rossiyan-pri-podache-na-shengenskuyu-vizu-soobschat-o-tom-chto-oni-ne-uchastvovali-v-voyne-s-ukrainoy",
+      "published": "2026-12-19T03:14:33+09:00",
+      "tags": [
+        "geopolitics",
+        "legislation"
+      ],
+      "event": "eu-schengen-visa-russians",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Залужный подал в отставку с должности посла Украины в Великобритании",
+      "title_ko": "잘루즈니, 주영 우크라이나 대사직 사임",
+      "summary_ko": "'우크라인스카 프라우다' 소식통에 따르면 발레리 잘루즈니가 주영국 우크라이나 대사직 사직서를 냈다.",
+      "url": "https://meduza.io/news/2026/12/18/zaluzhnyy-podal-v-otstavku-s-dolzhnosti-posla-ukrainy-v-velikobritanii",
+      "published": "2026-12-19T02:39:42+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "zaluzhny-resignation",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Глава Генштаба РФ утверждает, что НАТО может за месяц развернуть у границ России группировку до 300 тысяч человек и «прорабатывает мероприятия» по блокаде Калининграда",
+      "title_ko": "러 총참모장 \"NATO, 한 달 안에 국경에 최대 30만 병력 배치 가능·칼리닌그라드 봉쇄 검토\"",
+      "summary_ko": "게라시모프 총참모장은 외국 무관 브리핑에서 NATO가 한 달 안에 러시아 서부 국경에 최대 30만 명 규모 병력을 배치할 수 있다고 주장했다.",
+      "url": "https://meduza.io/news/2026/12/18/glava-genshtaba-rf-utverzhdaet-chto-nato-mozhet-za-mesyats-razvernut-u-granits-rossii-gruppirovku-do-300-tysyach-chelovek-i-prorabatyvaet-meropriyatiya-po-blokade-kaliningrada",
+      "published": "2026-12-19T02:33:34+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "gerasimov-attache-briefing-nato",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "«Это подарок России к юбилею театра». Путин — о передаче Большому театру здания РГГУ на Никольской",
+      "title_ko": "푸틴 \"러시아가 개관 기념으로 주는 선물\" — 볼쇼이 극장에 니콜스카야 거리 RGGU 건물 이관",
+      "summary_ko": "푸틴 대통령이 볼쇼이 극장 250주년 기념 행사에서 극장에 새 무대가 필요하며 생길 것이라고 말했다.",
+      "url": "https://meduza.io/news/2026/12/18/eto-podarok-rossii-k-yubileyu-teatra-putin-o-peredache-bolshomu-teatru-zdaniya-rggu-na-nikolskoy",
+      "published": "2026-12-19T02:03:27+09:00",
+      "tags": [],
+      "event": "putin-bolshoi-theatre-visit",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "В Грузии (несмотря на протесты) ужесточили закон о бездомных животных. Теперь местные жители опасаются, что уличных собак начнут массово усыплять — и прячут их",
+      "title_ko": "조지아, 시위 속 유기동물법 강화…주민들 대량 안락사 우려",
+      "summary_ko": "조지아가 유기동물 '과잉 번식' 대응을 위해 반려동물법·형법·행정법 개정안을 시위 속에 신속 처리했다.",
+      "url": "https://meduza.io/feature/2026/12/18/v-gruzii-nesmotrya-na-protesty-uzhestochili-zakon-o-bezdomnyh-zhivotnyh-teper-mestnye-zhiteli-opasayutsya-chto-ulichnyh-sobak-nachnut-massovo-usyplyat-i-pryachut-ih",
+      "published": "2026-12-19T01:08:59+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "georgia-stray-animals-law",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Как выбрать рехаб, если у вашего близкого — алкогольная или наркотическая зависимость. Инструкция на случай, если вы не знаете, куда обратиться",
+      "title_ko": "중독 가족을 위한 재활센터 고르는 법 (안내 기사)",
+      "summary_ko": "중독자 가족이 좋은 재활센터를 찾는 일은 어렵고, 재활시설이 가족을 속이고 거액을 받는 경우가 많다는 안내 기사다.",
+      "url": "https://meduza.io/feature/2026/12/18/kak-vybrat-rehab-esli-u-vashego-blizkogo-alkogolnaya-ili-narkoticheskaya-zavisimost",
+      "published": "2026-12-19T00:58:18+09:00",
+      "tags": [],
+      "event": "rehab-guide",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Румыния экстрадировала в Россию объявленного в розыск гражданина",
+      "title_ko": "루마니아, 수배 중인 러시아 국민 러시아로 인도",
+      "summary_ko": "루마니아가 수배 중이던 러시아 국민을 러시아로 인도했다 (제목 기준)",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/19/1422217-ruminiya-ekstradirovala",
+      "published": "2026-12-19T06:10:50+09:00",
+      "tags": [],
+      "event": "romania-extradition-to-russia",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Пассажирский самолет Boeing 737-800 подал сигнал бедствия над Ленобластью",
+      "title_ko": "보잉 737-800 여객기, 레닌그라드주 상공서 조난 신호",
+      "summary_ko": "보잉 737-800 여객기가 레닌그라드주 상공에서 조난 신호를 보냈다 (제목 기준)",
+      "url": "https://www.vedomosti.ru/society/news/2026/12/18/1422216-passazhirskii-samolet",
+      "published": "2026-12-19T05:58:23+09:00",
+      "tags": [],
+      "event": "boeing-distress-signal-leningrad",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "RTL: из-за кибератаки в Бельгии были похищены данные 600 000 человек",
+      "title_ko": "RTL \"벨기에 사이버공격으로 60만 명 정보 유출\"",
+      "summary_ko": "RTL에 따르면 벨기에에서 사이버공격으로 60만 명의 데이터가 탈취됐다 (제목 기준)",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1422215-iz-za-kiberataki-pohischeni",
+      "published": "2026-12-19T05:41:43+09:00",
+      "tags": [],
+      "event": "belgium-cyberattack-data-theft",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Еврокомиссия призвала перепроверять основания для уже выданных россиянам виз",
+      "title_ko": "EU 집행위, 러시아인에게 이미 발급된 비자 근거 재검토 촉구",
+      "summary_ko": "EU 집행위원회가 러시아인에게 이미 발급된 비자의 근거를 재검토하라고 촉구했다 (제목 기준)",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1422214-evrokomissiya-prizvala",
+      "published": "2026-12-19T05:15:18+09:00",
+      "tags": [
+        "geopolitics",
+        "legislation"
+      ],
+      "event": "eu-schengen-visa-russians",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "РБК: в Москве задержали экс-директора НИИ охраны здоровья животных Рыбина",
+      "title_ko": "RBC \"모스크바서 동물보건연구소 전 소장 리빈 체포\"",
+      "summary_ko": "RBC에 따르면 모스크바에서 동물보건연구소 전 소장 리빈이 체포됐다 (제목 기준)",
+      "url": "https://www.vedomosti.ru/society/news/2026/12/18/1422212-zaderzhali-eks-direktora",
+      "published": "2026-12-19T04:50:29+09:00",
+      "tags": [],
+      "event": "rybin-arrest",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Путин в Большом театре ознакомился с коллекцией инструментов Страдивари",
+      "title_ko": "푸틴, 볼쇼이 극장에서 스트라디바리 악기 컬렉션 관람",
+      "summary_ko": "푸틴 대통령이 볼쇼이 극장에서 스트라디바리 악기 컬렉션을 둘러봤다 (제목 기준)",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1422211-putin-oznakomilsya",
+      "published": "2026-12-19T04:45:37+09:00",
+      "tags": [],
+      "event": "putin-bolshoi-theatre-visit",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "В январе проиндексируют стоимость проезда по МСД в часы пик",
+      "title_ko": "1월부터 MSD(모스크바 중앙지름선) 출퇴근 시간 요금 인상",
+      "summary_ko": "1월부터 모스크바 중앙지름선(MSD) 혼잡 시간대 요금이 인상된다 (제목 기준)",
+      "url": "https://www.vedomosti.ru/business/news/2026/12/18/1422210-v-yanvare-proindeksiruyut",
+      "published": "2026-12-19T04:29:46+09:00",
+      "tags": [],
+      "event": "moscow-mcd-fare-indexation",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "МИД возложил на Европу ответственность за ухудшение ситуации в Черном море",
+      "title_ko": "러 외무부, 흑해 상황 악화 책임을 유럽에 돌려",
+      "summary_ko": "러시아 외무부가 흑해 상황 악화의 책임이 유럽에 있다고 밝혔다 (제목 기준)",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1422209-mid-vozlozhil",
+      "published": "2026-12-19T04:09:25+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "black-sea-tensions-europe",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Самолет экстренно снизился и сел в Пулково из-за состояния ребенка",
+      "title_ko": "포베다 여객기, 아이 상태로 고도 낮춰 풀코보 착륙",
+      "summary_ko": "RIA노보스티를 인용해, 포베다 여객기가 탑승 아동의 건강 악화로 비상 강하한 뒤 풀코보 공항에 정상 착륙했다고 전했다.",
+      "url": "https://www.rbc.ru/society/19/12/2026/6b259f3408c56da93fc8b93e",
+      "published": "2026-12-19T06:08:01+09:00",
+      "tags": [],
+      "event": "pobeda-emergency-landing-pulkovo",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Грозят ли IIHF санкции за неисполнение решения CAS о допуске России",
+      "title_ko": "CAS 러시아 출전 허용 결정 불이행 시 IIHF 제재받나",
+      "summary_ko": "스위스 연방법원이 CAS의 러시아 대표팀 출전 허용 결정의 집행 정지를 요청한 IIHF 신청을 기각했으며, IIHF의 2027 세계선수권 개최지 이전 여부 등을 다룬 기사다.",
+      "url": "https://www.rbc.ru/sport/19/12/2026/6b254dca41c4c2b2a7b16c09",
+      "published": "2026-12-19T06:00:28+09:00",
+      "tags": [],
+      "event": "iihf-cas-russia-admission",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "«Серый кардинал» польской политики предложил пяти странам покинуть ЕС",
+      "title_ko": "폴란드 정치 '막후 실력자', 5개국 EU 탈퇴 제안",
+      "summary_ko": "폴란드 전 총리가 EU 조약 개정을 위한 '유럽 빅5' 결성을 제안했으며, 개혁 협상이 실패하면 새 연합을 만들 수 있다고 했다.",
+      "url": "https://www.rbc.ru/politics/18/12/2026/6b2599f0681bb8182282fb50",
+      "published": "2026-12-19T05:56:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "poland-eu-big-five-proposal",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "FT узнала, что Зеленский не получал заявления Залужного об отставке",
+      "title_ko": "FT \"젤렌스키, 잘루즈니 사직서 받지 못해\"",
+      "summary_ko": "FT에 따르면 고위 관리는 젤렌스키 대통령이 잘루즈니 주영 대사의 사직서를 받지 못했다고 말했다.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b25945f5b7df340b2e305be",
+      "published": "2026-12-19T05:23:31+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "zaluzhny-resignation",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Адвокат из США назвал преждевременной оценку Трампом закона Эпштейна",
+      "title_ko": "미국 변호사 \"트럼프의 엡스타인법 평가는 시기상조\"",
+      "summary_ko": "플로리다 변호사 해리 그랜트는 RBC 방송에서 엡스타인 사건 자료 공개 법안의 위헌성을 논하는 것은 '전적으로 시기상조'라고 말했다.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b2581af32b00baa840350c8",
+      "published": "2026-12-19T05:17:55+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "epstein-files-law-us",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "В Краснодаре прозвучал сигнал «Внимание всем» из-за атаки БПЛА",
+      "title_ko": "크라스노다르에 드론 공격으로 '전원 주의' 경보",
+      "summary_ko": "크라스노다르에서 '전원 주의' 경보가 울렸으며 도시가 무인기(BPLA) 공격을 막고 있다고 전했다.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b258c73cedf230b1f159c29",
+      "published": "2026-12-19T04:49:55+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "krasnodar-drone-attack",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Telegraph узнал о просьбе ЕС к Украине смягчить критику Трампа",
+      "title_ko": "텔레그래프 \"EU, 우크라이나에 트럼프 비판 자제 요청\"",
+      "summary_ko": "텔레그래프에 따르면 EU 외교관들은 젤렌스키의 발언이 미국의 지속적인 키이우 지원을 위태롭게 할 수 있다고 우려한다.",
+      "url": "https://www.rbc.ru/politics/18/12/2026/6b25870332b00baa840350d2",
+      "published": "2026-12-19T04:31:47+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "eu-asks-ukraine-soften-trump-criticism",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Путин пошутил, что лучшие в мире скрипки Страдивари — «секонд-хенд»",
+      "title_ko": "푸틴 \"세계 최고 스트라디바리 바이올린은 '중고품'\" 농담",
+      "summary_ko": "푸틴 대통령이 스트라디바리·과르네리·아마티 소장 바이올린을 '중고품'이라고 부르며 농담했다.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b2584f504586a377161798c",
+      "published": "2026-12-19T04:22:38+09:00",
+      "tags": [],
+      "event": "putin-bolshoi-theatre-visit",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "russia-figure-skating-championship",
+      "title_ko": "예브게니 세메넨코 남자 프리 프로그램 — 2027 러시아 피겨선수권",
+      "sources": [
+        "Channel One (1tv)",
+        "Rossiya 24 (Vesti)",
+        "RIA Novosti",
+        "Kommersant"
+      ],
+      "count": 4
+    },
+    {
+      "event": "putin-bolshoi-theatre-visit",
+      "title_ko": "푸틴, 볼쇼이 극장 현악기 컬렉션 관람",
+      "sources": [
+        "Interfax",
+        "Meduza (독립·망명)",
+        "Vedomosti",
+        "RBC"
+      ],
+      "count": 4
+    },
+    {
+      "event": "zaluzhny-resignation",
+      "title_ko": "FT \"우크라이나 외무부, 잘루즈니 사임에 허를 찔렸다고 인정\"",
+      "sources": [
+        "TASS",
+        "Meduza (독립·망명)",
+        "RBC"
+      ],
+      "count": 3
+    },
+    {
+      "event": "gerasimov-attache-briefing-nato",
+      "title_ko": "게라시모프 총참모장, 무관 대상 브리핑서 전선 상황과 NATO 행동 평가",
+      "sources": [
+        "Channel One (1tv)",
+        "Meduza (독립·망명)"
+      ],
+      "count": 2
+    },
+    {
+      "event": "ukraine-power-outages",
+      "title_ko": "우크라이나 서부 루츠크 일부 지역 정전",
+      "sources": [
+        "Rossiya 24 (Vesti)",
+        "RIA Novosti"
+      ],
+      "count": 2
+    },
+    {
+      "event": "pobeda-emergency-landing-pulkovo",
+      "title_ko": "포베다 항공편, 아이 건강 악화로 풀코보 공항 비상착륙",
+      "sources": [
+        "TASS",
+        "RBC"
+      ],
+      "count": 2
+    },
+    {
+      "event": "krasnodar-airport-restrictions-lifted",
+      "title_ko": "크라스노다르 공항 운항 제한 해제",
+      "sources": [
+        "TASS",
+        "RIA Novosti"
+      ],
+      "count": 2
+    },
+    {
+      "event": "kyiv-air-raid-alert",
+      "title_ko": "키이우에 공습경보 발령",
+      "sources": [
+        "TASS",
+        "RIA Novosti"
+      ],
+      "count": 2
+    },
+    {
+      "event": "russia-airport-restrictions",
+      "title_ko": "이젭스크 공항에 임시 운항 제한",
+      "sources": [
+        "RIA Novosti",
+        "Interfax"
+      ],
+      "count": 2
+    },
+    {
+      "event": "romania-extradition-to-russia",
+      "title_ko": "루마니아, 채권추심 관련 폭행 혐의자 러시아로 인도",
+      "sources": [
+        "Interfax",
+        "Vedomosti"
+      ],
+      "count": 2
+    },
+    {
+      "event": "eu-schengen-visa-russians",
+      "title_ko": "EU 집행위, 러시아인 솅겐 비자 신청 시 우크라이나 전쟁 불참 사실 제출 의무화",
+      "sources": [
+        "Meduza (독립·망명)",
+        "Vedomosti"
+      ],
+      "count": 2
+    }
+  ],
+  "unavailable_sources": []
+}
