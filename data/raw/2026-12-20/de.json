@@ -1,7 +1,7 @@
 {
   "team": "de",
   "team_name_ko": "독일팀",
-  "collected_at": "2026-12-20T06:14:10.753194+09:00",
+  "collected_at": "2026-12-20T07:35:38.054613+09:00",
   "headlines": [
     {
       "source": "ARD Tagesschau",
@@ -33,7 +33,7 @@
     {
       "source": "ARD Tagesschau",
       "title_original": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-      "summary_original": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner heute berührende Worte gefunden. Der Bundespräsident kritisiert den damaligen Mangel an Hilfsangeboten.",
+      "summary_original": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
       "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
       "published": "2026-12-20T05:06:45+09:00",
       "via": "rss",
@@ -77,28 +77,46 @@
     },
     {
       "source": "ZDF heute",
-      "title_original": "Aktuelles zum Krieg in der Ukraine",
-      "summary_original": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-      "published": "2026-12-20T04:34:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
       "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
       "summary_original": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
       "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "published": "2026-12-20T04:34:00+09:00",
+      "published": "2026-12-20T07:33:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "ZDF heute",
-      "title_original": "BVB verliert und krönt Leverkusen zum Wintermeister",
-      "summary_original": "Im letzten Pflichtspiel des Jahres verliert Borussia Dortmund in doppelter Unterzahl bei RB Leipzig - und beschert Leverkusen über die Feiertage den Platz an der Tabellenspitze.",
-      "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-rb-leipzig-borussia-dortmund-tore-ergebnis-100.html",
-      "published": "2026-12-20T04:25:00+09:00",
+      "title_original": "Müller: \"Vergleichbar mit der ersten Bayern-Meisterschaft\"",
+      "summary_original": "Thomas Müller in Feierlaune - aber die Stimme hält. Nach dem ersten MLS-Triumph mit den Vancouver Whitecaps meldet er sich live von der Siegerparade.",
+      "url": "https://www.zdfheute.de/sport/fussball-mls-thomas-mueller-vancouver-whitecaps-100.html",
+      "published": "2026-12-20T07:06:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Weihnachts-Showdown in der Bundesliga und MLS-Sieger Thomas Müller",
+      "summary_original": "\"das aktuelle sportstudio\" berichtet von den Spielen der 1. Bundesliga, zeigt Ausschnitte des Abendspiels als Free-TV-Premiere und den Sport des Tages. Nicht fehlen darf die Torwand.",
+      "url": "https://www.zdf.de/video/shows/das-aktuelle-sportstudio-220/das-aktuelle-sportstudio-vom-19-dezember-2026-100",
+      "published": "2026-12-20T06:30:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Aktuelles zum Krieg in der Ukraine",
+      "summary_original": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "published": "2026-12-20T06:27:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Sudan: Bevölkerung leidet unter Krieg",
+      "summary_original": "Der Krieg im Sudan trifft vor allem die Zivilbevölkerung. Viele sind auf der Flucht, doch selbst in Flüchtlingslagern sind sie vor Angriffen nicht sicher.",
+      "url": "https://www.zdfheute.de/video/heute-journal/atai-sudan-krieg-102.html",
+      "published": "2026-12-20T05:45:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -122,28 +140,10 @@
     },
     {
       "source": "ZDF heute",
-      "title_original": "Thomas Müller sammelt weiter Meister-Titel",
-      "summary_original": "Thomas Müller hat mit den Vancouver Whitecaps erstmals den Titel in der Major League Soccer gewonnen. Die kanadische Franchise gewann mit 1:0 (0:0) gegen New England Revolution.",
-      "url": "https://www.zdfheute.de/sport/fussball-mls-vancouver-whitecaps-thomas-mueller-meister-100.html",
-      "published": "2026-12-20T03:18:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
       "title_original": "This or that? \"Sportler des Jahres\"-Edition",
       "summary_original": "Roter Teppich oder Siegerehrung? Gala-Outfit oder Trainingsanzug? Wir haben das Moderatoren-Duo Lena Kesting und Sven Voss vor der \"Sportler des Jahres\"-Gala vor die Wahl gestellt.",
       "url": "https://www.zdfheute.de/sport/video/sportler-des-jahres-this-or-that-100.html",
       "published": "2026-12-20T03:08:53+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Steinmeier: Staat war \"nicht ausreichend\" auf Terror vorbereitet",
-      "summary_original": "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt hat Bundespräsident Steinmeier der Opfer gedacht. Der Staat habe sein Sicherheitsversprechen nicht einlösen können.",
-      "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html",
-      "published": "2026-12-20T03:00:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -221,6 +221,33 @@
     },
     {
       "source": "n-tv",
+      "title_original": "\"Wer weiß wie wann was war?\": Stefan Raab, du geile Sau!",
+      "summary_original": "Sang Elvis Presley einst für Katja Ebstein? Und begann Adeles Weltkarriere wirklich im \"Fernsehgarten\"? In der vorweihnachtlichen Ausgabe von \"Wer weiß wie wann was war?\" stellen Barbara Schöneberger und Stefan Raab die wirklich wichtigen Fragen des Lebens.",
+      "url": "https://www.n-tv.de/leute/tv/Stefan-Raab-du-geile-Sau-id31654795.html",
+      "published": "2026-12-20T07:16:41+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Protest gegen Sparkurs: Magdeburg-Fans senden Botschaft an Ministerpräsident Ulrich Siegmund",
+      "summary_original": "Fans des 1. FC Magdeburg nutzen das Topspiel der 2. Fußball-Bundesliga für eine politische Botschaft an Sachsen-Anhalts neuen Ministerpräsidenten Ulrich Siegmund von der AfD. Es geht um den Sparkurs und das Fanprojekt des Traditionsklubs.",
+      "url": "https://www.n-tv.de/sport/fussball/Magdeburg-Fans-senden-Botschaft-an-Ministerpraesident-Ulrich-Siegmund-id31664464.html",
+      "published": "2026-12-20T06:44:44+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Platz zwei gefestigt: Magdeburg setzt Erfolgsserie im spektakulären Topspiel fort",
+      "summary_original": "Der VfL Bochum und 1. FC Magdeburg liefern sich im Topspiel der 2. Fußball-Bundesliga einen offensiven Schlagabtausch. Zweimal geben die Gäste die Führung her, ehe der letzte Punch sitzt. Der FCM setzt damit seine imposante Serie fort und festigt Rang zwei.",
+      "url": "https://www.n-tv.de/sport/fussball/Magdeburg-setzt-Erfolgsserie-im-spektakulaeren-Topspiel-fort-id31664380.html",
+      "published": "2026-12-20T06:27:10+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
       "title_original": "Nitin Kumar kickt Belgier aus WM: Nächste Darts-Sensation verlängert Horror-Serie",
       "summary_original": "Nächste Sensation bei der Darts-WM: Der Inder Nitin-Kumar besiegt den ehemaligen Major-Champion Mike De Decker mit 3:2. Dadurch setzt sich eine schier unfassbare Horror-Serie für das belgische Darts fort.",
       "url": "https://www.n-tv.de/sport/Naechste-Darts-Sensation-verlaengert-Horror-Serie-id31664386.html",
@@ -265,29 +292,29 @@
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Zwei Platzverweise: RB Leipzig verdirbt dezimiertem BVB die Wintermeisterschaft",
-      "summary_original": "Borussia Dortmund wird beim Jahresabschluss in Leipzig kalt erwischt und kassiert die zweite Liga-Pleite der Saison. Nach einem frühen Rückstand sieht Verteidiger Waldemar Anton in der ersten Halbzeit die Rote Karte, später folgt ein weiterer Platzverweis. Der Patzer macht Konkurrent Bayer Leverkusen zum Wintermeister der Fußball-Bundesliga.",
-      "url": "https://www.n-tv.de/sport/fussball/RB-Leipzig-verdirbt-dezimiertem-BVB-die-Wintermeisterschaft-id31664250.html",
-      "published": "2026-12-20T04:23:14+09:00",
+      "source": "WELT",
+      "title_original": "Rechte Opposition protestiert in Tel Aviv – Netanjahu will Sturz von Regierung Eisenkot",
+      "summary_original": "Tausende protestieren in Tel Aviv gegen Gadi Eisenkots neue Regierung. Bei Abstimmungen ist die Minderheitsregierung auf arabische Abgeordnete angewiesen.",
+      "url": "https://www.welt.de/politik/article6b2700318046f03a1d38de95/israel-rechte-opposition-protestiert-in-tel-aviv-netanjahu-will-sturz-von-regierung-eisenkot.html",
+      "published": "2026-12-20T07:14:16+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Frankfurt schwer genervt: Falscher Elfer: Schiedsrichter räumt Fehlentscheidung ein",
-      "summary_original": "Eintracht Frankfurt und Bayer Leverkusen liefern sich ein enges Bundesliga-Spiel, bis in die Schlussminuten geht es eng zu. Dann entscheidet ein Elfmeter das Spiel. Der Strafstoß, den Leverkusen zum 2:0 versenkt, ist unberechtigt - sagt Schiedsrichter Siebert.",
-      "url": "https://www.n-tv.de/sport/fussball/Falscher-Elfer-Schiedsrichter-raeumt-Fehlentscheidung-ein-id31664261.html",
-      "published": "2026-12-20T04:06:57+09:00",
+      "source": "WELT",
+      "title_original": "Deutscher sorgt für einen Moment, wie ihn die Darts-Profis sonst nie zeigen",
+      "summary_original": "Ricardo Pietreczko entscheidet das dritte deutsche Duell der Darts-WM-Geschichte für sich. Bei seinem Erfolg über Daniel Klose gibt es einen kuriosen Moment. Pietreczko wagt einen Versuch, den man sonst höchstens auf Show-Turnieren sieht.",
+      "url": "https://www.welt.de/sport/darts/article6b26f646b95cbfb855acc8f6/darts-wm-ricardo-pietreczko-sorgt-fuer-moment-wie-ihn-darts-profis-sonst-nie-zeigen.html",
+      "published": "2026-12-20T07:00:14+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "\"Niemand kann uns aufhalten\": DHB-Team verkündet: Final-Niederlage ausgeschlossen",
-      "summary_original": "Die deutschen Handball-Frauen stehen kurz vor dem größten Triumph seit 33 Jahren: Im EM-Finale winkt Gold. Der Glaube im deutschen Team ist gewaltig - und die Chance auf den Coup ebenfalls. Platz für Zweifel gibt es nicht.",
-      "url": "https://www.n-tv.de/sport/handball/DHB-Team-sicher-Im-EM-Finale-unschlagbar-id31663955.html",
-      "published": "2026-12-20T03:53:00+09:00",
+      "source": "WELT",
+      "title_original": "„In unserem Land nichts zu suchen“ – Dobrindt geht Anti-Israel-Demonstranten scharf an",
+      "summary_original": "Bundesinnenminister Alexander Dobrindt zieht eine rote Linie: Demonstranten gegen Israels Existenzrecht haben „in unserem Land nichts zu suchen“, betont er beim Zentralrat der Juden.",
+      "url": "https://www.welt.de/politik/article6b26f6638046f03a1d38de20/in-unserem-land-nichts-zu-suchen-dobrindt-geht-anti-israel-demonstranten-scharf-an.html",
+      "published": "2026-12-20T06:29:57+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -333,33 +360,6 @@
       "summary_original": "Der Polizei sind mehrere Fälle bekannt, in denen mindestens ein Mann Kindern eine Flüssigkeit verabreicht haben soll. Die Opfer klagten danach über Übelkeit und Kopfschmerzen.",
       "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b26d8dbb95cbfb855acc75c/baden-wuerttemberg-mann-verabreicht-kindern-verdaechtige-fluessigkeit-opfer-uebergeben-sich-mehrfach.html",
       "published": "2026-12-20T04:30:12+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Starkoch Johann Lafer hat durch Chemotherapie teilweise Geschmackssinn verloren",
-      "summary_original": "Der Starkoch Johann Lafer gibt in einem „Bild“-Interview Einblicke in sein Leben mit Lymphdrüsenkrebs. Die Chemotherapie habe auch Auswirkungen auf seinen Geschmackssinn.",
-      "url": "https://www.welt.de/gesundheit/article6b26cd0fb95cbfb855acc6a3/johann-lafer-starkoch-hat-durch-chemotherapie-teilweise-geschmackssinn-verloren.html",
-      "published": "2026-12-20T03:42:46+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Schwelbrand bricht in ICE-Bordbistro aus – sechs Verletzte",
-      "summary_original": "Im Bordbistro eines ICE kommt es zu einem Kabelbrand mit Rauchentwicklung. Sechs Menschen erleiden Rauchgasvergiftungen, Fahrgäste müssen umsteigen.",
-      "url": "https://www.welt.de/vermischtes/article6b26ca50b95cbfb855acc677/deutsche-bahn-schwelbrand-bricht-in-ice-bordbistro-aus-sechs-verletzte.html",
-      "published": "2026-12-20T03:25:36+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Keine Gnade von Chisnall für seine gute Freundin – Die Highlights der ersten Session an Tag neun",
-      "summary_original": "Dave Chisnall setzt sich gegen seine enge Freundin Lisa Ashton souverän durch. Damit sind vier der fünf Frauen bei dieser WM ausgeschieden. Die Highlights der ersten Session an Tag neun im Video.",
-      "url": "https://www.welt.de/sport/darts/video6b26c88eb95cbfb855acc66d/darts-wm-keine-gnade-von-chisnall-fuer-seine-gute-freundin-die-highlights-der-ersten-session-an-tag-neun.html",
-      "published": "2026-12-20T03:21:32+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -437,6 +437,24 @@
     },
     {
       "source": "Der Spiegel",
+      "title_original": "Proteste in Israel: Tausende folgen Benjamin Netanyahus Aufruf zu Protesten gegen Gadi Eisenkot",
+      "summary_original": "Gut eine Woche, nachdem Gadi Eisenkot Israels langjährigen Ministerpräsidenten Benjamin Netanyahu abgelöst hat, sind Gegner der neuen Regierung auf die Straße gegangen. Die Behörden warnten vor Gewalt gegen Araber.",
+      "url": "https://www.spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86#ref=rss",
+      "published": "2026-12-20T06:34:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "MLB: Baseball-Liga untersagt Regenbogen-Uniformen bei Pride-Spielen",
+      "summary_original": "Einige Profis schrieben Bibelverse auf ihre Regenbogenkappen, andere trugen sie gar nicht: Die »Pride Nights« wurden für die MLB zum Streitfall. Dem will die Liga künftig vorbeugen.",
+      "url": "https://www.spiegel.de/sport/mlb-baseball-liga-untersagt-regenbogen-uniformen-bei-pride-spielen-a-6da6d800-e234-48b1-a547-1854bf3b0701#ref=rss",
+      "published": "2026-12-20T06:21:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
       "title_original": "Breitscheidplatz Berlin: Politiker und Hinterbliebene gedenken Opfern des Anschlags",
       "summary_original": "Beim Anschlag auf einen Weihnachtsmarkt in Berlin waren 2016 13 Menschen gestorben. Am zehnten Jahrestag hat Bundespräsident Steinmeier an den »unersetzlichen Verlust« erinnert – wenige Stunden nach der Festnahme eines islamistischen Gefährders.",
       "url": "https://www.spiegel.de/panorama/breitscheidplatz-berlin-politiker-und-hinterbliebene-gedenken-opfern-des-anschlags-a-4db88011-9166-4aed-b861-fe493e0afd43#ref=rss",
@@ -490,20 +508,11 @@
       "state_media": false
     },
     {
-      "source": "Der Spiegel",
-      "title_original": "Nationalsozialismus: Braucht es wirklich noch mehr Nazi-Archive? Ja, unbedingt! - Essay",
-      "summary_original": "Einige Leserinnen und Leser haben genug von den NS-Recherchetools auf SPIEGEL.de. Warum wir die Aufarbeitung trotzdem fortsetzen.",
-      "url": "https://www.spiegel.de/geschichte/nationalsozialismus-braucht-es-wirklich-noch-mehr-nazi-archive-ja-unbedingt-essay-a-dec14a45-b1c6-45e0-8f01-67000e16cd2e#ref=rss",
-      "published": "2026-12-20T03:47:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Der Spiegel",
-      "title_original": "Grundschule in Fröndenberg: Lernen mit Kaninchen und Kuschelpädagogik",
-      "summary_original": "Hier nimmt man den Begriff »Kuschelpädagogik« wörtlich: Eine Grundschule in Fröndenberg setzt auf Pausen am Kaninchenstall.",
-      "url": "https://www.spiegel.de/panorama/bildung/grundschule-in-froendenberg-lernen-mit-kaninchen-und-kuschelpaedagogik-a-4f1238bb-f7ee-479c-8123-23568e767904#ref=rss",
-      "published": "2026-12-20T03:29:00+09:00",
+      "source": "FAZ",
+      "title_original": "2. Bundesliga: Magdeburg träumt weiter vom Aufstieg",
+      "summary_original": "Ein Joker entscheidet die Partie: Mit einem 3:2-Sieg beim VfL Bochum festigt der 1. FC Magdeburg den zweiten Aufstiegsplatz hinter Tabellenführer Hertha BSC.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/2-bundesliga-magdeburg-schlaegt-bochum-3-2-und-traeumt-weiter-vom-aufstieg-201712246.html",
+      "published": "2026-12-20T06:39:33+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -567,15 +576,6 @@
       "summary_original": "Bundespräsident gedenkt Opfern des Anschlags auf dem Breitscheidplatz +++ SPD-Gremien nominieren erweiterte Parteiführung +++ Dobrindt will Arbeitsgruppe zu AfD-Verbot nicht einberufen +++ alle Entwicklungen im Liveblog",
       "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-steinmeier-staat-war-nicht-ausreichend-auf-terror-vorbereitet-faz-110093143.html",
       "published": "2026-12-20T03:18:10+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "FAZ",
-      "title_original": "Selektive Berichterstattung?: Was Ökonomen verschweigen",
-      "summary_original": "Forschungsergebnisse verschwinden oft in der Schublade. Womöglich hat das problematische Gründe.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/was-oekonomen-verschweigen-studie-von-edward-miguel-deckt-schwaechen-auf-201775135.html",
-      "published": "2026-12-20T02:39:20+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -653,19 +653,19 @@
     },
     {
       "source": "Die Zeit",
-      "title_original": "Fußball: Magdeburg-Fans protestieren mit Banner gegen AfD-Sparkurs",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/19/magdeburg-fans-protestieren-mit-banner-gegen-afd-sparkurs",
-      "published": "2026-12-20T06:01:41+09:00",
+      "title_original": "Israel: Tausende demonstrieren in Tel Aviv erneut gegen neue Regierung",
+      "summary_original": "Der abgewählte ehemalige Ministerpräsident Benjamin Netanjahu ruft zum Sturz der neuen Regierung auf. Bei Protesten kommt es erneut zu Gewalt.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-minderheitsregierung-benjamin-netanjahu-ayalon-tel-aviv",
+      "published": "2026-12-20T07:21:11+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Handball-Bundesliga: Füchse Berlin siegen bei Lichtlein-Comeback deutlich",
+      "title_original": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/19/fuechse-berlin-siegen-bei-lichtlein-comeback-deutlich",
-      "published": "2026-12-20T05:46:55+09:00",
+      "url": "https://www.zeit.de/news/2026-12/19/melania-trump-wehrt-sich-gegen-spekulation-zu-epstein",
+      "published": "2026-12-20T07:19:39+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -674,7 +674,43 @@
       "title_original": "Machtwechsel in Israel: Rechte Opposition protestiert gegen israelische Regierung",
       "summary_original": "",
       "url": "https://www.zeit.de/news/2026-12/19/rechte-opposition-protestiert-gegen-israelische-regierung",
-      "published": "2026-12-20T05:46:41+09:00",
+      "published": "2026-12-20T06:54:21+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Unfälle: Kollision: B31 nach stundenlanger Sperrung wieder frei",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/19/auto-kollidiert-mit-lastwagen-b31-voll-gesperrt",
+      "published": "2026-12-20T06:52:51+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Basketball: Basketball-Bundesliga: Weißenfels meldet sich zurück",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/19/basketball-bundesliga-weissenfels-meldet-sich-zurueck",
+      "published": "2026-12-20T06:49:03+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Frankreich: Zehntausende protestieren in Frankreich",
+      "summary_original": "Wegen hoher Lebenshaltungskosten sind Zehntausende in Frankreich auf die Straße gegangen. 70.000 Polizisten und Gendarmen wurden landesweit mobilisiert.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-frankreich-paris-lebenshaltungskosten-schueler-ausschreitungen",
+      "published": "2026-12-20T06:48:42+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Turnier in London: Darts-WM: Pietreczko als sechster Deutscher in Runde zwei",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/19/darts-wm-pietreczko-als-sechster-deutscher-in-runde-zwei",
+      "published": "2026-12-20T06:47:26+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -683,43 +719,7 @@
       "title_original": "Explosionen in Sprengstofffabrik: US-Geheimdienste verdächtigen wohl Russland nach Explosion in Serbien",
       "summary_original": "Einem Medienbericht zufolge sehen US-Geheimdienste einen russischen Geheimdienst in der Verantwortung für die Explosionen in Serbien. 16 Menschen starben dabei.",
       "url": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstoffwerk-prva-iskra-russland-gru",
-      "published": "2026-12-20T05:46:16+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Handball-Bundesliga: Sieben Ausfälle, sechste Pleite in Serie - Hamburg im Keller",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/19/sieben-ausfaelle-sechste-pleite-in-serie-hamburg-im-keller",
-      "published": "2026-12-20T05:46:09+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Fotografie: Bilder des Tages",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/19/bilder-des-tages",
-      "published": "2026-12-20T05:38:34+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Gemeindetag: Dobrindt geht Anti-Israel-Demonstranten scharf an",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/19/dobrindt-geht-anti-israel-demonstranten-scharf-an",
-      "published": "2026-12-20T05:27:14+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Handball: Verletzungssorgen um DHB-Kapitän Golla kurz vor Heim-WM",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/19/verletzungssorgen-um-dhb-kapitaen-golla-kurz-vor-heim-wm",
-      "published": "2026-12-20T05:12:26+09:00",
+      "published": "2026-12-20T06:38:19+09:00",
       "via": "rss",
       "state_media": false
     }
