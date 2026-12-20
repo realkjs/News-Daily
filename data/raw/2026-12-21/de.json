@@ -1,8 +1,35 @@
 {
   "team": "de",
   "team_name_ko": "독일팀",
-  "collected_at": "2026-12-21T06:13:06.746608+09:00",
+  "collected_at": "2026-12-21T07:53:03.183482+09:00",
   "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Magdeburg erinnert an den Weihnachtsmarkt-Anschlag",
+      "summary_original": "In Magdeburg ist an die Opfer des Anschlags auf den Weihnachtsmarkt vor zwei Jahren erinnert worden. Neben einer Gedenkstunde gab es auch eine Lichterkette. Um 19:02 Uhr, der Tatzeit, läuteten alle Kirchenglocken.",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/weihnachtsmarkt-erinnerung-jahrestag-2026-lichterkette,anschlag-gedenken-136.html",
+      "published": "2026-12-21T06:31:29+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
+      "summary_original": "Deutschlands Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen EM-Geschichte den Titel zu gewinnen. Eine ganz schwache erste Halbzeit gegen Frankreich kostete die Goldmedaille.",
+      "url": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
+      "published": "2026-12-21T06:14:40+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Zverev, Aicher und deutsche Hockey-Männer sind \"Sportler des Jahres\" 2026",
+      "summary_original": "Tennisstar Alexander Zverev, Ski-Ass Emma Aicher und die deutschen Hockey-Männer sind Deutschlands Sportler des Jahres 2026. Sie wurden im festlich geschmückten Kurhaus in Baden-Baden geehrt.",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html",
+      "published": "2026-12-21T06:05:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
     {
       "source": "ARD Tagesschau",
       "title_original": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
@@ -49,36 +76,63 @@
       "state_media": false
     },
     {
-      "source": "ARD Tagesschau",
-      "title_original": "Anhänger der Terrororganisation Hisbollah protestieren in Beirut gegen geplante Entwaffnung",
-      "summary_original": "Anhänger der Terrororganisation Hisbollah protestieren in Beirut gegen geplante Entwaffnung",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704594.html",
-      "published": "2026-12-21T04:14:54+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ARD Tagesschau",
-      "title_original": "Gedenkveranstaltung in Magdeburg am zweiten Jahrestag nach Anschlag auf Weihnachtsmarkt",
-      "summary_original": "Gedenkveranstaltung in Magdeburg am zweiten Jahrestag nach Anschlag auf Weihnachtsmarkt",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704586.html",
-      "published": "2026-12-21T04:11:51+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ARD Tagesschau",
-      "title_original": "Hintergründe der massiven Explosion in Serbien: Hinweise auf russischen Militärgeheimdienst",
-      "summary_original": "Hintergründe der massiven Explosion in Serbien: Hinweise auf russischen Militärgeheimdienst",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704588.html",
-      "published": "2026-12-21T04:11:49+09:00",
+      "source": "ZDF heute",
+      "title_original": "Aktuelles zum Krieg in der Ukraine",
+      "summary_original": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "published": "2026-12-21T07:04:00+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "ZDF heute",
-      "title_original": "Zverev, Hockey-Männer und Emma Aicher ausgezeichnet",
-      "summary_original": "Alexander Zverev ist Sportler des Jahres. Die Hockey-Weltmeister sind das Team des Jahres 2026. Ski-Ass Emma Aicher wurde als Sportlerin des Jahres ausgezeichnet.",
+      "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "summary_original": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "published": "2026-12-21T07:04:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "\"Dunesday\" sorgt für Rekordeinnahmen an Kinokassen",
+      "summary_original": "Es ist ein Blockbuster-Duell wie einst \"Barbenheimer\": Der neue \"Avengers\"-Streifen hat mit Teil 3 von \"Dune\" zusammen über 440 Millionen Dollar eingespielt - an einem Wochenende.",
+      "url": "https://www.zdfheute.de/panorama/avengers-doomsday-dune-dunesday-kino-rekord-100.html",
+      "published": "2026-12-21T06:46:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Emotionaler Moment - und ein Appell für den deutschen Sport",
+      "summary_original": "Für Alexander Zverev wurde die Wahl zum Sportler des Jahres zu einem besonderen Moment. Anschließend richtete er einen Appell an den deutschen Sport.",
+      "url": "https://www.zdfheute.de/sport/sportler-des-jahres-2026-alexander-zverev-preisverleihung-100.html",
+      "published": "2026-12-21T06:41:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Libanon: Zehntausende Anhänger demonstrieren für Hisbollah",
+      "summary_original": "In Beirut sind Zehntausende Menschen auf die Straßen gegangen, um für die Hisbollah zu demonstrieren. Im Anschluss an die Kundgebung starb ein Mensch durch Schüsse.",
+      "url": "https://www.zdfheute.de/politik/ausland/libanon-beirut-demo-hisbollah-schuesse-100.html",
+      "published": "2026-12-21T06:38:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Clemens bricht ein und scheitert an Greaves",
+      "summary_original": "Gabriel Clemens verpasst bei der Darts-WM den Einzug in die dritte Runde. Seine Gegnerin Beau Greaves schreibt dagegen weiter Geschichte.",
+      "url": "https://www.zdfheute.de/sport/darts-wm-gabriel-clemens-raus-100.html",
+      "published": "2026-12-21T06:33:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Zverev, Aicher und Hockey-Männer ausgezeichnet",
+      "summary_original": "Alexander Zverev ist Sportler des Jahres. Ski-Ass Emma Aicher wurde als Sportlerin des Jahres ausgezeichnet. Die Hockey-Weltmeister sind das Team des Jahres.",
       "url": "https://www.zdfheute.de/sport/sportler-des-jahres-2026-100.html",
       "published": "2026-12-21T06:09:00+09:00",
       "via": "rss",
@@ -90,60 +144,6 @@
       "summary_original": "Der Heimfluch ist gebrochen. Schalke 04 hat im siebten Anlauf den erlösenden ersten Saisonsieg vor den eigenen Fans gefeiert. Die Knappen besiegten Schlusslicht Mönchengladbach.",
       "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-schalke-04-borussia-moenchengladbach-spielbericht-100.html",
       "published": "2026-12-21T05:51:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Aktuelles zum Krieg in der Ukraine",
-      "summary_original": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-      "published": "2026-12-21T05:31:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-      "summary_original": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
-      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "published": "2026-12-21T05:31:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Brandanschlag auf Israel-Laden? Staatsschutz ermittelt",
-      "summary_original": "Mit einem brennenden Gegenstand ist das Schaufenster eines Ladens mit israelischen Produkten bei Stuttgart zerstört worden. Die Ermittler vermuten einen gezielten Anschlag.",
-      "url": "https://www.zdfheute.de/panorama/kriminalitaet/israel-laden-stuttgart-angriff-ermittlung-100.html",
-      "published": "2026-12-21T05:08:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Zugang zum Bahnsteig: Bilger will Ticketschranken testen",
-      "summary_original": "In Deutschland wird die Fahrkarte meist erst im Zug kontrolliert. Steffen Bilger will an ausgewählten Bahnhöfen prüfen lassen, ob sich Ticketschranken am Bahnsteig bewähren.",
-      "url": "https://www.zdfheute.de/wirtschaft/unternehmen/bahn-bilger-bahnhoefe-ticketschranken-test-100.html",
-      "published": "2026-12-21T03:43:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Deutsche Handballerinnen verlieren Finale gegen Frankreich",
-      "summary_original": "Der Traum vom ersten EM-Titel ist geplatzt: Die deutschen Handballerinnen haben bei der EM in Kattowitz das Endspiel gegen Frankreich verloren.",
-      "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html",
-      "published": "2026-12-21T03:39:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Wohnhaus in Hessen stürzt ein - zwei Bewohner gerettet",
-      "summary_original": "Im mittelhessischen Homberg ist ein Haus eingestürzt, die Feuerwehr rettete zwei verletzte Bewohner aus den Trümmern. Die Polizei schließt eine Gasexplosion nicht aus.",
-      "url": "https://www.zdfheute.de/video/panorama-gasexplosion-haus-zerstoert-homberg-video-100.html",
-      "published": "2026-12-21T03:29:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -221,6 +221,24 @@
     },
     {
       "source": "n-tv",
+      "title_original": "Problem am Boden: SpaceX sagt Starship-Testflug kurzfristig ab",
+      "summary_original": "Bei bisherigen Tests der SpaceX-Rakete Starship ist es noch nicht gelungen, beide Raketenstufen wieder unzerstört auf der Erde aufzufangen. Nun soll es einen neuen Versuch geben. Doch der muss kurzfristig abgeblasen werden.",
+      "url": "https://www.n-tv.de/wirtschaft/SpaceX-sagt-Starship-Testflug-kurzfristig-ab-id31666315.html",
+      "published": "2026-12-21T07:09:58+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Clemens verliert gegen Greaves: Nach Traumstart: \"German Giant\" wird von der besten Spielerin der Welt überrollt",
+      "summary_original": "Ohne Drama sind Spiele mit deutscher Beteiligung bei dieser Darts-WM undenkbar. Gabriel Clemens verliert ein denkwürdiges Match gegen die beste Frau, die je Darts gespielt hat: Beau Greaves.",
+      "url": "https://www.n-tv.de/sport/darts/Nach-Traumstart-German-Giant-wird-von-der-besten-Spielerin-der-Welt-ueberrollt-id31666270.html",
+      "published": "2026-12-21T06:32:21+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
       "title_original": "Ein Todesfall bestätigt: China meldet drei Infektionen mit dem Mers-Coronavirus",
       "summary_original": "Das Mers-Coronavirus ist mit dem Sars-Virus verwandt - doch eine Infektion verläuft oft schwerer. Meistens wird der Erreger von infizierten Dromedaren übertragen, auch eine Ansteckung von Mensch zu Mensch ist möglich. Der WHO liegen nun drei neue Fälle aus China vor.",
       "url": "https://www.n-tv.de/wissen/China-meldet-drei-Infektionen-mit-dem-Mers-Coronavirus-id31666204.html",
@@ -274,20 +292,11 @@
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "\"Sind alle geschockt\": \"Unglaublich\": Norwegen wütet nach EM-Bronze-Spiel - und legt Protest ein",
-      "summary_original": "Die Handball-EM der Frauen geht mit einem Triumph Frankreichs zu Ende. Doch der Abpfiff des Finals ist nicht der Schlussakkord des Turniers: Das Duell um Bronze wird erst am Tag nach dem Spiel entschieden. Verlierer Norwegen legt Protest ein.",
-      "url": "https://www.n-tv.de/sport/handball/Unglaublich-Norwegen-wuetet-nach-EM-Bronze-Spiel-und-legt-Protest-ein-id31666183.html",
-      "published": "2026-12-21T04:40:36+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "n-tv",
-      "title_original": "Rekordmeister ist Letzter: Kai Havertz schießt ManUnited an den Tiefpunkt",
-      "summary_original": "Manchester United steht am Abgrund. Gegen Meister FC Arsenal kämpft sich das Team von Mauricio Pochettino noch einmal heran - am Ende reicht es aber nicht. DFB-Spieler Kai Havertz trifft.",
-      "url": "https://www.n-tv.de/sport/fussball/Kai-Havertz-schiesst-ManUnited-an-den-Tiefpunkt-id31666156.html",
-      "published": "2026-12-21T04:01:57+09:00",
+      "source": "WELT",
+      "title_original": "Dramatisches Aus gegen die beste Frau – Deutscher wird nach Führung plötzlich überrollt",
+      "summary_original": "Gabriel Clemens sieht sich im Spiel gegen Beau Greaves eigentlich in einer guten Lage. Er gewinnt gegen die beste Frau der Welt die ersten beiden Sätze. Dann dreht seine Gegnerin aber auf. Clemens kann nicht mehr mithalten.",
+      "url": "https://www.welt.de/sport/darts/article6b2844c88046f03a1d38f224/darts-wm-gabriel-clemens-erlebt-nach-komfortabler-fuehrung-einen-albtraum.html",
+      "published": "2026-12-21T06:30:31+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -355,11 +364,11 @@
       "state_media": false
     },
     {
-      "source": "WELT",
-      "title_original": "Reporter trifft geflohenen Windparkbetrüger Hendrik Holt in Dubai",
-      "summary_original": "Der verurteilte Windparkbetrüger Hendrik Holt ist auf der Flucht. Nun hat ihn ein Reporter in Dubai getroffen. Dort plant er offenbar bereits ein neues Projekt",
-      "url": "https://www.welt.de/wirtschaft/article6b280e590cf392f75acbac29/hendrik-holt-reporter-trifft-geflohenen-windparkbetrueger-in-dubai-dort-berichtet-dieser-von-neuen-plaenen.html",
-      "published": "2026-12-21T02:33:41+09:00",
+      "source": "Handelsblatt",
+      "title_original": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+      "summary_original": "Elon Musk will den Mars erschließen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt – am Montag soll es einen neuen Versuch geben.",
+      "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-starship-testflug-abgesagt-problem-am-boden/100279301.html",
+      "published": "2026-12-21T06:53:25+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -427,11 +436,47 @@
       "state_media": false
     },
     {
-      "source": "Handelsblatt",
-      "title_original": "Rente: Aktivrente kommt gut an: Hat sich Schwarz-Rot beim Steuerbonus für arbeitende Rentner verkalkuliert?",
-      "summary_original": "Mit der Aktivrente wollte die Bundesregierung Ruheständler zum Weiterarbeiten motivieren. Nur: Es arbeiten viel mehr Rentner, als Schwarz-Rot in den Planungen veranschlagt hatte.",
-      "url": "https://www.handelsblatt.com/politik/deutschland/rente-hat-sich-schwarz-rot-bei-der-aktivrente-verkalkuliert/100279238.html",
-      "published": "2026-12-20T22:42:21+09:00",
+      "source": "Der Spiegel",
+      "title_original": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab",
+      "summary_original": "Die Riesenrakete Starship spielt eine wichtige Rolle bei den Weltraumplänen von Elon Musk SpaceX und der US-Raumfahrtbehörde Nasa. Jetzt gab es einen Rückschlag.",
+      "url": "https://www.spiegel.de/wissenschaft/weltall/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab-a-d4f46bb1-a2b2-4378-85b3-6bfc7e6332b0#ref=rss",
+      "published": "2026-12-21T07:12:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Darts-WM 2027: Beau Greaves schlägt Gabriel Clemens und steht in Runde drei",
+      "summary_original": "Die Engländerin Beau Greaves hat als zweite Spielerin überhaupt die dritte Runde der Darts-WM erreicht. Ihre Zweitrundenpartie gegen den Deutschen Gabriel Clemens drehte sie nach 0:2-Rückstand spektakulär.",
+      "url": "https://www.spiegel.de/sport/darts-wm-2027-beau-greaves-schlaegt-gabriel-clemens-und-steht-in-runde-drei-a-5847596d-4126-40e1-a8c4-c51e998484a7#ref=rss",
+      "published": "2026-12-21T07:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Sportler des Jahres: Alexander Zverev, Emma Aicher und Hockey-Team geehrt",
+      "summary_original": "Triumph bei den French Open, Sieg bei den US Open und Weltranglistenerster: Tennisprofi Alexander Zverev krönt sein erfolgreiches Jahr mit der Wahl zum Sportler des Jahres. Bei den Sportlerinnen setzte sich Ski-Ass Emma Aicher durch.",
+      "url": "https://www.spiegel.de/sport/sportler-des-jahres-alexander-zverev-emma-aicher-und-hockey-team-geehrt-a-d2a9b33e-96e3-4d39-b1a0-1cdbcc246fae#ref=rss",
+      "published": "2026-12-21T06:50:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "ICE-Unfall bei Potsdam: Bahnverkehr muss tagelang umgeleitet werden",
+      "summary_original": "Nach dem tödlichen Zusammenstoß eines ICE mit einem Auto bleibt der Streckenabschnitt mehrere Tage lang für Reparaturen gesperrt. Betroffen ist eine wichtige Zugverkehrsachse. Mehrere Stopps entfallen.",
+      "url": "https://www.spiegel.de/mobilitaet/bus-bahn/ice-unfall-bei-potsdam-bahnverkehr-muss-tagelang-umgeleitet-werden-a-56283f3b-1055-47d0-b412-2d4a4f583969#ref=rss",
+      "published": "2026-12-21T06:37:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Premier League: Manchester United stürzt nach Arsenal-Pleite ans Tabellenende",
+      "summary_original": "Die glorreichen Tage von Manchester United sind schon länger vorbei, doch das ist ein neuer Tiefpunkt: Auch wegen DFB-Stürmer Kai Havertz rutscht der englische Rekordmeister auf den letzten Platz der Tabelle ab.",
+      "url": "https://www.spiegel.de/sport/fussball/premier-league-manchester-united-stuerzt-nach-arsenal-pleite-ans-tabellenende-a-48476a79-b71d-434f-8480-2bb378d3a32d#ref=rss",
+      "published": "2026-12-21T06:21:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -463,47 +508,11 @@
       "state_media": false
     },
     {
-      "source": "Der Spiegel",
-      "title_original": "Weihnachten in Heim oder Pflegefamilie: »Familie ist für mich ein irrationales Konzept«",
-      "summary_original": "Hier erzählen vier Männer und Frauen, wie sie in Heimen, Wohngruppen und Pflegefamilien groß geworden sind. Und wie sie das Familienfest Weihnachten erleben.",
-      "url": "https://www.spiegel.de/familie/weihnachten-in-heim-oder-pflegefamilie-familie-ist-fuer-mich-ein-irrationales-konzept-a-334c7fa5-5ffa-42ab-be8a-a7662baef24a#ref=rss",
-      "published": "2026-12-21T05:29:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Der Spiegel",
-      "title_original": "Handball-EM der Frauen: DHB-Team erlebt Finale zum Vergessen und kann trotzdem stolz sein",
-      "summary_original": "Zwölf Minuten ohne Tor, kaum Zugriff in der Abwehr: Im EM-Finale erleben die deutschen Handballerinnen einen rabenschwarzen Tag. Das Turnier war trotzdem ein Erfolg.",
-      "url": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-dhb-team-erlebt-finale-zum-vergessen-und-kann-trotzdem-stolz-sein-a-163d3e63-85e2-42df-a64a-92460d300767#ref=rss",
-      "published": "2026-12-21T05:13:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Der Spiegel",
-      "title_original": "Work-Life-Balance: »Ich bin viel selbstbewusster und gelassener geworden«",
-      "summary_original": "Im Idealfall bietet der Job Erfüllung. Für manche fängt die bedeutsamere Arbeit aber erst nach Feierabend an. Drei Frauen erzählen, was ihr Herzensprojekt ihnen gibt – und was es sie kostet.",
-      "url": "https://www.spiegel.de/start/work-life-balance-ich-bin-viel-selbstbewusster-und-gelassener-geworden-a-3351d4fa-376f-46b7-a9c7-9dfb785a0711#ref=rss",
-      "published": "2026-12-21T04:23:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Der Spiegel",
-      "title_original": "Iran: 13-jähriges Mädchen rennt auf Fußballplatz, um Lieblingsspieler zu umarmen",
-      "summary_original": "Bei einem Fußballspiel lief sie ohne Kopftuch aufs Feld, umarmte einen männlichen Spieler und warnte Sicherheitskräfte, sie nicht anzufassen. Die 13-jährige Iranerin wird nun als Freiheitskämpferin gefeiert.",
-      "url": "https://www.spiegel.de/sport/iran-13-jaehriges-maedchen-rennt-auf-fussballplatz-um-lieblingsspieler-zu-umarmen-a-0f4ba9e4-e3d6-4097-9fdd-6a08ea2a22d3#ref=rss",
-      "published": "2026-12-21T04:09:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Der Spiegel",
-      "title_original": "»Lobstergate«: Nicky Hilton bringt den absoluten Hummer",
-      "summary_original": "Die Hotelerbin fand es »peinlich«, dass ihre Nanny Hummersalat essen wollte – und löste damit eine Solidaritätswelle für Kindermädchen aus. Ein Besuch im Restaurant »The Ivy« in Los Angeles, das fieberhaft Nachschub an Krustentieren sucht.",
-      "url": "https://www.spiegel.de/ausland/lobstergate-nicky-hilton-bringt-den-absoluten-hummer-a-d391cb92-6df9-4c4e-8ca0-dd661b9008a2#ref=rss",
-      "published": "2026-12-21T03:50:00+09:00",
+      "source": "FAZ",
+      "title_original": "Business-Ticker: Google-Mutter Alphabet zahlt in Europa außerhalb Irlands kaum Steuern",
+      "summary_original": "Zahlen aus dem ersten öffentlichen länderspezifischen EU-Steuerbericht des Konzerns +++ Trumpf-Chefin Leibinger: Die SPD ist wirklich ein großes Problem +++ Hackerangriff trifft Aldi in Australien +++ alle Neuigkeiten im Unternehmen-Liveblog",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-google-mutter-alphabet-zahlt-in-europa-ausserhalb-irlands-kaum-steuern-faz-200452404.html",
+      "published": "2026-12-21T06:20:24+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -571,11 +580,11 @@
       "state_media": false
     },
     {
-      "source": "FAZ",
-      "title_original": "Mandat endet: „Ohne Unifil wären wir aufgeschmissen“",
-      "summary_original": "Zum Jahreswechsel endet das Mandat der UN-Friedenstruppe in Libanon. Sie stand oft in der Kritik – doch nun sorgen sich manche vor ihrem Abzug. Ein Besuch mit Maschinengewehrsalven.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/libanon-ende-des-unifil-mandats-schuert-sorgen-vor-einem-vakuum-201791797.html",
-      "published": "2026-12-21T03:33:29+09:00",
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Lateinamerika: Wie Kuba auf Trumps Drohungen reagiert",
+      "summary_original": "Die Planspiele für einen Sturz des sozialistischen Regimes werden wohl immer konkreter. Auf Kuba kontert man die Drohungen des US-Präsidenten mit kriegerischer Durchhalterhetorik.",
+      "url": "https://www.sueddeutsche.de/politik/kuba-trump-invasion-li.3599265",
+      "published": "2026-12-21T07:20:28+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -643,65 +652,20 @@
       "state_media": false
     },
     {
-      "source": "Süddeutsche Zeitung",
-      "title_original": "München: Sofortvollzug mit der Kettensäge: Investor lässt kurz nach Gerichtsbeschluss Bäume fällen",
-      "summary_original": "Nur wenige Stunden, nachdem das Gericht einen Eilantrag gegen die Fällung von acht Bäumen im Innenhof eines Bürogebäudes nahe dem Münchner Hauptbahnhof abgelehnt hat, heulen die Motorsägen auf.",
-      "url": "https://www.sueddeutsche.de/muenchen/muenchen-baeume-faellungen-investor-verwaltungsgericht-li.3599118",
-      "published": "2026-12-20T22:13:11+09:00",
+      "source": "Die Zeit",
+      "title_original": "Unfallbeteiligte verschwunden: 29-Jährige bei Frontalzusammenstoß lebensgefährlich verletzt",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt",
+      "published": "2026-12-21T07:20:57+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Gala in Baden-Baden: Zverev, Aicher und Hockey-Männer sind Sportler des Jahres",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/20/tennisstar-zverev-wird-sportler-des-jahres",
-      "published": "2026-12-21T06:00:51+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Fußball-Bundesliga: Schalke jubelt im Abstiegskracher gegen Gladbach spät",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/20/2-1-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet",
-      "published": "2026-12-21T05:58:34+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Adventsparty: Ho Ho Ho und Schalala: So besinnlich feiert der Ballermann",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/20/ho-ho-ho-und-schalala-so-besinnlich-feiert-der-ballermann",
-      "published": "2026-12-21T05:53:50+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Gala in Baden-Baden: Hockey-Männer sind Mannschaft des Jahres",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/20/hockey-maenner-sind-mannschaft-des-jahres",
-      "published": "2026-12-21T05:49:32+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Gala in Baden-Baden: Ski-Ass Aicher zur Sportlerin des Jahres gekürt",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/20/ski-ass-aicher-zur-sportlerin-des-jahres-gekuert",
-      "published": "2026-12-21T04:58:33+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Extremismusverdacht: Angriff auf Israelladen - «Katastrophe entgangen»",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/20/angriff-auf-israelladen-katastrophe-entgangen",
-      "published": "2026-12-21T04:55:55+09:00",
+      "title_original": "Energieversorgung im Iran: Iran schließt Behörden und Schulen wegen Stromknappheit für einen Tag",
+      "summary_original": "Schulen und Behörden sollen im Iran einen Tag geschlossen bleiben, an Universitäten gibt es nur online Unterricht. Die iranische Führung reagiert damit auf Energiemnagel.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/iran-energieversorgung-behoerden-schulen-gas-engpaesse",
+      "published": "2026-12-21T07:19:18+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -710,16 +674,52 @@
       "title_original": "Korntal-Münchingen: Offenbar Anschlag auf Israelladen bei Ludwigsburg",
       "summary_original": "Unbekannte haben einen Brandsatz in ein Geschäft geworfen, das Gegenstände aus Israel verkauft. Gegen den Täter wird auch wegen versuchten Mordes ermittelt.",
       "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/korntal-muenchingen-brandanschlag-israelladen-shalom-al-israel-gxe",
-      "published": "2026-12-21T04:51:49+09:00",
+      "published": "2026-12-21T07:05:17+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Mikrobiom im Darm: Sie suchen das Mikrobiom, das uns gesünder macht",
-      "summary_original": "Unser Darm schützt schlechter vor Krankheiten, sagt ein Forscherpaar aus Kiel. Das liegt am Lebensstil. Deshalb reisen sie zu Urvölkern, um zu verstehen, was fehlt.",
-      "url": "https://www.zeit.de/2026/55/mikrobiom-darm-bakterien-industrialisierung-mathilde-poyet-mathieu-groussin",
-      "published": "2026-12-21T04:51:40+09:00",
+      "title_original": "Highlight im «Ally Pally»: Clemens scheitert bei Darts-WM an Greaves - Littler weiter",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/20/clemens-scheitert-bei-der-darts-wm-an-greaves",
+      "published": "2026-12-21T06:57:42+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Gala in Baden-Baden: Zverev, Aicher und Hockey-Männer sind Sportler des Jahres",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/20/tennisstar-zverev-wird-sportler-des-jahres",
+      "published": "2026-12-21T06:49:10+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
+      "published": "2026-12-21T06:40:54+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut",
+      "summary_original": "Zehntausende haben in Beirut gegen die geplante Entwaffnung der Hisbollah demonstriert. Nach der Großkundgebung kam es zu Schüssen – mindestens ein Mensch wurde getötet.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/hisbollah-demonstration-beirut-libanon-naim-kassim-gxe",
+      "published": "2026-12-21T06:35:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "»Tatort« Wiesbaden: Willst du mich ghosten?",
+      "summary_original": "In Wiesbaden spukt es, das Mordopfer selbst unterstützt die Ermittler. Zumindest die Idee dieses »Tatorts« ist geistreich.",
+      "url": "https://www.zeit.de/feuilleton/film/2026-12/tatort-wiesbaden-murot-und-das-gespenst-ulrich-tukur",
+      "published": "2026-12-21T06:13:58+09:00",
       "via": "rss",
       "state_media": false
     }
