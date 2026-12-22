@@ -1,0 +1,876 @@
+{
+  "team": "fr",
+  "headlines": [
+    {
+      "source": "France 24",
+      "title_original": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
+      "title_ko": "'완전 디지털화': 우리는 사이버 공격에 얼마나 취약한가?",
+      "summary_ko": "유럽중앙은행(ECB)이 최근 몇 달간 금융 부문을 겨냥한 잇단 사이버 공격에 대응해 유럽 주민들에게 소액의 현금을 집에 보관하라고 권고했다. 모든 경제 부문이 위협받지만 대비 수준은 제각각이라고 전했다.",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+      "published": "2026-12-23T05:14:43+09:00",
+      "tags": [
+        "monetary",
+        "business"
+      ],
+      "event": "ecb-cash-reserve-cyberattacks",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "SpaceX rattrape le deuxième étage de sa fusée Starship, une double récupération historique",
+      "title_ko": "스페이스X, 스타십 2단 회수 성공… 역사적 '이중 회수'",
+      "summary_ko": "미국 우주기업 스페이스X가 화요일 텍사스 발사장에서 메가로켓 스타십의 2단을 붙잡아 회수했다. 전날 1단 부스터 회수에 이어 역사적인 이중 회수를 달성했다.",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+      "published": "2026-12-23T05:07:22+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "spacex-starship-double-recovery",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
+      "title_ko": "프랑스, 코카인 '위기'… 마약 압수량 또 사상 최대",
+      "summary_ko": "프랑스 마약단속청(Ofast) 디미트리 줄라스 청장은 2025년 마약 압수량이 2024년 기록을 넘어섰다며 '위기'라고 밝혔다. 10개 미만의 밀매 조직이 코카인 84톤을 들여왔다고 했다.",
+      "url": "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies",
+      "published": "2026-12-23T04:21:50+09:00",
+      "tags": [],
+      "event": "france-record-drug-seizures",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Pourquoi le scandale Nvidia fait-il trembler les États-Unis dans la course à l'IA ?",
+      "title_ko": "엔비디아 스캔들은 왜 AI 경쟁에서 미국을 떨게 하나?",
+      "summary_ko": "젠슨 황 엔비디아 CEO와 앨리스 황의 혼외 관계 폭로가 지정학 문제로 번졌다. 앨리스 황은 중국 정보기관을 위해 일한 의혹을 받고 있으며, 젠슨 황은 미 의회에 소환됐다.",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
+      "published": "2026-12-23T04:17:13+09:00",
+      "tags": [
+        "business",
+        "industry",
+        "geopolitics"
+      ],
+      "event": "nvidia-huang-scandal",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Kenya : Nairobi accueille son tout premier marché de Noël",
+      "title_ko": "케냐: 나이로비에 첫 크리스마스 마켓 개장",
+      "summary_ko": "나이로비에 첫 크리스마스 마켓이 열려 방문객을 끌고 있다. 케냐 기업들에 기회지만 아직 호응이 엇갈린다고 전했다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-tout-premier-march%C3%A9-de-no%C3%ABl",
+      "published": "2026-12-23T03:34:29+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "nairobi-first-christmas-market",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
+      "title_ko": "마크롱, 프랑스24 인터뷰: '남부 레바논에 안보 공백이 있어선 안 된다'",
+      "summary_ko": "마크롱 대통령은 프랑스 평화유지군 방문과 조제프 아운 대통령과의 회담 등 이틀간의 레바논 방문을 마치고 베이루트 공항에서 프랑스24와 인터뷰했다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
+      "published": "2026-12-23T03:16:36+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "macron-lebanon-unifil-visit",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "La Namibie menacée par une nouvelle crise de l'eau",
+      "title_ko": "나미비아, 새로운 물 위기 위협",
+      "summary_ko": "빈트후크의 3대 댐 저수율이 40% 수준에 그쳐 물 위기가 우려된다. 엘니뇨 현상이 상황을 악화시킬 수 있다고 전했다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-namibie-menac%C3%A9e-par-une-nouvelle-crise-de-l-eau",
+      "published": "2026-12-23T03:07:30+09:00",
+      "tags": [],
+      "event": "namibia-water-crisis",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+      "title_ko": "국경없는기자회 사무총장 '장뤼크 멜랑숑이 언론에 전쟁을 선포했다'",
+      "summary_ko": "언론자유 단체 RSF 대표가 '굴복하지 않는 프랑스' 대선 후보 멜랑숑이 기자들에게 적대적인 메시지를 다수 게시한 데 우려를 표했다.",
+      "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-23T06:00:16+09:00",
+      "tags": [],
+      "event": "rsf-melenchon-war-on-media",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "SpaceX a récupéré le deuxième étage de sa mégafusée Starship, réussissant un doublé historique",
+      "title_ko": "스페이스X, 스타십 2단 회수… 역사적 이중 성공",
+      "summary_ko": "월요일 하단부 회수에 이어 화요일 상단부 착륙에도 성공했다.",
+      "url": "https://www.franceinfo.fr/internet/spacex/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-historique_8340656.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-23T05:38:43+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "spacex-starship-double-recovery",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Deux détenus retrouvés pendus chacun dans leur cellule à Villefranche-sur-Saône dans le Rhône",
+      "title_ko": "론주 빌프랑슈쉬르손 교도소서 수감자 2명 각자 감방에서 숨진 채 발견",
+      "summary_ko": "빌프랑슈쉬르손 검찰은 두 사망 사이에 연관성이 없다고 밝혔다.",
+      "url": "https://www.franceinfo.fr/societe/prisons/deux-detenus-retrouves-pendus-chacun-dans-leur-cellule-a-villefranche-sur-saone-dans-le-rhone_8340635.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-23T05:09:42+09:00",
+      "tags": [],
+      "event": "villefranche-prison-deaths",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Donald Trump annonce qu'un bâtiment hébergeant la Croix-Rouge va être intégré à la Maison Blanche pour en faire son musée",
+      "title_ko": "트럼프, 적십자 입주 건물을 백악관에 편입해 자신의 박물관으로 만들겠다고 발표",
+      "summary_ko": "트럼프 대통령은 화요일 적십자 본부가 입주한 건물 매입 계약이 체결됐다고 밝혔다.",
+      "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-23T04:40:12+09:00",
+      "tags": [],
+      "event": "trump-red-cross-building-museum",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
+      "title_ko": "레바논 방문 마크롱 '유엔레바논평화유지군(UNIFIL)을 포기해선 안 된다'",
+      "summary_ko": "마크롱 대통령이 12월 31일부터 단계적 철수를 시작하는 UNIFIL 소속 프랑스 평화유지군을 만났다.",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-23T04:37:33+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "macron-lebanon-unifil-visit",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Laurent Nuñez demande aux préfets un \"renforcement des mesures de vigilance\" pour les fêtes de fin d'année",
+      "title_ko": "로랑 누녜스 내무장관, 연말연시 '경계 조치 강화' 지시",
+      "summary_ko": "내무장관은 화요일 지사들에게 보낸 전문에서 테러 위협이 '특히 높은 수준'이라고 밝혔다.",
+      "url": "https://www.franceinfo.fr/faits-divers/police/laurent-nunez-demande-aux-prefets-un-renforcement-des-mesures-de-vigilance-pour-les-fetes-de-fin-d-annee_8340596.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-23T04:11:53+09:00",
+      "tags": [],
+      "event": "nunez-holiday-security-alert",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
+      "title_ko": "2027 대선: 내무장관 '어떤 유세 이동도, 정치 집회도 방해받아선 안 돼'",
+      "summary_ko": "내무장관은 지사들에게 선거 사무소와 캠프 본부에 각별히 주의하고 경계를 강화하라고 요구했다.",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-23T03:35:12+09:00",
+      "tags": [],
+      "event": "nunez-campaign-security-instructions",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Les Etats-Unis annoncent mener des exercices militaires près de Cuba",
+      "title_ko": "미국, 쿠바 인근서 군사훈련 실시 발표",
+      "summary_ko": "미 지역 사령부에 따르면 훈련은 화요일 쿠바 관타나모 미 해군기지 인근 카리브해에서 진행됐다.",
+      "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-23T03:30:18+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-military-exercises-cuba",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Tourisme : un titre mondial pour ce village du Cantal",
+      "title_ko": "관광: 캉탈 지방 한 마을이 세계적 타이틀 획득",
+      "summary_ko": "캉탈의 한 마을이 관광 관련 세계적 타이틀을 받았다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVJEalB3RjZJR0xuRE0wUlFXYXRZVmpZbTJLU19lY3N3YnNHcHVuTkpuaDRuanF0Ym1GZmctRF9uWE1INVNpNEZ5ZUxVaW5ienJYWHBUWFV6MUJwOFMxRl9OSW9nMkFXT3l5SlVNeXlqR1BLVk0wNm9DeWNFcDhSVVE4ejJDMEYzSlF5bnhEMm9FZmN1QllLOWgtenBkZGZmQzZBOHBzYVJLMUJINWZpUkFEdWo?oc=5",
+      "published": "2026-12-23T05:35:11+09:00",
+      "tags": [],
+      "event": "cantal-village-tourism-title",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Brûlures au GPL : des stations suspendent la distribution",
+      "title_ko": "LPG 화상 사고: 일부 주유소 판매 중단",
+      "summary_ko": "LPG 관련 화상 사고로 일부 주유소가 LPG 판매를 중단했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWU51TG01NzVvanZNVWJKWXEwWGlydFZGYU13M3RMNHFxWU9sVWFmcjh2T1hlTlZ6Y2hvWW45YnZvZUZPb1JVbzRQbU9IWFZ3MWZqNHhsdmw3TE1NQnBXbjBFSFBUa0F1TkQ0S1dqUXI0ZV81QzVOQVN5NENOQWlYWUtkMS0xQjNBSnBxT1A3RUx3SVRTbmVWRlQwMDhDeEw1QkxPWmYyVkJtY0U0OVFDSGVyRFpCTjgxWmZ4a0JB?oc=5",
+      "published": "2026-12-23T05:20:07+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "lpg-burns-stations-suspend",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Muriel Robin : les Stéphanois verts de rage !",
+      "title_ko": "뮤리엘 로뱅: 생테티엔 주민들 격분",
+      "summary_ko": "배우 뮤리엘 로뱅을 두고 생테티엔 주민들이 분노했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2hkQjExQzJUQ3FNbHlhTkRndTByUmMweFVCc0RkcUNpZURmM2tKdHBYTG5FN1RnWVN3TGI5c3ZMVVdBWHhCY21SWjc5b0J5ajhVd0VadlpWSXFpTG5aUFlWYkJrdmlObk1Na0djXzhhZ3MyWkdleTFoM0FObXFSRUVmbXVreFZlTHVMUlhKNTMxNmhoSGU0dXhHdzd0MHc2cHNpTll3?oc=5",
+      "published": "2026-12-23T05:05:11+09:00",
+      "tags": [],
+      "event": "muriel-robin-saint-etienne",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "\"Des vertus sur le vivre-ensemble\" : huit Français sur dix profitent des fêtes de fin d'année pour jouer en famille ou entre amis",
+      "title_ko": "'공동체 의식에 도움': 프랑스인 10명 중 8명, 연말에 가족·친구와 게임",
+      "summary_ko": "프랑스인 10명 중 8명이 연말연시에 가족이나 친구와 게임을 즐긴다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTk9ISThuSzliOHE1QmV6Nm0xTnIxN29UbEROV1RBd0YyX1FCcmRsUUFSdjJDbGYxMnptbWozVWVSaDh1RXdMeGhCeFAzS0djNFdYeXRxa2hUejNfV2hRcFNQbFh3T1RKQ21EbWdKUXFjSG1tem1pQjFtZWszSV9OOXRFR3JSa1ItRzFiS3ZjTDVwa1NaYjN6MFFaUW1YY1l0ZVlVVzBpendwUzZCTGJaMHA1WDIyYTY3UXdPQmRGZXNsVGJMY2Zud2pDN3NyRlVVTFpZb29OV1R0Qk1nRkhyeFFiT20zcUk0enF5ZjJidldrS2F4RzE3Mlp4MA?oc=5",
+      "published": "2026-12-23T05:00:00+09:00",
+      "tags": [],
+      "event": "holiday-family-games-survey",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Fortes chutes de neige : vigilance sur les routes et les pentes",
+      "title_ko": "폭설: 도로·스키장 경계",
+      "summary_ko": "폭설로 도로와 슬로프에 경계가 필요하다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa201bkVHbEZuMGtrRlJVNEw3c2cxYzgtOHhhNURhQzNQT3BSVGFJSFNoZEFwalpGc3RkTzhvdTRIV1dBTEZhbnhraW10OVEzRFNYV0kzMmFkRmI5amNDYVBoY0h2NmNOaEJTSi1BMFlKMWdleVhFd3c4UVRZQmV0UEY0QzY5TFowMURtRTFZUUh5UldldWtBMkptRHZYbGQzZlVhQ0x6WkdyemMyZWdESVVrTENYZVBIZXpReTgtYw?oc=5",
+      "published": "2026-12-23T04:55:12+09:00",
+      "tags": [],
+      "event": "heavy-snowfall-vigilance",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Une année record pour les saisies de drogues en France",
+      "title_ko": "프랑스 마약 압수량 사상 최대 기록",
+      "summary_ko": "프랑스의 마약 압수량이 사상 최대를 기록한 해였다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWG55Y0txT1YzbVB6UU1rRVZtaHNmbGREemxrZkU1NnVrOGxCeWJ6SEgyRkk3OEdHSXRseDNFcWpNNWdNVEdFNS1LTkI0TW00UzltWUdQZDA0WTR1NHNSaDRzZzZxVm1Fb1hfUWN5OTJOMXhXM1FqSnN3SHhKdEJreDV3N1M3ckJUUVI4ajI0czRZR0FRZDl4NnFYXzV3NHhEQXdNbm5MSVF4Q1FUUHVXRHpoTDUxLTdoWW04ZnN1T09UWmRwUFlDQ09R?oc=5",
+      "published": "2026-12-23T04:55:11+09:00",
+      "tags": [],
+      "event": "france-record-drug-seizures",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Cyberattaques : avez-vous une réserve de cash au cas où",
+      "title_ko": "사이버 공격: 만일을 대비해 현금을 비축해 두셨나요",
+      "summary_ko": "사이버 공격에 대비한 현금 비축 여부를 다룬 기사다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXlzMmZfRDFNM2p5ODlfQjlEOHdERDRFQnFpN18wS1lOWEdhZ1JoeVlMSk8wenluQVgwZnhIa2FnTE1Cc0RzZkxHYlpESkNTWEstNHF0RFcteUw5RkxjMlJGM1BCYnZNNENwU19QUFQ5dXA2cXJqT2FsUGgtN0VyM2x6eG9aNFVubzZlUzAtbVpmWmVYUU5ROUFHd21HZE1yRzNXcXdSVEkwSERoME5NWXFtd2dfVFRs?oc=5",
+      "published": "2026-12-23T04:55:08+09:00",
+      "tags": [
+        "monetary"
+      ],
+      "event": "ecb-cash-reserve-cyberattacks",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Le JT de 20 heures de TF1 du mardi 22 décembre 2026",
+      "title_ko": "TF1 2026년 12월 22일(화) 20시 뉴스 (기사 아님)",
+      "summary_ko": "TF1 20시 뉴스 방송 다시보기 페이지. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGYzeTBPVXVyMVoyc21wUTdIZHVvUG9sNGQ2YmJwWFI3dFpMSnlKUUZPTHFKLWNJZW1Vc2xGOVV6SGJJMDlyZDZ3VXBvNkFMa0xpa0NVaG1qeTdVR2tZUG9JMjgwWm8zQnVsNFVBUHVKNU1yYTZLWFYtd0NHUHVlUXN2VkczV2E3NVk2cV9wTU5pWHp2YURnTFFRRVByeExRcjkzZUhZQUlnMjRMVzBhRA?oc=5",
+      "published": "2026-12-23T04:49:07+09:00",
+      "tags": [],
+      "event": "tf1-evening-news-20261222",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "La vérité qui dérange sur le numérique français - 22/12",
+      "title_ko": "프랑스 디지털 산업의 불편한 진실 - 12/22",
+      "summary_ko": "누멈(Numeum) 회장이자 탈랑 공동창업자 메디 우아스가 BFM 'Tech&Co Business'에서 디지털 시장의 경기·성장 현황과 대선 후보들에게 제시할 누멈의 제안을 논했다.",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/01-business/video-la-verite-qui-derange-sur-le-numerique-francais-22-12_VN-202612220663.html",
+      "published": "2026-12-23T05:58:45+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "numeum-french-digital-market",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Rougeole: plus de 70 personnes placées en quarantaine en Suisse, des cas contacts en France",
+      "title_ko": "홍역: 스위스서 70여 명 격리, 프랑스에도 접촉자",
+      "summary_ko": "스위스에서 홍역 환자와 접촉한 70여 명이 격리됐고, 프랑스와 독일에서도 접촉자가 확인됐다.",
+      "url": "https://www.bfmtv.com/international/europe/suisse/video-rougeole-plus-de-70-personnes-placees-en-quarantaine-en-suisse-des-cas-contacts-en-france_VN-202612220659.html",
+      "published": "2026-12-23T05:51:18+09:00",
+      "tags": [],
+      "event": "measles-switzerland-quarantine",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "\"Il ne remplissait pas les conditions d'exemplarité requises\": Hamza \"la douane\" n'effectuera pas de stage à l'Élysée",
+      "title_ko": "'요구되는 모범성 조건 미충족': '라 두안' 함자, 엘리제궁 인턴십 불발",
+      "summary_ko": "프랑스 대통령실은 다만 관례에 따라 그의 서류를 나이와 상황에 맞는 전문 기관에 넘기겠다고 밝혔다.",
+      "url": "https://www.bfmtv.com/politique/elysee/il-ne-remplissait-pas-les-conditions-d-exemplarite-requises-hamza-la-douane-n-effectuera-pas-de-stage-a-l-elysee_AN-202612220658.html",
+      "published": "2026-12-23T05:50:21+09:00",
+      "tags": [],
+      "event": "hamza-elysee-internship",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Guerre en Ukraine: six morts dans des frappes russes sur Zaporijjia",
+      "title_ko": "우크라이나 전쟁: 러시아의 자포리자 공습으로 6명 사망",
+      "summary_ko": "화요일 구조 당국은 자포리자에 대한 러시아 공습으로 6명이 숨졌다고 밝혔다.",
+      "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-six-morts-dans-des-frappes-russes-sur-zaporijjia_AD-202612220656.html",
+      "published": "2026-12-23T05:35:26+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-strikes-zaporizhzhia",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Parrainages du RN, David Lisnard...Charles Alloncle, porte-parole de la campagne du RN, s'exprime",
+      "title_ko": "RN 추천 서명, 다비드 리스나르… RN 대선캠프 대변인 샤를 알롱클 인터뷰",
+      "summary_ko": "마린 르펜 캠프 대변인 샤를 알롱클이 BFMTV·RMC에 출연해 다비드 리스나르의 약진, 2027 대선 일정, RN과 LFI를 겨냥한 테러 음모 적발 등을 언급했다.",
+      "url": "https://www.bfmtv.com/politique/video-parrainages-du-rn-david-lisnard-charles-alloncle-porte-parole-de-la-campagne-du-rn-s-exprime_VN-202612220654.html",
+      "published": "2026-12-23T05:27:20+09:00",
+      "tags": [],
+      "event": "rn-alloncle-bfmtv-interview",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Léon XIV, le régulateur de l'IA le plus inattendu - 22/12",
+      "title_ko": "레오 14세, 가장 뜻밖의 AI 규제자 - 12/22",
+      "summary_ko": "BFM 프로그램에서 프레데리크 시모텔과 출연진이 교황 레오 14세의 회칙을 중심으로 AI 문제를 논의했다.",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-leon-xiv-le-regulateur-de-l-ia-le-plus-inattendu-22-12_VN-202612220653.html",
+      "published": "2026-12-23T05:24:02+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "pope-leo-ai-encyclical",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Michel Sardou, Patrick Sébastien, Yanns... \"Je trouve ça assez courageux que quelques artistes s'affichent avec des personnalités de droite\", déclare Charles Alloncle, porte-parole de la campagne de Marine Le Pen",
+      "title_ko": "미셸 사르두·파트리크 세바스티앵·얀스… 알롱클 '일부 예술인이 우파 인사와 함께하는 건 용기 있는 일'",
+      "summary_ko": "2027 대선을 앞두고 가수 미셸 사르두, 파트리크 세바스티앵, 얀스가 입장 표명이나 정치인과의 만남으로 최근 화제가 됐다.",
+      "url": "https://www.bfmtv.com/politique/video-michel-sardou-patrick-sebastien-yanns-je-trouve-ca-assez-courageux-que-quelques-artistes-s-affichent-avec-des-personnalites-de-droite-declare-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220650.html",
+      "published": "2026-12-23T05:23:46+09:00",
+      "tags": [],
+      "event": "rn-alloncle-bfmtv-interview",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Barco, Moreira, Emegha, Enciso... Que deviennent les joueurs de Strasbourg partis l'été dernier après la belle saison 2025-2026?",
+      "title_ko": "바르코·모레이라·에메가·엔시소… 지난여름 스트라스부르를 떠난 선수들은 지금?",
+      "summary_ko": "리그1 15위로 고전 중인 RC 스트라스부르가 지난 시즌 콘퍼런스리그 4강 진출 뒤 이적시킨 선수들의 근황을 RMC 스포츠가 정리했다.",
+      "url": "https://rmcsport.bfmtv.com/football/clubs/rc-strasbourg/barco-moreira-emegha-enciso-que-deviennent-les-joueurs-de-strasbourg-partis-l-ete-dernier-apres-la-belle-saison-2025-2026_AV-202612220633.html",
+      "published": "2026-12-23T05:02:29+09:00",
+      "tags": [],
+      "event": "strasbourg-former-players",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "A Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+      "title_ko": "마르세유서 라파엘 글뤽스만, 아민 케사시 합류 공식화… 마약 밀매 대응",
+      "summary_ko": "23세 활동가이자 마르세유 부시장인 케사시가 녹색당을 떠나 사회민주계 후보 글뤽스만 캠프에 합류했으며, 1월에 마약 밀매 대응 계획을 맡을 예정이다.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
+      "published": "2026-12-23T06:08:55+09:00",
+      "tags": [],
+      "event": "glucksmann-kessaci-rally-marseille",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia",
+      "title_ko": "[실시간] 우크라이나 전쟁: 러시아 자포리자 공습으로 6명 사망",
+      "summary_ko": "우크라이나 국가비상사태청(DSNS)에 따르면 자포리자는 화요일 저녁 '약 3시간' 동안 러시아의 공습을 받았다.",
+      "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
+      "published": "2026-12-23T04:55:38+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "russia-strikes-zaporizhzhia",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
+      "title_ko": "마린 르펜, 피선거권 박탈 회피 위해 상고 취하 검토… 확정판결 의미",
+      "summary_ko": "RN 대선 후보 르펜은 유럽의회 보좌관 사건 항소심 판결이 파기될 경우의 결과에 대해 파기원의 신호를 기다리고 있다고 전했다.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html",
+      "published": "2026-12-23T04:03:27+09:00",
+      "tags": [],
+      "event": "le-pen-cassation-appeal",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Le retour contrarié de Meghan et Harry en Grande-Bretagne, chronique d’une famille royale divisée",
+      "title_ko": "메건·해리의 순탄치 않은 영국 귀환, 분열된 왕실 이야기",
+      "summary_ko": "미국 생활 6년 뒤 영국에 재정착한 지 6개월, 영국 언론은 부부의 일거수일투족과 왕실 내 앙금을 보도하고 있다.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/le-retour-contrarie-de-meghan-et-harry-en-grande-bretagne-chronique-d-une-famille-royale-divisee_6824557_3210.html",
+      "published": "2026-12-23T03:30:09+09:00",
+      "tags": [],
+      "event": "meghan-harry-uk-return",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Cyberattaques dans les médias français : « Le JDD », « Charlie Hebdo » et « L’Humanité » parmi les nombreux titres touchés",
+      "title_ko": "프랑스 언론사 사이버 공격: 'JDD'·'샤를리 에브도'·'뤼마니테' 등 다수 피해",
+      "summary_ko": "금요일부터 여러 언론사 사이트가 장애를 겪고 있다. 대부분 동일 외주업체에 대한 공격과 관련되지만 JDD와 레주르 등은 다른 원인으로 보인다.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html",
+      "published": "2026-12-23T03:12:46+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "french-media-cyberattacks",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Washington dit mener des exercices militaires près de Cuba et annonce de nouvelles sanctions, sur fond de tensions accrues entre les deux Etats",
+      "title_ko": "워싱턴, 쿠바 인근 군사훈련·추가 제재 발표… 양국 긴장 고조",
+      "summary_ko": "1월 마두로 베네수엘라 대통령 체포 이후 트럼프가 쿠바 압박을 강화하고 있으며, 미국 언론은 연내 병력 파견 가능성을 거론한다고 전했다.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html",
+      "published": "2026-12-23T03:06:17+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-military-exercises-cuba",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
+      "title_ko": "이탈리아 좌파 야당, 총선 앞두고 우크라이나 이견 봉합",
+      "summary_ko": "멜로니 정부에 맞선 야당들이 월요일 밤 공동 강령에 합의했으며, 키이우 군사 지원은 해석의 여지를 남기는 문구로 정리했다.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/en-italie-l-opposition-de-gauche-surmonte-ses-divisions-sur-l-ukraine-en-vue-des-elections-legislatives_6824552_3210.html",
+      "published": "2026-12-23T03:00:05+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "italy-left-opposition-pact",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+      "title_ko": "미국, 반도체 수출 통제 강화… AI 경쟁서 중국 견제",
+      "summary_ko": "미 의회가 월요일 미국 기업 반도체와 제조 장비의 수출 제한을 강화하는 법안을 통과시켰다. 중국은 보복을 경고했다.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+      "published": "2026-12-23T02:38:50+09:00",
+      "tags": [
+        "legislation",
+        "geopolitics",
+        "industry"
+      ],
+      "event": "us-chip-export-controls",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Le PNF classe sans suite son enquête ciblant Thalès",
+      "title_ko": "프랑스 금융검찰(PNF), 탈레스 대상 수사 불기소 종결",
+      "summary_ko": "PNF가 탈레스를 겨냥한 수사를 불기소 처분했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDh5dEdIQmppc0hlaGVtd0VraE1WcWQ1YnkxVERFU0tqd2xGYjdJeUhkeUtBeXR4RWYwR2xJa1d6SFZJOTFWdTU5V2ZwbTJBS2dNTkkydm13THpCOWhTTTZLQWhmOUsxckFNWkNTZ2c5WUJPMUdzUGJ1ZlZUZTM0el9LVXpnRjJLSlczVnVlSGROdGN6bFpCVzc3azQxVDZ5dmxvS2tYQkJXNGV3T2JhNlBQT2Q?oc=5",
+      "published": "2026-12-23T04:38:07+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "pnf-thales-probe-closed",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Dans le Beauty Vanity de Laurence Doligé Bras par Diet Kate",
+      "title_ko": "로랑스 돌리제 브라의 뷰티 파우치 속으로 (Diet Kate)",
+      "summary_ko": "로랑스 돌리제 브라의 뷰티 아이템을 소개하는 기사다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN25Hd2lJX1BoNG1wUjBkUHBhS2c4c3ZjOEpJT2RDb19fbEJNNGNKc3VxZ1dHSlZnbU1aLTNCZ29oeVNFWW9hUUpXdkxmbXB3T0tTazgxcTBPNmpsTWxkbF9pd05NM0Izd28zUTI1QXJSZElHSllNTVNEd09FNy0wNlhGWE5KRTVqd0t3RjZDT3ltWVVXUlp6TGMxbGVMRnpSNFdjTWdnT3FoRWxEZjFBcktiMXF0RjJm?oc=5",
+      "published": "2026-12-23T03:07:50+09:00",
+      "tags": [],
+      "event": "beauty-vanity-doliget-bras",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Transnistrie : l'exode quotidien vers la Moldavie face à la crise économique",
+      "title_ko": "트란스니스트리아: 경제 위기 속 몰도바로 향하는 매일의 탈출",
+      "summary_ko": "트란스니스트리아 주민들이 경제 위기로 매일 몰도바로 떠나고 있다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHNzSmZsaFlFRWZ2ZHBCd0toU25DWFpwZzZES0hyVkd6YzRmTl84VzU2U3lPYTVfcjl4RkxxTTBkdjlZYy1FUU9YS3Nkd2haLWVwdndEaTZTVmZpM3hwWngySUJ1QW9YdFdlQWRLdEd3UXFRZ3hvWTd5TVJpUlQxcHNxVjF0T2RWSTk2ZkpvWFNneXBIMjJDZXJhemluYVFyTUh2cTRqdlNYdEdpU1U2VFVQcUZuVFh5YXc?oc=5",
+      "published": "2026-12-23T02:55:14+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "transnistria-exodus-moldova",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "« Rien n'est facile, il faut être bien accroché » : comment le français Pigment, convoité par SAP, est venu bousculer les grands noms du logiciel",
+      "title_ko": "'쉬운 건 없다': SAP가 탐내는 프랑스 피그먼트, 소프트웨어 거물들을 흔들다",
+      "summary_ko": "SAP가 인수에 관심을 보이는 프랑스 기업 피그먼트가 대형 소프트웨어 업체들을 위협하고 있다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUE4wbTZuREZHTmdzZU1QMVRSX29LOVdpUkZGQnhOR0VXTUhYZzhrLXpEbG51UnpKMjJIdVgyT2FseTIza2ZBdmZGaGpoMmlLZDBjTEVfVm9QcWpBWDdYaW9ETlB6YTRNeHhFTEUxSktHckxqU0p3ZXV6OENzQS1vY0xQZ0NJMkdaOGl3cGt2S290cnVIS215UU11cGwyWkFmc1hYUUtDY0toYThmb0wwajdBUW1JdlNETzItVi1nZlp6TE54UFZwRnJpWlQxRzI2YlhxTExXdTJfR1p6bGxwcmY0R2xSQVBHSVItUDVSdm5EbkJwbXZDTEZNMmVjYW9XdDh3Vm5QS2FjNEJHU3ZB?oc=5",
+      "published": "2026-12-23T02:52:57+09:00",
+      "tags": [
+        "business",
+        "industry"
+      ],
+      "event": "pigment-sap-interest",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Commerzbank : la « Jeanne d'Arc allemande » tire sa révérence",
+      "title_ko": "코메르츠방크: '독일의 잔 다르크' 퇴장",
+      "summary_ko": "코메르츠방크의 '독일의 잔 다르크'로 불린 인물이 물러난다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSzlqS1hjNkpQYTJIYzU4dkl2Vmo3M3JMblAzSF9tckd2V1hMM3VicHEyemw5RXZlWTJGU0ZVaFFLMGQ0N184cW41MjViX0sxRGNVUWVIaEszbmREWHlRdVdQdFNFOGxnQTNHS2lZRko4aGR4Y2ZXLTJyQ1ZsYU0wRm1mbmxFc212YTVZNkd5QlpCa3hfY180Z0M3bmtHa09jQkIxQlFSdW5KdDVmaDNEVXVRYmJoR1dUNjhneA?oc=5",
+      "published": "2026-12-23T02:42:37+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "commerzbank-leader-exit",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Nasdaq 100 : l'IA à deux vitesses",
+      "title_ko": "나스닥100: 두 속도의 AI",
+      "summary_ko": "나스닥100에서 AI 관련 종목이 양극화되고 있다는 내용이다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObGlFLTlDNGlIOTN3cFZIdWUwWGlEcHlpaDVZaThoWTlROEhhM3kwdkNib0F1aWl5Z2p1NHhXeGVyV2QwVzBGMUUtYXl2RFU2ZktMV3k0c1pGY1NIZDh4SVNXa0dDTXduTXBabG02eVE0STlfQkFaWVdtNXFYV0RSZnM5UzlHUFJ0aWxseFVMYzdaWHdaWVBwQzEzNDNNSkFL?oc=5",
+      "published": "2026-12-23T02:40:42+09:00",
+      "tags": [
+        "stocks"
+      ],
+      "event": "nasdaq100-ai-two-speed",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Comment le champion européen ASML se heurte à une législation américaine de plus en plus restrictive",
+      "title_ko": "유럽 챔피언 ASML, 갈수록 엄격해지는 미국 법규에 부딪히다",
+      "summary_ko": "ASML이 갈수록 제한적인 미국 법규에 직면해 있다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUUhlR0RGNGRjUjhfZHlQMHBLby0zM0piOUxMajhxSC1EMkNVeklKRE1LbHBSd19JSE9jTFFIcDh4WUVad193TFZwckJoN0owZWpZV1JfWVhISDZNZzllcEFBNHB5VjEtLW5hQUxfbTM4Q0c4eVlCYWJyR1VxaGFERHJRVVREUzRrR0M5YnpBVll3U01hV3c2N2F3Tkg3N3JFRzdSLS0zWlQ4ZUVIZmJWLXc3NWhpRFRHb1EwbFlOS2l2NVpvNXE2LWRwWENLLTNYZ2MweWZuQXpmQmVEdHdqQXZ1VHdqUUp6?oc=5",
+      "published": "2026-12-23T01:57:51+09:00",
+      "tags": [
+        "industry",
+        "legislation",
+        "geopolitics"
+      ],
+      "event": "us-chip-export-controls",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Pour son recrutement annulé, Santander devra verser plus de 41 millions à Andrea Orcel",
+      "title_ko": "산탄데르, 채용 취소로 안드레아 오르첼에 4100만 유로 이상 지급해야",
+      "summary_ko": "산탄데르가 채용 취소 건으로 안드레아 오르첼에게 4100만 유로 넘게 지급하게 됐다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNm1DaTd3RG5tQ0lqb2JZbTg4N0pFMXF1VVcwT3R2M1FaaURpMWhndlJ1OWtFM2FqWDN0VG1WOHNEWlZyWC1xLVFUV184WnZOYlJXSktENi1nMFFsUmdjY2dYaFJ0NFVFdGxCanl5cGRXYTE1SVFNMWhfMzQ0NlJhTGNYRndWVUxSdExnNUxEd19ZRlAzY3VSTXpIY0I4YkUwOUZHdkNHd0UyXzVKakRqRWJ3M1lvc00tWGkxUWU0alBmczk4aS1vZGJMdG9WRVdJM0tkYjA2djdBR1U?oc=5",
+      "published": "2026-12-23T01:48:47+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "santander-orcel-payout",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Laurent Nuñez demande un renforcement de la sécurité à l’occasion des fêtes de fin d'année",
+      "title_ko": "로랑 누녜스, 연말연시 보안 강화 요구",
+      "summary_ko": "장관은 '특히 높고 현실적인 테러 위협' 때문에 기독교 예배 장소 보안 조치 강화를 요구했다.",
+      "url": "https://www.lefigaro.fr/flash-actu/laurent-nunez-demande-un-renforcement-de-la-securite-a-l-occasion-des-fetes-de-fin-d-annee-20261222",
+      "published": "2026-12-23T06:08:42+09:00",
+      "tags": [],
+      "event": "nunez-holiday-security-alert",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Pérou : au moins 23 morts dans une nouvelle coulée de boue sur une route des Andes",
+      "title_ko": "페루: 안데스 도로에서 또 산사태… 최소 23명 사망",
+      "summary_ko": "월요일 밤 리마 남동쪽 1,400km 푸노주 산가반에서 폭우 뒤 산사태가 발생했다. 당국은 엘니뇨를 원인으로 꼽았다.",
+      "url": "https://www.lefigaro.fr/flash-actu/perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-sur-une-route-des-andes-20261222",
+      "published": "2026-12-23T06:08:22+09:00",
+      "tags": [],
+      "event": "peru-andes-mudslide",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Les prix du pétrole augmentent avec la recrudescence des tensions au Moyen-Orient",
+      "title_ko": "중동 긴장 재고조에 유가 상승",
+      "summary_ko": "중동 긴장이 다시 높아지며 유가가 올랐다. (제목 기준)",
+      "url": "https://www.lefigaro.fr/flash-eco/les-prix-du-petrole-augmentent-avec-la-recrudescence-des-tensions-au-moyen-orient-20261222",
+      "published": "2026-12-23T05:45:55+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "oil-prices-middle-east-tensions",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Claude est-il conscient ? Anthropic lève le voile sur les mystères de la «vie» artificielle dans la nouvelle «Constitution» de son IA",
+      "title_ko": "클로드는 의식이 있는가? 앤트로픽, 새 'AI 헌법'에서 인공 '생명'의 수수께끼를 공개",
+      "summary_ko": "앤트로픽이 새 '클로드 헌법'에서 '클로드는 우리가 의식과 연관 짓는 행동·인지적 표지를 다수 보인다'고 밝혔다고 전했다.",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/claude-est-il-conscient-anthropic-leve-le-voile-sur-les-mysteres-de-la-vie-artificielle-dans-la-nouvelle-constitution-de-son-ia-20261222",
+      "published": "2026-12-23T05:40:55+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "anthropic-claude-constitution",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "1,5 milliard d’euros et 700 kilomètres de longueur : Vinci fait l'acquisition de neuf autoroutes en concession en Inde",
+      "title_ko": "15억 유로·700km: 뱅시, 인도 고속도로 9개 노선 컨세션 인수",
+      "summary_ko": "인도 당국의 승인을 받은 뒤 뱅시는 유료도로 컨세션 9건을 운영하는 Safeway Concessions 인수를 확정했다.",
+      "url": "https://www.lefigaro.fr/conjoncture/1-5-million-d-euros-et-700-kilometres-de-longueur-vinci-fait-l-acquisition-de-neuf-autoroutes-en-concession-en-inde-20261222",
+      "published": "2026-12-23T05:32:12+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "vinci-india-highways",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "SpaceX réalise une prouesse scientifique en parvenant à rattraper le deuxième étage de sa mégafusée Starship",
+      "title_ko": "스페이스X, 메가로켓 스타십 2단 회수라는 과학적 쾌거",
+      "summary_ko": "우주선인 2단이 프랑스 시간 20시 45분경 스타베이스 발사대에서 회수됐다. 전날에는 부스터를 회수했다.",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/spacex-realise-une-prouesse-scientifique-en-parvenant-a-rattraper-le-deuxieme-etage-de-sa-megafusee-starship-20261222",
+      "published": "2026-12-23T05:30:11+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "spacex-starship-double-recovery",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Stellantis, les raisons d’un krach boursier",
+      "title_ko": "스텔란티스 주가 폭락의 이유",
+      "summary_ko": "주가가 3유로 아래로 떨어져 최저치를 기록했다. 판매 부진과 공장 가동 중단 속에 사업 모델에 의문이 제기된다고 전했다.",
+      "url": "https://www.lefigaro.fr/economie/stellantis-les-raisons-d-un-krach-boursier-20261222",
+      "published": "2026-12-23T05:26:15+09:00",
+      "tags": [
+        "stocks",
+        "business"
+      ],
+      "event": "stellantis-share-crash",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Une «vaste supercherie» : le professeur d’université qui avait inventé un «faux Nobel» pour se l’attribuer sera jugé pour escroquerie",
+      "title_ko": "'거대한 사기': '가짜 노벨상'을 만들어 자신에게 수여한 대학교수, 사기 혐의로 재판",
+      "summary_ko": "2016년 국제 금메달을 지어내 스스로에게 수여한 혐의를 받는 플로랑 몽타클레르가 6월 24일 사기·위조문서 행사 혐의로 재판을 받는다.",
+      "url": "https://www.lefigaro.fr/actualite-france/une-vaste-supercherie-le-professeur-d-universite-qui-avait-invente-un-faux-nobel-pour-se-l-attribuer-sera-juge-pour-escroquerie-20261222",
+      "published": "2026-12-23T05:12:05+09:00",
+      "tags": [],
+      "event": "montaclair-fake-medal-trial",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
+      "title_ko": "2027 대선: 국경없는기자회 사무총장 '멜랑숑이 언론에 전쟁을 선포했다'",
+      "summary_ko": "티보 브뤼탱 RSF 사무총장은 르피가로 기고에서 멜랑숑의 기자 적대 트윗이 '두 달간 40건 이상'이라며 우려했다.",
+      "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
+      "published": "2026-12-23T06:06:17+09:00",
+      "tags": [],
+      "event": "rsf-melenchon-war-on-media",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Elon Musk salue une «avancée fondamentale» après la récupération des deux étages de sa mégafusée Starship",
+      "title_ko": "일론 머스크, 스타십 두 단 회수에 '근본적 진전'",
+      "summary_ko": "스페이스X가 12월 22일 처음으로 로켓 두 단을 모두 회수했다. 완전 재사용을 목표로 하는 기체에 중요한 단계다.",
+      "url": "https://www.liberation.fr/sciences/espace/elon-musk-salue-une-avancee-fondamentale-apres-la-recuperation-des-deux-etages-de-sa-megafusee-starship-20261222_LFOFWACWWNDQDE3ZNUX65VPJXY/",
+      "published": "2026-12-23T05:52:54+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "spacex-starship-double-recovery",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
+      "title_ko": "마르세유서 글뤽스만, 케사시 합류 환영하며 '공화국 안보의 보증인' 자처",
+      "summary_ko": "PS-플라스 퓌블리크 후보 글뤽스만이 마르세유 북부 지역을 방문해 녹색당과 결별한 케사시와 사미아 라케알의 영접을 받았으나 이들의 캠프 내 역할은 밝히지 않았다.",
+      "url": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/",
+      "published": "2026-12-23T05:08:46+09:00",
+      "tags": [],
+      "event": "glucksmann-kessaci-rally-marseille",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Fausse médaille d’or internationale : Florent Montaclair, ex-professeur à l’université de Besançon, jugé en juin 2027 pour escroquerie et usage de faux",
+      "title_ko": "가짜 국제 금메달: 전 브장송대 교수 플로랑 몽타클레르, 2027년 6월 사기·위조 혐의 재판",
+      "summary_ko": "4월 해임된 문학 교수가 2016년 '문헌학 금메달'과 가짜 미국 대학 박사학위를 내세운 혐의를 받는다.",
+      "url": "https://www.liberation.fr/societe/police-justice/fausse-medaille-dor-internationale-florent-montaclair-ex-professeur-a-luniversite-de-besancon-juge-en-juin-2027-pour-escroquerie-et-usage-de-faux-20261222_WQ3P3UY3Y5BXLAVEVGSRF6ISJ4/",
+      "published": "2026-12-23T04:17:28+09:00",
+      "tags": [],
+      "event": "montaclair-fake-medal-trial",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "A Limoges, enquête ouverte après la chute mortelle d’un jeune homme de 19 ans lors d’une interpellation",
+      "title_ko": "리모주서 19세 청년, 체포 도중 추락사… 수사 착수",
+      "summary_ko": "12월 19일 카드 사기 등 혐의로 체포하러 온 경찰 앞에서 청년이 건물 계단통 10층 높이에서 추락했다. 사고 가능성에 무게가 실린다.",
+      "url": "https://www.liberation.fr/societe/police-justice/a-limoges-enquete-ouverte-apres-la-mort-dun-jeune-algerien-dans-une-chute-de-dix-etages-lors-dune-dinterpellation-20261222_LMNVHDIJ4BARDGUMZPEQIYBFTE/",
+      "published": "2026-12-23T04:07:48+09:00",
+      "tags": [],
+      "event": "limoges-arrest-fatal-fall",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Le 15, à peine réformé, déjà saturé",
+      "title_ko": "응급의료 15번, 개편 직후 이미 포화",
+      "summary_ko": "겨울 바이러스 유행 전부터 의료 안내 번호 15번 통화량이 폭증해, 응급실 부담 완화를 위한 개편이 막 전국 시행됐는데도 새 개편이 필요하다는 지적이 나온다.",
+      "url": "https://www.liberation.fr/idees-et-debats/editorial/le-15-a-peine-reforme-deja-sature-20261222_XWOSRLJFRZHP5KWJJ66YK3PKJE/",
+      "published": "2026-12-23T04:07:06+09:00",
+      "tags": [],
+      "event": "samu-15-saturation",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Constituante, Banque de France, rétropantouflage, autonomie de la Corse… Jean-Luc Mélenchon explique son projet institutionnel au «Grand Continent»",
+      "title_ko": "제헌의회·프랑스은행·회전문 인사·코르시카 자치… 멜랑숑, '르 그랑 콩티낭'에 제도 구상 설명",
+      "summary_ko": "굴복하지 않는 프랑스 후보 멜랑숑이 유럽 지정학 매체 인터뷰에서 프랑스·유럽·국제 제도에 대한 구상을 상세히 밝혔다.",
+      "url": "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/",
+      "published": "2026-12-23T04:05:20+09:00",
+      "tags": [],
+      "event": "melenchon-institutional-project",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Canal+ : augmentation des tarifs en vue pour les abonnés après le passage de la TVA à 20 %",
+      "title_ko": "카날플뤼스: 부가세 20% 인상으로 구독료 인상 예정",
+      "summary_ko": "카날플뤼스 구독료가 내년부터 오른다. 정부가 2027년 예산에서 확정한 부가세율 인상의 결과라고 그룹이 밝혔다.",
+      "url": "https://www.liberation.fr/economie/medias/canal-augmentation-des-tarifs-en-vue-pour-les-abonnes-apres-le-passage-de-la-tva-a-20-20261222_BNQ4WOITCZHGTJBF3IYBQXHZEY/",
+      "published": "2026-12-23T03:37:59+09:00",
+      "tags": [
+        "legislation",
+        "business"
+      ],
+      "event": "canal-plus-vat-price-hike",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "spacex-starship-double-recovery",
+      "title_ko": "스페이스X, 스타십 2단 회수 성공… 역사적 '이중 회수'",
+      "sources": [
+        "France 24",
+        "franceinfo (France 2)",
+        "Le Figaro",
+        "Libération"
+      ],
+      "count": 4
+    },
+    {
+      "event": "ecb-cash-reserve-cyberattacks",
+      "title_ko": "'완전 디지털화': 우리는 사이버 공격에 얼마나 취약한가?",
+      "sources": [
+        "France 24",
+        "TF1 Info"
+      ],
+      "count": 2
+    },
+    {
+      "event": "france-record-drug-seizures",
+      "title_ko": "프랑스, 코카인 '위기'… 마약 압수량 또 사상 최대",
+      "sources": [
+        "France 24",
+        "TF1 Info"
+      ],
+      "count": 2
+    },
+    {
+      "event": "macron-lebanon-unifil-visit",
+      "title_ko": "마크롱, 프랑스24 인터뷰: '남부 레바논에 안보 공백이 있어선 안 된다'",
+      "sources": [
+        "France 24",
+        "franceinfo (France 2)"
+      ],
+      "count": 2
+    },
+    {
+      "event": "rsf-melenchon-war-on-media",
+      "title_ko": "국경없는기자회 사무총장 '장뤼크 멜랑숑이 언론에 전쟁을 선포했다'",
+      "sources": [
+        "franceinfo (France 2)",
+        "Libération"
+      ],
+      "count": 2
+    },
+    {
+      "event": "nunez-holiday-security-alert",
+      "title_ko": "로랑 누녜스 내무장관, 연말연시 '경계 조치 강화' 지시",
+      "sources": [
+        "franceinfo (France 2)",
+        "Le Figaro"
+      ],
+      "count": 2
+    },
+    {
+      "event": "us-military-exercises-cuba",
+      "title_ko": "미국, 쿠바 인근서 군사훈련 실시 발표",
+      "sources": [
+        "franceinfo (France 2)",
+        "Le Monde"
+      ],
+      "count": 2
+    },
+    {
+      "event": "russia-strikes-zaporizhzhia",
+      "title_ko": "우크라이나 전쟁: 러시아의 자포리자 공습으로 6명 사망",
+      "sources": [
+        "BFMTV",
+        "Le Monde"
+      ],
+      "count": 2
+    },
+    {
+      "event": "glucksmann-kessaci-rally-marseille",
+      "title_ko": "마르세유서 라파엘 글뤽스만, 아민 케사시 합류 공식화… 마약 밀매 대응",
+      "sources": [
+        "Le Monde",
+        "Libération"
+      ],
+      "count": 2
+    },
+    {
+      "event": "us-chip-export-controls",
+      "title_ko": "미국, 반도체 수출 통제 강화… AI 경쟁서 중국 견제",
+      "sources": [
+        "Le Monde",
+        "Les Echos"
+      ],
+      "count": 2
+    },
+    {
+      "event": "montaclair-fake-medal-trial",
+      "title_ko": "'거대한 사기': '가짜 노벨상'을 만들어 자신에게 수여한 대학교수, 사기 혐의로 재판",
+      "sources": [
+        "Le Figaro",
+        "Libération"
+      ],
+      "count": 2
+    }
+  ],
+  "unavailable_sources": []
+}
