@@ -1,8 +1,35 @@
 {
   "team": "de",
   "team_name_ko": "독일팀",
-  "collected_at": "2026-12-23T06:13:11.645952+09:00",
+  "collected_at": "2026-12-23T08:58:18.047470+09:00",
   "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Israels Ministerpräsident Eisenkot und US-Präsident Trump besprechen Lage im Nahen Osten",
+      "summary_original": "Israels Ministerpräsident Eisenkot und US-Präsident Trump besprechen Lage im Nahen Osten",
+      "url": "https://www.tagesschau.de/tagesthemen/video-1705830.html",
+      "published": "2026-12-23T07:40:11+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Umzüge werden durch teure Neuvermietungen oft zum Luxus",
+      "summary_original": "Umzüge werden durch teure Neuvermietungen oft zum Luxus",
+      "url": "https://www.tagesschau.de/tagesthemen/video-1705828.html",
+      "published": "2026-12-23T07:37:44+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
+      "summary_original": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
+      "url": "https://www.tagesschau.de/tagesthemen/video-1705826.html",
+      "published": "2026-12-23T07:31:59+09:00",
+      "via": "rss",
+      "state_media": false
+    },
     {
       "source": "ARD Tagesschau",
       "title_original": "SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen",
@@ -23,19 +50,10 @@
     },
     {
       "source": "ARD Tagesschau",
-      "title_original": "Unicef Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
-      "summary_original": "Unicef Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
+      "title_original": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
+      "summary_original": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705752.html",
       "published": "2026-12-23T04:48:16+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ARD Tagesschau",
-      "title_original": "Paketwahnsinn für Zustelldienste vor Weihnachten",
-      "summary_original": "Paketwahnsinn für Zustelldienste vor Weihnachten",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705756.html",
-      "published": "2026-12-23T04:48:11+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -50,15 +68,6 @@
     },
     {
       "source": "ARD Tagesschau",
-      "title_original": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump in Florida",
-      "summary_original": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump in Florida",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705750.html",
-      "published": "2026-12-23T04:43:37+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ARD Tagesschau",
       "title_original": "Anschlagsversuch auf Rüstungsfirma für Drohnenteile in Baden-Württemberg",
       "summary_original": "Anschlagsversuch auf Rüstungsfirma für Drohnenteile in Baden-Württemberg",
       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705738.html",
@@ -67,11 +76,11 @@
       "state_media": false
     },
     {
-      "source": "ARD Tagesschau",
-      "title_original": "Kanzler Merz lehnt Prüfung eines AfD-Verbotsverfahrens durch Bund-Länder-AG ab",
-      "summary_original": "Kanzler Merz lehnt Prüfung eines AfD-Verbotsverfahrens durch Bund-Länder-AG ab",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705746.html",
-      "published": "2026-12-23T04:40:13+09:00",
+      "source": "ZDF heute",
+      "title_original": "SpaceX gelingt Schritt zu mehrfach einsetzbaren Raumschiffen",
+      "summary_original": "Dem US-Raumfahrtkonzern SpaceX von Elon Musk ist ein entscheidender Schritt hin zu mehrfach einsetzbaren Raumschiffen geglückt. Musk sprach von einem \"Durchbruch\" in der Raumfahrt.",
+      "url": "https://www.zdfheute.de/video/panorama-space-x-mond-mars-100.html",
+      "published": "2026-12-23T07:41:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -96,9 +105,18 @@
     {
       "source": "ZDF heute",
       "title_original": "Die AfD \"hätte dann ein verfassungsrechtliches Gütesiegel\"",
-      "summary_original": "Ein gescheitertes Verbotsverfahren könnte die AfD stärken. Politikwissenschaftler Oliver Lembcke warnt vor den Risiken und hält die politische Auseinandersetzung für entscheidend.",
+      "summary_original": "Ein gescheitertes Verbotsverfahren könnte die AfD stärken, warnt Politikwissenschaftler Oliver Lembcke. Er hält die politische Auseinandersetzung für entscheidend.",
       "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-merz-politikwissenschaftler-100.html",
       "published": "2026-12-23T05:59:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Fulminante Aufholjagd: Aicher schrammt am Podium vorbei",
+      "summary_original": "Beim Nachtslalom in Courchevel kämpfte sich Emma Aicher von Platz elf im ersten Durchgang zurück in die Weltspitze. Lena Dürr wurde Vierte. Die Wintersport-News.",
+      "url": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-120.html",
+      "published": "2026-12-23T05:54:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -113,37 +131,19 @@
     },
     {
       "source": "ZDF heute",
+      "title_original": "Vereitelter Anschlag in Südbaden: Spur nach Russland?",
+      "summary_original": "Zwei Männer aus Lettland sollen einen Anschlag auf ein Unternehmen in Baden vorbereitet haben. Die Verdächtigen sitzen in U-Haft. Die Ermittler suchen nach Auftraggebern.",
+      "url": "https://www.zdfheute.de/politik/deutschland/cat-anschlag-ballrechten-dottingen-100.html",
+      "published": "2026-12-23T05:14:43+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
       "title_original": "Silvester: Berliner Feuerwehr klärt auf",
       "summary_original": "Die Berliner Feuerwehr sucht vor Silvester das Gespräch mit Jugendlichen. In Schulen geht es darum, über Verständnis und Respekt zu sprechen.",
       "url": "https://www.zdfheute.de/video/feuerwehr-aufklaerung-silvesterfeuerwerk-video-100.html",
       "published": "2026-12-23T05:01:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Tod von Maradona: Lange Haftstrafen für Ärzte",
-      "summary_original": "Schwere Fehler bei der Behandlung von Diego Maradona: Ein Gericht in Argentinien hat sechs Mitglieder seines medizinischen Teams verurteilt.",
-      "url": "https://www.zdfheute.de/panorama/maradona-fussballer-tod-urteil-prozess-100.html",
-      "published": "2026-12-23T04:57:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Streit um russische Sportler: Mehrere Fecht-Weltcups verlegt",
-      "summary_original": "Aus Heidenheim wird Rio de Janeiro: Der Fechtweltverband verlegt fünf Weltcups aus der EU. Hintergrund sind Sanktionen und der Streit um die Teilnahme russischer Sportler.",
-      "url": "https://www.zdfheute.de/sport/sport-fechten-weltcups-verlegt-russland-sanktionen-100.html",
-      "published": "2026-12-23T04:00:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Kretschmer über AfD: \"Natürlich muss man zusammenarbeiten\"",
-      "summary_original": "Michael Kretschmer führt in Sachsen eine Minderheitsregierung an. Er spricht über deren Herausforderungen und warum er mit Ulrich Siegmund von der AfD zusammenarbeiten wird.",
-      "url": "https://www.zdfheute.de/politik/deutschland/afd-cdu-michael-kretschmer-ulrich-siegmund-sachsen-anhalt-zusammenarbeit-100.html",
-      "published": "2026-12-23T03:52:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -221,6 +221,42 @@
     },
     {
       "source": "n-tv",
+      "title_original": "Stromausfälle nach Luftangriffen: Russische Raketen bringen Kiew Feuer und Finsternis",
+      "summary_original": "Kurz vor der vereinbarten Weihnachtswaffenruhe nimmt Russland Kiew unter heftigen Beschuss. In mehreren Stadtteilen sind Strom und Wasser ausgefallen, neben Infrastruktureinrichtungen werden auch Wohnblöcke getroffen. Die Luftwaffe warnt: Moskau könnte auch noch Marschflugkörper abfeuern.",
+      "url": "https://www.n-tv.de/politik/Russische-Raketen-bringen-Kiew-Feuer-und-Finsternis-id31673693.html",
+      "published": "2026-12-23T08:10:10+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Verluste bei Chip-Herstellern: KI-Sorgen trüben Stimmung ab der Wall Street",
+      "summary_original": "Nvidia beschäftigt den US-Kongress weiterhin. Chip-Exporte sollen deutlich strenger reguliert werden. An der Wall Street weckt das erneute Zweifel, was das Thema Künstliche Intelligenz angeht. Vor allem Tech-Werte geraten unter Druck.",
+      "url": "https://www.n-tv.de/wirtschaft/KI-Sorgen-trueben-Stimmung-ab-der-Wall-Street-id31673660.html",
+      "published": "2026-12-23T07:20:07+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Barney und Anderson in Runde 3: Altmeister dreht bei Darts-WM gewaltig auf - und freut sich auf Disneyland",
+      "summary_original": "Raymond van Barneveld setzt sich bei der WM völlig überraschend gegen Dirk van Duijvenbode durch. Beim 3-1-Erfolg gegen seinen niederländischen Landsmann sorgt der ehemalige Weltmeister für eines der größten Highlights der WM.",
+      "url": "https://www.n-tv.de/sport/Altmeister-dreht-bei-Darts-WM-gewaltig-auf-und-freut-sich-auf-Disneyland-id31673658.html",
+      "published": "2026-12-23T07:15:18+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Bauer sucht Frau\" - Finale: Riesen-Zoff um Gentleman-Farmer Tobias",
+      "summary_original": "Tränen der Rührung, eine überraschende Verlobung und ein handfester Eklat: Beim großen Wiedersehen von \"Bauer sucht Frau\" kochen die Emotionen noch einmal so richtig hoch.",
+      "url": "https://www.n-tv.de/leute/tv/Bauer-sucht-Frau-Finale-id31671923.html",
+      "published": "2026-12-23T06:22:06+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
       "title_original": "Greifarme fangen Raketenstufen: SpaceX gelingt beim 16. Starship-Testflug Meilenstein",
       "summary_original": "Raumfahrtunternehmen SpaceX feiert einen spektakulären Erfolg. Erstmals landen Booster und obere Stufe einer Starship-Rakete wieder sicher am Startturm. Elon Musk spricht von einem \"Durchbruch\".",
       "url": "https://www.n-tv.de/wissen/SpaceX-gelingt-beim-16-Starship-Testflug-Meilenstein-id31673582.html",
@@ -256,45 +292,63 @@
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Linken Demonstranten angefahren: Bericht: AfD-Justizminister stellt verurteilten Gewalttäter als Büroleiter ein",
-      "summary_original": "Die Personalpolitik von Deutschlands erstem AfD-Ministerpräsidenten und seiner Landesregierung in Sachsen-Anhalt steht unter besonderer Beobachtung. Nach weiteren Enthüllungen über Staatskanzleichef Nothdurft rückt nun der Justizminister mit einer brisanten Personalie in den Fokus.",
-      "url": "https://www.n-tv.de/politik/Bericht-AfD-Justizminister-stellt-verurteilten-Gewalttaeter-als-Bueroleiter-ein-id31673552.html",
-      "published": "2026-12-23T05:35:03+09:00",
+      "source": "WELT",
+      "title_original": "Kein TikTok, kein Instagram, kein Snapchat – Breiter Zuspruch für Social-Media-Verbot für Kinder",
+      "summary_original": "Einer Umfrage zufolge stimmen 81 Prozent der Deutschen einem Social-Media-Verbot für Kinder zu. Zwei Drittel fordern gar eine Beschränkung der Nutzung sozialer Medien bis zur Volljährigkeit.",
+      "url": "https://www.welt.de/politik/deutschland/article6b2b03705a25007e0a368495/smartphone-nutzung-kein-tiktok-kein-instagram-kein-snapchat-breiter-zuspruch-fuer-social-media-verbot-fuer-kinder.html",
+      "published": "2026-12-23T08:23:10+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Drei Verletzte in Thüringen: 17-Jähriger nach Amoktat in U-Haft - Rache als Motiv?",
-      "summary_original": "Der in Thüringen bei einer Amoktat überwältigte Jugendliche sitzt in U-Haft. Die Ermittler werfen ihm mehrfachen versuchten Mord vor. In den Fokus ist auch eine 14-Jährige gerückt. Möglicherweise spielt sie eine wichtige Rolle.",
-      "url": "https://www.n-tv.de/panorama/17-Jaehriger-nach-Amoktat-in-U-Haft-Rache-als-Motiv-id31673395.html",
-      "published": "2026-12-23T04:44:15+09:00",
+      "source": "WELT",
+      "title_original": "Jarrod Agen zu Donald Trumps neuem Kommunikationsdirektor ernannt",
+      "summary_original": "Donald Trump hat einen neuen Kommunikationsdirektor: Jarrod Agen, derzeit Leiter des Nationalen Energierats. Der Vorgänger verließ nach dem Wahldebakel bei den Midterms seinen Posten.",
+      "url": "https://www.welt.de/politik/ausland/article6b2aff76690a1123deaaa950/us-praesident-jarrod-agen-zu-donald-trumps-neuem-kommunikationsdirektor-ernannt.html",
+      "published": "2026-12-23T08:14:22+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Prominente servieren in Schürze: Frank Zander lädt 2.500 Berliner Obdachlose zum Weihnachtsessen ein",
-      "summary_original": "Zahlreiche Prominente wie Olympiasieger Matthias Steiner und \"GZSZ\"-Star Wolfgang Bahro unterstützen die traditionelle Benefiz-Weihnachtsfeier für Berliner Obdachlose und servieren Gänsebraten und Rotkohl. Die Veranstaltung wird seit 32 Jahren über Spenden finanziert.",
-      "url": "https://www.n-tv.de/leute/Frank-Zander-laedt-2-500-Berliner-Obdachlose-zum-Weihnachtsessen-ein-id31673434.html",
-      "published": "2026-12-23T04:03:14+09:00",
+      "source": "WELT",
+      "title_original": "Einschläge, Stromausfall, Dunkelheit vor Waffenruhe – Russland beschießt Kiew mit Raketen",
+      "summary_original": "Die ukrainische Hauptstadt wird von Russland mit ballistischen Raketen angegriffen – und das in der Nacht vor einer Waffenruhe. Wohnblöcke und Infrastruktur wie Strom- und Wasserversorgung wurden getroffen.",
+      "url": "https://www.welt.de/politik/ausland/article6b2affa1690a1123deaaa958/ukraine-krieg-einschlaege-stromausfall-dunkelheit-vor-waffenruhe-russland-beschiesst-kiew-mit-raketen.html",
+      "published": "2026-12-23T08:03:29+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Historische Immobilie: Trump will Zentrale des Roten Kreuzes ins Weiße Haus eingliedern",
-      "summary_original": "Der Ostflügel des Weißen Hauses biete zu wenig Platz, beklagt Donald Trump. Deshalb plant der US-Präsident nun, seinen Amtssitz vergrößern zu lassen. Für die Erweiterung hat er eine Top-Immobilie in der Nachbarschaft im Blick.",
-      "url": "https://www.n-tv.de/politik/Trump-will-Zentrale-des-Roten-Kreuzes-ins-Weisse-Haus-eingliedern-id31673340.html",
-      "published": "2026-12-23T03:25:52+09:00",
+      "source": "WELT",
+      "title_original": "Fehde mit Journalisten – Nach dem Sieg schwänzt Gary Anderson die Pressekonferenz",
+      "summary_original": "Gary Anderson reicht etwas mehr als eine Viertelstunde, um im Duell der Ex-Weltmeister gegen Michael Smith zu gewinnen. Im Anschluss fügt er dem Dauerclinch mit den Journalisten ein neues Kapitel hinzu.",
+      "url": "https://www.welt.de/sport/darts/article6b2af3535a25007e0a36843c/darts-wm-fehde-mit-journalisten-gary-anderson-schwaenzt-pressekonferenz.html",
+      "published": "2026-12-23T07:45:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "Wenig chancenlos gegen Bunting – Die Highlights der ersten Session an Tag zwölf",
+      "summary_original": "Nächstes deutsches Aus im Ally Pally. Lukas Wenig ist in der zweiten Runde der Darts-WM in London chancenlos gegen Publikumsliebling Stephen Bunting. Die Highlights der ersten Session an Tag zwölf im Video.",
+      "url": "https://www.welt.de/sport/darts/video6b2ae748690a1123deaaa892/darts-wm-wenig-chancenlos-gegen-bunting-die-highlights-der-ersten-session-an-tag-zwoelf.html",
+      "published": "2026-12-23T06:39:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Frohe Weihnachten, Curtis!“ – New Yorks Gouverneurin begnadigt Rapper 50 Cent",
+      "summary_original": "New Yorks Gouverneurin Kathy Hochul begnadigt Rapper 50 Cent für zwei Drogenvergehen aus den Neunzigern. Die alten Urteile erschwerten ihm lange Zeit die Arbeit und das Reisen.",
+      "url": "https://www.welt.de/kultur/article6b2ae31864008df9f06998ed/nach-drogenvergehen-frohe-weihnachten-curtis-new-yorks-gouverneurin-begnadigt-rapper-50-cent.html",
+      "published": "2026-12-23T06:27:24+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "WELT",
       "title_original": "Im Alter von 59 Jahren zeigt die Darts-Legende einen Auftritt wie in guten alten Zeiten",
-      "summary_original": "Raymond van Barneveld zeigt bei der Darts-WM noch einmal, was in ihm steckt. Er liefert einen magischen Satz. Auf der Bühne bricht ihm danach die Stimme. Er spricht an, dass es seine letzte WM sein könnte.",
+      "summary_original": "Raymond van Barneveld zeigt bei der Darts-WM noch einmal, was in ihm steckt. Er liefert einen magischen Satz. Nach dem Spiel rechnet van Barneveld mit seinem alten Management ab.",
       "url": "https://www.welt.de/sport/darts/article6b2ae0a65a25007e0a368379/darts-wm-mit-59-jahren-zeigt-raymond-van-barneveld-einen-auftritt-wie-in-guten-alten-zeiten.html",
       "published": "2026-12-23T06:05:05+09:00",
       "via": "rss",
@@ -310,74 +364,11 @@
       "state_media": false
     },
     {
-      "source": "WELT",
-      "title_original": "Musk beendet die Ära der Wegwerfraketen – revolutionärer „Doppel-Catch“ erstmals geglückt",
-      "summary_original": "Dem US-Raumfahrtunternehmen SpaceX ist es erstmals gelungen, beide Stufen seiner Starship-Rakete nach einem Flug wieder aufzufangen. Mit diesem „Doppel-Catch“ wird ein Lebenstraum des Multimilliardärs Musk Wirklichkeit.",
-      "url": "https://www.welt.de/wirtschaft/article6b2ad4f95a25007e0a3682eb/spacex-musk-beendet-die-aera-der-wegwerfraketen-revolutionaerer-doppel-catch-erstmals-geglueckt.html",
-      "published": "2026-12-23T05:33:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Hubertus Heil verschweigt den Preis des Stillstands",
-      "summary_original": "Kaum als SPD-Vorsitzender designiert, stellt Hubertus Heil schon die nächste Wirtschaftsreform infrage. Der Sozialdemokrat dürfte wissen, was das für jene bedeutet, die von ihrer Arbeit leben.",
-      "url": "https://www.welt.de/debatte/plus6b2aa1d325b94238ad838eca/reform-des-arbeitsrechts-hubertus-heil-verschweigt-den-preis-des-stillstands.html",
-      "published": "2026-12-23T05:13:26+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Deal mit Putin, sonst kein Schutz für die Ukraine – Trumps brutales Ultimatum an Europa",
-      "summary_original": "Der US-Sondergesandte Kushner knüpft Sicherheitsgarantien für Kiew nach dem Krieg an eine Bedingung: Europa und Russland müssten sich zunächst auf eine neue Sicherheitsordnung einigen. In Europas Hauptstädten regt sich Widerstand.",
-      "url": "https://www.welt.de/politik/ausland/plus6b2a2a60369371d2290f15cb/neue-sicherheitsordnung-deal-mit-putin-sonst-kein-schutz-fuer-die-ukraine-trumps-brutales-ultimatum-an-europa.html",
-      "published": "2026-12-23T04:32:33+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Amoktat an Thüringer Schule – 17-Jähriger filmte offenbar Vorbereitungen auf der Toilette",
-      "summary_original": "Der 17-jährige Tatverdächtige der Gewalttat von Mühlhausen sitzt in U-Haft. Nach bisherigen Erkenntnissen soll er die „Amoktat“ auf der Schultoilette vorbereitet und gefilmt haben. Auch von Mobbing im Vorfeld ist die Rede.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2ac8746ebbbb00ce2a32f5/muehlhausen-amoktat-an-schule-17-jaehriger-filmte-offenbar-vorbereitungen-auf-der-toilette.html",
-      "published": "2026-12-23T04:32:18+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "„Mein Eindruck ist, dass Jesus sehr wohl zu Ulrich Siegmund gegangen wäre“",
-      "summary_original": "Nach der Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten wollen die Sternsinger die Staatskanzlei in Magdeburg im Januar nicht wie üblich besuchen. „Das ist ein großer Fehler von der katholischen Kirche“, so Journalist und Katholik Karl-Victor Wachs.",
-      "url": "https://www.welt.de/politik/deutschland/video6b2ab8385d22e006c25df636/sternsinger-meiden-staatskanzlei-mein-eindruck-ist-dass-jesus-sehr-wohl-zu-ulrich-siegmund-gegangen-waere.html",
-      "published": "2026-12-23T03:09:29+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Sachsen-Anhalts Justizminister Brämer holt verurteilten Gewalttäter als Büroleiter ins Ministerium",
-      "summary_original": "Der neue Büroleiter von Sachsen-Anhalts Justizminister Bennet Brämer wurde wegen gefährlicher Körperverletzung verurteilt. 2019 fuhr er einen Gegendemonstranten an einer Ampel an.",
-      "url": "https://www.welt.de/politik/deutschland/article6b2ab6e425b94238ad8390af/afd-minderheitsregierung-sachsen-anhalts-justizminister-braemer-holt-verurteilten-gewalttaeter-als-bueroleiter-ins-ministerium.html",
-      "published": "2026-12-23T03:07:03+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
       "source": "Handelsblatt",
       "title_original": "SpaceX: Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
       "summary_original": "Das Auffangen der Raketenteile ist ein zentraler Bestandteil von SpaceXs Bestrebungen, Raketen wiederzuverwenden. Elon Musks Raumfahrtunternehmen will mit der Rakete den Mars erreichen.",
       "url": "https://www.handelsblatt.com/technik/spacex-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen/100279833.html",
       "published": "2026-12-23T05:48:09+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Handelsblatt",
-      "title_original": "Dow, S&P 500, Nasdaq: US-Börsen im Minus – S&P stuft Nvidia wegen Governance-Risiken herab",
-      "summary_original": "Investoren wägen ab, ob sich die jüngste Erholung bei Technologieaktien weiter festigen kann. Der Weg zu einer Jahresendrally scheint vorerst beendet zu sein.",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-minus-sp-stuft-nvidia-wegen-governance-risiken-herab/100279719.html",
-      "published": "2026-12-23T04:05:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -436,6 +427,51 @@
       "state_media": false
     },
     {
+      "source": "Handelsblatt",
+      "title_original": "Agrar: Baywa-Gläubiger geben grünes Licht für Sanierung",
+      "summary_original": "Die Baywa kommt bei der Sanierung voran: Fast alle Gläubiger stimmen dem Rettungspaket zu. Dafür verzichten sie auf rund 1,5 Milliarden Euro.",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/agrar-baywa-glaeubiger-geben-gruenes-licht-fuer-sanierung/100279811.html",
+      "published": "2026-12-23T01:36:50+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
+      "summary_original": "Elon Musk will den Mars erschließen. Jetzt absolvierte die Rakete Starship erneut einen Testflug – und zum ersten Mal konnten sowohl die Rakete als auch der Booster wieder aufgefangen werden.",
+      "url": "https://www.spiegel.de/wissenschaft/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-a-cbad80d1-67a8-43d1-aa28-b5b8f7564bc9#ref=rss",
+      "published": "2026-12-23T08:34:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Explosionskatastrophe in Serbien: Laut »New York Times« könnten russische Drohnen Detonation in Munitionsfabrik ausgelöst haben",
+      "summary_original": "Unter Berufung auf Sicherheitskreise berichtet die »New York Times«, dass Drohen die Explosionskatastrophe in einer serbischen Sprengstofffabrik ausgelöst haben könnten. Dahinter soll ein russischer Geheimdienst stecken.",
+      "url": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e#ref=rss",
+      "published": "2026-12-23T07:11:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "50 Cent: New York begnadigt Rapper für Drogendelikte von 1994",
+      "summary_original": "»Merry Christmas, Curtis!«: Als Jugendlicher wurde US-Rapper »50 Cent« wegen Drogendelikten verurteilt. Die Vorstrafen machten ihm jahrzehntelang zu schaffen. Kurz vor Weihnachten zeigte sich New Yorks Gouverneurin nun milde.",
+      "url": "https://www.spiegel.de/panorama/leute/50-cent-new-york-begnadigt-rapper-fuer-drogendelikte-von-1994-a-08ebbf29-9226-4f95-807a-381a2d916b79#ref=rss",
+      "published": "2026-12-23T06:53:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
+      "title_original": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
+      "summary_original": "Die AfD stellt Laurens Nothdurfts Zeit bei der rechtsextremen Jugendorganisation HDJ gern als »Jugendsünde« dar. Laut einem Zeitungsbericht war der Staatskanzleichef jedoch noch bis vor Kurzem Jugendschutzbeauftragter eines rechtsextremen Verlags.",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce#ref=rss",
+      "published": "2026-12-23T06:19:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
       "source": "Der Spiegel",
       "title_original": "Schweiz: Masern – mehr als 70 Menschen in Quarantäne",
       "summary_original": "In der Schweiz hat sich eine an Masern erkrankte Person in drei Krankenhäusern aufgehalten. Seither suchen die Behörden potenzielle Kontaktpersonen. In mehreren Kantonen müssen nun Menschen in Isolation.",
@@ -464,15 +500,6 @@
     },
     {
       "source": "Der Spiegel",
-      "title_original": "Ukraine: Weihnachtsbaum unter Drohnennetz gegen Angriffe aus Russland",
-      "summary_original": "Anfang Dezember schlägt eine Drohne neben einem Weihnachtsbaum in Saporischschja ein und verletzt fünf Menschen. Jetzt soll ein Netz Besucher schützen. Alle hoffen über die Feiertage auf einen Moment der Ruhe.",
-      "url": "https://www.spiegel.de/ausland/ukraine-weihnachtsbaum-unter-drohnennetz-gegen-angriffe-aus-russland-a-26cb6689-2758-4d95-acfa-9affe1c962cf#ref=rss",
-      "published": "2026-12-23T04:25:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Der Spiegel",
       "title_original": "Österreich: Obdachlosenasyl in Wien - Für viele Arme ist die »Gruft« die letzte Rettung",
       "summary_original": "Wenn in Wien klirrende Kälte herrscht, finden Obdachlose unter der Kirche Mariahilf einen warmen Schlafplatz. Es gibt Essen, Duschen, Kleidung. Für viele Arme ist die »Gruft« die letzte Rettung.",
       "url": "https://www.spiegel.de/ausland/oesterreich-obdachlosenasyl-in-wien-fuer-viele-arme-ist-die-gruft-die-letzte-rettung-a-53a41750-0a39-463d-aac2-2941ca3f9108#ref=rss",
@@ -481,29 +508,29 @@
       "state_media": false
     },
     {
-      "source": "Der Spiegel",
-      "title_original": "Ukraine-Krieg: Wolodymyr Selenskyj meldet Volltreffer mit heimisch produzierter Rakete FP-7",
-      "summary_original": "Die Ukraine will erstmals erfolgreich eine selbst entwickelte ballistische Rakete eingesetzt haben, gegen eine russische Stellung im Süden des Landes. Ein Experte hält die Erfolgsmeldung für bedeutsam.",
-      "url": "https://www.spiegel.de/wissenschaft/technik/ukraine-krieg-wolodymyr-selenskyj-meldet-volltreffer-mit-heimisch-produzierter-rakete-fp-7-a-e40f19e3-9199-471f-860e-eeab569fb175#ref=rss",
-      "published": "2026-12-23T04:24:00+09:00",
+      "source": "FAZ",
+      "title_original": "Liveblog Ukrainekrieg: Vor Waffenruhe: Russische Armee greift Kiew mit ballistischen Raketen an",
+      "summary_original": "Weite Teile von Kiew ohne Strom +++ Russland schickt Merz angebliche Belege für „Neonazismus“ in der Ukraine +++ Selenskyj ernennt neue Botschafter in den USA und Großbritannien +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-armee-greift-kiew-mit-ballistischen-raketen-an-faz-110683325.html",
+      "published": "2026-12-23T07:11:59+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "Der Spiegel",
-      "title_original": "Ina Scharrenbach in NRW: Wer kontrolliert die Ministerin von Hendrik Wüst?",
-      "summary_original": "Die Vorwürfe gegen Heimatministerin Scharrenbach beschäftigen in NRW einen Untersuchungsausschuss. Nun mussten sich Ministerpräsident Wüst und sein Staatskanzleichef heikle Fragen gefallen lassen.",
-      "url": "https://www.spiegel.de/politik/deutschland/ina-scharrenbach-in-nrw-wer-kontrolliert-die-ministerin-von-hendrik-wuest-a-13c283a3-30e9-42e0-a641-5819ba2af70c#ref=rss",
-      "published": "2026-12-23T03:16:00+09:00",
+      "source": "FAZ",
+      "title_original": "Ski alpin: Emma Aicher stürmt in Courchevel noch auf Platz vier",
+      "summary_original": "Mit einer starken Aufholjagd im zweiten Durchgang fährt Aicher beim Nacht-Slalom auf den vierten Platz. Lena Dürr fällt im Finale zurück, erreicht als Achte aber ihr bestes Saisonergebnis.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/emma-aicher-stuermt-in-courchevel-noch-auf-platz-vier-201800566.html",
+      "published": "2026-12-23T06:20:16+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "Der Spiegel",
-      "title_original": "Geneviève Bujold ist tot: Die Frau, die nach zwei Tagen das Raumschiff verließ",
-      "summary_original": "Sie überstand Richard Burton und Elizabeth Taylor, würdigte Hitchcock – doch bei »Star Trek: Raumschiff Voyager« gab sie auf. Jetzt ist die Schauspielerin Geneviève Bujold mit 84 Jahren gestorben.",
-      "url": "https://www.spiegel.de/kultur/genevieve-bujold-ist-tot-die-frau-die-nach-zwei-tagen-das-raumschiff-verliess-a-b984d997-bab9-4c5f-9810-f2d46ab6fc3b#ref=rss",
-      "published": "2026-12-23T03:10:00+09:00",
+      "source": "FAZ",
+      "title_original": "Nach Testflug: SpaceX fängt erstmals beide Stufen der Starship-Rakete ein",
+      "summary_original": "SpaceX hat bei einem Testflug erstmals beide Stufen der Starship-Rakete wieder eingefangen. Elon Musk spricht von einem „Durchbruch“.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html",
+      "published": "2026-12-23T06:16:09+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -553,38 +580,11 @@
       "state_media": false
     },
     {
-      "source": "FAZ",
-      "title_original": "Argentinien: Lange Haftstrafen für drei Hauptangeklagte im Maradona-Prozess",
-      "summary_original": "Ein Gericht nahe Buenos Aires sprach sechs Angeklagte schuldig, durch ihr Verhalten zum Tod des Fußball-Idols beigetragen zu haben. Sie hatten auf Freispruch plädiert.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/lange-haftstrafen-fuer-drei-hauptangeklagte-im-maradona-prozess-201800135.html",
-      "published": "2026-12-23T03:54:36+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "FAZ",
-      "title_original": "F.A.Z.-Leser helfen: Wer liest, dem gehört die Welt",
-      "summary_original": "Lesekompetenz ist die Grundlage für gute Bildung – und damit für ein gutes Leben. Der Frankfurter Verein Probono stattet deshalb Schulen im ostafrikanischen Tansania mit Bibliotheken aus.",
-      "url": "https://www.faz.net/aktuell/rhein-main/f-a-z-leser-helfen-1/probono-aus-frankfurt-baut-schulbibliotheken-in-tansania-201742161.html",
-      "published": "2026-12-23T03:53:40+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "FAZ",
-      "title_original": "„Trump Accounts“: Musk spendet Aktien für Trump-Konten",
-      "summary_original": "Der reichste Mensch der Welt macht ein Versprechen wahr und verschenkt Aktien an amerikanische Kinder. Davon kann er sich einige Vorteile erhoffen.",
-      "url": "https://www.faz.net/aktuell/finanzen/elon-musk-verschenkt-spacex-aktien-an-amerikanische-kinder-201799451.html",
-      "published": "2026-12-23T03:44:56+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
       "source": "Süddeutsche Zeitung",
-      "title_original": "USA: Medien: US-Militärübungen am Stützpunkt Guantánamo auf Kuba",
-      "summary_original": "Seit Tagen gibt es Gerüchte, dass das US-Militär in der Nähe Kubas Truppen aufstocken könnte. Medien berichten jetzt von Übungen rund um Guantánamo Bay.",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-guantanamo-kuba-trump-li.3593852",
-      "published": "2026-12-23T04:27:15+09:00",
+      "title_original": "USA: Trump will Gelände des Weißen Hauses erweitern",
+      "summary_original": "Er wolle den historischen Hauptsitz des Rotes Kreuzes in das Gelände des White House eingliedern, schreibt Trump auf Truth Social. Medien berichten von Übungen des US-Militärs rund um Guantánamo Bay auf Kuba.",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-rotes-kreuz-weisses-haus-guantanamo-kuba-trump-li.3593852",
+      "published": "2026-12-23T06:36:20+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -653,10 +653,19 @@
     },
     {
       "source": "Die Zeit",
-      "title_original": "Unfälle: Frontalzusammenstoß in Trier - zwei Verletzte",
+      "title_original": "Unfall in Bad Reichenhall: E-Roller-Fahrer nach Frontalcrash schwer verletzt",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/22/frontalzusammenstoss-in-trier-zwei-verletzte",
-      "published": "2026-12-23T06:01:59+09:00",
+      "url": "https://www.zeit.de/news/2026-12/23/e-roller-fahrer-nach-frontalcrash-schwer-verletzt",
+      "published": "2026-12-23T08:47:46+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Washington: Trump will Gebäude bei Weißem Haus für Büros kaufen",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/23/trump-will-gebaeude-bei-weissem-haus-fuer-bueros-kaufen",
+      "published": "2026-12-23T08:38:02+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -665,61 +674,52 @@
       "title_original": "Raumfahrt: SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
       "summary_original": "Mit dem Einfangen beider Stufen einer Starship-Rakete verzeichnet SpaceX einen Meilenstein. Die Rakete landete planmäßig am Weltraumstützpunkt in Texas.",
       "url": "https://www.zeit.de/wissenschaft/2026-12/spacex-starship-rakete-elon-musk-testflug-texas",
-      "published": "2026-12-23T05:52:21+09:00",
+      "published": "2026-12-23T08:26:05+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Handball-Bundesliga: Füchse Berlin verlieren Verfolgerduell gegen Gummersbach",
+      "title_original": "Serbien: Belgrads Bürgermeister nach Korruptionsvorwürfen festgenommen",
+      "summary_original": "Aleksandar Šapić soll den Behörden Vermögen verheimlicht haben. Erst vor zwei Tagen war Ex-Ministerpräsident Miloš Vučević unter Korruptionsverdacht festgenommen worden.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/aleksandar-sapic-buergermeister-belgrad-festnahme-vermoegensangabe",
+      "published": "2026-12-23T08:12:55+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Raumfahrt: Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/22/fuechse-berlin-verlieren-verfolgerduell-gegen-gummersbach",
-      "published": "2026-12-23T05:46:44+09:00",
+      "url": "https://www.zeit.de/news/2026-12/22/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen",
+      "published": "2026-12-23T08:10:04+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Krieg gegen die Ukraine: Selenskyj kündigt Austausch weiterer 700 Kriegsgefangener an",
-      "summary_original": "Nach einem Telefonat mit Donald Trump hat Wolodymyr Selenskyj zwei gute Nachrichten. Der IWF billigt weitere Milliardenhilfen für die Ukraine. Das Liveblog",
-      "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "2026-12-23T05:46:28+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Unwetter: Schlammlawine in Peru: Mindestens 23 Tote",
+      "title_original": "Fleischloses Festtagsmenü: Schweitzer feiert Weihnachten mit veganem Braten",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/22/schlammlawine-in-peru-mindestens-23-tote",
-      "published": "2026-12-23T05:45:24+09:00",
+      "url": "https://www.zeit.de/news/2026-12/23/schweitzer-feiert-weihnachten-mit-veganem-braten",
+      "published": "2026-12-23T08:01:04+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Handball-Bundesliga: Kiels Handballer feiern klaren Heimsieg zum Jahresausklang",
+      "title_original": "Kalenderblatt: Was geschah am 23. Dezember?",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/22/kiels-handballer-feiern-klaren-heimsieg-zum-jahresausklang",
-      "published": "2026-12-23T05:42:24+09:00",
+      "url": "https://www.zeit.de/news/2026-12/22/was-geschah-am-23-dezember",
+      "published": "2026-12-23T07:55:04+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Basketball-Eurocup: Starke Seawolves verpassen Überraschung",
+      "title_original": "Erstes Kennenlernen in Florida: Treffen zwischen Trump und Eisenkot hat begonnen",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/22/starke-seawolves-verpassen-ueberraschung",
-      "published": "2026-12-23T05:37:47+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Gewaltverbrechen: Rachemotiv? 17-Jähriger in U-Haft nach Amoktat an Schule",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/22/rachemotiv-17-jaehriger-in-u-haft-nach-amoktat-an-schule",
-      "published": "2026-12-23T05:27:49+09:00",
+      "url": "https://www.zeit.de/news/2026-12/22/treffen-zwischen-trump-und-eisenkot-hat-begonnen",
+      "published": "2026-12-23T07:29:17+09:00",
       "via": "rss",
       "state_media": false
     }
