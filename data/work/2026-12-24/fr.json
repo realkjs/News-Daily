@@ -1,0 +1,862 @@
+{
+  "team": "fr",
+  "headlines": [
+    {
+      "source": "France 24",
+      "title_original": "L'Assemblée générale de l'ONU nomme Catherine Pollard secrétaire générale par intérim",
+      "title_ko": "유엔 총회, 캐서린 폴라드를 사무총장 권한대행으로 임명",
+      "summary_ko": "유엔 총회가 수요일 가이아나 외교관 캐서린 폴라드를 사무총장 권한대행으로 임명해, 상임 사무총장을 정하지 못한 안전보장이사회의 선택을 확정했다. 폴라드는 2027년 1월 1일부터 2월 28일까지 퇴임하는 안토니우 구테흐스의 뒤를 잇는다.",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+      "published": "2026-12-24T06:09:35+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "un-interim-secretary-general",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "TCHAD : la protection des enfants reste un défi majeur",
+      "title_ko": "차드: 아동 보호는 여전히 큰 과제",
+      "summary_ko": "차드에서 폭력 피해 아동 다수가 정의를 구제받지 못하고 있으며, 국제여성변호사네트워크가 4개 도시 조사 후 당국에 경고했다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
+      "published": "2026-12-24T04:03:36+09:00",
+      "tags": [],
+      "event": "chad-child-protection",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Malawi : les mines artisanales, nouvel espoir de l'économie",
+      "title_ko": "말라위: 소규모 수공업 광산, 경제의 새 희망",
+      "summary_ko": "말라위에서 수천 명이 농사를 떠나 수공업 금광으로 몰리고 있으며, 외화가 부족한 정부는 이를 잠재적 수입원으로 보고 있다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-les-mines-artisanales-nouvel-espoir-de-l-%C3%A9conomie",
+      "published": "2026-12-24T03:23:27+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "malawi-artisanal-gold-mining",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "RD Congo : des centaines de personnes exposées à la radioactivité des mines",
+      "title_ko": "콩고민주공화국: 광산 방사능에 노출된 주민 수백 명",
+      "summary_ko": "RFI 등이 참여한 국제 탐사 보도에 따르면 콩고민주공화국 일부 광산 인근 주민 수백 명이 자신도 모르게 우라늄 방사능에 노출됐을 수 있다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-rd-congo-des-centaines-de-personnes-expos%C3%A9es-%C3%A0-la-radioactivit%C3%A9-des-mines",
+      "published": "2026-12-24T02:39:55+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "drc-uranium-mine-radioactivity",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Aux États-Unis, la météo perturbe les transports la veille des fêtes de Noël",
+      "title_ko": "미국, 크리스마스 전날 기상 악화로 교통 차질",
+      "summary_ko": "미국에서 연말 귀성객들이 수요일 강한 겨울 폭풍에 대비했으며, 항공편 지연·결항과 도로 위험이 예상되고 남부에는 폭우로 인한 침수 우려가 있다.",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-aux-%C3%A9tats-unis-la-m%C3%A9t%C3%A9o-perturbe-les-transports-la-veille-des-f%C3%AAtes-de-no%C3%ABl",
+      "published": "2026-12-24T02:31:53+09:00",
+      "tags": [],
+      "event": "us-christmas-winter-storm",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "En Inde, les mineurs paient le prix fort de l'essor du charbon",
+      "title_ko": "인도, 석탄 붐의 대가를 치르는 광부들",
+      "summary_ko": "인도 치나쿠리 탄광 폭발로 최소 42명의 광부가 숨졌다. 광업이 확대되면서 취약한 노동자들이 학대와 위험한 근로 조건에 노출되고 있다.",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261223-inde-mineurs-paient-prix-fort-essor-charbon-chinakuri-catastrophe-explosion-travail",
+      "published": "2026-12-24T02:22:32+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "india-chinakuri-coal-mine-explosion",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Espagne : la conservatrice Alvarez de Toledo élue présidente du Congrès",
+      "title_ko": "스페인: 보수 성향 알바레스 데 톨레도, 하원의장 선출",
+      "summary_ko": "국민당(PP)의 카예타나 알바레스 데 톨레도가 극우 정당 복스(Vox)의 지지로 수요일 스페인 하원의장에 선출됐다. 11월 말 총선에서 상대적 다수로 승리한 PP는 집권을 위해 복스의 지지가 필요하다.",
+      "url": "https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite",
+      "published": "2026-12-24T01:59:54+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "spain-congress-speaker-election",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Sénégal : Battling Siki, premier Africain champion du monde de boxe",
+      "title_ko": "세네갈: 배틀링 시키, 아프리카인 최초의 복싱 세계 챔피언",
+      "summary_ko": "생루이에서 배틀링 시키(본명 아마두 음바릭 팔)의 가족이 아프리카인 최초 복싱 세계 챔피언인 그를 기렸다. 그는 28세에 뉴욕에서 피살됐다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-battling-siki-premier-africain-champion-du-monde-de-boxe",
+      "published": "2026-12-24T01:59:19+09:00",
+      "tags": [],
+      "event": "battling-siki-tribute",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Le Français Paco Rassat remporte le slalom de Madonna di Campiglio, Clément Noël au pied du podium",
+      "title_ko": "프랑스의 파코 라사, 마돈나 디 캄필리오 회전 우승…클레망 노엘은 4위",
+      "summary_ko": "28세 사부아 출신 라사가 수요일 이탈리아에서 열린 월드컵 회전 다섯 번째 경기에서 1차 시기부터 압도하며 우승했다.",
+      "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio-clement-noel-au-pied-du-podium_8341931.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-24T05:58:47+09:00",
+      "tags": [],
+      "event": "paco-rassat-madonna-slalom-win",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve ce mercredi soir",
+      "title_ko": "우크라이나, 수요일 밤 휴전 개시 몇 시간 앞두고도 러시아 공습 계속",
+      "summary_ko": "휴전 발효를 두 시간도 남기지 않은 시점에도 푸틴이 대규모 폭격을 이어가고 있어 러시아와 우크라이나 간 성탄 휴전이 실제로 이뤄질지 의문이라고 전했다.",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-24T05:51:50+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-christmas-truce",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+      "title_ko": "가이아나 외교관 캐서린 폴라드, 유엔 사무총장 권한대행에 임명",
+      "summary_ko": "거부권을 가진 강대국들이 안토니우 구테흐스의 후임자에 합의하지 못하고 있다.",
+      "url": "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-24T05:50:53+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "un-interim-secretary-general",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France",
+      "title_ko": "가짜 향수 4만 6천 개 이상 압수: 세관, 일드프랑스 불법 공장 적발",
+      "summary_ko": "12월 1일 세관 수사관들이 센생드니 블랑메닐에서 위조 향수 불법 공장을 발견해 채워진 병 4만 6천여 개와 라벨 부착 대기 6만 개를 압수했다. 이 제품들은 건강상 위험이 있었다.",
+      "url": "https://www.franceinfo.fr/faits-divers/police/plus-de-46-000-faux-parfums-saisis-les-douanes-demantelent-une-usine-clandestine-en-ile-de-france_8342024.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-24T05:35:45+09:00",
+      "tags": [],
+      "event": "counterfeit-perfume-factory-seizure",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Mort de Clint Eastwood : retour sur la carrière d'une légende du cinéma",
+      "title_ko": "클린트 이스트우드 별세: 영화계 전설의 경력 돌아보기",
+      "summary_ko": "세르조 레오네의 서부극으로 알려진 이스트우드는 배우이자 감독으로 미국 영화에 족적을 남겼으며, 프랑스에서 훈장을 받고 두 편의 영화를 찍는 등 프랑스와 특별한 인연이 있었다.",
+      "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-retour-sur-la-carriere-d-une-legende-du-cinema_8342009.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-24T05:21:14+09:00",
+      "tags": [],
+      "event": "clint-eastwood-death",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Onze jours après la disparition de Luka près de Strasbourg, à la sortie d'une discothèque, où en est l'enquête ?",
+      "title_ko": "스트라스부르 인근 클럽에서 나온 뒤 실종된 루카, 11일째 수사 상황은?",
+      "summary_ko": "21세 알자스 청년 루카는 12월 11~12일 밤 독일 켈에서 마지막으로 목격된 뒤 연락이 끊겼다. 부친은 수사 착수가 늦었다며 프랑스·독일 경찰 간 공조 강화를 요구한다.",
+      "url": "https://www.franceinfo.fr/faits-divers/onze-jours-apres-la-disparition-de-luka-pres-de-strasbourg-a-la-sortie-d-une-discotheque-ou-en-est-l-enquete_8341235.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-24T05:17:46+09:00",
+      "tags": [],
+      "event": "luka-disappearance-strasbourg",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé",
+      "title_ko": "팡탱에서 남성이 전 연인의 생후 3개월 쌍둥이를 창밖으로 던져…위독",
+      "summary_ko": "주민들에게 붙잡혀 중상을 입은 남성은 병원에 입원했다.",
+      "url": "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-24T05:10:49+09:00",
+      "tags": [],
+      "event": "pantin-twins-defenestration",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Dans le Morbihan, l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi",
+      "title_ko": "모르비앙: 보호 조치된 여행자 공동체 아동, 목요일부터 이모 집에서 지내",
+      "summary_ko": "이 소년은 가족 내 신체 폭력 등을 고발한 뒤 보호 조치됐으며, 이는 여행자 공동체의 반발을 불렀다.",
+      "url": "https://www.franceinfo.fr/faits-divers/l-enfant-place-de-la-communaute-des-gens-du-voyage-sera-heberge-chez-sa-tante-a-partir-de-jeudi-dans-le-morbihan_8341982.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-24T05:01:36+09:00",
+      "tags": [],
+      "event": "morbihan-traveller-child-placement",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Élection présidentielle : les dates officielles du scrutin dévoilées",
+      "title_ko": "대선: 공식 선거 일정 발표",
+      "summary_ko": "대통령 선거의 공식 일정이 발표됐다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmx1NzYtVVc5NnRqSFFBMTFCOFd3QTg0TTJybFAxckNJZGJDWVlCbW1pVkZIUXB3UndOTVhfMWNhUEhlS0hKUV80ZldsTjdoMlJpT3dBMThiWVdNVHdOTndMa1UxZXRySk83M1BxdmlNODdMNWRxampGR2twQ09rZjlwbFMwWjVlc3pzeksyOXZJR3NtWV82TWtCLVNNdTVGbDJRZTZkeU5NSURja2FDZ2dIV3R6ak11SEE1VEtidVJKbEsweUdsVGllTQ?oc=5",
+      "published": "2026-12-24T05:40:07+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "france-2027-presidential-election-dates",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Disparition de Luka : sa famille cherche des réponses",
+      "title_ko": "루카 실종: 가족은 답을 찾고 있다",
+      "summary_ko": "실종된 루카의 가족이 답을 구하고 있다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ2JQQVR0cnlBSHc0NFotRXNUQWxjUXhwWUVQdDVkaEJWanhnLUVEZWszYWpBbkp4T3d5NUhrMXFRaHVHZ2FkU2h2WE9QRXAyQkFhM2NfSEpFYWpJdHo2cVlScWJzMjZoSy1hRUgxaWc1YmNkZmVnQTRhdDQzM1FxRTM1ZkJuZnpiS1F6RkVqT21Ecm52aExvdUpEVUJtc0U0dVlWZmdNOE1yc1BFYlpybnl5LXpoVTg5ZmYxZG45LVJtYW9mUGc?oc=5",
+      "published": "2026-12-24T05:15:07+09:00",
+      "tags": [],
+      "event": "luka-disappearance-strasbourg",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Se garer devient plus compliqué... et très cher !",
+      "title_ko": "주차는 더 어려워지고…더 비싸진다!",
+      "summary_ko": "주차가 더 어렵고 비싸지고 있다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUd1eFFOWUxtRmppZTdWV1N6ZlpIYW5Zdm1jeV9kenI1SXRvdHhnS0stVUlqMllMSEM1OXZxb3ZDdThoZW8tNm5Sb3N5SXRKcFU4M0wyRlZpdTZIYlNQQzdNZGVDcmYxb09LZEZnaUxBbWI4c09VUnFuNHh3ck55cjNZQTJZY0M3akFPSGZTc0dUZk1JM3RobDFLR3dWa21vdmNMaDZOdFdoNDJoTG1j?oc=5",
+      "published": "2026-12-24T05:05:12+09:00",
+      "tags": [],
+      "event": "parking-costs-rising",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Météo du 23 décembre 2026 : Prévisions météo à 21h02",
+      "title_ko": "(기사 아님) 2026년 12월 23일 일기예보: 21시 02분 예보",
+      "summary_ko": "2026년 12월 23일 21시 02분 일기예보 영상. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3NCUmNwTjNzaGUyNzJlQmg3cE1zcXZHYTF3VWhNRk1FRmxaNHJZQl9GLVB6TDItX0twai1jOHpqNjlBV19sa1hHblNfN1JwdExydGNIdlRlVUhNUTZaNFlJM3ZxZjNqM2NwWk95cTF6YXdwTkFNN210MWdhRTFuLV9HaC1jVTd1LXowX0ZUTkc1VmlpVVdPQWVNR2lTejUteDNaU1JOZ3VKdF9GRm1B?oc=5",
+      "published": "2026-12-24T05:04:50+09:00",
+      "tags": [],
+      "event": "tf1-weather-forecast-20261223",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "LCI Direct du mercredi 23 décembre 2026",
+      "title_ko": "(기사 아님) LCI 다이렉트, 2026년 12월 23일 수요일",
+      "summary_ko": "LCI 생방송 페이지. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1pxbmx1QnhGRWlBcFRUcGE3Mk5zLUxNMF9aTHAtbWdGb1YzbG5QeVZfbldwOTdEN0pIbVU3Y2huU0FnYUlBRUdGdnhLd0JmOHpsbUlyUjhUVFEtOW5xUE5Qd0NUYVlLYkx2Q3N5YVo5R0dnZ0EtMEZYVF9PN0F2WXEwNUZwcm41SEVkWUpjSE10NzZXZkpFVW5xVkZGWlk2?oc=5",
+      "published": "2026-12-24T05:04:00+09:00",
+      "tags": [],
+      "event": "lci-direct-20261223",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Conservateur mais progressiste : l'inclassable Clint Eastwood",
+      "title_ko": "보수적이지만 진보적인: 분류 불가의 클린트 이스트우드",
+      "summary_ko": "클린트 이스트우드를 보수적이면서도 진보적인 인물로 조명한다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVk9tOWhtOUFBdkx2M29CTUNhME4wYWxLMzlYRmxPOU5wUXpBQ1F5ZHczT2oydkVnVGFHcVYwVW5KNVFjNEdOcDZwMTgydTdHNHQ1RktyXzJnTmUzd1UxWHhHZV9uNF82TV9jLURuSXgySW9IYjhZdFdISG5QZ01oV2hHZkMxZzhPM0RSYzBfcnMzTXFNNXR0d29wOXUwN3oyOER5TDBONVZtUnBEdUJmU21fRllha2FmUDAzYkNWbw?oc=5",
+      "published": "2026-12-24T04:50:15+09:00",
+      "tags": [],
+      "event": "clint-eastwood-death",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Le JT de 20 heures de TF1 du mercredi 23 décembre 2026",
+      "title_ko": "(기사 아님) TF1 20시 뉴스, 2026년 12월 23일 수요일",
+      "summary_ko": "TF1 20시 뉴스 방송 페이지. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjhtOExXem5hek9vTXcxVmRHX0xCRFNTR3dvYnNmbE5VWm5ZQldmV055elNRRUJGUTNrVnF5ZVNDcUhhdXYzWjZxYzB5THdEamFvM3NpSGpEcWhSd251SnN3aEU1R29xVE50RGx6a1hjamlrTjVRUDZFbXlMMWI1SmgtSDM2RHlzd1pwaXpXZEp0YnFFZHNSZlBkanR0UUljR3NhRGRGNWVoT1A2REUxRmUxUV8?oc=5",
+      "published": "2026-12-24T04:49:16+09:00",
+      "tags": [],
+      "event": "tf1-jt-20h-20261223",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Clint Eastwood : pluie d'hommages pour une légende",
+      "title_ko": "클린트 이스트우드: 전설에 쏟아지는 추모",
+      "summary_ko": "클린트 이스트우드에 대한 추모가 이어지고 있다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeXVEZ2p0NXdMN00xYlJOX3BWeXBUNmdSdzY4WjQtZEFzcExJYm51WTlnU1RCcEtwV3cyQ0duMFZzeEo5S3pGTlJka3dUU084alI1RU8tZXpqUnFiLU9ubzJtTzNkaXo4Qk51c3NGRFpPVFdzcFFrNzBUbnozaDlfbnAySjhqRUNKTlNmVkFtUGtGd2NWZnlGR2dYeF80S1ZRRGpOR2JIZzJ6b0p3bUtkOQ?oc=5",
+      "published": "2026-12-24T04:45:15+09:00",
+      "tags": [],
+      "event": "clint-eastwood-death",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+      "title_ko": "가이아나 외교관 캐서린 폴라드, 유엔 사무총장 권한대행에 임명",
+      "summary_ko": "폴라드는 12월 31일 임기가 끝나는 안토니우 구테흐스의 뒤를 잇는다. 그는 대부분의 투표에서 1위를 했지만 잠재적 거부권을 피하지 못했다.",
+      "url": "https://www.bfmtv.com/international/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_AD-202612230642.html",
+      "published": "2026-12-24T06:09:05+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "un-interim-secretary-general",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Cuba: les habitants inquiets concernant une éventuelle attaque américaine",
+      "title_ko": "쿠바: 미국의 공격 가능성에 불안한 주민들",
+      "summary_ko": "12월 22일 미국이 쿠바 해안 인근에서 군사 훈련을 실시해 공격 가능성에 대한 우려를 낳았으며, 아바나 주민들은 체념·반발·불안 사이를 오가고 있다.",
+      "url": "https://www.bfmtv.com/international/video-cuba-les-habitants-inquiets-concernant-une-eventuelle-attaque-americaine_VN-202612230640.html",
+      "published": "2026-12-24T05:44:11+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-cuba-military-exercises",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "\"Les travaux de l'ONU sont plus urgents que jamais\", souligne Catherine Pollard après sa nomination à la tête de l'organisation par intérim",
+      "title_ko": "캐서린 폴라드 \"유엔의 일은 그 어느 때보다 시급하다\"…권한대행 임명 후 발언",
+      "summary_ko": "가이아나 외교관 캐서린 폴라드가 1월 1일부터 2월 28일까지 유엔 사무총장 권한대행으로 공식 임명돼 12월 23일 수요일 취임 선서를 했다.",
+      "url": "https://www.bfmtv.com/international/video-les-travaux-de-l-onu-sont-plus-urgents-que-jamais-souligne-catherine-pollard-apres-sa-nomination-a-la-tete-de-l-organisation-par-interim_VN-202612230639.html",
+      "published": "2026-12-24T05:43:35+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "un-interim-secretary-general",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "533 entre janvier et novembre 2026: hausse importante du nombre de cas du virus mpox en France par rapport à 2025",
+      "title_ko": "2026년 1~11월 533건: 프랑스 엠폭스 감염, 2025년 대비 크게 증가",
+      "summary_ko": "프랑스 공중보건청 최신 집계에 따르면 2026년 첫 11개월간 엠폭스 사례가 533건으로 2025년 전체보다 크게 늘었으며, 40%가 일드프랑스에서 발생했다.",
+      "url": "https://www.bfmtv.com/sante/533-entre-janvier-et-novembre-2026-hausse-importante-du-nombre-de-cas-du-virus-mpox-en-france-par-rapport-a-2025_AN-202612230638.html",
+      "published": "2026-12-24T05:43:10+09:00",
+      "tags": [],
+      "event": "france-mpox-cases-rise",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "États-Unis: un homme recherché pour avoir volé des colis sur le perron de plusieurs maisons",
+      "title_ko": "미국: 여러 집 현관에서 택배를 훔친 남성 수배",
+      "summary_ko": "감시 카메라 영상에 남성이 택배를 차에 싣는 모습이 찍혔으며, 경찰은 최소 12가구에서 택배를 훔친 것으로 보고 있다.",
+      "url": "https://www.bfmtv.com/international/video-etats-unis-un-homme-recherche-pour-avoir-vole-des-colis-sur-le-perron-de-plusieurs-maisons_VN-202612230634.html",
+      "published": "2026-12-24T05:28:44+09:00",
+      "tags": [],
+      "event": "us-porch-package-thief",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Catherine Pollard prend la tête de l'ONU par intérim, devenant la première femme à diriger l'organisation",
+      "title_ko": "캐서린 폴라드, 유엔 권한대행 수장 취임…유엔 첫 여성 수장",
+      "summary_ko": "가이아나 외교관 캐서린 폴라드가 12월 23일 유엔 총회의 박수 속에 권한대행으로 유엔을 이끌게 되며, 조직을 이끄는 첫 여성이 됐다.",
+      "url": "https://www.bfmtv.com/international/video-catherine-pollard-prend-la-tete-de-l-onu-par-interim-devenant-la-premiere-femme-a-diriger-l-organisation_VN-202612230632.html",
+      "published": "2026-12-24T05:25:13+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "un-interim-secretary-general",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "LES DOSSIERS RIZET : et si Xavier Dupont de Ligonnès était en vie?",
+      "title_ko": "리제 파일: 자비에 뒤퐁 드 리고네스는 살아 있을까?",
+      "summary_ko": "프랑스 최고 수배자 중 한 명인 자비에 뒤퐁 드 리고네스는 아내와 네 자녀의 시신이 발견된 지 15년이 지나도록 발견되지 않았다. 자살했는지 도주했는지를 다룬다.",
+      "url": "https://www.bfmtv.com/police-justice/video-les-dossiers-rizet-et-si-xavier-dupont-de-ligonnes-etait-en-vie_VN-202612230622.html",
+      "published": "2026-12-24T05:01:15+09:00",
+      "tags": [],
+      "event": "dupont-de-ligonnes-case",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "États-Unis: le New Jersey décrète l'état d'urgence avant une tempête à la veille de Noël",
+      "title_ko": "미국: 뉴저지, 크리스마스 이브 폭풍 앞두고 비상사태 선포",
+      "summary_ko": "마이키 셰릴 뉴저지 주지사가 폭우와 강풍을 동반할 폭풍에 대비해 주 전역에 비상사태를 선포했다. 하천 범람, 정전, 이동 차질이 우려된다.",
+      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-etats-unis-le-new-jersey-decrete-l-etat-d-urgence-avant-une-tempete-a-la-veille-de-noel_VN-202612230621.html",
+      "published": "2026-12-24T04:57:42+09:00",
+      "tags": [],
+      "event": "us-christmas-winter-storm",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures",
+      "title_ko": "[실시간] 우크라이나 전쟁: 첫 휴전, 수요일 23시 시작 예정",
+      "summary_ko": "12월 24~26일 짧은 휴전은 모스크바·키이우·워싱턴이 연말 연휴용으로 합의한 세 차례 휴전 중 처음 발효되는 것이다. 젤렌스키는 우크라이나 측이 침묵이 유지되도록 필요한 모든 것을 하겠다고 밝혔다.",
+      "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
+      "published": "2026-12-24T04:50:26+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-christmas-truce",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
+      "title_ko": "SAMU 호출·응급실 내원 급증: 연휴 앞 일드프랑스 병원들 과부하",
+      "summary_ko": "독감·코로나·세기관지염 유행이 계속 확산하는 가운데, 독감 유행 단계에 먼저 들어간 일드프랑스 병원들의 업무가 가중되고 있으며 15번(응급) 호출이 기록적 수준이라고 의사들이 전했다.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
+      "published": "2026-12-24T04:27:11+09:00",
+      "tags": [],
+      "event": "ile-de-france-hospitals-epidemic-strain",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Le projet d’avis portant dérogation d’usage d’un insecticide « tueur d’abeilles » suscite la controverse",
+      "title_ko": "'벌 살충제' 사용 예외 허용 의견안 논란",
+      "summary_ko": "국립보건안전청(ANSES)이 사탕무 종자 처리에 플루피라디퓨론 사용을 허용하는 의견안을 연말 연휴 기간에 의견 수렴에 부쳤다.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
+      "published": "2026-12-24T03:29:43+09:00",
+      "tags": [
+        "legislation",
+        "industry"
+      ],
+      "event": "anses-flupyradifurone-derogation",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
+      "title_ko": "공무원 노조 선거: 참여율 반등 뒤의 매우 강한 분노",
+      "summary_ko": "12월 3~10일 치러진 선거 결과가 화요일 저녁 공개됐으며, 노조 간 순위는 변하지 않아 CGT가 1위를 유지했다.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+      "published": "2026-12-24T03:00:04+09:00",
+      "tags": [],
+      "event": "france-civil-service-union-elections",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "En Grèce, le procès du « Predatorgate » se poursuit et fragilise encore le gouvernement",
+      "title_ko": "그리스, '프레데터게이트' 재판 계속…정부 더욱 흔들려",
+      "summary_ko": "야당 정치인·기자·기업인 수십 명에 대한 도청을 지시한 혐의를 받는 전 총리 비서실장 그리고리스 디미트리아디스가 12월 23일 증언을 거부했다.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/23/en-grece-le-proces-du-predatorgate-se-poursuit-et-fragilise-encore-le-gouvernement_6824910_3210.html",
+      "published": "2026-12-24T02:55:03+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "greece-predatorgate-trial",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "« La quatrième chimio de notre fils est annulée, un torrent de larmes nous submerge » : le jour où Vincent a pleuré de joie",
+      "title_ko": "\"아들의 네 번째 항암치료가 취소됐다\": 뱅상이 기쁨의 눈물을 흘린 날",
+      "summary_ko": "클레르몽페랑의 44세 의료인 뱅상이 5세에 암 진단을 받은 아들의 투병과 치료를 돌아본다.",
+      "url": "https://www.lemonde.fr/intimites/article/2026/12/23/la-quatrieme-chimio-de-notre-fils-est-annulee-un-torrent-de-larmes-nous-submerge-le-jour-ou-vincent-a-pleure-de-joie_6824907_6190330.html",
+      "published": "2026-12-24T02:00:27+09:00",
+      "tags": [],
+      "event": "le-monde-happy-tears-series",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Juge qui se récuse, avocats poursuivis pour corruption : l’affaire Kemi Seba s’enlise en Afrique du Sud",
+      "title_ko": "판사 기피, 변호인 부패 기소: 남아공에서 교착 빠진 케미 세바 사건",
+      "summary_ko": "4월 프리토리아에서 체포된 45세 흑인 우월주의 활동가 케미 세바가 잇단 사법적 반전 속에 구금 중이다. 2024년 프랑스 국적을 박탈당한 이 베냉인에 대해 코토누가 송환을 요구하고 있다.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/23/juge-qui-se-recuse-avocats-poursuivis-pour-corruption-l-affaire-kemi-seba-s-enlise-en-afrique-du-sud_6824906_3212.html",
+      "published": "2026-12-24T02:00:14+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "kemi-seba-extradition-case",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Darren Star, réalisateur et scénariste : « Avec “Emily in Paris”, je voulais imaginer une vie ici pour un personnage, mais aussi pour moi-même »",
+      "title_ko": "대런 스타 감독·작가: \"'에밀리, 파리에 가다'로 인물뿐 아니라 나 자신을 위한 파리의 삶을 상상했다\"",
+      "summary_ko": "19세에 파리의 아름다움에 반한 미국 감독 겸 작가 대런 스타가 르몽드 인터뷰에서 자신이 그린 환상 속 파리를 인정했다.",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/darren-star-realisateur-et-scenariste-avec-emily-in-paris-je-voulais-imaginer-une-vie-ici-pour-un-personnage-mais-aussi-pour-moi-meme_6824905_4500055.html",
+      "published": "2026-12-24T02:00:09+09:00",
+      "tags": [],
+      "event": "darren-star-interview",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Nucléaire : EDF et Orano signent plus de 10 milliards d'euros de contrats pour sécuriser le combustible au-delà de 2040",
+      "title_ko": "원자력: EDF·오라노, 2040년 이후 연료 확보 위해 100억 유로 이상 계약 체결",
+      "summary_ko": "EDF와 오라노가 2040년 이후 핵연료 확보를 위한 100억 유로 이상의 계약을 체결했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSVQzX0prYnRSekVkQ1BxZGlxU042SGhWUHZoWHlmdGlyQ1FJTkFSU3g0ZW9pRmZGYUZtSF9SRnlmY2RGNDBacERBeHQxUkV2MjVRcXdVVUZ3VllrcTVmbl9qVVdCcWNPaEFrUlZaMEJxZXVkNXBDV2lpV2s3alpyVi1BVnhLVmdkVHUyX0k0VmtLNGc1cUNHTWwtS2xqUjhQQVlhQUhJa2hHYmZtbGlKN2cxdmEwTk9PWXJQSU9ZNFdkZktWdnBRTGh6YnQxeHE0a1VzQWRuZHc4TXlYVFlhSWlpeWRvakNTcTZPV2ZiclFJdFNMYkxGZ1MzZTZldjFnOExxamEyNjNpMzJLYzlob3AxVVlLSUQt?oc=5",
+      "published": "2026-12-24T05:39:54+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "edf-orano-nuclear-fuel-contracts",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Christian Dior-La famille Arnault proposera €426 par action pour son projet de simplification",
+      "title_ko": "크리스찬 디올: 아르노 가문, 구조 단순화 계획에 주당 426유로 제시 예정",
+      "summary_ko": "아르노 가문이 크리스찬 디올 구조 단순화 계획을 위해 주당 426유로를 제시할 예정이다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcTc3eEVVQXhJczI3MUh1LUxaSTJpbUZBeUU1c0dwYkJWNTNRejRMWG0yWUd1NmpzME02YjRMUm5LNUo0T1hpQk1PMTF5dl96SzNPM1ZKX0dMSlRTRjhueHdHV1dhZ0lDYVcxMmxYLUZyQW5ESUN2YUVJR1pneTl4SGhfSVFCd1BNcjAzQTlMcEtscHo0aVp4b3d1RDVSWmprLXVPdHI3VXFpalBENXhibmFoUktaZTd6Z1ZnUE0tZUxCVWJoLUVURTlQekVHbEFreXlQUzJ2eklRbmV5NjlpOVJkbDhyY0RybXdHdW16Q18yZ0YyUkd0V3BmRmQ?oc=5",
+      "published": "2026-12-24T04:02:14+09:00",
+      "tags": [
+        "stocks",
+        "business"
+      ],
+      "event": "christian-dior-arnault-simplification-offer",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Stellantis, au point mort",
+      "title_ko": "스텔란티스, 제자리걸음",
+      "summary_ko": "스텔란티스가 정체 상태에 있다는 내용이다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdnZyUFpwVnZvUXplMThtWFhpUlBwVGZrOERBYWw1N0Y1dFlYVGNLTzBrdGxiRHlLczZqT0k0ZVdqRW9Hd3ViY2tlVUNtMlRNVzdQT0loMTdRcnB5TlRnZENYSFJHbGU5Q1lZeVlLS2RTWWlsWmNLeVpXZjZvaFBLZTh6VEhDM25MUndQZDVZcERFalZhVDl0LQ?oc=5",
+      "published": "2026-12-24T03:01:27+09:00",
+      "tags": [
+        "stocks",
+        "industry"
+      ],
+      "event": "stellantis-stalled",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Eiffage décroche en groupement un contrat de plus de 900 millions d'euros en Belgique",
+      "title_ko": "에파주, 컨소시엄으로 벨기에서 9억 유로 이상 계약 수주",
+      "summary_ko": "에파주가 컨소시엄으로 벨기에에서 9억 유로 이상 규모의 계약을 따냈다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVzVUMXVLQzVrYUpGYUd5b1ZPRXhpSVhaMU1BUVhHYzVKNE1VWVptVm9ubEZxUFJ0TlhhbUpsb3ZuUEJIOTM1ZGlaN1ZONXpVZlFOM1Q5WENwZ25EZGFTdUxqc0F5MDVDR1hZdjBmQjR1Z2ZWUFl0UDQ2N3ZqcktCZmYwYkFxUVhuUlhTM2RZN1JHbkVwU1VGTzJaek1KUDRGRFNVTDRTR0FZUWhGSGk5SElFR0RWbUJ0NG1pRG12STZWSHRCOGFZWEg5amlpTm41VldnSE9fX0k4a0d3empQcHpwNFRHWEtwSEtUaS13?oc=5",
+      "published": "2026-12-24T02:55:00+09:00",
+      "tags": [
+        "business",
+        "industry"
+      ],
+      "event": "eiffage-belgium-contract",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Assurance : la garantie émeutes verra bien le jour en janvier",
+      "title_ko": "보험: 폭동 보장 상품, 1월 예정대로 출범",
+      "summary_ko": "폭동 피해 보장 제도가 1월에 시행된다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHh4ZzhSRXRIaXZCSnBzS2EtVEV0NE1EaUItcWJMeE0teWxZcDR5T0lROWJiTW9jU1JLQnY3TkZBZ09MbVZYeUJHQVAzbEk0Tk1SdjE2aXhIVGk5OFlyOHR4NWpaUlVxcnZNMmxkcGRvUEdDbEZIcWQ5NGFTX08zWVRLMF8wTFgtQjU3aDJaUDA2QUJzYk1hMnFJMUEwOFRBLUhZQ3YtQUllQkJGZHZYYWVWeXEzNGJZSU9UZjU0X3YtQ1k?oc=5",
+      "published": "2026-12-24T02:46:41+09:00",
+      "tags": [
+        "legislation",
+        "business"
+      ],
+      "event": "riot-insurance-guarantee-january",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Eurazeo, le piège du bilan",
+      "title_ko": "유라제오, 대차대조표의 함정",
+      "summary_ko": "유라제오의 대차대조표 문제를 다룬다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSlVuLVBCazZELXVRU0EyNkhlYVVIcjBveEs2US1yN3pqQzhscjduTnNsREx1RmRoYjd5UzdEZ0M5eG9TdktRRHNkaHktOXRRNFF2SzZmSzd4S2prbkhacTRheHNZdEp0SW5xa284WlZSV2FMcURlVy02TEFKOHVkNVB3TXdSZVdra2R1UHNnd3RTTnE0ZUFIVU5R?oc=5",
+      "published": "2026-12-24T02:28:23+09:00",
+      "tags": [
+        "stocks",
+        "business"
+      ],
+      "event": "eurazeo-balance-sheet",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "ESG : une démarche structurée et différenciée chez Auris Gestion",
+      "title_ko": "ESG: 오리스 제스티옹의 체계적·차별화된 접근",
+      "summary_ko": "자산운용사 오리스 제스티옹의 ESG 접근 방식을 다룬다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2s1Q21rVXZ2bnNWcGxkR0FZckRoWGhxLV9vdUdPaDhTQUlNaVg3cUItSVo4SGdwaWVxMlF0M25HU2lBeWluOEF3azJlN3FtVUxUcExpblpDcW5waV9JaGx1amk2aUd4M1VzNmJfeUlOdzhiemo2c1lOTVVDdjJVMTc5TTJZSHpLaTBEMjh1RGd1ZmRFeXNJTHlXdVdGOThpUE5CeUhiR1ptb2M3dXM5dkxJUUNrQjJkSU5jdw?oc=5",
+      "published": "2026-12-24T02:16:55+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "auris-gestion-esg",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "La Finlande intercepte un nouvel objet volant en provenance de Russie",
+      "title_ko": "핀란드, 러시아발 비행 물체 또 요격",
+      "summary_ko": "핀란드가 러시아에서 날아온 비행 물체를 또다시 요격했다. (제목 기준)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaWNCVFpPMFAyMS1VcFBsdnR4djhHRXFWOXBIeHJkdDRHaEhDblo0bUVfdW1XZmZXbmFRX3VYaVkyVW5yNzFabG1SdUU1d3dHaEMwbWtDLXlaQmdkMFk3bzRyTjBqS0ZKMUV0RzNwRnN0SGhkbjRZSGxYLWR4QVk5YUlBdVFMa0lmeFpxeVhsdXZINElKN210cGt2ZTRQcjNGbGZuanZleHQ0VXlJUm5XMkxITFA?oc=5",
+      "published": "2026-12-24T01:52:59+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "finland-intercepts-russian-object",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Pantin : un homme défenestre les jumelles de 3 mois de son ex-compagne, leur pronostic vital engagé",
+      "title_ko": "팡탱: 남성이 전 연인의 생후 3개월 쌍둥이를 창밖으로 던져…위독",
+      "summary_ko": "생사의 기로에 놓인 아기들은 소방대가 이송했고, 남성은 목격자들에게 폭행당했다.",
+      "url": "https://www.lefigaro.fr/faits-divers/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-leur-pronostic-vital-engage-20261223",
+      "published": "2026-12-24T06:09:45+09:00",
+      "tags": [],
+      "event": "pantin-twins-defenestration",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Ski alpin : fantastique Paco Rassat, vainqueur du slalom de Madonna di Campiglio",
+      "title_ko": "알파인 스키: 환상적인 파코 라사, 마돈나 디 캄필리오 회전 우승",
+      "summary_ko": "프랑스의 파코 라사가 수요일 이탈리아 마돈나 디 캄필리오에서 열린 월드컵 회전 다섯 번째 경기에서 브라질의 루카스 피녜이루 브라텐을 제치고 우승했다.",
+      "url": "https://www.lefigaro.fr/sports/sports-d-hiver/ski-alpin-fantastique-paco-rassat-vainqueur-du-slalom-de-madonna-di-campiglio-20261223",
+      "published": "2026-12-24T06:06:35+09:00",
+      "tags": [],
+      "event": "paco-rassat-madonna-slalom-win",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Dépression tropicale Zita en Polynésie : quatre atolls en vigilance rouge, évacuations et sites touristiques fermés",
+      "title_ko": "폴리네시아 열대저압부 지타: 환초 4곳 적색 경보, 대피 및 관광지 폐쇄",
+      "summary_ko": "약 350명이 타히티로 대피했으며 당국은 해당 지역의 해상·육상 통행을 모두 금지했다.",
+      "url": "https://www.lefigaro.fr/actualite-france/depression-tropicale-zita-en-polynesie-quatre-atolls-en-vigilance-rouge-evacuations-et-sites-touristiques-fermes-20261223",
+      "published": "2026-12-24T06:02:52+09:00",
+      "tags": [],
+      "event": "polynesia-tropical-depression-zita",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Afrique du Sud : la foudre tue six personnes et en blesse onze autres pendant un match de football",
+      "title_ko": "남아공: 축구 경기 중 낙뢰로 6명 사망, 11명 부상",
+      "summary_ko": "폭염과 폭우·뇌우가 지역별로 엇갈리는 불안정한 여름 날씨 속에 참사가 발생했다.",
+      "url": "https://www.lefigaro.fr/sciences/afrique-du-sud-la-foudre-tue-six-personnes-et-en-blesse-onze-autres-pendant-un-match-de-football-20261223",
+      "published": "2026-12-24T05:57:30+09:00",
+      "tags": [],
+      "event": "south-africa-lightning-football-match",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Divisé sur la succession d’Antonio Guterres, le Conseil de sécurité de l’ONU nomme Catherine Pollard secrétaire générale par intérim",
+      "title_ko": "구테흐스 후임 놓고 분열된 유엔 안보리, 캐서린 폴라드를 사무총장 권한대행으로 지명",
+      "summary_ko": "제10대 유엔 사무총장 선출이 안보리 내 이견으로 막혀, 후보 합의 때까지 임시 후임자를 지명했다.",
+      "url": "https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221",
+      "published": "2026-12-24T05:47:41+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "un-interim-secretary-general",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "« Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin",
+      "title_ko": "\"여기서 규율과 동료를 찾았다\": 우크라이나 225연대, 탈영병 재교육 시도",
+      "summary_ko": "[르포] 가혹행위와 지휘권 남용 스캔들에 휩싸인 이 돌격부대는 훈련소에서 동력이 떨어지는 동원으로 들어온 신병들을 다뤄야 한다.",
+      "url": "https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223",
+      "published": "2026-12-24T05:30:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-225th-regiment-deserters",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Présidentielle 2027 avancée : prévue le même jour, Paris-Roubaix cherche «la meilleure solution possible»",
+      "title_ko": "2027 대선 앞당겨져: 같은 날 열리는 파리-루베, '최선의 해결책' 모색",
+      "summary_ko": "파리-루베 사이클 대회가 4월 11일 일요일로 예정돼 있어 대선 1차 투표 새 날짜와 겹치며, 안전 문제가 제기된다.",
+      "url": "https://www.lefigaro.fr/sports/cyclisme/presidentielle-2027-avancee-prevue-le-meme-jour-paris-roubaix-cherche-la-meilleure-solution-possible-20261223",
+      "published": "2026-12-24T05:27:19+09:00",
+      "tags": [],
+      "event": "france-2027-presidential-election-dates",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Un suspect interpellé à Tours pour la cyberattaque de la Commission de la carte de presse",
+      "title_ko": "기자증위원회 사이버공격 용의자, 투르에서 체포",
+      "summary_ko": "현직·은퇴 기자들의 신원, 연락처, 사진 등이 이번 사이버공격으로 탈취됐다.",
+      "url": "https://www.lefigaro.fr/faits-divers/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-20261223",
+      "published": "2026-12-24T05:26:11+09:00",
+      "tags": [],
+      "event": "press-card-commission-cyberattack",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+      "title_ko": "2027 대선 1주 앞당겨져: 글뤽스만 '수용', 멜랑숑 격분",
+      "summary_ko": "엘리제궁은 12월 23일 대선이 당초 예정(4월 18일, 5월 2일)보다 1주 이른 4월 11일과 25일에 치러진다고 발표했다. 대통령 요청에 따라 로랑 누녜스가 12월 15일 정당들과 협의했었다.",
+      "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+      "published": "2026-12-24T06:04:08+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "france-2027-presidential-election-dates",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Pantin : un homme défenestre les jumelles de 3 mois de son ex-compagne",
+      "title_ko": "팡탱: 남성이 전 연인의 생후 3개월 쌍둥이를 창밖으로 던져",
+      "summary_ko": "위독한 아기들은 센생드니의 한 건물 3층에서 던져졌으며, 목격자들에게 폭행당한 가해자는 중상을 입고 입원했다.",
+      "url": "https://www.liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY/",
+      "published": "2026-12-24T06:03:14+09:00",
+      "tags": [],
+      "event": "pantin-twins-defenestration",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Mort de Clint Eastwood : «Il occupait une place tout à fait unique dans l’histoire du cinéma», salue Martin Scorsese",
+      "title_ko": "클린트 이스트우드 별세: 스코세이지 \"영화사에서 완전히 독보적인 자리\"",
+      "summary_ko": "100편 이상의 영화에 참여한 배우 겸 감독 이스트우드가 12월 22일 화요일 96세로 별세했다.",
+      "url": "https://www.liberation.fr/culture/cinema/en-direct-mort-de-clint-eastwood-un-geant-dhollywood-sen-est-alle-20261223_K5K53S3XBZEZVEZGH7GX55KPPQ/",
+      "published": "2026-12-24T05:57:39+09:00",
+      "tags": [],
+      "event": "clint-eastwood-death",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Catherine Pollard, Guyanienne quasi-inconnue, assurera la direction par intérim de l’ONU",
+      "title_ko": "거의 무명의 가이아나인 캐서린 폴라드, 유엔 권한대행 맡는다",
+      "summary_ko": "11차례의 무산된 투표 끝에 가이아나 외교관이 12월 23일 1월 1일~2월 28일 사무총장으로 공식 임명됐다. 유엔을 이끄는 첫 여성으로 안토니우 구테흐스의 뒤를 잇는다.",
+      "url": "https://www.liberation.fr/international/qui-est-catherine-pollard-pressentie-pour-etre-la-premiere-femme-a-la-tete-de-lonu-pour-un-cdd-de-courte-duree-20261221_NSZW2766FVF6LHCP26XFQWV4PU/",
+      "published": "2026-12-24T05:39:50+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "un-interim-secretary-general",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Clint Eastwood, Marie Colmant et moi : la photo souvenir cannoise de Gérard Lefort",
+      "title_ko": "클린트 이스트우드, 마리 콜망 그리고 나: 제라르 르포르의 칸 기념사진",
+      "summary_ko": "전 리베라시옹 평론가가 1990년 '추악한 사냥꾼(Chasseur blanc, cœur noir)' 홍보차 칸을 찾은 이스트우드와의 인터뷰와 3인 기념사진을 회고한다.",
+      "url": "https://www.liberation.fr/culture/cinema/clint-eastwood-marie-colmant-et-moi-la-photo-souvenir-cannoise-de-gerard-lefort-20261223_ZCDQLH56NJAQ5E5E5PIZHNLSA4/",
+      "published": "2026-12-24T05:39:00+09:00",
+      "tags": [],
+      "event": "clint-eastwood-death",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Un suspect interpellé pour la cyberattaque visant la Commission de la carte de presse",
+      "title_ko": "기자증위원회 겨냥 사이버공격 용의자 체포",
+      "summary_ko": "파리 검찰은 19세 해커 용의자가 공격 다음 날인 화요일 투르에서 체포됐다고 12월 23일 밝혔다. 기자 15만 7천 명의 개인정보가 탈취됐다.",
+      "url": "https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/",
+      "published": "2026-12-24T05:14:19+09:00",
+      "tags": [],
+      "event": "press-card-commission-cyberattack",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "El Niño au Pérou : 54 morts dans une nouvelle coulée de boue dans les Andes",
+      "title_ko": "페루 엘니뇨: 안데스 산사태로 54명 사망",
+      "summary_ko": "12월 23일 최신 집계로 실종자도 60명이다. 지난주 다른 안데스 지역 산사태로도 최소 19명이 숨졌다.",
+      "url": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/",
+      "published": "2026-12-24T05:11:26+09:00",
+      "tags": [],
+      "event": "peru-el-nino-mudslide",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Clint Eastwood, le masque et l’aplomb",
+      "title_ko": "클린트 이스트우드, 가면과 당당함",
+      "summary_ko": "12월 22일 96세로 별세한 감독은 상징적 표정을 넘어 복잡한 도덕적 질문으로 존재감을 보였다.",
+      "url": "https://www.liberation.fr/culture/cinema/clint-eastwood-le-masque-et-laplomb-20261223_UFU5ZJHUU5G5NBCDIBHV2OVCTA/",
+      "published": "2026-12-24T04:09:20+09:00",
+      "tags": [],
+      "event": "clint-eastwood-death",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "un-interim-secretary-general",
+      "title_ko": "캐서린 폴라드 유엔 사무총장 권한대행 임명",
+      "sources": [
+        "BFMTV",
+        "France 24",
+        "Le Figaro",
+        "Libération",
+        "franceinfo (France 2)"
+      ],
+      "count": 5
+    },
+    {
+      "event": "clint-eastwood-death",
+      "title_ko": "클린트 이스트우드 별세",
+      "sources": [
+        "Libération",
+        "TF1 Info",
+        "franceinfo (France 2)"
+      ],
+      "count": 3
+    },
+    {
+      "event": "pantin-twins-defenestration",
+      "title_ko": "팡탱 쌍둥이 투척 사건",
+      "sources": [
+        "Le Figaro",
+        "Libération",
+        "franceinfo (France 2)"
+      ],
+      "count": 3
+    },
+    {
+      "event": "france-2027-presidential-election-dates",
+      "title_ko": "2027 프랑스 대선 일정 1주 앞당겨짐",
+      "sources": [
+        "Le Figaro",
+        "Libération",
+        "TF1 Info"
+      ],
+      "count": 3
+    },
+    {
+      "event": "us-christmas-winter-storm",
+      "title_ko": "미국 크리스마스 겨울 폭풍",
+      "sources": [
+        "BFMTV",
+        "France 24"
+      ],
+      "count": 2
+    },
+    {
+      "event": "paco-rassat-madonna-slalom-win",
+      "title_ko": "파코 라사 회전 우승",
+      "sources": [
+        "Le Figaro",
+        "franceinfo (France 2)"
+      ],
+      "count": 2
+    },
+    {
+      "event": "ukraine-christmas-truce",
+      "title_ko": "러시아-우크라이나 성탄 휴전",
+      "sources": [
+        "Le Monde",
+        "franceinfo (France 2)"
+      ],
+      "count": 2
+    },
+    {
+      "event": "luka-disappearance-strasbourg",
+      "title_ko": "스트라스부르 인근 루카 실종",
+      "sources": [
+        "TF1 Info",
+        "franceinfo (France 2)"
+      ],
+      "count": 2
+    },
+    {
+      "event": "press-card-commission-cyberattack",
+      "title_ko": "기자증위원회 사이버공격 용의자 체포",
+      "sources": [
+        "Le Figaro",
+        "Libération"
+      ],
+      "count": 2
+    }
+  ],
+  "unavailable_sources": []
+}
