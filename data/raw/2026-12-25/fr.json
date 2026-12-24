@@ -1,12 +1,21 @@
 {
   "team": "fr",
   "team_name_ko": "프랑스팀",
-  "collected_at": "2026-12-25T06:13:25.041249+09:00",
+  "collected_at": "2026-12-25T08:47:54.373591+09:00",
   "headlines": [
     {
       "source": "France 24",
+      "title_original": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+      "summary_original": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre dans le but de faire passer certaines lois à l'Assemblée nationale. Ousmane Sonko annonce ce jeudi avoir saisi l'Ofnac en",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+      "published": "2026-12-25T06:25:59+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
       "title_original": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-      "summary_original": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba, au moment où Washington intensifie sa pression contre l'île communiste.",
+      "summary_original": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba, au moment où Washington intensifie sa pression sur l'île communiste.",
       "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
       "published": "2026-12-25T04:53:53+09:00",
       "via": "rss",
@@ -67,11 +76,20 @@
       "state_media": false
     },
     {
-      "source": "France 24",
-      "title_original": "En Ukraine, un banquet de Noël pour sensibiliser à l'adoption des orphelins de guerre",
-      "summary_original": "En cette matinée de décembre, les Ouhorski roulent vers Lviv pour un banquet de Noël. Katia et Daria, sœurs biologiques, ont été accueillies par cette famille après la mort de leur mère. Alors que 18 000 enfants ukrainiens restent encore détenus en Russie, le gouvernement veut développer les dispositifs de familles d'accueil.",
-      "url": "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
-      "published": "2026-12-25T01:34:25+09:00",
+      "source": "franceinfo (France 2)",
+      "title_original": "Guerre en Ukraine : un Noël particulier sur le front",
+      "summary_original": "Depuis mercredi 23 décembre, le cessez-le-feu entre l'Ukraine et la Russie est en vigueur, mais il reste particulièrement fragile. Cette trêve fait, au moins, du bien au moral des troupes.",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-25T06:29:23+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
+      "summary_original": "Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-25T06:09:06+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -122,15 +140,6 @@
     },
     {
       "source": "franceinfo (France 2)",
-      "title_original": "Guerre en Ukraine : un Noël particulier sur le front",
-      "summary_original": "Depuis mercredi 23 décembre, le cessez-le-feu entre l'Ukraine et la Russie est en vigueur, mais il reste particulièrement fragile. Cette trêve fait, au moins, du bien au moral des troupes.",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html#xtor=RSS-3-[lestitres]",
-      "published": "2026-12-25T04:26:46+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "franceinfo (France 2)",
       "title_original": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir",
       "summary_original": "Le BHV du centre commercial Parly 2, dans les Yvelines, est lui aussi concerné par cette annonce.",
       "url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-[lestitres]",
@@ -139,12 +148,57 @@
       "state_media": false
     },
     {
-      "source": "franceinfo (France 2)",
-      "title_original": "Un médecin breton condamné à 15 ans de prison pour viols, en cavale depuis 2024, arrêté à Lille",
-      "summary_original": "L'ancien professionnel de santé s'était volatilisé à quelques jours de l'ouverture de son procès à Quimper, un mandat d'arrêt européen et une notice rouge d'Interpol avaient été émis.",
-      "url": "https://www.franceinfo.fr/societe/justice/un-medecin-breton-condamne-a-15-ans-de-prison-pour-viols-en-cavale-depuis-2024-arrete-a-lille_8343380.html#xtor=RSS-3-[lestitres]",
-      "published": "2026-12-25T03:51:30+09:00",
-      "via": "rss",
+      "source": "TF1 Info",
+      "title_original": "20H Misrachi du jeudi 24 décembre 2026",
+      "summary_original": "20H Misrachi du jeudi 24 décembre 2026 TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUZnT3loQ3RJeTBLeWVncjlPR0J4SmExZ3VYSEdzWThKeWkwTk5sZi1NUm1rMFZyN0c3bW5sYnBlN1doc1N4SzV5Z0tLRTlIaHhuQXMwd1U2S0xWZFRPd0U5bXJfQUFtUm9QMXZjZGR1OER6SDdsZVJLdWtQNTBvc1c1MWtBd09xODlvM0E1UWJvUWhpN1dlMGhKM3U4enM?oc=5",
+      "published": "2026-12-25T08:20:14+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "\"On va essayer de fêter Noël du mieux qu'on peut\" : un réveillon au travail pour les pompiers, les soignants et les forces de l'ordre",
+      "summary_original": "\"On va essayer de fêter Noël du mieux qu'on peut\" : un réveillon au travail pour les pompiers, les soignants et les forces de l'ordre TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcVZPanRUMzVXdXM1akFkYlU4YU1Ea2ViaWxzQjNkOUp4WTV1VFNnaDlnM0JuY1R4T2l5X3dTdUVYOG56dEJqSzAtclMxdzVmMllBUnZ4U3pJRTFBMDVKLXFBVzBDZDVpakNpOTNxWjhhTTBhcEc4OGdGdURDUHVvZnZGTlNBOTJMRHJOMHB3WmZMakJQSEkwYkJwN0lNQkI4LThabnphVVREcUhhZHJjcUp5QWxlVFBzcFFTNFZtWUpiQzRtNnlSdzBVNE5jNndJOEw5N3VDRC1sTnhGamdpWjJLcFdsMFcwTktWbDJENG1pOEtVQWlvYmEybF9oQnRxTzA1NDZ2QWZEdw?oc=5",
+      "published": "2026-12-25T07:18:05+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Morbihan : une femme et un jeune promeneur qui tentait de la sauver meurent noyés",
+      "summary_original": "Morbihan : une femme et un jeune promeneur qui tentait de la sauver meurent noyés TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNamh3aDV1NEVRQTItZUw1MTZDdHFoRkowLV9oZU9DNjNtc09tMjhqdWpMaDh6eHptenZOTnloTkpQa2U5ZkY3RzNRT1V0TFhJMzJ5YVRheGc0VU9uR2ZBZzk1SjZocUx3VFd4UmdnTWlFSVpyMkQ4RkZOUVRUZ1IxSWdXelFxV2ZSS2toVWhIR042ZDhFT2swQThDQXoyZEFUZzRnVnNVOEdJTVBad3ZMbEtBbnlLdVdBd3AxdDRNR1pLVDJvUXBUZnVleFdyd3VldlIwVHE0YTlIQQ?oc=5",
+      "published": "2026-12-25T06:46:13+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Père Noël : partout dans le monde, on voit rouge !",
+      "summary_original": "Père Noël : partout dans le monde, on voit rouge ! TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObTFfVFVBQk1nWTNOcWZlNzdWU041X29ZVEplTldzNXBaU2lGS1VVNERBYmo3ME5oTjdIeUQyZXVlQ2U4TGlNaFlrRDJEWXlFR0s5b1A2YUMwY01BV2p6SWtvcUpudHNtWjBjZ0Y3R0IwR3RUU0R0X0NhTXA0NmpnUG1GTnY0aFpzTXNkV3hwYUt5OVZ3cUZFd0VQNkdDREtZdXVGa2dGREdCaHZU?oc=5",
+      "published": "2026-12-25T06:25:11+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Naissance d'un requin-pyjama : c'est une première en France !",
+      "summary_original": "Naissance d'un requin-pyjama : c'est une première en France ! TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaFFpTHhpLVFMR2E3SF85cTZuOGdnenhYWURTT1dNR05WVU1JQkFNTzRRR0lNa1ZIcGFEOVdiSFRvaW9PWXdORHFzQi1GeGxvZ3Q1ZHhYMHZQZm1Wem1ncTIxczl3VUZobTBTM1N3THdqeUlXMndycTRzXzNMV2ZXT1AtbTNQS0VsZTI2bktNbUlMZ04yWmI5YjZJT2NjNW5fVE0zd2NEWmtFamcxY0FUXzl3TGN5MWItekhuUGFzdlpzM1g0cDFLTENOSTFDR3Q2?oc=5",
+      "published": "2026-12-25T06:20:16+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Le paiement en ligne des contraventions suspendu après une suspicion de fuite de données",
+      "summary_original": "Le paiement en ligne des contraventions suspendu après une suspicion de fuite de données TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNTNfM3VOeV9qSENwVVBYaG9PZUFhUmpFMHdBSnFfVW1kNEgxSXdSV3RXWENXT1k1U0VnRjhfVVpEMVR1VTZCOU1lYk1TNE8zcDZXMDFpTG9SWV9fREdWdjk5S0Vvb1VvUFhMWFFwVVVpZ1FPNEtxVEZUMU51SUFuaXowZGY0UzUxY29FMDQ1MVd2bG1XYzdWSmlDU0NlR2xfUWdtZW05ZGZxYmhicjVmYXRrLVU5dm4xR0c2WGc2aWFDeEplYXNEeTVUR3I?oc=5",
+      "published": "2026-12-25T06:10:23+09:00",
+      "via": "google_news",
       "state_media": false
     },
     {
@@ -158,136 +212,91 @@
     },
     {
       "source": "TF1 Info",
-      "title_original": "Près de 20 °C dans le Sud : des températures d'avril à Noël !",
-      "summary_original": "Près de 20 °C dans le Sud : des températures d'avril à Noël ! TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbERBWElNUUk0N29ZUUxiY2V2dTZLcXdVaU13ckg2M25PQ0ZLdHpKbEQ2R3pKQVJSczRzeC1vcm9QUkpiWDNtc05ieHRmdmx4bG9jbGlGZVNYUlI4X0FmazRDVVBpd3g0WkhTaWg3RUgtZlVyR1hjd2xlN0NwV3VWaTVDdmhmdG00UjJNd1Q3aDlHb3RtR0Zfd0pEXzdmUmVSdVY1Z19ReXVoNXJBM1BuaEFKV3hEQ0U?oc=5",
-      "published": "2026-12-25T05:50:17+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "TF1 Info",
-      "title_original": "Barbelés, clôtures : des pièges dangereux en forêt",
-      "summary_original": "Barbelés, clôtures : des pièges dangereux en forêt TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS3loVHpYREczbHo5VmloVjNMMk4yanhnV210THJMenJrN3dhekNrNVhBVUpMUUJyTVhsamNJbng2TFE4UlZVSEExeTR0b2ItTmNSYTBKZER1Yzg2M1pxVWhWYVc4OWdMSGRqUlpWNXMxSlJfZU5TakMwMHRIWU45TC1aYVptYmFnQUdrY3NQandpbFhoUnpwMWlHczZ3RTBtWEtiMjNrYmNHcjk3T0E?oc=5",
-      "published": "2026-12-25T05:50:16+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "TF1 Info",
-      "title_original": "24H du jeudi 24 décembre 2026",
-      "summary_original": "24H du jeudi 24 décembre 2026 TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSVVONkw2VTRNQUpHV0luR0ZUY0ZEUEhlVUFMRW5HVTZHdUR5NjhKSm9VSzZ3SU1UcmphSWNoemNHYUs2aUFYelBoOFpTN2lJb29iMDU0dGRXSE1ZcThMbFNpMWZ5V0VHS1B1ZWptWmJBU0h6MTRUaTVGQ3IzOGdoOGVaMVYtTmtpQl9QcXBjcDQ1STg?oc=5",
-      "published": "2026-12-25T05:45:15+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "TF1 Info",
-      "title_original": "1 000 euros distribués pour chaque nouveau bébé !",
-      "summary_original": "1 000 euros distribués pour chaque nouveau bébé ! TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ09xNkxNdkVmR0tBUHdxcE5uQmRrOXhSM3AtQWpYUmJBY3ZWcVl3aVlRTnd4QjdxbGs0VzdOSk9LeDRTYWJvYjljcHU3bFlobmJaYTFpSGRZcHdJZ3dwNDBDanQ1T0lnMHJzemhzSlUwUFZKYVMzNUdSVTRrOGpFN3ZBdl9mb0lHZHdfZVdQTW9NVW1Bb2JpTHZqNzBIWVU5TVRKQUZpWXVQSm5rRUI2Xy1EbDhLUk9rZ1plc0pwWmtNdw?oc=5",
-      "published": "2026-12-25T05:30:17+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "TF1 Info",
-      "title_original": "Virements bancaires suspendus : prenez vos précautions",
-      "summary_original": "Virements bancaires suspendus : prenez vos précautions TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU21UZHBaZ3hKQUNhOG4zekRReTdyYWFWY2RoQ3NhUExPa3JaNDBWR0Zac3M5MV93Rm1BemVCcEZyZWdPWDlQNUY1bmtVdEVtMTFDTW5FdmUtVmtTM1NXY3lpUS1lSTNQaVlGa0dGcGJEWkQ2WUI0UUMyd090ZU9GMmxYRFctYktTREY3OTI4QnFKakZEQUpNeExvVVdQaGdOUndIb1hhdEwwQTFsaGsxSVdoQQ?oc=5",
-      "published": "2026-12-25T05:30:08+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "TF1 Info",
-      "title_original": "Même ce soir, ils seront au travail",
-      "summary_original": "Même ce soir, ils seront au travail TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT2MzU3VMQTUxdUtqNllNRnFZVU9pMHJvSjJnaDFFVjQ3ZnAwMEp0VDJTOERKOS1QWEZjTk5vdnk3d3kwMFNZZ0NJNS1nRUxYQjVzODhwcXppMWhFNE56emRwcWRvUWk1UkpnekpZZWRRZGVRUWxnckFxMGRwcnBDSEc4TnhKbG9fUzJPbnZHQnNPNGhZd1NqdlVDZTJUUQ?oc=5",
-      "published": "2026-12-25T05:15:16+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "TF1 Info",
-      "title_original": "Cuba : Trump dit qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire",
-      "summary_original": "Cuba : Trump dit qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdjIyLVpBQWh4MzIwTklqOV9QVEFsQV84NXZQaWk5d2ZkTWxhMTZqS2E5SC1MTUZJRU9tRDNMbkRjMTZ0WVBTYWpXSUgxVU1aWjl0WFNucm9xVHJWUWFXeDEyakF3U3JZZVd6T2lBc2paTGRvZk5xSXJ0cm9acVZ5NXNmSXdvYUFBU2h3Wmh5c2g5UWxscE5Ybm1Eb0NOTm0zNEZFTFNST0xWTjhNOVJBSTJhYjhyMTl6Q2Q4aXM5dlZqRkc5ejQyWUF1UjBEdHFPUzZEZFREVWt0VHBLZ3h6bEp3?oc=5",
-      "published": "2026-12-25T05:07:35+09:00",
+      "title_original": "Foie gras : origine France pas garantie",
+      "summary_original": "Foie gras : origine France pas garantie TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm94SEJIRUpiUGxqNTFsMDJqSDhtcHVLZHVERTNiY0RGLTB1MDlsOVJrd2VUTzJnZXhpVkVZV2dwdXBxVHlPUW8wQlV4T0lHS09keUNKeE4tNHh4YTJkdEdOZ3JkVm9tQld6YlNOeWF6V3BlSzFkb2NjWkEwWnFlTGxOeVRQcU1NV0ZHT0habmVlODNtSTBSX3J6Z01NWE0?oc=5",
+      "published": "2026-12-25T06:10:16+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "\"Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe\": sortie spatiale urgente la veille de Noël pour effectuer des réparations sur l'ISS",
-      "summary_original": "Jeudi 24 décembre, deux astronautes de la Station spatiale internationale sont sortis dans l'espace pour tenter de réparer un système défectueux. Une deuxième sortie est prévue ce samedi 26 décembre.",
-      "url": "https://www.bfmtv.com/sciences/tout-ce-qu-on-veut-pour-noel-c-est-un-nouveau-module-de-pompe-sortie-spatiale-urgente-la-veille-de-noel-pour-effectuer-des-reparations-sur-l-iss_AD-202612240530.html",
-      "published": "2026-12-25T06:08:11+09:00",
+      "title_original": "Le Père Noël autorisé par la préfecture de police à survoler Paris ce soir !",
+      "summary_original": "Le Père Noël est officiellement autorisé à survoler Paris dans la nuit de jeudi 24 à vendredi 25 décembre, selon un arrêté humoristique publié par la préfecture de police. Ce document parodique accorde à son traîneau immatriculé \"DUPA 2026\" et tiré par neuf rennes une dérogation exceptionnelle entre 23h et 5h du matin. Le texte précise que les haltes sur les toits devront rester \"brèves et silenci",
+      "url": "https://www.bfmtv.com/societe/insolite/video-le-pere-noel-autorise-par-la-prefecture-de-police-a-survoler-paris-ce-soir_VN-202612240561.html",
+      "published": "2026-12-25T08:12:29+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Changement des dates de la présidentielle: LFI évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euross",
-      "summary_original": "Après le changement des dates de l'élection présidentielle, La France insoumise évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euros, indique une source du parti à BFMTV, confirmant une information de FranceInfo.",
-      "url": "https://www.bfmtv.com/politique/la-france-insoumise/changement-des-dates-de-la-presidentielle-lfi-evalue-le-surcout-pour-sa-campagne-entre-1-4-million-et-2-millions-d-euross_AV-202612240528.html",
-      "published": "2026-12-25T05:32:55+09:00",
+      "title_original": "Finlande : un engin volant venu de Russie abattu - 24/12",
+      "summary_original": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-finlande-un-engin-volant-venu-de-russie-abattu-24-12_VN-202612240559.html",
+      "published": "2026-12-25T08:07:11+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "États d'urgence, vols annulés, routes fermées… Une tempête hivernale s'abat sur les États-Unis et perturbe les fêtes de fin d'année",
-      "summary_original": "Une puissante tempête traverse le nord des États-Unis.Près de 400 vols ont déjà été annulés à cette période de forte affluence.Plus de 120 000 foyers ont été privés d'électricité sur le territoire.",
-      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-etats-d-urgence-vols-annules-routes-fermees-une-tempete-hivernale-s-abat-sur-les-etats-unis-et-perturbe-les-fetes-de-fin-d-annee_VN-202612240524.html",
-      "published": "2026-12-25T05:20:16+09:00",
+      "title_original": "Ukraine/Russie : la trêve ne tient qu'à un fil ? - 24/12",
+      "summary_original": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-ukraine-russie-la-treve-ne-tient-qu-a-un-fil-24-12_VN-202612240560.html",
+      "published": "2026-12-25T08:02:21+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Cancer du pancréas: Emmanuel Macron annonce un accord pour un \"accès accéléré\" au Rasonque",
-      "summary_original": "Emmanuel Macron annonce un accord pour un \"accès accéléré\" au Rasonque, pour lequel se battent des malades du cancer. Reste une condition pour rendre le traitement accessible en France, que la Haute Autorité de Santé rende un avis favorable le 30 décembre prochain.",
-      "url": "https://www.bfmtv.com/sante/video-cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-rasonque_VN-202612240525.html",
-      "published": "2026-12-25T05:20:02+09:00",
+      "title_original": "Le pape Léon XIV dit espérer que \"la paix de Noël\" se répande sur toute la terre",
+      "summary_original": "Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l'église de la Nativité à Bethléem, dans les Territoires palestiniens où, selon la tradition, Jésus est né.",
+      "url": "https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_AD-202612240555.html",
+      "published": "2026-12-25T08:00:38+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Dates de l'élection présidentielle modifiées: \"Pour les commerçants, d'avoir une tension comme ça, ça va être difficile\", explique Thierry Marx, ancien président de l'UMIH",
-      "summary_original": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour.",
-      "url": "https://www.bfmtv.com/societe/video-dates-de-l-election-presidentielle-modifiees-pour-les-commercants-d-avoir-une-tension-comme-ca-ca-va-etre-difficile-explique-thierry-marx-ancien-president-de-l-umih_VN-202612240517.html",
-      "published": "2026-12-25T05:10:56+09:00",
+      "title_original": "Explosion en Serbie: une enquête du New York Times relance la thèse de l'implication russe dans l'explosion",
+      "summary_original": "Le bilan de l’explosion survenue dans une usine d’explosifs près de Belgrade dans la nuit du 11 au 12 décembre s’est alourdi à au moins 20 morts. Alors que le New York Times a révélé que, d’après le renseignement américain, ce sont les services secrets russes qui seraient à l’origine de l’explosion, la Russie a démenti fermement.",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-explosion-en-serbie-une-enquete-du-new-york-times-relance-la-these-de-l-implication-russe-dans-l-explosion_VN-202612240554.html",
+      "published": "2026-12-25T07:57:56+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "Entreprises, commerçants: l'interview en intégralité de Thierry Marx, ancien président de l'UMIH",
-      "summary_original": "Thierry Marx, ancien président de l'UMIH et chef cuisinier français, était l'invité de BFMTV ce jeudi 24 décembre",
-      "url": "https://www.bfmtv.com/economie/entreprises/video-entreprises-commercants-l-interview-en-integralite-de-thierry-marx-ancien-president-de-l-umih_VN-202612240513.html",
-      "published": "2026-12-25T05:02:23+09:00",
+      "title_original": "La ville de Zaporijjia bombardée: le témoignage de Damien, Français vivant en Ukraine",
+      "summary_original": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était \"respectée par les deux parties\" malgré quelques \"violations mineures\".",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-la-ville-de-zaporijjia-bombardee-le-temoignage-de-damien-francais-vivant-en-ukraine_VN-202612240552.html",
+      "published": "2026-12-25T07:45:40+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "\"Très joli Noël à tous\": fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes",
-      "summary_original": "Marine Le Pen, Gabriel Attal, Fabien Roussel ... Fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes",
-      "url": "https://www.bfmtv.com/politique/video-tres-joli-noel-a-tous-fideles-a-la-tradition-annuelle-les-candidats-partagent-leurs-messages-video-pour-les-fetes_VN-202612240511.html",
-      "published": "2026-12-25T04:59:00+09:00",
+      "title_original": "L'accès au système de télépaiement des contraventions suspendu après une suspicion de cyberattaque",
+      "summary_original": "Le système de télépaiement des contraventions a été suspendu ce jeudi 24 décembre après une suspicion de cyberattaque.",
+      "url": "https://www.bfmtv.com/tech/cybersecurite/l-acces-au-systeme-de-telepaiement-des-contraventions-suspendu-apres-une-suspicion-de-cyberattaque_AV-202612240551.html",
+      "published": "2026-12-25T07:43:12+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "BFMTV",
-      "title_original": "\"Il y a beaucoup trop de charges qui pèsent sur les entreprises\", déclare Thierry Marx, ancien président de l'UMIH",
-      "summary_original": "Thierry Marx, chef cuisinier français, ancien président de l'UMIH, était l'invité de BFMTV ce jeudi 24 décembre",
-      "url": "https://www.bfmtv.com/economie/entreprises/video-il-y-a-beaucoup-trop-de-charges-qui-pesent-sur-les-entreprises-declare-thierry-marx-ancien-president-de-l-umih_VN-202612240510.html",
-      "published": "2026-12-25T04:51:57+09:00",
+      "title_original": "\"Nous allons bien\": le récit de quatre soldats ukrainiens coupés du monde pendant 320 jours",
+      "summary_original": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était \"respectée par les deux parties\" malgré quelques \"violations mineures\".",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-nous-allons-bien-le-recit-de-quatre-soldats-ukrainiens-coupes-du-monde-pendant-320-jours_VN-202612240550.html",
+      "published": "2026-12-25T07:34:53+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
+      "summary_original": "La Russie ne pourra pas « voler » Noël aux Ukrainiens, a affirmé Volodymyr Zelensky qui a fait état d’une situation globalement « calme » à l’occasion de la trêve de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine a pour sa part déclaré que l’accord était « respecté par les deux parties » malgré quelques « violations mineures ».",
+      "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
+      "published": "2026-12-25T07:36:26+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -303,7 +312,7 @@
     {
       "source": "Le Monde",
       "title_original": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
-      "summary_original": "Interrogé vendredi sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus vite ».",
+      "summary_original": "Déjà interrogé il y a quelques jours sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus vite ».",
       "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
       "published": "2026-12-25T04:39:04+09:00",
       "via": "rss",
@@ -324,15 +333,6 @@
       "summary_original": "La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles professionnels des agents administratifs du ministère de l’intérieur.",
       "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
       "published": "2026-12-25T03:58:46+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Monde",
-      "title_original": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky",
-      "summary_original": "Le président ukrainien a fait état d’une situation globalement « calme » à l’occasion du cessez-le-feu de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine a pour sa part déclaré que la trêve était « respectée par les deux parties » malgré quelques « violations mineures ».",
-      "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-la-russie-ne-pourra-pas-voler-noel-aux-ukrainiens-affirme-volodymyr-zelensky_6823647_3210.html",
-      "published": "2026-12-25T03:31:33+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -365,82 +365,109 @@
     },
     {
       "source": "Les Echos",
-      "title_original": "Historique Obligations 4 BPCE SFH 41 -S - GBBWPH8B6 FR001401DM46",
-      "summary_original": "Historique Obligations 4 BPCE SFH 41 -S - GBBWPH8B6 FR001401DM46 Investir Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnh1OFRJcTc5VmtpYTVlSlJrU2ZhMEVUSmYtS2loVWctUEd2bi1YdjJIMlNVUk16ZU9UdFdOai1WUVl5dTF5S3djMUtzbG05WTZuZ1d5eUJTWmlNZHRIbUczelZKUzJDbzBGczhqYTJBYVp5alE2M1lySnRlQ2VrUV9kamdCandsYVFYTG95OS1uUVZoMWpjOEhiUGhJenh4ZHpz?oc=5",
-      "published": "2026-12-25T04:48:07+09:00",
+      "title_original": "Dissolution anticipée - Essonne - ALP01613718 - Les Echos",
+      "summary_original": "Dissolution anticipée - Essonne - ALP01613718 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFJWbTBGZWFwdGpCSWgwMW1CZ1VocWdjR3ZBa3ZQMU1ld241RTkxTVVzVnFvenJKcm14OVRfY08tNVBqSEx2X2dWdlpwWkxEQ1VySE1oMDFsNVo5SkYwWEdHbEU0VHFtcks0MUE4QUZXdGNLOUlrcFVsMDFjdk4xa1o5NUdKa3E1b0tBaHV4TmpXWnFSSXNpWXhCeDdQQQ?oc=5",
+      "published": "2026-12-25T05:57:18+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Les Echos",
-      "title_original": "Cours Obligations 4.1525 BPCE 41 -S - GBC056FX9 FR001401DLH3",
-      "summary_original": "Cours Obligations 4.1525 BPCE 41 -S - GBC056FX9 FR001401DLH3 Investir Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2d3cTBwc0FmaE1MU2RZbkhJNk9La3BTWkpwVGM1SXQybTRtdWtUTTF5eXdUQml6NmIwc0d1S1JCR3dzRmgzam5YWDNPdUhjTlhUVld6UWN4MjN0VW91MVBrRlV3RWR5dDM3WW5oSm1WTzd5YmdjWUE5ZkxKSUpITmZTa2c3NGlI?oc=5",
-      "published": "2026-12-25T04:46:07+09:00",
+      "title_original": "Dissolution anticipée - Seine-Saint-Denis - ALP01613500 - Les Echos",
+      "summary_original": "Dissolution anticipée - Seine-Saint-Denis - ALP01613500 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2xSY0dCc3hfbDZoQmdTX2p0VkN4YWFrdVFkbllzR29qNTBCTzZ4LUU1blZLdnJuWWVMODBsVkU3N3JRU0wzRFVPNk1UZnJTZ21Ta2Q3UzlKYTcwX2dGdUZabkQzdG5qaU11bFRac1Q0SjNDTzl1RTdCbU9iZkVjM1hSYTlNWkU3X2pnakVkdVluMjdvczlJTVc0c19rdw?oc=5",
+      "published": "2026-12-25T05:57:17+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Les Echos",
-      "title_original": "Cours Obligations 4 BPCE SFH 41 -S - GBBWPH8B6 FR001401DM46",
-      "summary_original": "Cours Obligations 4 BPCE SFH 41 -S - GBBWPH8B6 FR001401DM46 Investir Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORklMS2txOVFTMHB0WExPNDdvRTlqbF95LWxRVDBJZmFjeDVlV2hTa2RGeEJQLTd2d2ZzT1ZYeDZ4Y0drZzFGV1lESzRSWTVGSTl0emItVWxiTTZxVlFMSWljanFhM2J2dXJ1Rlg0cXFQSEhXVS12YVZuNmdIOGYtNUJKeXA5MVk?oc=5",
-      "published": "2026-12-25T04:46:07+09:00",
+      "title_original": "Modification du capital social - Bas-Rhin - ALP01613506 - Les Echos",
+      "summary_original": "Modification du capital social - Bas-Rhin - ALP01613506 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa1RzbHhPM1gtZjQ4bTBFZTlFU2J1RWV0LTIxRFNXVjJBdFFWZHRSTmtaejZhYnI5ZUpXUE82VmpPbnYzWk9ob1VHOVdqb1lOTjlaU3VGcTZFaFZXVHYydkFEOExYN1hOLUhtbm1ZWkFCMWZIN0RUUXJzYWIzRHY5VkU3YmdhQUozcWpnS3BHNzUyUEJjYXhoaHFXbktBQQ?oc=5",
+      "published": "2026-12-25T05:57:16+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Les Echos",
-      "title_original": "Plesio-Possible retrait de la cote après un accord avec FRH",
-      "summary_original": "Plesio-Possible retrait de la cote après un accord avec FRH Investir Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObms0SUhlZ1Jwd2gtM2x2QjB1SEpLOVdCZHlYNHR1eWtKU2RQaHk3UWZ3MG1vUFNjb2xSdlVrNzBfMFE0dTFsdTlsNlV4TFBEOVN5c3FQVjZKNVFuNVljZGVoUE5Salc0NEt6WV9DYjFPZENFc2FRSEN5VmxGSUhLdG9PZzJjdDhLLUhDTVoxcGJPUUxHcDZvZ1dlUTFPdjVDM0txMWVxWXh3ZkdYWEZ1NTZZZG5HWDE1c2RxdG1Od2IzODRDX3NaTDJucHA?oc=5",
-      "published": "2026-12-25T02:05:05+09:00",
+      "title_original": "Clôture de liquidation - Paris - ALP01613611 - Les Echos",
+      "summary_original": "Clôture de liquidation - Paris - ALP01613611 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNlZwX3BlSTRiUEpJNENGNGR2WmZLWGFwSDhVang2YmhnMFNCZzExUTFNOTFkREZ4RE05bktva0M1WmtWd3BJaEs2ZmFsWUYtU1NZR3hWbVFvNjMxUWJkRVVzSDRtVmdFLVBsa2Y2Um9YRnh3eFd0ZGYwSHBiUEhna20wcTdMYWZmQ2UyMFNsV3VRWGFCRF8yLXRTWGVIQQ?oc=5",
+      "published": "2026-12-25T05:57:14+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Les Echos",
-      "title_original": "535.000 euros pour les lauréats alsaciens du Loto du Patrimoine",
-      "summary_original": "535.000 euros pour les lauréats alsaciens du Loto du Patrimoine Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjBLcVllZ0haVWZNb214NXk3bUxGa21EQ0pZbTRma0V5YWVhSlN0dkNhWnlvSDV5VFNFNkFMWHRuWkl3a2RyYjlFWEtPMmgzdm83d1U4MUh0NWhVR3haaWxlbWwxYXQyaGtGMDVBemRVMmZkVGN4WWlnR3hxYzhoMUdPM2hnbVN2bW1uMktoMU9POXhrNkpSa3ptTnRqVG1VLUZTdlFQZG1CLUQxQVkwNXFCZ3h3OEU?oc=5",
-      "published": "2026-12-25T01:45:08+09:00",
+      "title_original": "Multi-modifications - Paris - ALP01612916 - Les Echos",
+      "summary_original": "Multi-modifications - Paris - ALP01612916 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2FSWmlibDFpby1pSHlKODVkVFowdHhQbWVzRkllZ19yWTNKem5fUHhwb0hmYzQ4ZklQaVoxOG9TM0ZTRGRleUo0Nkk0OUxPT2YwaDVlQ0tCU0Y3aGthWnJDTGloOTFNZW5oZWR0eVJ0NWo1RXd6eHJGejBXakxHeldUbTE3akNVazRhdThWQTZLZDM4Z3JDMFhfSGNPUQ?oc=5",
+      "published": "2026-12-25T05:57:12+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Les Echos",
-      "title_original": "Plesio signe un contrat pour le renforcement de la structure financière",
-      "summary_original": "Plesio signe un contrat pour le renforcement de la structure financière Investir Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUjROemdNRGJGTnRnWkV2cnluaWFjMmRwbHgyWklMdVF1T2xRNHJSQ3ZDbk5ZbW5XaWRnazRZUXIwbnljYkR0czctSlhFOVRhVEVtRHBkazRJdWx0eHZJX3diTHhQTXdpUXBvV0ZfcGRLcTMyR2s4UVdVbnppOGRUUVRTYmtyNFVIVkIyVkQ1ZDhJempUWVpsR21FYXpsdTR5Y1ZqVl9nUE9ZZVpaX1BHd1BHLUpOUldNalNBRXpaS1FmdUNhLTBMWTVqdTIxWTMtd09EUzJiNnZIWE0y?oc=5",
-      "published": "2026-12-25T01:37:26+09:00",
+      "title_original": "Dissolution anticipée - Essonne - ALP01613729 - Les Echos",
+      "summary_original": "Dissolution anticipée - Essonne - ALP01613729 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHo3djFOV0puX0pXUm04RXRNSjRUaUVWeGh4VExGNVdFeGplaUxWblNIb2hrbDgtSTZ1TldCc1BKUFo5YjNMb0ZwVTlzYkNzajR1OTVpalFKX1lwcDZFandNdzdWd2lPdXR2TzlWR25ObVJ1TjdpZnZUNTdpZDJRWlp5U2JDUWtCRG5oc1RGUEpGZmFOYUZNUHRZN2gzQQ?oc=5",
+      "published": "2026-12-25T05:57:12+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Les Echos",
-      "title_original": "Loulu Gilberto, l'héritière de la bossa-nova",
-      "summary_original": "Loulu Gilberto, l'héritière de la bossa-nova Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGtTVW52NUlucnNDRnVmbGtRWW82QXF1c0FQZWFqc1dKSm53NEw3ZTZyMDZ2SkRnOFVxeF9RRGF3Vk96Z2paUnhEQ0xjem5qVzNibGFrajN4RTFhX2Z2YmRUR3BTdTZidjRCdDBDUXFmdFgxMWJWM1VKd2o4bHJhaHpmMkkzUmRlSnJTUmNQcVZ4OTJvMlR6VjNzY3RQbDFtUDZz?oc=5",
-      "published": "2026-12-25T01:30:33+09:00",
+      "title_original": "Modification du capital social - Val-de-Marne - ALP01613573 - Les Echos",
+      "summary_original": "Modification du capital social - Val-de-Marne - ALP01613573 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOazF0MW92SHpvdnZoT204NlZ0MGVhTWFXSml3SVhmbU1UZkhNaXRxbm9RU2g3MVE1VWpoYW9vc0w5UEcxSldZdHJyN29jUnAyX1k2dWlUYWUyeGswVmFZUGVpejFvTXJjLVNwaUZScjI4U3ZtQmhwVTlwaEUwbUVnczRsYW1tZGFXcjhBS3RoRjJ1QWJ1Mm9ueGc4ZHJUUQ?oc=5",
+      "published": "2026-12-25T05:57:10+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Les Echos",
-      "title_original": "Monoprix, Franprix... : Daniel Kretinsky s'apprête à prendre le contrôle total de Plesio",
-      "summary_original": "Monoprix, Franprix... : Daniel Kretinsky s'apprête à prendre le contrôle total de Plesio Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTmN6ZkFDZF9aVVYwVGJXRlFFUEZyWWhjWVRBRm9LMy1QS01heHNqUUlieFhVYTA5WkxyeGtRRzlwREtGa3FydjRSQXE1Qkl6amU1bk12QWtqRWI4SGxkQUhXSVQ2blkwWV9ZSXdhMFFCaFF2XzJsUnRVaTNPV1g0R3NFNnVHYlMwRmliN212WTRGb1ZYNExIazJJZlNZSXFSWUNVTHFWOGZnM2lTaWFGWWU5V3dRV0FPaVBMMmp3NmRvaTBYYnI0MTBwRGU4dXVDYWJyenhwN3ZvNUtZSGx6aXhVOXhNdw?oc=5",
-      "published": "2026-12-25T01:30:33+09:00",
+      "title_original": "Modification du capital social - Yvelines - ALP01613547 - Les Echos",
+      "summary_original": "Modification du capital social - Yvelines - ALP01613547 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2sxYzRlYzlSYVdUMUFOZUNGR0FSVGYxdWVvc19FazdlWGpTcnFCWHFlVTRmN1dNZ2UxcU04N0hhQTZvdU9vUzRraFpMYS00VXRzcGRTZzktUEZKOS1NTzBFVWRsV2hDZnJzWGFLOEllMURqeVBoWVBVb3g3YWRIQ1h6NG5CbXVlbWhrY1dhOTJqeHBNRmxqa084TUEzZw?oc=5",
+      "published": "2026-12-25T05:57:10+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Le Figaro",
-      "title_original": "La magnifique hymne de Noël de François Cheng, envoyée par surprise aux lecteurs du Figaro",
-      "summary_original": "L’écrivain tant aimé des Français a composé une hymne de célébration de la Nativité qu’il nous a fait parvenir.",
-      "url": "https://www.lefigaro.fr/culture/la-magnifique-hymne-de-noel-de-francois-cheng-envoyee-par-surprise-aux-lecteurs-du-figaro-20261224",
-      "published": "2026-12-25T06:13:19+09:00",
+      "title_original": "Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre",
+      "summary_original": "«Que cette paix de Noël croisse et se répande aujourd’hui dans le monde entier», a déclaré le pape dans son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome.",
+      "url": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224",
+      "published": "2026-12-25T07:23:21+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Dans le Morbihan, deux personnes meurent après avoir été happées par une vague",
+      "summary_original": "Plusieurs personnes ont été témoins de la scène, dont ce jeune homme qui se promenait avec sa famille et qui s’est jeté à l’eau pour tenter de porter secours à la femme.",
+      "url": "https://www.lefigaro.fr/flash-actu/deux-personnes-meurent-noyees-pres-de-lorient-dans-le-morbihan-20261224",
+      "published": "2026-12-25T07:08:53+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Le système de télépaiement des contraventions probablement victime d’une cyberattaque, l'accès au site suspendu",
+      "summary_original": "Le ministère a précisé «que les données concernées sont abritées par le prestataire de l’Antai pour les démarches de télépaiement et non sur le site de l’Antai même».",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/le-systeme-de-telepaiement-des-contraventions-probablement-victime-de-cyberattaque-l-acces-au-site-suspendu-20261224",
+      "published": "2026-12-25T06:42:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l’on sait de l’agression raciste d’enfants à Lisieux",
+      "summary_original": "Un homme de 33 ans, soupçonné d’avoir agressé des enfants en proférant des insultes racistes à Lisieux le 15 décembre, a été placé en détention provisoire. Le suspect est également mis en cause dans deux autres affaires à caractère raciste.",
+      "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
+      "published": "2026-12-25T06:21:01+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -455,24 +482,6 @@
     },
     {
       "source": "Le Figaro",
-      "title_original": "Donald Trump assure qu'il décidera dans les «prochaines semaines» d'une intervention militaire contre Cuba",
-      "summary_original": "Avec ses propos, Donald Trump semble écarter la perspective d’une intervention contre l’île avant la fin de l’année.",
-      "url": "https://www.lefigaro.fr/international/donald-trump-assure-qu-il-decidera-dans-les-prochaines-semaines-d-une-intervention-militaire-contre-cuba-20261224",
-      "published": "2026-12-25T04:34:50+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "Cadeaux de Noël : 40% des Français attendent le dernier moment pour finaliser leurs achats",
-      "summary_original": "Publiée ce mercredi, une étude de la place de marché Ankorstore indique que cette pratique est «bien ancrée chez de nombreux consommateurs».",
-      "url": "https://www.lefigaro.fr/conso/cadeaux-de-noel-40-des-francais-attendent-le-dernier-moment-pour-finaliser-leurs-achats-20261224",
-      "published": "2026-12-25T03:53:40+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
       "title_original": "Échappant au contrôle d’Anthropic, des millions d’IA bâtissent les inquiétantes fondations d’une «civilisation» non humaine",
       "summary_original": "DÉCRYPTAGE - Les chercheurs indépendants du METR ont eu accès pendant deux mois aux entrailles des laboratoires d’IA de la firme californienne. Ils craignent, dans un rapport de 358 pages, que les humains ne soient plus assez nombreux pour les superviser.",
       "url": "https://www.lefigaro.fr/secteur/high-tech/echappant-au-controle-d-anthropic-des-millions-d-ia-batissent-les-inquietantes-fondations-d-une-civilisation-non-humaine-20261224",
@@ -482,28 +491,19 @@
     },
     {
       "source": "Le Figaro",
-      "title_original": "Grenoble : un homme recherché pour trafic de drogue blessé par des tirs des policiers après un refus d'obtempérer",
-      "summary_original": "Trois policiers et un automobiliste ont également été légèrement blessés lors de cette course-poursuite. L’IGPN a été saisie pour enquêter sur l’usage de leurs armes.",
-      "url": "https://www.lefigaro.fr/faits-divers/grenoble-un-homme-recherche-pour-trafic-de-drogue-blesse-par-des-tirs-des-policiers-apres-un-refus-d-obtemperer-20261224",
-      "published": "2026-12-25T03:28:19+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "EN DIRECT - Présidentielle 2027 : après le changement des dates de l’élection, une députée LFI reproche à Macron de «retirer le droit de vote à 30.000 jeunes»",
-      "summary_original": "Le scrutin est avancé : l’élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé mercredi l’Élysée.",
-      "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-dates-avancees-d-une-semaine-une-decision-saluee-par-la-plupart-des-partis-sauf-lfi-et-les-ecologistes-20261224",
-      "published": "2026-12-25T03:01:02+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
       "title_original": "«Je ne suis pas votre élève» : à Saint-Denis, Bally Bagayoko chahuté par Révolution Permanente et le PS en conseil municipal",
       "summary_original": "Elsa Marcel, élue de Révolution Permanente, demandait, avec insistance, à l’équipe municipale LFI de réintégrer un agent municipal, suspendu «injustement» sous la précédente mandature PS.",
       "url": "https://www.lefigaro.fr/flash-actu/je-ne-suis-pas-votre-eleve-a-saint-denis-bally-bagayoko-chahute-par-revolution-permanente-et-le-ps-en-conseil-municipal-20261224",
       "published": "2026-12-25T02:45:59+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Cancer du pancréas : Emmanuel Macron annonce un accord pour «un accès accéléré» au nouveau traitement Rasonque en France",
+      "summary_original": "Le médicament, développé par le laboratoire américain Revolution Medicines, a montré des résultats prometteurs lors des essais cliniques, en doublant la durée médiane de survie des patients. Il est déjà disponible aux États-Unis et dans plusieurs pays européens.",
+      "url": "https://sante.lefigaro.fr/cancer-du-pancreas-le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-un-acces-precoce-a-son-traitement-20261224",
+      "published": "2026-12-25T01:30:14+09:00",
       "via": "rss",
       "state_media": false
     },

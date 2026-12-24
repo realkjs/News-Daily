@@ -1,7 +1,7 @@
 {
   "team": "de",
   "team_name_ko": "독일팀",
-  "collected_at": "2026-12-25T06:13:25.041249+09:00",
+  "collected_at": "2026-12-25T08:47:54.373591+09:00",
   "headlines": [
     {
       "source": "ARD Tagesschau",
@@ -221,6 +221,15 @@
     },
     {
       "source": "n-tv",
+      "title_original": "Verkürzter Handel: Wall Street verabschiedet sich mit Gewinnen in die Feiertage",
+      "summary_original": "An der Wall Street endet der verkürzte Handelstag mit Gewinnen. Vor allem die Verlängerung des Stillhalteabkommens zwischen Washington und Peking beflügelt die Kurse. Auch die Ölpreise reagieren auf Signale aus dem Weißen Haus.",
+      "url": "https://www.n-tv.de/wirtschaft/Wall-Street-verabschiedet-sich-mit-Gewinnen-in-die-Feiertage-id31678179.html",
+      "published": "2026-12-25T06:17:32+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
       "title_original": "Peking droht mit Vergeltung: Trump will trotz Bedenken Ausfuhrregeln für KI-Chips verschärfen",
       "summary_original": "Washington zieht im KI-Wettstreit mit China die Zügel an. Der Export von Hochleistungschips soll künftig strenger reguliert werden. Auch Verbündete der USA wären betroffen.",
       "url": "https://www.n-tv.de/politik/Trump-will-trotz-Bedenken-Ausfuhrregeln-fuer-KI-Chips-verschaerfen-id31678167.html",
@@ -248,7 +257,7 @@
     },
     {
       "source": "n-tv",
-      "title_original": "Bevölkerung soll Schutz suchen: Luftalarm auf britischem Zypern-Stützpunkt Akrotiri",
+      "title_original": "Bevölkerung per SMS informiert: Luftalarm auf britischem Zypern-Stützpunkt Akrotiri",
       "summary_original": "Ein Flugobjekt nähert sich der britischen Militärbasis Akrotiri auf Zypern. Die Behörden warnen die Bevölkerung per Kurznachricht. Inzwischen gibt die Regierung Entwarnung.",
       "url": "https://www.n-tv.de/politik/Luftalarm-auf-britischem-Zypern-Stuetzpunkt-Akrotiri-id31678102.html",
       "published": "2026-12-25T03:51:43+09:00",
@@ -266,9 +275,9 @@
     },
     {
       "source": "n-tv",
-      "title_original": "Eine Person in Jülich vermisst: Explosion zerstört Einfamilienhaus an Heiligabend",
+      "title_original": "Eine Person in Jülich vermisst: Explosion verwüstet Einfamilienhaus an Heiligabend",
       "summary_original": "Ein Haus im rheinischen Jülich wird durch eine Explosion zerstört. Während ein Bewohner verletzt geborgen wird, suchen Einsatzkräfte nach einem Vermissten. Ob die Person unter den Trümmern liegt, prüfen die Retter noch.",
-      "url": "https://www.n-tv.de/panorama/Explosion-zerstoert-Einfamilienhaus-an-Heiligabend-id31678081.html",
+      "url": "https://www.n-tv.de/panorama/Explosion-verwuestet-Einfamilienhaus-an-Heiligabend-id31678081.html",
       "published": "2026-12-25T02:29:22+09:00",
       "via": "rss",
       "state_media": false
@@ -283,11 +292,29 @@
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "\"Hatten heute zwei Schutzengel\": Technischer Defekt - Flugzeug mit Cathy Hummels muss umdrehen",
-      "summary_original": "Cathy Hummels will mit Sohn Ludwig Weihnachten in Miami feiern. Ein technischer Defekt zwingt das Flugzeug an Heiligabend jedoch zur Umkehr. Nun plant die Moderatorin einen neuen Anlauf.",
-      "url": "https://www.n-tv.de/leute/Technischer-Defekt-Flugzeug-mit-Cathy-Hummels-muss-umdrehen-id31678069.html",
-      "published": "2026-12-25T01:39:40+09:00",
+      "source": "WELT",
+      "title_original": "Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+      "summary_original": "Geht es nach dem US-Kongress, dann ziehen die USA beim Export von KI-Chips künftig die Zügel an. Nun will Trump das Gesetz offenbar unterzeichnen – und verärgert damit nicht nur Peking.",
+      "url": "https://www.welt.de/politik/ausland/article6b2da77da11b8fcd31848431/nach-nvidia-skandal-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen.html",
+      "published": "2026-12-25T08:34:11+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Möge dieser Friede von Weihnachten sich in der ganzen Welt ausbreiten“",
+      "summary_original": "Papst Leo XIV. richtet die Christmette im Petersdom auf Frieden und Mitmenschlichkeit aus. Seine Predigt stellt den Dienst an der Menschheit ins Zentrum – insbesondere dort, wo sie „verwundet und gedemütigt ist“",
+      "url": "https://www.welt.de/politik/ausland/article6b2da3035a25007e0a36a9d3/papst-leo-xiv-bei-christmette-moege-dieser-friede-von-weihnachten-sich-in-der-ganzen-welt-ausbreiten.html",
+      "published": "2026-12-25T08:10:27+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "WELT",
+      "title_original": "„Yippie-ya-yay, Schweinebacke!“ – Bruce Willis kann seinen berühmtesten Filmspruch nicht mehr sagen",
+      "summary_original": "Die Demenz nimmt Bruce Willis auch seinen berühmtesten Filmspruch. Seine Frau Emma Heming-Willis kritisiert eine „riesige Lücke“ im US-Gesundheitssystem. Sie fordert ein Register für Erkrankte und mehr Unterstützung für Familien.",
+      "url": "https://www.welt.de/vermischtes/article6b2d904ca11b8fcd31848402/fortschreitende-demenz-yippie-ya-yay-schweinebacke-bruce-willis-kann-seinen-beruehmtesten-filmspruch-nicht-mehr-sagen.html",
+      "published": "2026-12-25T07:00:02+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -337,29 +364,11 @@
       "state_media": false
     },
     {
-      "source": "WELT",
-      "title_original": "Mehr Netto vom Brutto – dann bliebe das Leben wirklich bezahlbar",
-      "summary_original": "Nahrungsmittel kosten heute ein Drittel mehr als 2021, die Mieten sind 25 Prozent höher. Daran sei Profitgier schuld, heißt es. Doch in Wahrheit treibt der Staat selbst die Preise in die Höhe.",
-      "url": "https://www.welt.de/debatte/article6b2a160e369371d2290f141b/lebenshaltungskosten-mehr-netto-vom-brutto-dann-bliebe-das-leben-wirklich-bezahlbar.html",
-      "published": "2026-12-24T23:02:52+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "„Sympathien für rechtsextreme Ideologie“ – Was über die Amoktat in Mühlhausen bekannt ist",
-      "summary_original": "Der 17-jährige Tatverdächtige sitzt wegen des Verdachts auf versuchten Mord in Untersuchungshaft. Die Ermittler prüfen Hinweise auf rechtsextreme Gesinnung und ein mögliches Rachemotiv.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2d1336a11b8fcd31847fb0/thueringen-sympathien-fuer-rechtsextreme-ideologie-was-ueber-die-amoktat-in-muehlhausen-bekannt-ist.html",
-      "published": "2026-12-24T22:57:35+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "„Wir hätten dagegenhalten sollen. Ja, ich bin ein Gutmensch, und das ist wunderbar!“",
-      "summary_original": "„Gutmensch“ ist zum Schimpfwort geworden. Für Spendenexperte Andreas Schiemenz ist das auch ein Warnsignal für die Demokratie. Er erklärt, warum Steuern allein nicht genügen, auch staatskritische NGOs Förderung verdienen – und welchen Anteil seines Einkommens jeder geben sollte.",
-      "url": "https://www.welt.de/wirtschaft/plus6b265405b95cbfb855acbf5a/den-begriff-des-gutmenschen-haben-wir-uns-abnehmen-lassen-ohne-um-ihn-zu-kaempfen.html",
-      "published": "2026-12-24T22:39:12+09:00",
+      "source": "Handelsblatt",
+      "title_original": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+      "summary_original": "Der US-Kongress hat den Entwurf einstimmig gebilligt und will bei der Ausfuhr von Hochleistungschips stärker mitreden. Peking erwägt laut Reuters Exportbeschränkungen für Seltene Erden.",
+      "url": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+      "published": "2026-12-25T08:19:16+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -423,15 +432,6 @@
       "summary_original": "Selenskyj: Waffenruhe hält weitgehend +++ Selenskyj schlägt Verlängerung der Waffenruhe vor +++ Russland und Ukraine tauschen erneut Leichen getöteter Soldaten aus +++ Der Newsblog.",
       "url": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html",
       "published": "2026-12-24T21:45:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Handelsblatt",
-      "title_original": "Die Welt in Bildern: Blickfang",
-      "summary_original": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang.",
-      "url": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
-      "published": "2026-12-24T21:37:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -582,7 +582,7 @@
     {
       "source": "Süddeutsche Zeitung",
       "title_original": "Krieg in der Ukraine: Weihnachts-Waffenruhe in der Ukraine hält weitgehend",
-      "summary_original": "Zum ersten Mal seit Langem ruhen an den meisten Frontabschnitten die Waffen – vereinbart sind 48 Stunden. Selenskij spricht von einer Feuerpause, die Leben rettet, und will sie bis in die erste Januarwoche verlängern.",
+      "summary_original": "Erstmals seit Langem ruhen an den meisten Frontabschnitten die Waffen – vereinbart sind 48 Stunden. Präsident Selenskij spricht von einer Feuerpause, die Leben rettet, und will sie bis in die erste Januarwoche verlängern.",
       "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-weihnachten-kiew-russland-li.3597521",
       "published": "2026-12-25T03:50:00+09:00",
       "via": "rss",
@@ -656,7 +656,61 @@
       "title_original": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj und Putin weitgehend",
       "summary_original": "Der ukrainische Präsident Selenskyj beschreibt die Lage an der Front nach Inkrafttreten der Waffenruhe als ruhig. Russland meldete geringfügige Verstöße. Das Liveblog",
       "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "2026-12-25T05:36:53+09:00",
+      "published": "2026-12-25T08:24:43+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Weihnachten im Vatikan: Papst Leo XIV. ermutigt zu Hoffnung auf Frieden in schwierigen Zeiten",
+      "summary_original": "Das Oberhaupt der katholischen Kirche hat in der Christmette im Vatikan zu Nächstenliebe, Demut und Hingabe aufgerufen. Jeder Mensch solle als Geschenk gesehen werden.",
+      "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-franziskus-weihnachten-christmette-petersdom-urbi-et-orbi",
+      "published": "2026-12-25T08:19:27+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "USA und China: Trump will Gesetzespaket zu Chipexportkontrollen unterzeichnen",
+      "summary_original": "Nach dem Nvidia-Skandal hatte der US-Kongress Gesetze bewilligt, um KI-Chipexporte nach China zu erschweren. US-Präsident Trump ist skeptisch – will aber unterschreiben.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml",
+      "published": "2026-12-25T08:11:53+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Kalenderblatt: Was geschah am 25. Dezember?",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/24/was-geschah-am-25-dezember",
+      "published": "2026-12-25T07:55:04+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Christmette im Petersdom: Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/24/papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten",
+      "published": "2026-12-25T07:03:07+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Brand in Neugereut: Zwei Balkone brennen - Feuerwehr rettet Bewohner",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/24/zwei-balkone-brennen-feuerwehr-rettet-bewohner",
+      "published": "2026-12-25T06:51:25+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Der Pfarrer und das Feuer: Weihnachtspredigt wartet - Pfarrer löscht brennendes Auto",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/24/weihnachtspredigt-wartet-pfarrer-loescht-brennendes-auto",
+      "published": "2026-12-25T06:04:50+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -666,60 +720,6 @@
       "summary_original": "",
       "url": "https://www.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste",
       "published": "2026-12-25T05:24:24+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Türkei: Türkisches Gericht entlässt Journalistin und Aktivisten aus Haft",
-      "summary_original": "Im September ist die türkische Deutsche-Welle-Journalistin Tuğba Tekerek mit Aktivisten eines LGBTQ-Vereins verhaftet worden. Nach über 100 Tagen wurden sie entlassen.",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/tugba-tekerek-kaos-gl-ankara-lgbt-verhaftung",
-      "published": "2026-12-25T05:20:04+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Weihnachtsfest: Feier für Wohnungslose: Städtischer Zuschuss soll wegfallen",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/24/feier-fuer-wohnungslose-staedtischer-zuschuss-soll-wegfallen",
-      "published": "2026-12-25T05:07:36+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Polizei lobt Helfer: «Weihnachtliche Schutzengel» retten in Fluss gestürzten Mann",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/24/weihnachtliche-schutzengel-retten-in-fluss-gestuerzten-mann",
-      "published": "2026-12-25T05:03:08+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Großbritannien: Schülerin findet rund 700.000 Jahre alten Mammutzahn",
-      "summary_original": "An einem Strand in Ostengland entdeckt eine Zwölfjährige einen Zahn, den sie wegwerfen will. Eine Überprüfung ergibt: Der Zahn eines Steppenmammuts ist 700.000 Jahre alt.",
-      "url": "https://www.zeit.de/wissenschaft/2026-12/englisches-maedchen-steppenmammut-zahn-fossilienfund-suffolk-gxe",
-      "published": "2026-12-25T04:47:13+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Wetter zu Weihnachten: Weihnachten 2026 wird nass statt weiß",
-      "summary_original": "Der Deutsche Wetterdienst erwartet an Weihnachten örtlich bis zu 50 Liter pro Quadratmeter. In den USA haben Regen und Wind für mehr als 1.000 Flugverspätungen gesorgt.",
-      "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/wetter-weihnachten-2026-deutschland-sturm-regen-usa-gxe",
-      "published": "2026-12-25T04:23:34+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Wintersport: Lawinengefahr steigt - Experten mahnen zu höchster Vorsicht",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/24/lawinengefahr-steigt-experten-mahnen-zu-hoechster-vorsicht",
-      "published": "2026-12-25T04:22:09+09:00",
       "via": "rss",
       "state_media": false
     }
