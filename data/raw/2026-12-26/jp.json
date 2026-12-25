@@ -1,0 +1,875 @@
+{
+  "team": "jp",
+  "team_name_ko": "일본팀",
+  "collected_at": "2026-12-26T06:13:09.468795+09:00",
+  "headlines": [
+    {
+      "source": "NHK",
+      "title_original": "歩き出すブッダ ～愛知・大仏師の挑戦～ 令和の若者にむけた仏像とは･･･？",
+      "summary_original": "歩き出すブッダ ～愛知・大仏師の挑戦～ 令和の若者にむけた仏像とは･･･？ NHK",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxV3R6VUhtd3p0VGxFWjcwWmVWZlBrdGVkenpyZ1JZU1laUUZodnE5RmRnWHlfS0NycWJpUHNwdjB6dG9xd1NmS3E2VXNXaThFbzNUZlotQ0YxT2FvMFN6UXhwNlI?oc=5",
+      "published": "2026-12-26T03:32:35+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "NHK",
+      "title_original": "カルガモからの ﹁和み﹂ を ・ ・ ・",
+      "summary_original": "カルガモからの ﹁和み﹂ を ・ ・ ・ NHK",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkbDg4Skp6bS1qWHF4NUp6TWJwbHBiZ1BhZExKOGNzQmNCalowTTVsZXJhQ2otc0N5UUU1UUlIUUpzeXQ3S0JVU3VRbDVtSjM3WjRIT1NYNlFkcFFQcXlrU0hzTGh6emgycmh1RHptOW4?oc=5",
+      "published": "2026-12-25T22:52:43+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "NHK",
+      "title_original": "高原野菜と八ヶ岳",
+      "summary_original": "高原野菜と八ヶ岳 NHK",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wb21lS2dYR1ZxbmZPMEVoZEVRYUhTakhNYVN3ZGZaTl9SM3VBYUttb21Vel9KcmxpWnV5Q0F4Y196R0ZfZExkdGZRTWNQenVQdFhRUnJlRU9yZ3ZnVTY4a3FjODRhTlUydWJmZFZsZmQ?oc=5",
+      "published": "2026-12-25T22:52:38+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "NHK",
+      "title_original": "2026年 北海道イッキ見スペシャル",
+      "summary_original": "2026年 北海道イッキ見スペシャル NHK",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CV280QzBldmJrdElCckhzellyRWU5NkxCakNyT1RnUlJ4LUpxT0w0M19RN3NLeHRYWjdqSXpDN3llbC05eFpUY2w1eUlRRkJ6dXlMaURhbEhZelhuSDFIUnVrbHRLejQ?oc=5",
+      "published": "2026-12-25T22:22:55+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "NHK",
+      "title_original": "厳冬の宝剣岳と天狗岩",
+      "summary_original": "厳冬の宝剣岳と天狗岩 NHK",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xN1h5SHAzUEJ3MXU1YVpGNDl3ZWlQSzdBdWo4Y3lmOFdRdWF0QlAzMFF4YUhwYkppMU5UNjZuNnRiOG1yZEF2WlIycmIwcVR1cElDb0M3eGlVWjJsYktUak84bFdKd1ZVTGJpTktrUHQ?oc=5",
+      "published": "2026-12-25T22:22:30+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "NHK",
+      "title_original": "NHK佐賀 生中継 佐賀駅前 イルミネーション・ライトアップでクリスマスムードをアップ",
+      "summary_original": "NHK佐賀 生中継 佐賀駅前 イルミネーション・ライトアップでクリスマスムードをアップ NHK",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5b2pvR3hkNWFIS1RBaHQySzdZM2Zoa3ByeHdxdEMzMEZsSGpSX3hYNEJTR3ZOOGN6ekg1Z0N5TmZQOTl6RC1ReHBsdzdHTkZDTld0TnhFcGVlaFpITHlfZHBR?oc=5",
+      "published": "2026-12-25T22:02:04+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "NHK",
+      "title_original": "NHK ラジオニュース",
+      "summary_original": "NHK ラジオニュース NHK",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNd1UyVDlYQWpmNXNBSmFkdkNkQ2FaNE1BVmRCVlF4UlFtSFZDaVpDYkt6VEl2MkxQdGM1cl9qWW4yT3VvUlN4amZiNlZsbzhVLUprX0VKSi1NTE1sX2ZsUFRlUDNaVU5hUmxSakVNYTdkN2x0dE9CVXRFMFhVUXhUTGtzWG1UejhycWZ4M09ERGJoM0tRaDdqOC1yUUtQdW1NTVdreTRvaUM2WWkyZGpZMlQxdEJVcVVVbGhGMUswTnhWUmhZUWZzUElJeHZyTzZGRGh5ejdhS1V6QVFUUUp0TEJvNTFwTDFvbl94RHRkMXVlbUFBb2NGdzMwbFpVZXMxNjVreWYxc0VpR3RlNnVHbnM1UndZTkxVb0V4MkQxTm4zTTZnSER4NWpxVGtHSDNqbGx3ZUtwbnB4dVdaLUZ1aklSektuWnZBRWprdUdna0h0Vk00Y2t6UXdkN1NnTC1pcGpyOGtsM0J6Mkl4OUVjd3dvWUs5SklVclloOF9uTQ?oc=5",
+      "published": "2026-12-25T21:57:58+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "NHK",
+      "title_original": "ほっとニュース北海道 北海道で盛んな冬の競技 変わるスポンサー企業 NHK ONE 配信中 1/1まで",
+      "summary_original": "ほっとニュース北海道 北海道で盛んな冬の競技 変わるスポンサー企業 NHK ONE 配信中 1/1まで NHK",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiSmFvemMzTExMM1hyQ1BJa0M2bExoTmRLZ1VWY2cwTDNzdmh2M1ZaTUtkRTZIZjk3RkhCQlFycUZESjg5WUI3MUZwV2dCLTZkd3lKYUxQT3pWSVVjV2xDbF8ydGowdTg?oc=5",
+      "published": "2026-12-25T20:49:04+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "日本テレビ(NTV)",
+      "title_original": "【速報】住宅2階の一部が焼ける火事 住人の男性（70代）死亡 堺市北区（2026年12月25日掲載）｜YTV NEWS NNN",
+      "summary_original": "【速報】住宅2階の一部が焼ける火事 住人の男性（70代）死亡 堺市北区（2026年12月25日掲載）｜YTV NEWS NNN 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV1RKOU5wNVRIMFpQYkxnVV83MWZndzRzMU5ycUc2WnFiNk5HdDVuQUNIbnBNZlcyMmhZWVljeEp4elFMaTBULUo1WFJxUTdWY3FIdFVIV290bGNLLXVUWFdjRHZ2SkVRN09ucEY2enNsVkFtVUQtQndzeE0wcUhHX01GcVlINGc?oc=5",
+      "published": "2026-12-26T02:11:01+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "日本テレビ(NTV)",
+      "title_original": "フィンランド領空で撃墜の飛行物体 ロシアの巡航ミサイルの可能性“非常に高い”（2026年12月25日掲載）｜日テレNEWS NNN",
+      "summary_original": "フィンランド領空で撃墜の飛行物体 ロシアの巡航ミサイルの可能性“非常に高い”（2026年12月25日掲載）｜日テレNEWS NNN 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmY5ekJfbGMyNUxYMk9wVDkwYkFWSWZiMDBvZmpnd2hzYnZRVWlyU291TWl2Y1paN3E3VEk4Z19DS2pBYks4Wk1JbTd2WTZzTDZmMklicWg2ZVFDTGhMc3FKZHpMMnkxM2tRYk1va3JRbTduRHM0LWtlamFPVTY3V2E0Wk8?oc=5",
+      "published": "2026-12-26T01:18:02+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "日本テレビ(NTV)",
+      "title_original": "血管炎治療薬「タブネオス」問題めぐり 国の審議会で“対応遅れ”説明求める声も（2026年12月25日掲載）｜日テレNEWS NNN",
+      "summary_original": "血管炎治療薬「タブネオス」問題めぐり 国の審議会で“対応遅れ”説明求める声も（2026年12月25日掲載）｜日テレNEWS NNN 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRYU15R1pSU3RhT1NHU0I2cTRzR3NaZ20yRzgwbk8yT3U1ZmpTTURGZklXN3JpdnhaU2tpM0hFY3dlM3dUN0dSWDk3Y0FxZEExZkE4bWNQZDNTWHFlOUJUbGMzRlNhbUgydC14bUlfYUlHVVJCOWY2UGhOODM?oc=5",
+      "published": "2026-12-26T00:42:02+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "日本テレビ(NTV)",
+      "title_original": "特別防衛監察の初期報告“大臣も積極的に情報得ようとする姿勢なかった” 小泉大臣に重要情報が報告されず「検証の必要ある」 “私的訓練”で自衛隊員死亡",
+      "summary_original": "特別防衛監察の初期報告“大臣も積極的に情報得ようとする姿勢なかった” 小泉大臣に重要情報が報告されず「検証の必要ある」 “私的訓練”で自衛隊員死亡 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NNVV5ODNVRUR2ZEZkOV9wSnc3aTRzX1I5NkJWZmF1ZGZIRmdDb1VocGJMbzI2OGJRTXlKZlNlR2szdXVsSU9pQm1sVll1RzZWMS1XWGFkdDg4V2xUMWkxRUZwOXlEM3cxYUxSalM4NmRZS0g3aVpMTW5CTklydw?oc=5",
+      "published": "2026-12-25T23:50:02+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "日本テレビ(NTV)",
+      "title_original": "Number_i、デジタルアルバムランキングで年間1位・2位を独占 2026年を振り返る",
+      "summary_original": "Number_i、デジタルアルバムランキングで年間1位・2位を独占 2026年を振り返る 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53Q05fT3Vvck8tMnJFWFd2NFZfRDl6Z0Z5aTMwTWtvSFpGaWQ4b3VlS180NzFiZUl0TDRodmM4aW1pSW45TXU4ckprcXRJaXFYbmFvSHFwQ1J0VGtyT1NVLXJYOG1OOE1SYUVhZkpOaGFvcXpncW9MWnJvOUY?oc=5",
+      "published": "2026-12-25T23:05:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "日本テレビ(NTV)",
+      "title_original": "モナキ・ケンケン「講演会に来たみたい」 メンバー・サカイJr.の熱烈トークにツッコミ（2026年12月25日掲載）｜日テレNEWS NNN",
+      "summary_original": "モナキ・ケンケン「講演会に来たみたい」 メンバー・サカイJr.の熱烈トークにツッコミ（2026年12月25日掲載）｜日テレNEWS NNN 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yc3NkOHdEa0s1MVc5cHNMUG9KSVJlRVUya2xpbWZDcFJfS1FuVzloOUpBNFBCMGRDWnVpX29OdEduZjA5WEhhYjN1aE82M09xNEZqbV9FYnVocldSTld1bWg5Q2Rpdlp2Z085TW9lWE5POW1VaTU5eHRVMUw?oc=5",
+      "published": "2026-12-25T22:40:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "日本テレビ(NTV)",
+      "title_original": "岡田准一「好意的に受け止めていただけて」 主演映画の公開初日を迎えた心境を明かす",
+      "summary_original": "岡田准一「好意的に受け止めていただけて」 主演映画の公開初日を迎えた心境を明かす 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BdGRGQVNaV0k1N2VhWXJQTC1tVUV5QnowTDlrdnNySXFubWI0ZDlMaHF4cjl5bGpESGktcXE1ZzB2WlVVeFdMUHM3OFBCbTVIeHNISEVSdFhhMVpSbmFLaFFuZ3AtRm5tSW1JcTNfWXZCMUl4bnBwN3V1OXQ?oc=5",
+      "published": "2026-12-25T22:20:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "日本テレビ(NTV)",
+      "title_original": "来年1月使用分の電気料金、大手10社全てで値下がり 政府の補助金増額が主な要因",
+      "summary_original": "来年1月使用分の電気料金、大手10社全てで値下がり 政府の補助金増額が主な要因 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLd1ZsUWRkSXJ5NzR4b0huNVU2dGpGM0kycmxEd29BZ1BvcV9tY19WVW9SNGxJQlVwTEo0dFJsTkdoM2dEMGd1dzRDUDZnVW5fOVFXd29IcGh1dzMwbUhIdW9UelF5NXdVUGdJYUtOUVlrSFJ1WWRtUXdvbjU?oc=5",
+      "published": "2026-12-25T21:27:01+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TBS",
+      "title_original": "台湾で「脱中国依存」掲げたドローン競技大会",
+      "summary_original": "台湾で「脱中国依存」掲げたドローン競技大会 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tRXhyaUdNLXZ2cUVBRk1jbnBvaTc4bzZjajFyazRobE4xRExWSktXdTZkRE4yMEltYTkxUS1OMkRJSi1GNjh4ajRQYkJfaGtyd2pxUHRDMA?oc=5",
+      "published": "2026-12-26T05:15:41+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TBS",
+      "title_original": "台湾で「脱中国依存」掲げたドローン競技大会",
+      "summary_original": "台湾で「脱中国依存」掲げたドローン競技大会 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mdFJyQWFTZWF2RGtUcy1pN1lkcVBJRjJ6RGFzekZaTktSVDZHTzRkWkpmSnJoYkJkZ2Q3d3N3VF9YNVFTYi1LQkpFb3l2Q1R0ajZ3ZWhkVVljSWZNc25MVjI2Qm9PSWpKdmpiVzFqazVQcDly?oc=5",
+      "published": "2026-12-26T05:15:41+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TBS",
+      "title_original": "【暴風雪警報】北海道・羅臼町に発表 04:20時点",
+      "summary_original": "【暴風雪警報】北海道・羅臼町に発表 04:20時点 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ybngxd1diWERDUVpIVWVTZTl0YzRqOGxmSFZTM1RhdG5oLUluNTJfdVlLMS1BMFpfSXFpRGNabEU5RDc4YXVxeFB0ZVJlOUllNWlDLV9WWQ?oc=5",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TBS",
+      "title_original": "【暴風雪警報】北海道・羅臼町に発表 04:20時点",
+      "summary_original": "【暴風雪警報】北海道・羅臼町に発表 04:20時点 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Sc3U4clk4ZGYxNm9iX291eUpaMjNRRkhkWUluU2dpcW11TlI4Rk1DdE92VHpPOUNHTFFPTF9nMWVoWlVVRmFBOWg5TkxXTTg3ZE5sV0JPT0VCUW9haDVmY1J4X3A?oc=5",
+      "published": "2026-12-26T04:20:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TBS",
+      "title_original": "【“私的訓練”自衛隊員死亡事件】特別防衛監察 最初の報告公表 「訓練」→「イベント」に表現修正 遺族からの「情報提供」、元同僚らの「独自調査」など明らかに【news23】",
+      "summary_original": "【“私的訓練”自衛隊員死亡事件】特別防衛監察 最初の報告公表 「訓練」→「イベント」に表現修正 遺族からの「情報提供」、元同僚らの「独自調査」など明らかに【news23】 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RU0RWSVA0NXRhMWt0WmlhRXdkNEY1QjVYdGZxMVVwZ1VHWlZhVnpnY1VrQnhfc2xBVDgzTUl6WTR1QkVodFVrRkdncjFyRVBITHJkWGxyOA?oc=5",
+      "published": "2026-12-26T01:45:40+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TBS",
+      "title_original": "通常国会 1月21日に召集で調整",
+      "summary_original": "通常国会 1月21日に召集で調整 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WTGtQZi1pS2RfUFV2b0dNbzk4S3poT3dtWUpUd21mQUpJNEJmVkxsRWJlZUNSVm1ickU1WGdfYXBVQmkwaS1jMndfTnlCMXdacTN3S1RKOA?oc=5",
+      "published": "2026-12-26T00:40:38+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TBS",
+      "title_original": "【九州で大雪か】福岡・佐賀・熊本など平地で5センチ、長崎県五島で10センチの降雪予想 年末寒波で鹿児島市にも雪マーク【九州の雪シミュレーション・16日間天気予報】気象庁",
+      "summary_original": "【九州で大雪か】福岡・佐賀・熊本など平地で5センチ、長崎県五島で10センチの降雪予想 年末寒波で鹿児島市にも雪マーク【九州の雪シミュレーション・16日間天気予報】気象庁 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96TVhucFQ3YWNNaVRDcG9wM25yUF91Njl6RTdEbm1rSjVVSmJsX0tVejQ0bmtmY3lTdDhGVU1xMnVNMmRqN0k1b3Jfa09WSnd6R3NWY25QYw?oc=5",
+      "published": "2026-12-25T23:33:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "TBS",
+      "title_original": "こども家庭庁 日本版DBS運用開始もシステム再開発に57億円 今年度2次補正と来年度予算合わせて",
+      "summary_original": "こども家庭庁 日本版DBS運用開始もシステム再開発に57億円 今年度2次補正と来年度予算合わせて TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iM0JaLS16NEh4d2dZeGIwR2tNdnBJOWRuSXlOa3l0X0NuR0pDNC1JZlZWbG95MmxGeS1MRFFwd1pJczh0cTk5S01UVThyWlp3eWVfdkFYZw?oc=5",
+      "published": "2026-12-25T22:33:23+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ朝日",
+      "title_original": "「ロシアの巡航ミサイルKh－101の可能性が極めて高い」 フィンランド政府が発表",
+      "summary_original": "「ロシアの巡航ミサイルKh－101の可能性が極めて高い」 フィンランド政府が発表 テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wV3FjTFhoWDhBTW9UZGdLY2hSQWl2Q3VBWVkxS1VmLU5HQVk4dlpHWlQwTWZjNmRaaGNyMjg1UWY1VkliRXlUTmFmTDgtR19FZ2t4V1dzOC1xVmF5d0kwc2dhdlNPMlJxMjg4eG9iNWhQcUtYMGxPSlRR?oc=5",
+      "published": "2026-12-26T05:12:14+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ朝日",
+      "title_original": "ルフィ事件の“黒幕”と報じられた「JPドラゴン」とは？指示役グループと敵対していた実態を栗田シメイ氏が明かす",
+      "summary_original": "ルフィ事件の“黒幕”と報じられた「JPドラゴン」とは？指示役グループと敵対していた実態を栗田シメイ氏が明かす テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53UVk5dzEzRTBoYVR6eUNHUW1HS2ZCbjd4Vml5dTdkQkNiQ0IycDljQmJaOU9oUEZ2b1NNSlBlTHA3M213cmswSGVoRVEyRS1tUUhIT3dEVk9MckNNeHVISmNBdUpPOHJxQk12THRtOEMwQQ?oc=5",
+      "published": "2026-12-26T01:45:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ朝日",
+      "title_original": "“ヤマトリノ”「浅はかな行動で反省」起訴内容認める 麻薬取締法違反の罪",
+      "summary_original": "“ヤマトリノ”「浅はかな行動で反省」起訴内容認める 麻薬取締法違反の罪 テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4TzNZQVRVWmRCQkFaZDE4NjNWbkFKNW8ta3lQOGJTaG5YTDRRQ0lsZzJKYzFLYjBIRl9UNVlUWXJzMlk1VS14MkNvWkFvdjAyV011QnFSWFluak91di1XVVRxRFhVWnh2V0hTeTZRckw5dw?oc=5",
+      "published": "2026-12-26T00:59:08+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ朝日",
+      "title_original": "連日発生の強盗致傷事件 2業者に同じ名義の身分証",
+      "summary_original": "連日発生の強盗致傷事件 2業者に同じ名義の身分証 テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vTmJESnVfRzhjMm5SVkxqOWNvc25YUjlfNVRCVDM4SWJERmY2Y1ZfQ1ptdGRJdF9FaGM5cUJxcFhFSl9mOTVuWGZHa3g2dFRIX3RNeHdfQy1NM21Fcnl0aHg4MGxlTDhwQVdfQnpSVW90UQ?oc=5",
+      "published": "2026-12-26T00:56:09+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ朝日",
+      "title_original": "東京メトロ半蔵門線で乗客のスマホ発火 一部区間で運転見合わせ",
+      "summary_original": "東京メトロ半蔵門線で乗客のスマホ発火 一部区間で運転見合わせ テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YeDlHR19lRjFSS2ZVRVVQbGZzZ2ZfeTUwUFZGOGMwcVhBMW10dGVtTnhMZ1VIYUYxOFBlUFBlQzdEbFF4bGVLSzlVcUtYSVNTS2pCZVBJaFNGYXlfc3ZiT2Z0djJuSzd2aDVwYmI0clR0dw?oc=5",
+      "published": "2026-12-25T23:46:17+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ朝日",
+      "title_original": "【高校バスケ女子】「もう一試合やりたかった」日本航空北海道のラストミーティング",
+      "summary_original": "【高校バスケ女子】「もう一試合やりたかった」日本航空北海道のラストミーティング テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iZmFEdXUxTkJ3OXhHVFZIYkpCLWZWMkRZdnlWbUluSXJnUzZpUUt1STJLb2V4eU1McERSOFVBS1pjOHU5c2ZTdW8yR2NGN19GenZtSzRrb21BVE5pNmJ0WDU2bmRvUFRrR05pT1dvN2k?oc=5",
+      "published": "2026-12-25T23:00:04+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ朝日",
+      "title_original": "「後発地震注意情報」の「特別な注意」期間は25日午後10時で終了 「引き続き備えを」",
+      "summary_original": "「後発地震注意情報」の「特別な注意」期間は25日午後10時で終了 「引き続き備えを」 テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52Vm4xaXI4UUF5am9rcHh0RnRzZWV4aW5INS1UeEg3OVQyU0hGa2NCSXJ2Q3p5dmhhMjhFZFZxN0lXOEx1SGtQbWVNUFlQTGFZMm1ZQXRTSmZuU1hreXZZRXdPWXBuTEpVOVFWWjlTYXZtdw?oc=5",
+      "published": "2026-12-25T22:00:23+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ朝日",
+      "title_original": "【画像まとめ】松山千春がデビュー50周年ツアーのファイナル公演「この拍手、一生忘れることはありません」",
+      "summary_original": "【画像まとめ】松山千春がデビュー50周年ツアーのファイナル公演「この拍手、一生忘れることはありません」 テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoUEtRdmlycGxfYjdPZVdNRkl1eEx1enRjUWNwX0lvSHEteVY5dWd5bk9IZUdJZmlZOGZ3SzVYNXJrWE5ZR0syZmZuVlpNSGU5ZFRyYkRieGppbkRuY3RBeDhQb1F0Z3czaDhsb2JxMW85WnI0LW44bzFB?oc=5",
+      "published": "2026-12-25T22:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "フジテレビ(FNN)",
+      "title_original": "急ブレーキも間に合わず…駅構内で線路上にいた人が特急列車にはねられ死亡 年齢や性別は不明 約2時間運転見合わせに",
+      "summary_original": "急ブレーキも間に合わず…駅構内で線路上にいた人が特急列車にはねられ死亡 年齢や性別は不明 約2時間運転見合わせに FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xYWJObEZUVVY4VEUzaUZaYjVqcDZWWjAxSXJCV2dhdUxMUExtbkpGM3ZiRU5hOV9YTm1EZUpqdzdCOEl6SDJxQ1QyeFhvQQ?oc=5",
+      "published": "2026-12-26T05:50:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "フジテレビ(FNN)",
+      "title_original": "【福井県】12/26の天気予報",
+      "summary_original": "【福井県】12/26の天気予報 FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9udmdsaUNzTjdKUTFDTS1Ebnk2X0ZCVWZCTndmNnFsaE1lY2FtSURnY2s0eVltd1hSZVlVT20yRUxhNnF4YmljRE1GWktNUQ?oc=5",
+      "published": "2026-12-26T05:10:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "フジテレビ(FNN)",
+      "title_original": "【山梨県】12/26の天気予報",
+      "summary_original": "【山梨県】12/26の天気予報 FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xZnEyS2hucDAyU2ZRZjUyMVVWQndXT0l6QjVLY3ZieFZHSGQ0WWZtYWRZdENsODZyNXJDeFBYSUs5WXNKXzNRbnRTY0NjQQ?oc=5",
+      "published": "2026-12-26T05:10:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "フジテレビ(FNN)",
+      "title_original": "【長野県】12/26の天気予報",
+      "summary_original": "【長野県】12/26の天気予報 FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTcXpqYTVGUjRFUlpmd0pzLWFhZmZiR3h1NFhjRVRJVG1aWVYzRmp0RUhPMmRVXzRJeVBURXlCOUVoZTFib1RMNHUzVTJ0dw?oc=5",
+      "published": "2026-12-26T05:10:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "フジテレビ(FNN)",
+      "title_original": "【倒産】負債額約5億円…創業87年の老舗金属製品製造会社が事業停止 鉄道車両や厨房機器など幅広く製造も破産へ 新潟・燕市",
+      "summary_original": "【倒産】負債額約5億円…創業87年の老舗金属製品製造会社が事業停止 鉄道車両や厨房機器など幅広く製造も破産へ 新潟・燕市 FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqaDI2WHhIbzJLY2N5QXR3ZGN1S2dka3JUaU50UHg3R0FabURKRkNmU04yQ01OaWlMbldsaVBvWnFZUnRWUzcyX01TUThMUQ?oc=5",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "フジテレビ(FNN)",
+      "title_original": "あなたは見破れる？ニセ警察官からの詐欺電話 ビデオ通話はありえない！今すぐできる対策も紹介",
+      "summary_original": "あなたは見破れる？ニセ警察官からの詐欺電話 ビデオ通話はありえない！今すぐできる対策も紹介 FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ST0ZQZEhkaFhxQllTQXh5TXpZTEY4TS1rNUlBS0tLbFlnc1hfX2RjUkY1eUZZVDMwN0RlMC1zQVpUSzdlR3plMEkzMmY2Zw?oc=5",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "フジテレビ(FNN)",
+      "title_original": "スキー場で深刻な雪不足 全国119カ所がオープンできず",
+      "summary_original": "スキー場で深刻な雪不足 全国119カ所がオープンできず FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tSmoxMHd2MmFBcU9tS2hKWnFoMHV6R2wyYWRUS2JBaTJnYnp0MlYtQ1lNUjd2NHl3TmxNSUZIZmtyRXlXZ0IyVzhvNVhWUQ?oc=5",
+      "published": "2026-12-26T00:42:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "フジテレビ(FNN)",
+      "title_original": "フィンランド領空で撃墜の飛行物体 ロシアの巡航ミサイルだった可能性が非常に高いと政府発表",
+      "summary_original": "フィンランド領空で撃墜の飛行物体 ロシアの巡航ミサイルだった可能性が非常に高いと政府発表 FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FLUNERHBYbmQxLVBwTzJMZjFkb2loS0xLb1VKNTJTVG5TWGY1blNLLV9MTGozcndoajN1S0F0WmJGUFZaeEFLRmFJYjc3dw?oc=5",
+      "published": "2026-12-25T22:22:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ東京(日経)",
+      "title_original": "時代を彩ったレコードジャケット展覧会開催 20世紀を振り返る1000点超",
+      "summary_original": "時代を彩ったレコードジャケット展覧会開催 20世紀を振り返る1000点超 テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JUnRpSm02c0xLOWNiVmVNNzdJSHo0TG5XcS12RnpXRUJpci1RWW1Gd1RWRnB6UVlWRVg2cWhGWEpSZWVxZTgwNjJ6eWJsUm5MV1pWVTgtZ1gyZjMzWWc?oc=5",
+      "published": "2026-12-26T02:47:09+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ東京(日経)",
+      "title_original": "乱高下するAI株 それでも「強気」と言い切る理由【堀古英司のウォール街裏話】",
+      "summary_original": "乱高下するAI株 それでも「強気」と言い切る理由【堀古英司のウォール街裏話】 テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRckVPWWlUU2F2QlZyTHNKRDY3M3RIS3Fyb0YzVmx0VkttcGR6MUhjdzNUME16dW5uQ1hZa3FuamRoemVuYkJlTkZCZDJUa3V4eFNGejVNTzI2dkVyc29nLQ?oc=5",
+      "published": "2026-12-26T00:52:45+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ東京(日経)",
+      "title_original": "速報・新着ニュース",
+      "summary_original": "速報・新着ニュース テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PWVpvSkp6MU5BdXdNbHllbWJQZjAtTE9HN0ExXzhNNWlDVWtJS3dWdEtXMzExMjlscWlBTEloN0FGUHpVdkhPU2J0ODU5bUxoVWlEemV2MHVybExfaWxZVXJtRDRtdw?oc=5",
+      "published": "2026-12-25T23:55:32+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ東京(日経)",
+      "title_original": "最新の国際ニュース",
+      "summary_original": "最新の国際ニュース テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lc0NwenZOZ092NUJGR2ZhdGF4dERLNUNMNHBGTnZzY2hXR1c5WG5za1l1R3R3SFN5YVVoVkYwNXYzeTJWU0k1MEx3ZG9Uc3BIekdnNkM2OWI3c2NQaDZEVFhtQWs?oc=5",
+      "published": "2026-12-25T23:40:24+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ東京(日経)",
+      "title_original": "“ドンキ”の野望！ ～激安スーパーの真実～｜ガイアの夜明け",
+      "summary_original": "“ドンキ”の野望！ ～激安スーパーの真実～｜ガイアの夜明け テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91ZHhyZ0Q4Vko2YkFFaE5IT3lfMmh3eDNhbFk5VU1wRVdQMkotV2dobk51RG1KZm9LbktzZlJTRG1aS3ZrbjdGSUs3c2g5MTQ1QUhnZ0tvWUl6MkR3Nnc?oc=5",
+      "published": "2026-12-25T22:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ東京(日経)",
+      "title_original": "“ドンキ”流 再生！「トイザらス」の行方【ガイア もう一つのエピソード】#191｜ガイアの夜明け",
+      "summary_original": "“ドンキ”流 再生！「トイザらス」の行方【ガイア もう一つのエピソード】#191｜ガイアの夜明け テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54d05QRG1rREdCbU9nZWE3NWtwb3REa05JYXdweWpfbUNyZUlnWWhONms3RjBPMXhrcDRuNzVjT1B5Y3VyQnZRSFdrVTgzeF9ZRWdwOHhyRTlycDM4eVlaQV9UUQ?oc=5",
+      "published": "2026-12-25T22:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ東京(日経)",
+      "title_original": "セカスト急成長支える レア品査定にプロ集団",
+      "summary_original": "セカスト急成長支える レア品査定にプロ集団 テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3LTJnbzMzVUpobWZqQXdiZmZvOWxEaWpuU3RFaUI5ckh3eWxyYVFRZVpKd25PN1VMZmVhMU9TdXBkRks0WDVvUE1XOWVYR1k2V2JHaDVQTG9jcGFyMHBjd1QzWHZnYThVQWpr?oc=5",
+      "published": "2026-12-25T21:54:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "テレビ東京(日経)",
+      "title_original": "“すき焼き問題”再び？ 27年度予算案の財政リスク",
+      "summary_original": "“すき焼き問題”再び？ 27年度予算案の財政リスク テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuckZkQjc3SkN3QXBBTXJSRi1jNEFFTHNyODJkU0dNOW9qcUNZRFZtbnFlUU5QN3pJbVEyMTd4YUhGV3hZYUI0TzBkQThRZkFPSUd4ZGNlOXM4bDNWVnBlbTQ5Qi14NV9aNkRj?oc=5",
+      "published": "2026-12-25T21:54:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "日本経済新聞",
+      "title_original": "就活「一律の日程ルールからの脱却必要」 リクルート系上席主任研究員",
+      "summary_original": "",
+      "url": "https://www.nikkei.com/article/DGXZQOUC23CY10T21C26A2000000/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "日本経済新聞",
+      "title_original": "東証の取引時間延長、焦点は「コスパ」 新システム活用も視野",
+      "summary_original": "",
+      "url": "https://www.nikkei.com/article/DGXZQOUB22BVN0S6A221C2000000/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "日本経済新聞",
+      "title_original": "近江ちゃんぽん・天然クエ・ちりとり鍋…年末年始に食べたい関西グルメ",
+      "summary_original": "",
+      "url": "https://www.nikkei.com/article/DGXZQOJE23BBW0T21C26A2000000/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "日本経済新聞",
+      "title_original": "ピックルボールって、なぜ人気なの? 元全米王者に聞くブームの秘密",
+      "summary_original": "",
+      "url": "https://www.nikkei.com/article/DGXZQODL08AMX0Y6A201C2000000/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "日本経済新聞",
+      "title_original": "佐伯耕三内閣広報官 端末1人1台の時代、発信は「マスより界隈」",
+      "summary_original": "",
+      "url": "https://www.nikkei.com/article/DGXZQOUA23ALU0T21C26A2000000/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "日本経済新聞",
+      "title_original": "ネットスーパー普及道半ば、生鮮管理課題 Amazonは日本で自前展開に",
+      "summary_original": "",
+      "url": "https://www.nikkei.com/article/DGXZQOUC03AJY0T01C26A2000000/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "日本経済新聞",
+      "title_original": "レシートで「ポイ活」、物価高追い風 小売り・メーカーも販促に活用",
+      "summary_original": "",
+      "url": "https://www.nikkei.com/article/DGXZQOUC18A4R0Y6A211C2000000/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "日本経済新聞",
+      "title_original": "12月21〜25日 スタートアップ資金調達まとめ読み",
+      "summary_original": "",
+      "url": "https://www.nikkei.com/article/DGXZQOUC248VZ0U6A221C2000000/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "朝日新聞",
+      "title_original": "「積極財政」全開 税収頼みの151兆円予算、乏しかった健全化機運",
+      "summary_original": "",
+      "url": "http://www.asahi.com/articles/ASVDT4VQ6VDTULFA01DM.html?ref=rss",
+      "published": "2026-12-26T06:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "朝日新聞",
+      "title_original": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+      "summary_original": "",
+      "url": "http://www.asahi.com/articles/ASVDS0HKDVDSUTIL015M.html?ref=rss",
+      "published": "2026-12-26T00:31:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "朝日新聞",
+      "title_original": "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴",
+      "summary_original": "",
+      "url": "http://www.asahi.com/articles/ASVDS0G9CVDSUTIL01QM.html?ref=rss",
+      "published": "2026-12-26T00:25:24+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "朝日新聞",
+      "title_original": "カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院",
+      "summary_original": "",
+      "url": "http://www.asahi.com/articles/ASVDT4G6QVDTPIHB001M.html?ref=rss",
+      "published": "2026-12-25T23:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "朝日新聞",
+      "title_original": "「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定",
+      "summary_original": "",
+      "url": "http://www.asahi.com/articles/ASVDT4H3XVDTPIHB00ZM.html?ref=rss",
+      "published": "2026-12-25T23:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "朝日新聞",
+      "title_original": "福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題",
+      "summary_original": "",
+      "url": "http://www.asahi.com/articles/ASVDT4FSMVDTUGTB00LM.html?ref=rss",
+      "published": "2026-12-25T23:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "朝日新聞",
+      "title_original": "三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ",
+      "summary_original": "",
+      "url": "http://www.asahi.com/articles/ASVDT4HS2VDTUTQP02LM.html?ref=rss",
+      "published": "2026-12-25T22:57:34+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "朝日新聞",
+      "title_original": "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
+      "summary_original": "",
+      "url": "http://www.asahi.com/articles/ASVDK1SPKVDKUQIP05LM.html?ref=rss",
+      "published": "2026-12-25T22:41:46+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "読売新聞",
+      "title_original": "米、キューバに軍事圧力 攻撃判断「数週間以内」…キューバ大統領「地獄見る」",
+      "summary_original": "",
+      "url": "https://www.yomiuri.co.jp/world/20261226-GYT1T00052/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "読売新聞",
+      "title_original": "ベネズエラ地震半年 不明家族の捜索 今も…倒壊の建物、撤去進まず",
+      "summary_original": "",
+      "url": "https://www.yomiuri.co.jp/world/20261226-GYT1T00049/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "読売新聞",
+      "title_original": "キーウ 短い静寂 クリスマス停戦 一部で停電も",
+      "summary_original": "",
+      "url": "https://www.yomiuri.co.jp/world/20261226-GYT1T00047/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "読売新聞",
+      "title_original": "米が「新サイバー戦略」 本土防衛・中国抑止 最優先",
+      "summary_original": "",
+      "url": "https://www.yomiuri.co.jp/world/20261226-GYT1T00046/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "読売新聞",
+      "title_original": "福島医大元教授 １４００万円収賄 在宅起訴 「人工関節」使用見返り",
+      "summary_original": "",
+      "url": "https://www.yomiuri.co.jp/national/20261226-GYT1T00041/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "読売新聞",
+      "title_original": "福岡県議会百条委 金銭授受 松本氏否定 「５人衆」 原口氏「記憶ない」",
+      "summary_original": "",
+      "url": "https://www.yomiuri.co.jp/national/20261226-GYT1T00036/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "読売新聞",
+      "title_original": "東海汽船また行政処分 衛星電話交換 法定検査せず運航",
+      "summary_original": "",
+      "url": "https://www.yomiuri.co.jp/national/20261226-GYT1T00035/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "読売新聞",
+      "title_original": "米の応分負担要求 対応 駐留経費 大幅増…基地の防護機能強化 重視",
+      "summary_original": "",
+      "url": "https://www.yomiuri.co.jp/politics/20261226-GYT1T00028/",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "毎日新聞",
+      "title_original": "移民と社会:労働力不足、差別…移民政策の厳格化が生むひずみ 日本への教訓",
+      "summary_original": "",
+      "url": "https://mainichi.jp/articles/20261224/k00/00m/030/266000c",
+      "published": "2026-12-26T06:01:20+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "毎日新聞",
+      "title_original": "移民と社会:スウェーデン、欧州の「犯罪の首都」に 元ギャングが明かす事情",
+      "summary_original": "",
+      "url": "https://mainichi.jp/articles/20261224/k00/00m/040/220000c",
+      "published": "2026-12-26T06:00:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "毎日新聞",
+      "title_original": "性の学びをすべての人に 「包括的性教育」を伝える助産師",
+      "summary_original": "",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/310/013000c",
+      "published": "2026-12-26T05:45:11+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "毎日新聞",
+      "title_original": "読む政治:大きな塊目指したはずが…細分化する立憲系野党 政権交代遠く",
+      "summary_original": "",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/010/398000c",
+      "published": "2026-12-26T05:30:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "毎日新聞",
+      "title_original": "科捜研の職員2人が虚偽文書作成疑い さいたま地検が起訴猶予に",
+      "summary_original": "",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/310/372000c",
+      "published": "2026-12-26T05:00:14+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "毎日新聞",
+      "title_original": "研修医7人の修了認定で不正 臨床研修病院の指定取り消し 東京",
+      "summary_original": "",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/310/422000c",
+      "published": "2026-12-26T00:02:19+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "毎日新聞",
+      "title_original": "リンクサイド:山本草太、4回転2本に挑戦「やりきれたな」 全日本フィギュア",
+      "summary_original": "",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/050/458000c",
+      "published": "2026-12-25T23:24:50+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "毎日新聞",
+      "title_original": "リンクサイド:友野一希は5位 「幸せな2分40秒でした」 全日本フィギュア",
+      "summary_original": "",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/050/456000c",
+      "published": "2026-12-25T23:18:32+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "産経新聞",
+      "title_original": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
+      "summary_original": "",
+      "url": "https://www.sankei.com/article/20261226-7BNSUVCGDJJ7HKIAM22KIKZNF4/",
+      "published": "2026-12-26T05:00:01+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "産経新聞",
+      "title_original": "＜朝晴れエッセー＞エントロピー",
+      "summary_original": "",
+      "url": "https://www.sankei.com/article/20261226-FZCBNZ46JFJ4JORPTW7MXFLHZY/",
+      "published": "2026-12-26T05:00:01+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "産経新聞",
+      "title_original": "＜主張＞9年度予算案 規模に見合う成果生むか 財政の持続性への配慮徹底を",
+      "summary_original": "",
+      "url": "https://www.sankei.com/article/20261226-KL2EASTNURJ2TB5U6D5WJ4FE74/",
+      "published": "2026-12-26T05:00:01+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "産経新聞",
+      "title_original": "＜産経抄＞村山元首相の盧溝橋訪問強行 罪を着せられた父祖の名誉は顧みず",
+      "summary_original": "",
+      "url": "https://www.sankei.com/article/20261226-PNS5HZD37ZNHPOVYBYJENNUXL4/",
+      "published": "2026-12-26T05:00:01+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "産経新聞",
+      "title_original": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
+      "summary_original": "",
+      "url": "https://www.sankei.com/article/20261226-7BNSUVCGDJJ7HKIAM22KIKZNF4/",
+      "published": "2026-12-26T05:00:01+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "産経新聞",
+      "title_original": "＜朝晴れエッセー＞エントロピー",
+      "summary_original": "",
+      "url": "https://www.sankei.com/article/20261226-FZCBNZ46JFJ4JORPTW7MXFLHZY/",
+      "published": "2026-12-26T05:00:01+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "産経新聞",
+      "title_original": "驚きの近さ…与那国島からのぞむ台湾の稜線 日本最西端の国境の島 沖縄県八重山諸島",
+      "summary_original": "",
+      "url": "https://www.sankei.com/article/20261226-ZXVQWF56ORKARAIVUPQBQSYDYY/?outputType=asynd-theme_defence-and-security",
+      "published": "2026-12-26T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "産経新聞",
+      "title_original": "フィンランド大統領、空軍が撃墜した飛行体はロシア巡航ミサイルの可能性「非常に高い」",
+      "summary_original": "",
+      "url": "https://www.sankei.com/article/20261226-GITG7QWUO5NRXAWIKSIWTRMU24/",
+      "published": "2026-12-26T00:32:58+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Japan Times",
+      "title_original": "Reporting problems followed GSDF officer’s death, investigation finds",
+      "summary_original": "The probe also said that Defense Minister Shinjiro Koizumi was not proactive enough in seeking out more information after hearing of the incident.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/crime-legal/shinjiro-koizumi-defense-investigation/",
+      "published": "2026-12-25T18:21:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Japan Times",
+      "title_original": "Go Oiwa prepares to take reigns of ascendant Japan with strong pedigree of success",
+      "summary_original": "Oiwa will also manage Japan at the upcoming 2028 Los Angeles Olympics.",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/25/soccer/go-oiwa-samurai-blue-manager/",
+      "published": "2026-12-25T18:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Japan Times",
+      "title_original": "My Number data from 300,000 accounts possibly leaked in cyberattack",
+      "summary_original": "The government has suspended Mynaportal services following the breach with a goal of restoring digital services in the new year.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
+      "published": "2026-12-25T17:45:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Japan Times",
+      "title_original": "Japan’s divided opposition set to splinter even further",
+      "summary_original": "Seven members left the Constitutional Democratic Party, the Democratic Reform Party and the small party Inochi no To Friday to join the Liberal Party.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/liberal-party-launch/",
+      "published": "2026-12-25T17:42:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Japan Times",
+      "title_original": "Old books found new lives in 2026",
+      "summary_original": "Japanese literature boom as well as author deaths brought renewed interest in decades-old titles, in addition to new publications and ambitious manga projects.",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/25/books/japanese-books-2026/",
+      "published": "2026-12-25T16:33:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Japan Times",
+      "title_original": "GMO abandons hacked Onamae.com desktop cloud service",
+      "summary_original": "The service, which catered to users conducting foreign exchange trades, had been suspended since October following a major cyberattack.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/",
+      "published": "2026-12-25T16:04:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Japan Times",
+      "title_original": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+      "summary_original": "The development raises the prospect of renewed trade tensions between the world's two biggest economies.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+      "published": "2026-12-25T15:26:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Japan Times",
+      "title_original": "Government group mulls hundreds of hours of education for those moving to Japan",
+      "summary_original": "Participation would be required in an effort to facilitate integration into Japanese society, the group said.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/language-lifestyle-program/",
+      "published": "2026-12-25T15:12:00+09:00",
+      "via": "rss",
+      "state_media": false
+    }
+  ],
+  "unavailable_sources": [
+    "Nikkei Asia"
+  ],
+  "errors": {}
+}
