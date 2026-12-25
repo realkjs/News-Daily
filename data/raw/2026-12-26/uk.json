@@ -1,8 +1,35 @@
 {
   "team": "uk",
   "team_name_ko": "영국팀",
-  "collected_at": "2026-12-26T06:13:09.468795+09:00",
+  "collected_at": "2026-12-26T08:35:04.459971+09:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "title_original": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary_original": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T08:21:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary_original": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T06:15:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Bruce Willis' wife calls for US dementia registry",
+      "summary_original": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T06:01:04+09:00",
+      "via": "rss",
+      "state_media": false
+    },
     {
       "source": "BBC",
       "title_original": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -45,33 +72,6 @@
       "summary_original": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
       "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T02:42:42+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "BBC",
-      "title_original": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary_original": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T02:30:13+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "BBC",
-      "title_original": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "summary_original": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T01:09:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "BBC",
-      "title_original": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-      "summary_original": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T00:33:54+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -131,10 +131,28 @@
     },
     {
       "source": "ITV News",
-      "title_original": "Catch Up On The Latest News Clips",
-      "summary_original": "Catch Up On The Latest News Clips ITVX",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VaU92WUR3Qm02UzZjVU8zZnVhbkhZRmNIRTFtNUJ2N2taQ3NyVUdNZWxwTDVDcHMxUmc4VEthN01qZnVMQU45ck5IaGh6RE92WXRB?oc=5",
-      "published": "2026-12-26T04:29:39+09:00",
+      "title_original": "Murder investigation launched following death of woman in Hartlepool",
+      "summary_original": "Murder investigation launched following death of woman in Hartlepool ITVX",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcjdTcXNOMW56cnJGVW02QnQ1NlhwbUk3TkpSSU5nd2lDc0w2WWtLbHJvWGxHMFZZTm9jdU9xeHFNNTFmUE9yOUN5eVBwUC1ZVVhXTV91blpQUmduLXRlalIwSXZxdDhwWGkzRnVqSE9ldk5keHI0RFVuOVhzbDRSM1NKWDdwQklwZzhBZFU4N0FWY1VqeU9OazJKblZZdVZzX1hseGpzbHdNM0RfT0FINnRnazU?oc=5",
+      "published": "2026-12-26T07:49:50+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Flu-hit Queen missing as royals attend Christmas Day church service | ITV News",
+      "summary_original": "Flu-hit Queen missing as royals attend Christmas Day church service | ITV News ITVX",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMzY0bDdlWmNuX29KYkVnd0wydUE3b1otZVNwdHRYQ3M0V3BEM0xBNVYybzY0bE9Ma3g1SmRwMUcyN3NncWtPXzV3TnItQVA5SUtteWVsX2psd0hvcGEtSHl5RGk2QVhNVnk4QWZITVBwNEprbndNcE9BeE1aQXBnRjZVdFh0Nk9EX1RjVlZ0SFZfOFl2NXVWUjRXb1AxVFQxYkdYNTdn?oc=5",
+      "published": "2026-12-26T06:48:40+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Pakistan shuts down Al Jazeera's Islamabad bureau over regulatory issues | ITV News",
+      "summary_original": "Pakistan shuts down Al Jazeera's Islamabad bureau over regulatory issues | ITV News ITVX",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkp1UUdFS1dNMUpZUlcyYmllZjN1S1FMemw1RkYxcllob2FydEJWNjdPYUN2QnNmSkVfbzMwZDBjQ2hJak5YTzMwQ2hPdFR1alVlTGllNFA5NHNOLWFIckhFeDNVUHRNeFJkcjV2dW84eVF6YTExT2xTN2VXX1Z4VTc5cVB0eUpIY0ZNQ0NwUGp0S0F2eUFBblR5eWh5bHVLYnZHM3V4dXRCMW8?oc=5",
+      "published": "2026-12-26T05:13:00+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -176,28 +194,10 @@
     },
     {
       "source": "ITV News",
-      "title_original": "UK expresses solidarity with Finland after airspace violated by Russian missile",
-      "summary_original": "UK expresses solidarity with Finland after airspace violated by Russian missile ITVX",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjNCQ3dRVW12RUI0azFXcVhaYlJrTGhPM2pILVVaR0IwYVp4ZXBseHhEeFJWZ1VaOElreXdnUjNPeHU5cDZqeTdzWndZRWM2TXpDWFNaekR5ejdYYWNfR0c1R0llcWctQXpZU0M1d3dSeTBFQ01zd1ZMczNDUWpiX1J3ZE81NG96Z3g3aEZzT2xCRk1KVkFqd09vOHNuWGhEdU1XVjdFMnJyUWNjbW5zX1FtZzR6dw?oc=5",
-      "published": "2026-12-26T02:02:16+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "ITV News",
-      "title_original": "Road closed after serious Hilltown crash | UTV | ITV News",
-      "summary_original": "Road closed after serious Hilltown crash | UTV | ITV News ITVX",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQamk1NGRsWlpyQlktSVVGUXBfQUltNFh4Qkgza3c5RlFwR3FlMnRmWmRzcmZsb1dobmpXeUdqUFB6WGJwMDRlWC1KeEtaQUNWTE1PX3M4cXl3VHYzTERwZ1kzd3ZlZndDbVA3SEE5ZW5YZ0ZOZzI3c3g0OGNib0w4ekFDbzN4Mk0?oc=5",
-      "published": "2026-12-26T01:46:46+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "ITV News",
-      "title_original": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of … | ITV News",
-      "summary_original": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of … | ITV News ITVX",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUl9GYXlEdWdsc0hwcmx1eWd6aTdjWnVwcnJmSWtOeXh0LTJTTmpQUHp6TnhPUy1GQ0lFUVJHN2FPYVR1VlEzazBjdWVpcDJpNFY2QWQ5alJ5Z0VvR3Rod0ZPTWs2Smctb0ZtekRCMXlPVVlfNmdTQjdNVGloZGVFMV9GdTRsam5jQmdnQUNNVzhuN3RrNWxYbEpfYjhFRFNqSHZLNjctZHdJTDFBUXVhTzdyNERrUnNCNmxESUlR?oc=5",
-      "published": "2026-12-26T01:26:00+09:00",
+      "title_original": "King Charles devotes Christmas message to dangers of AI - Watch Friday's ITV News",
+      "summary_original": "King Charles devotes Christmas message to dangers of AI - Watch Friday's ITV News ITVX",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZDdsdGVGc0F3WEg5VnpJQWljeFhXSzVCcnZmWnI2MFJKUDdMNVpOTUp5NVFHTS0tRW9CVFpKRkdTUHk5LUc1SHZvX1ZDTFk5ZHBxRjE1d3U1djBsYS04NFItRm1FWW1YbHhqaVZRYnVnRW9xYXNKY3VQdDJkd1BRRUJGVDRnTG9ucU02dGJlSm5qamF1YTc1SHljaVJpb2N3Z2NJX1pYZWNGZTNfNE5WMXJ2aUp0MFpX?oc=5",
+      "published": "2026-12-26T03:00:00+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -239,6 +239,15 @@
     },
     {
       "source": "Channel 4 News",
+      "title_original": "Abbott Elementary",
+      "summary_original": "Abbott Elementary Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51MllPa1RuNWpoeVpxZk96Qjh3cEdpbHdxT252b01uc0RmOTNGOFBiUVlXOGRwNFBIaHlTS1pWcExYWHF4TlZaZXdTSEhqRE9NcVFwMFJjQzR5QnNYNmFMTlhYbl82MV9zd29HTm40WEYtbkI5bTFnaHJ3M0RVdw?oc=5",
+      "published": "2026-12-25T12:25:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
       "title_original": "Digital Content",
       "summary_original": "Digital Content Channel 4",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HcE9vSFZESXlhMmJnWlZpMkd4TUFWSWdqUmRTYUw1Y2k4SmVfRWx3Z04xNUFSYjBEYXp1S3U3Vk9kTWF2a3lkbHpnd3M3Q01qSFoxZ0R0dV93LVNpUmF5Sw?oc=5",
@@ -248,37 +257,28 @@
     },
     {
       "source": "Reuters",
-      "title_original": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-      "summary_original": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-      "published": "2026-12-26T05:32:24+09:00",
+      "title_original": "New Zealand win toss, to field in third test v Australia",
+      "summary_original": "New Zealand win toss, to field in third test v Australia Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDctakMxVVZXVzNScU1hb1ZQTkJ6Tk1vcFhvV2d4OHVpRFBDZ2tDNW12Uk8za1VnUFJBdExqUnpjakRhY0U1MXFHeG44TkIyN0JBZnRDc0NLal9xV0c2dWl2Zl9NOUlodk1UX0poMWFLUGlJcE5YTHRSTGFQMm14YnhFdHZSOXVCN2UxcGYyVzVCazVvVkp6MmlLaDdVZkVnTUE?oc=5",
+      "published": "2026-12-26T08:11:47+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Reuters",
-      "title_original": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-      "summary_original": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
-      "published": "2026-12-26T04:11:13+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "Reuters",
-      "title_original": "Swimmers brave chilly waters in Barcelona's Christmas Day race",
-      "summary_original": "Swimmers brave chilly waters in Barcelona's Christmas Day race Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HNWFCZThnaTc4THo1QWxCMGxMa0hENnEzanp3Y245ME43TGJoX21tTF9yaS0tcEUxLVV6OXlQQzRBY3ZkTzlONFlQQkpkQTZEYk9GSHBsUGVJakpSV0xPeXEyWjRTV1E?oc=5",
-      "published": "2026-12-26T03:15:24+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "Reuters",
-      "title_original": "Finland says object it shot down was likely to have been a Russian cruise missile",
-      "summary_original": "Finland says object it shot down was likely to have been a Russian cruise missile Reuters",
+      "title_original": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "summary_original": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation Reuters",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-      "published": "2026-12-26T03:11:14+09:00",
+      "published": "2026-12-26T06:40:21+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+      "summary_original": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
+      "published": "2026-12-26T06:23:14+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -287,7 +287,25 @@
       "title_original": "Sudan's military and rival RSF battle near Ethiopian border",
       "summary_original": "Sudan's military and rival RSF battle near Ethiopian border Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-      "published": "2026-12-26T03:00:42+09:00",
+      "published": "2026-12-26T06:20:09+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+      "summary_original": "Pope Leo issues Christmas 'wake-up' call over AI and global wars Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "published": "2026-12-26T06:18:05+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "summary_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "published": "2026-12-26T05:56:06+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -296,43 +314,25 @@
       "title_original": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree",
       "summary_original": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
-      "published": "2026-12-26T02:35:44+09:00",
+      "published": "2026-12-26T05:49:29+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Reuters",
-      "title_original": "US military says no major long-range attacks reported during Ukraine ceasefire",
-      "summary_original": "US military says no major long-range attacks reported during Ukraine ceasefire Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
-      "published": "2026-12-26T02:15:02+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "Reuters",
-      "title_original": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
-      "summary_original": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
-      "published": "2026-12-26T01:35:43+09:00",
+      "title_original": "Tema Memory ETF (DISK.N) | Stock Price & Latest News",
+      "summary_original": "Tema Memory ETF (DISK.N) | Stock Price & Latest News Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91YkRzU0V4MEI3a0pkUG1DNWEyalhtX0k2WkhMdi1DRi1EMHBZQ1Fhak82X0hXY040ZFZ4U3lPRmlMZHoyN29fenpzZEZsZ0lHMXhpdTJxV00?oc=5",
+      "published": "2026-12-26T05:33:05+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "Financial Times",
       "title_original": "Finland says downed object was probably a Russian cruise missile",
-      "summary_original": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace",
+      "summary_original": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
       "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-      "published": "2026-12-26T03:54:11+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Financial Times",
-      "title_original": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
-      "summary_original": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
-      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-      "published": "2026-12-26T03:18:55+09:00",
+      "published": "2026-12-26T08:29:11+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -356,18 +356,18 @@
     },
     {
       "source": "Financial Times",
-      "title_original": "Wine investors toast gains after three years in the red",
-      "summary_original": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
-      "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+      "title_original": "There’s a reason we return to old films at Christmas",
+      "summary_original": "This is the season for temporarily liberating ourselves from the tyranny of the new",
+      "url": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
       "published": "2026-12-25T14:00:18+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Financial Times",
-      "title_original": "There’s a reason we return to old films at Christmas",
-      "summary_original": "This is the season for temporarily liberating ourselves from the tyranny of the new",
-      "url": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
+      "title_original": "Wine investors toast gains after three years in the red",
+      "summary_original": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+      "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
       "published": "2026-12-25T14:00:18+09:00",
       "via": "rss",
       "state_media": false
@@ -391,6 +391,69 @@
       "state_media": false
     },
     {
+      "source": "Financial Times",
+      "title_original": "Suite spot: how 5-star hotels are bucking luxury downturn",
+      "summary_original": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
+      "url": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+      "published": "2026-12-25T14:00:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Australia v New Zealand: third men’s cricket Test, day one – live",
+      "summary_original": "Updates from the Boxing Day Test at the MCG Play starts at 10.30am local/12.30pm NZDT Get our newsletter The Spin | Get in touch on email New Zealand confirm their moves: Rae keeps his spot, though it might have been Fisher if not for a slight injury, so they’ve gone with the durable man. Duffy gone as well. Henry and Jamieson return. Australia Travis Head Jake Weatherald Jack Clayton Steve Smith ",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+      "published": "2026-12-26T08:22:27+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "summary_original": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and he is keen to maintain the momentum. Spurs have lined up Piero Ausilio to becom",
+      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "published": "2026-12-26T07:30:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary_original": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swiss team that wear blue and white have earned a reputation for being a yo-yo club ",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "published": "2026-12-26T07:30:04+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+      "summary_original": "Amanda sets out to host the most bougie-cool Christmas soiree ever – and, of course, it’s carnage! She’s the comedy gift that may never stop giving It’s Christmas Eve in a quite nice part of north-west London, and Amanda (Lucy Punch) has driven her somewhat challenging mother Felicity (Joanna Lumley) to the airport to spend Christmas abroad, leaving Amanda to focus on simple traditions. A tree, so",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+      "published": "2026-12-26T07:10:04+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "summary_original": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "published": "2026-12-26T06:54:32+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
+      "summary_original": "This grittier wartime prequel is set against blitz rubble and sirens. But there is still so much love and compassion at every turn – it will even tug on the most robust heartstrings In many households, it simply wouldn’t be Christmas without Call the Midwife. Since 2012, it has been a festive constant – not even pausing during the pandemic. Except this year, things look a little different at Nonna",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
+      "published": "2026-12-26T06:10:02+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
       "source": "The Guardian",
       "title_original": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
       "summary_original": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided few details in the week since the shooting took place. Katherine Timmerman, who went by Katie, was kill",
@@ -409,57 +472,66 @@
       "state_media": false
     },
     {
-      "source": "The Guardian",
-      "title_original": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-      "summary_original": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made. On",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-      "published": "2026-12-26T02:30:01+09:00",
-      "via": "rss",
+      "source": "The Telegraph",
+      "title_original": "The 1% Club - The Telegraph",
+      "summary_original": "The 1% Club - The Telegraph The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xUzUxRkkwUk5DT3NkSTdPUFZTVjVEWVFlejQzUnp4RXhjRWE2b3MxazhqRkJaZVNRbjdjNWhCSV9UR2dtWjhsYmNnNzJFdzlmV0d0dGYwTElxNlhtdXdMS2NuZmcwV0M4RnBTUnJObnVhcVFpY09SYXVXM3E?oc=5",
+      "published": "2026-12-26T07:32:00+09:00",
+      "via": "google_news",
       "state_media": false
     },
     {
-      "source": "The Guardian",
-      "title_original": "Replacing the House of Lords has to be done the right way | Letters",
-      "summary_original": "Readers respond to plans to reform the UK parliament’s upper chamber and the king’s intervention on the topic Much has been written in recent days about the expertise of the House of Lords and the risk to good scrutiny of the government if it is lost ( Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention, 18 December ). Ripostes have suggested that the wealth of",
-      "url": "https://www.theguardian.com/politics/2026/dec/25/replacing-the-house-of-lords-has-to-be-done-the-right-way",
-      "published": "2026-12-26T02:30:00+09:00",
-      "via": "rss",
+      "source": "The Telegraph",
+      "title_original": "Amandaland is the sparkliest bauble on the BBC’s dull Christmas Day schedule",
+      "summary_original": "Amandaland is the sparkliest bauble on the BBC’s dull Christmas Day schedule The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzltOV9hXzJkM0hoeXYtOUtKOWtJd2pDUUE4MWR0SlJvTXdqZ1FiVFZ0VXhxN2V5QUdRS3ZQa3VWRHVBdkJuNU5YRUVOX21KNGtVdGN6TDh6d2ZZOENMVG5pSUxVQ2t3Vk01SjFYeUM3U0JSd2VYSHNhbEVLbzE4bmZRbWdoTkRaYVRIMWt2YzBNQQ?oc=5",
+      "published": "2026-12-26T07:10:00+09:00",
+      "via": "google_news",
       "state_media": false
     },
     {
-      "source": "The Guardian",
-      "title_original": "Give Infinite Jest a go at your book club | Letter",
-      "summary_original": "David Foster Wallace’s novel speaks in astounding ways to modern life, writes Jack Chellman Ioan Marc Jones writes about the joy of book clubs ( Kink, wine or walking: which of the new book clubs is right for you?, 19 December ). As someone who co-hosts reading groups with institutions such as the Institut Français and the Irish Cultural Centre, I’m on the same page (pun intended). Book clubs help",
-      "url": "https://www.theguardian.com/books/2026/dec/25/give-infinite-jest-a-go-at-your-book-club",
-      "published": "2026-12-26T02:29:00+09:00",
-      "via": "rss",
+      "source": "The Telegraph",
+      "title_original": "Telegraph crossword",
+      "summary_original": "Telegraph crossword The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41ZUtaRG0xRkRCVGpQN1kyc1pkazVkQmd6MlliVkZXT3l2Vm5aeW9rSHRibGpQU2c4U2pnSUpqY3ZWakUtNi1xYzFKckNwbEZEcV9MaGJCVjk4VDFpU2RZMGEwbmxpWnlEX1VXaFJWbjNrc09YZXVMdHpIWTU1Zw?oc=5",
+      "published": "2026-12-26T06:10:51+09:00",
+      "via": "google_news",
       "state_media": false
     },
     {
-      "source": "The Guardian",
-      "title_original": "Clare Balding will give a new lease of life to Desert Island Discs | Letters",
-      "summary_original": "Brigid Reid and Jacqueline Douglas respond to the news that Clare Balding will be the next presenter of the Radio 4 show Your editorial on Desert Island Discs ( 18 December ) says that Clare Balding, its new host, “is sure to have a Thermos mug of tea, with milk and sugar – her luxury item when she was a castaway in 2013. But let’s hope she packs something stronger too. Desert Island Discs must no",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
-      "published": "2026-12-26T02:27:00+09:00",
-      "via": "rss",
+      "source": "The Telegraph",
+      "title_original": "Early ski could have saved my daughter, says Swiss bar fire victim’s father",
+      "summary_original": "Early ski could have saved my daughter, says Swiss bar fire victim’s father The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdnRSOFA0U0xvamZOckFTdnpKYUVPeWY1Y2hZeGF6RDZUTDRSV05BNjlsS1lMcWJTM0piT3lIRG41WlM2RzJ1WVNEZUE5ekhSTndLdGQ4YXM0M1dGX2FyQ0d6M3d0WVdDTzB4U1Y3b0U4UFRycW9NbVBYRHZaWDVFMklCaVRKcWRwV29IOFhVYkJVRWF1TVVxLW82X2VEdHVZV0FKSGVZSQ?oc=5",
+      "published": "2026-12-26T06:06:00+09:00",
+      "via": "google_news",
       "state_media": false
     },
     {
-      "source": "The Guardian",
-      "title_original": "OpenAI’s rogue model must do better, just like me | Brief letters",
-      "summary_original": "Wayward AI and school reports | Dirty drinking | Clint Eastwood | Health queries | Church donation | Nominative determinism I was delighted to hear the poetic creativity of OpenAI’s latest rogue model described by its creators as “unexpected goal drift” ( OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry, 21 December ). That was every school re",
-      "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
-      "published": "2026-12-26T02:26:00+09:00",
-      "via": "rss",
+      "source": "The Telegraph",
+      "title_original": "Nato vows to boost defences after Russian missile shot down over Finland",
+      "summary_original": "Nato vows to boost defences after Russian missile shot down over Finland The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEJOU0pQR0tXNEg0VHRUMGpGSFRlaWJrS0pzeXBNdFNnNEF4TUZuUzJBX0FjVTdkWm1PUXVQaGxiSjdTQ2FoeG5XQzJxWkpJOVdSdWlDaVVXZ29VOVpFd2ZTX0xBa3VLTlFxVk43Ujk1UXZXUkZCcWdmd3dQSDhrYzFDRzE1QTNFYWRzN3RDcDdGQlIwai1GVmhWWEpscTNNVi0tM0t0OEVCUQ?oc=5",
+      "published": "2026-12-26T05:58:00+09:00",
+      "via": "google_news",
       "state_media": false
     },
     {
-      "source": "The Guardian",
-      "title_original": "The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay",
-      "summary_original": "Through transcendence and connection, sport was the light in a dark, worried world – it’s never been more important OK, thanks for that, Christmas. Off you go then. You’re sure you’ll be all right here? If we just leave you on this bench, slumped into your beard, hat askew, stinking of sherry, meat grease and trapped rage. You’ll be fine! Probably! Just going to tiptoe off over here now and cram a",
-      "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
-      "published": "2026-12-26T02:00:01+09:00",
-      "via": "rss",
+      "source": "The Telegraph",
+      "title_original": "Telegraph crossword",
+      "summary_original": "Telegraph crossword The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6YmFVRVFoOU82YUdSTklna1JXYkVvQ3JNdUQ4TmY4Znl3aUdaZEhKMjBhRWdUMnJsd3ItbkxTV3hjd1cwZkhtZkNJOFlkVEtsek5nMThJcDZQNlRDWlJDUWxFWW90cTRXU191YjFaZkxyclBFWFdPMGM4SHA?oc=5",
+      "published": "2026-12-26T05:24:11+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Telegraph crossword",
+      "summary_original": "Telegraph crossword The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFhaWnhqV1ZDV1pySkVrWTE4d09aeHZrMDZOazk0eG96T2pFa0VKbkxFT3dTVE1nandKZlNaUVFsaTNqcGt4SVVwV2NUTFVtcnBYcWdFR2ZxdkZLNWR5WkV0b0dVeGZER0lHZVJZWU03S1RlOFBJckFLMHhQQnlXcVliM3k2dVVY?oc=5",
+      "published": "2026-12-26T05:14:50+09:00",
+      "via": "google_news",
       "state_media": false
     },
     {
@@ -472,74 +544,56 @@
       "state_media": false
     },
     {
-      "source": "The Telegraph",
-      "title_original": "Angela Rippon steals the show in a Strictly special that harks back to greater days",
-      "summary_original": "Angela Rippon steals the show in a Strictly special that harks back to greater days The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGZqV2tTZGVHOWpZMXU0c29SSHBUaFFibkNpUWpIam51akYteEpjeV9icU5oWlRuNnFNY0pHb21xSUJDVFRMdVhNSURrZWtOZ2cxT3hCMXNKQ2xPX1hTcktJemZXVHF2ZG1pNzlGcEh1ODAwZXl3cDdXSzdSVUxkOVU2MVpxdk5Xbnc2NHFGMDl4YlBNOXM2Y2ljelNoUQ?oc=5",
-      "published": "2026-12-26T03:40:00+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Telegraph",
-      "title_original": "Telegraph crossword",
-      "summary_original": "Telegraph crossword The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41ZUtaRG0xRkRCVGpQN1kyc1pkazVkQmd6MlliVkZXT3l2Vm5aeW9rSHRibGpQU2c4U2pnSUpqY3ZWakUtNi1xYzFKckNwbEZEcV9MaGJCVjk4VDFpU2RZMGEwbmxpWnlEX1VXaFJWbjNrc09YZXVMdHpIWTU1Zw?oc=5",
-      "published": "2026-12-26T03:08:24+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Telegraph",
-      "title_original": "Ukraine accuses Russia of killing two during ceasefire",
-      "summary_original": "Ukraine accuses Russia of killing two during ceasefire The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXBtN1g2NXBES0lfRnhsQXJJa3FrN0VURlpOS0NIYlNmeTYzTTZBRU05U1R0ODZLbDBtT1NqcWNaOHQxNk9RVzBnbVFNcFphbEY4bG43RjVFTDZmRW9ham9JelJGbUZsdUY3eXRHQTE3TXhSZ1E4eEowNnJ2Y2d1bWRPWEd2SlNtclBZRmZ6WFhJU2VJTThadXE0QQ?oc=5",
-      "published": "2026-12-26T02:41:00+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Telegraph",
-      "title_original": "Nato vows to boost defences after Russian missile shot down over Finland",
-      "summary_original": "Nato vows to boost defences after Russian missile shot down over Finland The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEJOU0pQR0tXNEg0VHRUMGpGSFRlaWJrS0pzeXBNdFNnNEF4TUZuUzJBX0FjVTdkWm1PUXVQaGxiSjdTQ2FoeG5XQzJxWkpJOVdSdWlDaVVXZ29VOVpFd2ZTX0xBa3VLTlFxVk43Ujk1UXZXUkZCcWdmd3dQSDhrYzFDRzE1QTNFYWRzN3RDcDdGQlIwai1GVmhWWEpscTNNVi0tM0t0OEVCUQ?oc=5",
-      "published": "2026-12-26T02:25:00+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Telegraph",
-      "title_original": "Telegraph crossword",
-      "summary_original": "Telegraph crossword The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6YmFVRVFoOU82YUdSTklna1JXYkVvQ3JNdUQ4TmY4Znl3aUdaZEhKMjBhRWdUMnJsd3ItbkxTV3hjd1cwZkhtZkNJOFlkVEtsek5nMThJcDZQNlRDWlJDUWxFWW90cTRXU191YjFaZkxyclBFWFdPMGM4SHA?oc=5",
-      "published": "2026-12-26T01:43:12+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Telegraph",
-      "title_original": "Lifestyle - Page 3",
-      "summary_original": "Lifestyle - Page 3 The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3VlZfWGRRVm9MdEotNWRQc3hpUExKR3ctd0NUcEF4U3hHeXBteTJDUkMwaWx5SHdSMTZkX196UWt2UmtxV1FOYy14Mzlvb0NaS2VUdEd3Z0w?oc=5",
-      "published": "2026-12-26T01:20:07+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Telegraph",
-      "title_original": "Why should licence-fee payers like me have to shell out more to watch Fawlty Towers?",
-      "summary_original": "Why should licence-fee payers like me have to shell out more to watch Fawlty Towers? The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLUtVSW9XVDREZjkyZGhUZnROZXNkek1uUlZkR2pXdktwYmNoM2xHeldHTUdlb01pa2FuMzNLejlWZlRmQ29SckV2ZURlYzB0alpaQ080cTZZSUpWUU5HOVg5bWt0cUhTMlBTVENzLXlzTVcyODN5VjlGWWNveHVNVDBSd2I4Rnh3YTNxQQ?oc=5",
-      "published": "2026-12-26T01:00:00+09:00",
+      "source": "The Times",
+      "title_original": "Kyle Sinckler signs for Saracens in bid to make World Cup",
+      "summary_original": "Kyle Sinckler signs for Saracens in bid to make World Cup The Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2p2MHZKcUp3Z0VlSTRuVVhzbEd1WVViVnN3TkhhMFhEejJwNW5XMHB6TmxVa3kySjlmN1QxRjdDTURzbDZ0aXAyaE45V1ZQVUNkZHo5enNGbVkzMWgzTnNlVkNlR2dkR0JqVmpPR3IxVF9KOTI0LVRaTnVzckFibk5EOFoydWhuTm5Na1J3VlRZcm9SYmtSV1A5R2trT3NKRDZUV25BWUNzelE?oc=5",
+      "published": "2026-12-26T08:30:24+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "The Times",
-      "title_original": "Kyle Sinckler signs for Saracens in bid to make World Cup",
-      "summary_original": "Kyle Sinckler signs for Saracens in bid to make World Cup The Times",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2p2MHZKcUp3Z0VlSTRuVVhzbEd1WVViVnN3TkhhMFhEejJwNW5XMHB6TmxVa3kySjlmN1QxRjdDTURzbDZ0aXAyaE45V1ZQVUNkZHo5enNGbVkzMWgzTnNlVkNlR2dkR0JqVmpPR3IxVF9KOTI0LVRaTnVzckFibk5EOFoydWhuTm5Na1J3VlRZcm9SYmtSV1A5R2trT3NKRDZUV25BWUNzelE?oc=5",
-      "published": "2026-12-26T05:35:36+09:00",
+      "title_original": "Login",
+      "summary_original": "Login The Times",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9RZkhSTWx6cXlUN09xWU83NWdKZzhGR0xYSHBjakhaeTFFS29uQzRXMEFWTlAxaEIzV0xlY1dnNmU?oc=5",
+      "published": "2026-12-26T07:53:46+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Ukraine says two killed during ceasefire as both sides claim violations",
+      "summary_original": "Ukraine says two killed during ceasefire as both sides claim violations The Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1dLS192M2hqdTlrSmszY1VPUGwwczBLTTVRVTBhN2hvb2ZtbURZaElMWDdZa2M4ZGVrUmMwZ2ZjWnE5blphSmJxYnBuVUFtT2tBTXVZS0owV0pGcklueTlpeEc1NVVOaUVuRkJvdk5Ba3lYXzlOT3NCT2ZCZ1RJcmVfM09RM1Z1R2hDTjJoeVRLdTNiTzYzQUJPQQ?oc=5",
+      "published": "2026-12-26T07:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Nato vows to strengthen defences after ‘Russian missile’ shot down in Finland",
+      "summary_original": "Nato vows to strengthen defences after ‘Russian missile’ shot down in Finland The Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa09QejhvenlGbjhYVFc0bXVQYTF3dUstanBsek9MWUFONFE4c1piT1lYRE9DUVpPdjJiOHFiNHJtZ2RSU2ZpcGpXNlpHUDhaYUwwNks0bVlTSlh1aGt2VVlzOUI4dnZvQ3dfTGZRWDVDckdkTlY0QlFOc2JzWjlmTmRQVUJoTktFQnE0TlBBcw?oc=5",
+      "published": "2026-12-26T07:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Subscription & Billing - Manage account - The Times",
+      "summary_original": "Subscription & Billing - Manage account - The Times The Times",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zR0hoaGt6SlVQdi1WZXU1TEZiTVg2U21XYjkzcmkyU3REblRRQlBpdDdQVllnQ3RiRmZveXg3ODNaUU5vbDBPMXlWZFJWS21sNThhSDNOSVUwUkw3aTRB?oc=5",
+      "published": "2026-12-26T06:08:32+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "King Charles: Christmas a reminder of what sets man apart from machine",
+      "summary_original": "King Charles: Christmas a reminder of what sets man apart from machine The Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3BGN3dxUDhESjJERmhlLWNiYmw4bGhQQVh2UW1PdVNDUzNmS3JJN3pta0NCa0hzS21wRjZaWUtnc3BWVGVwQXptVFZfTzVfdVlRbWljSzNVU3ZZRl83MWNkczV0RVkzYVByZk1aUXdtV1FrZzJaVS1HUmRVUEt6WTR0SklHbnJ2Z1NaTm1iYnRqMU9SZ2g0T1VMejRzbTdpVWc?oc=5",
+      "published": "2026-12-26T05:45:00+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -554,24 +608,6 @@
     },
     {
       "source": "The Times",
-      "title_original": "Login",
-      "summary_original": "Login The Times",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9RZkhSTWx6cXlUN09xWU83NWdKZzhGR0xYSHBjakhaeTFFS29uQzRXMEFWTlAxaEIzV0xlY1dnNmU?oc=5",
-      "published": "2026-12-26T04:53:46+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Times",
-      "title_original": "Subscription & Billing - Manage account - The Times",
-      "summary_original": "Subscription & Billing - Manage account - The Times The Times",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zR0hoaGt6SlVQdi1WZXU1TEZiTVg2U21XYjkzcmkyU3REblRRQlBpdDdQVllnQ3RiRmZveXg3ODNaUU5vbDBPMXlWZFJWS21sNThhSDNOSVUwUkw3aTRB?oc=5",
-      "published": "2026-12-26T04:38:32+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Times",
       "title_original": "We need churches and pubs in equal measure",
       "summary_original": "We need churches and pubs in equal measure The Times",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc010TnRzSTRFdFNxZUtWZjVlUWN2VDdJenRmU0t3d3VtcXRwbGtaWGFnMG9CQ2Fnd0lObkc5NnE4STJTN2tBaTFYMWVtV2cwN2lWZGxadUFMOHplTzhacGI1cHNjTHRKYXlUTGlDZF9ESTZXQVRQdXQ2MTNPX3VVQTktaWlwTGpKYVVOZndoazdpVXJadUZ6bjZoWks2d3pySENJaWdNTQ?oc=5",
@@ -580,29 +616,11 @@
       "state_media": false
     },
     {
-      "source": "The Times",
-      "title_original": "Magic of the Muppets is antidote to slop",
-      "summary_original": "Magic of the Muppets is antidote to slop The Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY01taGdDZUozUG4wUjhHYXF0bEo0MTdkaTBXUTNaWFQtOThsMGNocUZyYzdQR2JHcWFBU3hPWXBGVmlUOEpsbGZzRk9YTk5wVVdaZThzQ080V1hxQkp2bVFlb1duTnhCWGhpNlByZmN6Y1E5ZjBqS0JvYkhQNkFmX1lhSDRjZDh1RUJBUEdTcXBaMllZQVp1R3FjeVQ2UDFaYm00?oc=5",
-      "published": "2026-12-26T04:00:00+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Times",
-      "title_original": "Latest news & breaking headlines | The Times and The Sunday Times",
-      "summary_original": "Latest news & breaking headlines | The Times and The Sunday Times The Times",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1rUkwwNVRWQUpTalMyTmJSWVRxR2VTTHQ2RmV1amVFSzlPXzY3SUdfTzVzM0dNNXVzUzZscWV3?oc=5",
-      "published": "2026-12-26T03:38:24+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Times",
-      "title_original": "Our royal fashion verdict: classy, with a touch of Traitors",
-      "summary_original": "Our royal fashion verdict: classy, with a touch of Traitors The Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2dERXpaQUI0ZXF5NFNFUjRaZWF2R1lHSnFyOEF5QmF5b1pJZlBnblJnRXdWMEdZSXN4bml1bXJfMzJkZmM2M29KYkR4dWRYN0tEenVZYm03RWI1RUpMMjBNRjkzZmVBQTBFcWtrM2dTYTh2Tk43aFI1eW4zZEd6S2habkJTaFhXM1dyQmRFZmEwUERZUHl0MjM2UFlUVWo3eDFncw?oc=5",
-      "published": "2026-12-26T03:16:58+09:00",
+      "source": "The Independent",
+      "title_original": "The Amandaland special is a Christmas gift for tired grown-ups – review",
+      "summary_original": "The Amandaland special is a Christmas gift for tired grown-ups – review The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDhpMUpOcVBMenVJc2FFcGlUcWFNV2pSbEZMN3Q0MEdORU96M1NIX244OW1XUGFMVTdJZW1NUHlodWRqWmxMRmctTWVIdG9BVE5idlJBdUV1NEo3aDNrSFpNLTVtNUJxSWx6bEdfaWN5U0hyekRBMnpTZ21aemh2U2I3ZG1sRXhGdFJmSVI2WTlwcG8za1Y1RVZESXg5bGtLeElITHNNWnBwUEw3VmVud1hXNA?oc=5",
+      "published": "2026-12-26T07:10:00+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -611,7 +629,7 @@
       "title_original": "Trader Joe’s is opening new stores in 2027. Here are the locations",
       "summary_original": "Trader Joe’s is opening new stores in 2027. Here are the locations The Independent",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzFxOWdQelRfdmxsbzZ2NEtfSk5oZkRlVGEzcUJLdlN3eHBveDUxd2FWMFhLZ2RKOVBKam13S2hkTmtybnB3RFNKUmN2OU4ybHZPUjliV3hSUVlNZGpIUWg2VVUyckJYR1UzS1FxYTdkTkh1MWc2cHZjUVRJM2RWMXVPTWVHQmdNUGZ4cjdFdVM5QQ?oc=5",
-      "published": "2026-12-26T06:10:21+09:00",
+      "published": "2026-12-26T06:58:22+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -620,25 +638,43 @@
       "title_original": "Charlie Sheen makes public plea to Jon Cryer after Two and a Half Men falling out",
       "summary_original": "Charlie Sheen makes public plea to Jon Cryer after Two and a Half Men falling out The Independent",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1J6LWY2VVZVcnFLdjlLa282dDIxczRBeHk5a25aUW0yQXQ5Q05HR2JJZlZXOXZuVnh1ZjVDWVRFX1JxSTVLcHRmX19XWTBVMnJiQ1lYNXQxbmkyV1hvYk5HZkVBU3pubEhFNmI5TFdpTHNKNTc3czR0SUcxbUllQlU5NVlQVWIyWmMzNndaUEJYc2k1eTJCdlJVMVR2N3FXTW16UXFJaXVHdkI4WWNkQ3NpYw?oc=5",
-      "published": "2026-12-26T05:22:58+09:00",
+      "published": "2026-12-26T06:52:58+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "The Independent",
-      "title_original": "Top pollster issues warning to Burnham over Brexit",
-      "summary_original": "Top pollster issues warning to Burnham over Brexit The Independent",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNnhLSHE3UVRuOFVtVUZzT3pSMTZOTnNBSTFPdlV2MEduRjJodzJlaDItS3FFWi1XcEgxR1QzNGszUDFOTVZGeUhmTDVhYUV5WWdzQ01iNDBBRWFteEtHaGxyMVZGN2REYjA0QUFjdjdlR01RUWpES2Y1Z2VuUzFIeG10cjhkV1dfb2xXRmJDaVF3c082SUlGVGx1M1pOek9CSWlSUmhYc183dw?oc=5",
+      "title_original": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
+      "summary_original": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland The Independent",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5",
+      "published": "2026-12-26T06:06:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Cop learns kidnapped child she rescued from predator 30 years ago is son’s new partner",
+      "summary_original": "Cop learns kidnapped child she rescued from predator 30 years ago is son’s new partner The Independent",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkJURnhpUzhwNHQ3OElKZ0tndVNTRkdUTXUySWZQblExSEhDR2E3MmVkbDZIS0pkbGRnckVzeXZDelplRnkzaWE5T2tKd2pvTjhMbElLX3RRRS0tWmwtM0g0LUVHcFkzU1QxVnRydU1hNXBLeGxMMFNVay1rMTVlVW5MWnk2RXUzREs3V0dZMWdTemR1c1laMnJyMTNVdmFXUWJvWl94dWVpbWNpUFZj?oc=5",
+      "published": "2026-12-26T05:46:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Millie Bobby Brown, 22, gives rare insight into motherhood in Christmas post with her 2 kids",
+      "summary_original": "Millie Bobby Brown, 22, gives rare insight into motherhood in Christmas post with her 2 kids The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNFlaTEZiQW5zT2tnMVhJaG9NOUlRa1FzOXc4VjcwaFpJTllsTTl2bzFOR2xpbHhMYlBtMm8xbXlENTQyckNYLWc0Z3pwQVRfYXFiZER6ZWhqeXRuRDBTR3JlUklTZ1hBaElzc0o4QXNGVFRkX1JSQUhRQkx0MF9id0JpU0YzaHFjWS14UEpCeW4yd1F1bEV1UWFEQjJOd1VUZl9FaFl6bG9sYUU?oc=5",
+      "published": "2026-12-26T05:31:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Eight secrets to making the best sandwich out of your Christmas leftovers",
+      "summary_original": "Eight secrets to making the best sandwich out of your Christmas leftovers The Independent",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlctTVBNUG11aG5EWnU4QXdFZTcxSVUtTHdXTzJUd2c2NmpUYzFqZ0FYNzcyclV0ZWFfUVNJcjZDMUllUVJwNUZUd0xObU0zTnBGMndmUFlCYUhOUWZtMEJKX0lheDA4LW9sSDlTZnp2ZVVxUUdSTzNoR3VLRlJnbEcwR2ZRUDhTTkJQaG1YZlJpY0s3Zl8ydW1uajRTM3hsc0kxUWFGVnl6UnI0NlFmS1pR?oc=5",
       "published": "2026-12-26T04:53:00+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Independent",
-      "title_original": "Trump wishes a Merry Christmas to all – except ‘sickos and barbarians’",
-      "summary_original": "Trump wishes a Merry Christmas to all – except ‘sickos and barbarians’ The Independent",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYU8xdU9fbnAzVm1RQWdmZVB0R2trTjdaV0FEOUFZUGFNNkI5b1lnS3ItY1dKOUlNWUxELTk4ak9ldDNKVFRjd0dYTUlOb244UzF2MEhXOHExR2RmTDhSckFRZ1gtR0xudkpSTk4wTXdGMVVQMUZ3dy1TNk5iWWptaHFIRXk1bmZrYm9QYmdxYnFGR2NGRWdxMg?oc=5",
-      "published": "2026-12-26T04:33:00+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -652,29 +688,11 @@
       "state_media": false
     },
     {
-      "source": "The Independent",
-      "title_original": "Two killed in Russian attacks on Ukraine as both sides accuse each other of ceasefire violations",
-      "summary_original": "Two killed in Russian attacks on Ukraine as both sides accuse each other of ceasefire violations The Independent",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5",
-      "published": "2026-12-26T03:08:00+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Independent",
-      "title_original": "UK reaches new record minimum Christmas Day temperature",
-      "summary_original": "UK reaches new record minimum Christmas Day temperature The Independent",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3I1VDI4VjYxQ1FyU0k1MkJTU1ZRcUdVUUdWUU9POXNKY1ZibUkzalA2dlRWdXEzYkJ6bzltbVUzcHFpakFhZ3FWeXRzUEFfTE1TR0s5VkYzVzhfM0QtemJtZktNajREaGJzNEV1OXV6NGFJOTlpM3d0WGZVNXlyRXlMUXlqZEJmbFhQOEhHaUdOZmFvT2dhZ2VVSlZudw?oc=5",
-      "published": "2026-12-26T02:59:00+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Independent",
-      "title_original": "Britain’s great pollster is right: Burnham must seize pro-EU vote",
-      "summary_original": "Britain’s great pollster is right: Burnham must seize pro-EU vote The Independent",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVFXVUxBQUtmSFV3SmxYME1qZ21XckV4UjZsTEQzc0hDN1RKcmxzQzh4ZjdhSm1pb2p5NXpWcjFiTF9fMzVxdURETTR6bXFENWwyU1VwcEFETTVnNDEtVDYxQm03WWp2a1VpNmhnYW9MUDd5WkdFVzVNMDE3cUVrTVh4LURlTEJhZkRvbERQMFVyYXhaM2NxaXhyNlQwOFJNbDdyd25PRmpWLURsRWxqcw?oc=5",
-      "published": "2026-12-26T02:39:00+09:00",
+      "source": "The Economist",
+      "title_original": "Feed - The Economist",
+      "summary_original": "Feed - The Economist The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MeTZucGE3dF9VV3kzdDh2N2U0a2hNLXFTTTdCY3BKWFZfSUlnXzVhcVRvS0dTdngxNGR1U0Y2QUdOYlJ6dGgyOUpLOXNHS2M?oc=5",
+      "published": "2026-12-26T06:18:46+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -683,7 +701,16 @@
       "title_original": "a blank PDF",
       "summary_original": "a blank PDF The Economist",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEtEdUNraDBycVlVUlFFVVBKS2hoMG14ekw3SThIXzRCMzdPNEpJanNSVUxya2FEWHN3TWNmMjRRMzdPUWs2ck12U0NsMHdCWkMtbzZpcGRuUjJ6UndURll3LXhsTXdSdzFaMExfenJIbmZ4ZmdxNEtPY1BfXzlieF9EVEhWMXZGbnc?oc=5",
-      "published": "2026-12-26T02:37:15+09:00",
+      "published": "2026-12-26T05:37:33+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "The World in Brief: Russia and Ukraine briefly stop fighting; festive warnings on AI",
+      "summary_original": "The World in Brief: Russia and Ukraine briefly stop fighting; festive warnings on AI The Economist",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3N4dFRTVUxaS1FWcGg0VnU3VzM2bWVlYTFLcGNaMFFXVXVfVTVrQ1pFLWhtazIzS0lzS2xkLVdtTkhvRV9neGc5T2JCYy1KYUtVdFNodFRXamZZVTVhMkd2VGlGcld1eEtqcmo5UHBrTjdFdGNCUENpWG5FMl9acUpsZG5tY0s1WEFyTmtMOC1sanZqOTlB?oc=5",
+      "published": "2026-12-26T04:22:26+09:00",
       "via": "google_news",
       "state_media": false
     },
@@ -729,24 +756,6 @@
       "summary_original": "The World in Brief: Russia-Ukraine Christmas ceasefire frays; America and China extend trade truce The Economist",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRVM0MGpkUUg3bjI4V0NNbmxad09sZDR5V2ROc1ljcjJVX0oxZDRnNUdUa0VxV1BMZkV5dzhVSWIwdEluQm5yanlGc0RiN3l1WnowTENSdWsyOUlCcGYzT09rX3VyWnRBUW01dWpHMXNkM1kyVWVLZVNSTEw2OVMwbENJMmRDOURrY3pHZklaMmc2ZTVNVVQ4?oc=5",
       "published": "2026-12-25T17:00:16+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Economist",
-      "title_original": "2027 in preview: The post-Trump era",
-      "summary_original": "2027 in preview: The post-Trump era The Economist",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzZHek9PV1RwSlAzdWNCLWN5YjVuRXAwbnNsOG5JV2E1NHdDUEU1NkNVUm8zSDhpRi1ia2xkQVdZb3IxUWQ4TlhLTWZkd3ZMb09pajZlNEJHVlczU0NJWDE0OW80UFlfMXhsTk4zbW9laEFPYTZNX0l4NGM3ZWlKd3gtUjFHci0xMk5zNk91eDBiZ3VqYWJj?oc=5",
-      "published": "2026-12-25T09:00:00+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "The Economist",
-      "title_original": "America’s weakening social-security net",
-      "summary_original": "America’s weakening social-security net The Economist",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTzNHbGtUYTZaeUVoMDVVbU1fd2FvT0ZIdjBqNS1lOHZDc3lXT2thcS1VVGtlOVNyeDdZdHJjZVBsMjRnS3RFaGo5bkVZdjJ6T0s0dU1lNUlCQklEbDFDR1hLVDJSa3dJclhnZ0tDMnBhbzRKcTVBWTd4d09HMzJJRnUzaVNMbkViTVcwNXk5WU1zRmp1WktN?oc=5",
-      "published": "2026-12-25T09:00:00+09:00",
       "via": "google_news",
       "state_media": false
     }
