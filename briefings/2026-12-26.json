@@ -1,0 +1,1721 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26 06:22 KST",
+ "essence": {
+  "headline": "휴전은 이틀로 끝나고, 전쟁은 국경을 넘는다 — 핀란드는 격추한 비행체가 러시아 순항미사일 Kh-101일 가능성이 매우 높다고 밝혔고(CNBC·TV아사히·Meduza), Le Monde는 NATO 회원국의 첫 격추라고 썼다. 1차 성탄 휴전은 '대체로 유지'된 채 끝났지만(Sky·TASS 관영) 푸틴은 휴전 중 28만6천 명 징집령에 서명했다(MBC·신화 관영). 중국 상무부는 미 칩 통제가 공급망에 '막대한 충격'을 줄 것이라 했고(FT), 걸프에선 쿠웨이트가 이라크발 드론을 규탄했다(Interfax).",
+  "derivation": {
+   "assumptions": "통념 1: 러-우 전쟁은 우크라이나 안에 갇혀 있다(🔎 러시아 순항미사일로 추정되는 비행체가 핀란드 영공에서 격추됐다(CNBC·Meduza); FT는 러시아의 NATO 영공 침범이 잇따른다고 썼다). 통념 2: 휴전은 종전으로 가는 길이다(🔎 휴전은 48시간이었고(Sky) 그 사이 푸틴은 28만6천 명 징집령에 서명했다(MBC)). 통념 3: 칩 통제는 칩에서 끝난다(🔎 SCMP는 미국 AI 학습데이터 업체들이 중국에서 철수한다고, 이란 혁명수비대는 중동의 미국 AI 인프라를 타격 대상으로 거론했다고(Interfax·타스님 인용) 썼다). 통념 4: 미국의 이란 공격 보류는 걸프의 진정이다(🔎 이라크 민병대는 쿠웨이트 내 미군기지 공격을 주장했다(Reuters)).",
+   "decomposition": "핀란드: CNBC·NYT·WaPo·Reuters·FT·Telegraph·TV아사히·ZDF·Le Monde·Meduza·SCMP. 휴전: Sky·Reuters·FAZ·Telegraph·Independent·TASS(관영)·RBC·franceinfo. 징집·무기: MBC·신화(관영)·한국경제TV. 칩·AI: FT·차이나데일리(관영)·Japan Times·CNBC·WSJ·NYT·SCMP. 걸프: Reuters·Interfax·RIA(관영)·FT. 쿠바: 요미우리·SZ. 사이버: 요미우리·MBC·Reuters·Japan Times·경향·매경·CNBC. 이스라엘: CNBC·Ynet·Haaretz·n-tv·franceinfo·i24NEWS. 금·통화: FT·Vedomosti·Bloomberg·CCTV(관영). 암호화폐: CNBC·Vedomosti.",
+   "rebuild": "🔎 재조립: 복수 출처로 단단한 사실은 ① 핀란드의 러시아 순항미사일 추정 비행체 격추(CNBC·NYT·Reuters·FT·TV아사히·Meduza), ② 1차 휴전의 대체적 유지와 종료(Sky·Reuters·TASS 관영·RBC), ③ 푸틴의 징집령(MBC·신화 관영), ④ 중국 상무부의 반발(FT·차이나데일리 관영·Japan Times), ⑤ 아이젠코트의 미 민주당 접촉(CNBC·Ynet)이다. 이라크 민병대의 쿠웨이트 미군기지 공격은 민병대 주장(Reuters 제목), 혁명수비대의 AI 인프라 경고는 타스님 인용(Interfax), 호르무즈 유조선 화재는 RIA(관영) 제목뿐이고, UAE의 암호화폐 은행 지분 포기는 CNBC 소식통 단일 보도다. 공통점은 '전선이 지도 밖으로 번진다'는 것이다: 러시아 미사일은 NATO 영공으로, 미중 경쟁은 칩에서 학습데이터와 AI 인프라로, 걸프 위협은 쿠웨이트의 미군기지로 넓어진다(해석)."
+  }
+ },
+ "fishbone": {
+  "head": "휴전은 이틀로 끝나고, 전쟁은 국경을 넘는다 — 핀란드, 러 순항미사일 추정체 격추(NATO 첫 격추); 1차 휴전 종료·푸틴 징집령; 중국 '칩 통제는 막대한 충격'; 쿠웨이트 이라크발 드론",
+  "bones": [
+   {
+    "field": "industry",
+    "items": [
+     {
+      "id": "n1",
+      "label": "미 AI 학습데이터 업체 중국 철수",
+      "country": "cn"
+     },
+     {
+      "id": "n2",
+      "label": "러 디지털부 국산 AI 우선 적용안",
+      "country": "ru"
+     },
+     {
+      "id": "n3",
+      "label": "아마존, AI 쇼핑 비서에 문호 개방",
+      "country": "uk"
+     },
+     {
+      "id": "n4",
+      "label": "혁명수비대 '중동 미국 AI 인프라 타격' 경고",
+      "country": "ru"
+     }
+    ]
+   },
+   {
+    "field": "business",
+    "items": [
+     {
+      "id": "n5",
+      "label": "넥시 결제 데이터 탈취",
+      "country": "uk"
+     },
+     {
+      "id": "n6",
+      "label": "마이넘버 30만 계정 유출 가능성",
+      "country": "jp"
+     },
+     {
+      "id": "n7",
+      "label": "네이버클라우드 공공기관용 서비스 해킹",
+      "country": "kr"
+     },
+     {
+      "id": "n8",
+      "label": "미 새 사이버 전략 '중국 억지 최우선'",
+      "country": "jp"
+     }
+    ]
+   },
+   {
+    "field": "stocks",
+    "items": [
+     {
+      "id": "n9",
+      "label": "중국 증시 두 달 만에 최악의 주",
+      "country": "us"
+     },
+     {
+      "id": "n10",
+      "label": "아시아 증시 혼조",
+      "country": "us"
+     },
+     {
+      "id": "n11",
+      "label": "도쿄증권거래소 거래시간 연장 논의",
+      "country": "jp"
+     }
+    ]
+   },
+   {
+    "field": "crypto",
+    "items": [
+     {
+      "id": "n12",
+      "label": "UAE, 트럼프 가문 암호화폐 은행 지분 49% 포기",
+      "country": "us"
+     },
+     {
+      "id": "n13",
+      "label": "코인베이스 회사 자금 탈취 확인",
+      "country": "ru"
+     }
+    ]
+   },
+   {
+    "field": "monetary",
+    "items": [
+     {
+      "id": "n14",
+      "label": "월가 '금값 2027년 회복'",
+      "country": "uk"
+     },
+     {
+      "id": "n15",
+      "label": "인민은행, 채권시장 위험 경고",
+      "country": "us"
+     },
+     {
+      "id": "n16",
+      "label": "연 4% 예금 재등장·금리 인상 거론",
+      "country": "kr"
+     },
+     {
+      "id": "n17",
+      "label": "스베르 '기준금리 12%면 회복'(관영)",
+      "country": "ru"
+     }
+    ]
+   },
+   {
+    "field": "legislation",
+    "items": [
+     {
+      "id": "n18",
+      "label": "중국 상무부 '공급망에 막대한 충격'",
+      "country": "uk"
+     },
+     {
+      "id": "n19",
+      "label": "'단호히 반격'(관영)",
+      "country": "cn"
+     },
+     {
+      "id": "n20",
+      "label": "NYT '미국 우위 약 2개월 연장'",
+      "country": "us"
+     },
+     {
+      "id": "n21",
+      "label": "정유업계 '최고가격제로 5.7조 손해'",
+      "country": "kr"
+     }
+    ]
+   },
+   {
+    "field": "forecast",
+    "items": [
+     {
+      "id": "n22",
+      "label": "이라크 민병대 '쿠웨이트 미군기지 공격' 주장",
+      "country": "uk"
+     },
+     {
+      "id": "n23",
+      "label": "쿠웨이트 '드론은 이라크發'",
+      "country": "ru"
+     },
+     {
+      "id": "n24",
+      "label": "호르무즈 유조선 2척 화재(관영)",
+      "country": "ru"
+     },
+     {
+      "id": "n25",
+      "label": "걸프 분쟁에 항공 우회 비용 수십억",
+      "country": "uk"
+     },
+     {
+      "id": "n26",
+      "label": "구리 광산 투자 3,320억 달러 부족",
+      "country": "us"
+     }
+    ]
+   },
+   {
+    "field": "geopolitics",
+    "items": [
+     {
+      "id": "n27",
+      "label": "핀란드, 러 순항미사일 추정체 격추",
+      "country": "us"
+     },
+     {
+      "id": "n28",
+      "label": "NATO 방어 강화 다짐",
+      "country": "uk"
+     },
+     {
+      "id": "n29",
+      "label": "1차 휴전 종료·추가 휴전 예정",
+      "country": "ru"
+     },
+     {
+      "id": "n30",
+      "label": "우크라 '휴전 중 100회 넘는 공격'",
+      "country": "de"
+     },
+     {
+      "id": "n31",
+      "label": "푸틴 28만6천 명 징집령",
+      "country": "kr"
+     },
+     {
+      "id": "n32",
+      "label": "트럼프 '패트리엇, NATO 거쳐 지원'",
+      "country": "kr"
+     },
+     {
+      "id": "n33",
+      "label": "쿠바 공격 판단 '수 주 이내'",
+      "country": "jp"
+     },
+     {
+      "id": "n34",
+      "label": "아이젠코트, 미 민주당과 관계 재건",
+      "country": "il"
+     },
+     {
+      "id": "n35",
+      "label": "미·이스라엘 이란 장기목표 포럼",
+      "country": "il"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from": "n27",
+    "to": "n28",
+    "from_label": "핀란드, 러 순항미사일 추정체 격추",
+    "to_label": "NATO 방어 강화 다짐",
+    "logic": "Telegraph는 핀란드 상공에서 러시아 미사일이 격추된 뒤 NATO가 방어 강화를 약속했다고 썼다(제목, 원문 연결)."
+   },
+   {
+    "from": "n29",
+    "to": "n31",
+    "from_label": "1차 휴전 종료·추가 휴전 예정",
+    "to_label": "푸틴 28만6천 명 징집령",
+    "logic": "MBC는 '성탄 휴전 중에도' 푸틴이 28만6천 명 징집령에 서명했다고 썼다(제목, 원문 연결)."
+   },
+   {
+    "from": "n30",
+    "to": "n29",
+    "from_label": "우크라 '휴전 중 100회 넘는 공격'",
+    "to_label": "1차 휴전 종료·추가 휴전 예정",
+    "logic": "FAZ는 이틀간 휴전이 적용 중인데도 우크라이나가 100회 넘는 공격을 호소했다고 썼다(원문 연결)."
+   },
+   {
+    "from": "n31",
+    "to": "n32",
+    "from_label": "푸틴 28만6천 명 징집령",
+    "to_label": "트럼프 '패트리엇, NATO 거쳐 지원'",
+    "logic": "🔎 병치: 러시아는 징집을 늘리고(MBC) 트럼프는 패트리엇을 NATO 경유로 지원하겠다고 했다(한국경제TV) — 휴전 직후 양쪽 모두 다음 전투를 준비한다(해석)."
+   },
+   {
+    "from": "n18",
+    "to": "n9",
+    "from_label": "중국 상무부 '공급망에 막대한 충격'",
+    "to_label": "중국 증시 두 달 만에 최악의 주",
+    "logic": "🔎 병치: CNBC는 미국의 반도체 규제 강화 전망이 위험 선호를 꺾어 중국 우량주가 주간 2% 하락할 전망이라고 썼고, FT는 중국 상무부의 반발을 썼다 — 증시 하락의 직접 원인은 규제 전망이다(원문·해석)."
+   },
+   {
+    "from": "n1",
+    "to": "n20",
+    "from_label": "미 AI 학습데이터 업체 중국 철수",
+    "to_label": "NYT '미국 우위 약 2개월 연장'",
+    "logic": "🔎 병치: NYT는 칩 단속으로 미국 우위가 약 두 달 늘어난다고, SCMP는 미국 학습데이터 업체들이 중국에서 철수한다고 썼다 — 경쟁이 칩에서 데이터로 넓어진다(해석)."
+   },
+   {
+    "from": "n4",
+    "to": "n1",
+    "from_label": "혁명수비대 '중동 미국 AI 인프라 타격' 경고",
+    "to_label": "미 AI 학습데이터 업체 중국 철수",
+    "logic": "🔎 병치: 혁명수비대는 중동의 미국 AI 인프라를 타격 대상으로 거론했다(Interfax·타스님 인용) — AI 인프라가 경제 자산이자 군사 표적이 된다(해석)."
+   },
+   {
+    "from": "n22",
+    "to": "n23",
+    "from_label": "이라크 민병대 '쿠웨이트 미군기지 공격' 주장",
+    "to_label": "쿠웨이트 '드론은 이라크發'",
+    "logic": "🔎 병치: 이라크 민병대는 쿠웨이트 내 미군기지 공격을 주장했고(Reuters, 제목) 쿠웨이트는 자국을 노린 드론이 이라크에서 발사됐다고 밝혔다(Interfax) — 두 사건이 같은 공격인지는 원자료로 확인되지 않는다(해석)."
+   },
+   {
+    "from": "n24",
+    "to": "n25",
+    "from_label": "호르무즈 유조선 2척 화재(관영)",
+    "to_label": "걸프 분쟁에 항공 우회 비용 수십억",
+    "logic": "🔎 병치: 호르무즈 유조선 화재(RIA 관영, 제목)와 걸프 영공 폐쇄에 따른 항공 우회 비용(FT)이 나란히 나왔다 — 해상과 공중 모두 비용이 쌓인다(해석)."
+   },
+   {
+    "from": "n8",
+    "to": "n5",
+    "from_label": "미 새 사이버 전략 '중국 억지 최우선'",
+    "to_label": "넥시 결제 데이터 탈취",
+    "logic": "🔎 병치: 미국은 중국 억지를 최우선으로 하는 새 사이버 전략을 내놨고(요미우리, 제목) 유럽 결제업체 넥시는 결제 데이터를 탈취당했다(Reuters, 제목) — 두 사건의 연결은 원자료에 없다(해석)."
+   },
+   {
+    "from": "n6",
+    "to": "n7",
+    "from_label": "마이넘버 30만 계정 유출 가능성",
+    "to_label": "네이버클라우드 공공기관용 서비스 해킹",
+    "logic": "🔎 병치: 일본 마이넘버(Japan Times)와 한국 네이버클라우드 공공기관용 서비스(경향·매경)가 나란히 공격받았다 — 공공 디지털 인프라가 표적이 된다(해석)."
+   },
+   {
+    "from": "n14",
+    "to": "n15",
+    "from_label": "월가 '금값 2027년 회복'",
+    "to_label": "인민은행, 채권시장 위험 경고",
+    "logic": "🔎 병치: 월가는 금값 2027년 회복을 내다보고(FT) 인민은행은 국채 금리 사상 최저 뒤 채권 과열을 경고했다(Bloomberg) — 안전자산 쏠림의 두 얼굴(해석)."
+   },
+   {
+    "from": "n16",
+    "to": "n17",
+    "from_label": "연 4% 예금 재등장·금리 인상 거론",
+    "to_label": "스베르 '기준금리 12%면 회복'(관영)",
+    "logic": "🔎 병치: 한국은 연 4% 예금과 추가 인상 가능성(조선), 러시아는 기준금리 12%를 '회복 조건'으로 거론한다(Vesti 관영) — 고금리가 각국 실물을 누른다(해석)."
+   },
+   {
+    "from": "n12",
+    "to": "n13",
+    "from_label": "UAE, 트럼프 가문 암호화폐 은행 지분 49% 포기",
+    "to_label": "코인베이스 회사 자금 탈취 확인",
+    "logic": "🔎 병치: UAE 자본은 트럼프 가문 암호화폐 은행에서 빠지고(CNBC, 소식통) 코인베이스는 자금 탈취를 확인했다(Vedomosti, 제목) — 정치·보안 양쪽에서 암호화폐 신뢰가 흔들린다(해석)."
+   },
+   {
+    "from": "n34",
+    "to": "n35",
+    "from_label": "아이젠코트, 미 민주당과 관계 재건",
+    "to_label": "미·이스라엘 이란 장기목표 포럼",
+    "logic": "🔎 병치: 아이젠코트는 미 민주당 지도부와 접촉하는 한편(CNBC·Ynet) 미국과 이란 전쟁의 장기 목표 포럼을 만든다(Haaretz) — 대미 관계를 트럼프 개인에서 초당적 축으로 옮긴다(해석)."
+   },
+   {
+    "from": "n33",
+    "to": "n32",
+    "from_label": "쿠바 공격 판단 '수 주 이내'",
+    "to_label": "트럼프 '패트리엇, NATO 거쳐 지원'",
+    "logic": "🔎 병치: 미국은 쿠바에 군사 압박을 가하며(요미우리) 우크라이나엔 NATO 경유 무기를 보낸다(한국경제TV) — 직접 개입과 대리 지원이 나란히 간다(해석)."
+   }
+  ]
+ },
+ "fields": [
+  {
+   "id": "industry",
+   "phenomenon": "SCMP는 정치적 압박 속에 미국 AI 학습데이터 공급업체들이 중국에서 철수해 경쟁이 칩을 넘어 학습 인력·전문성으로 번진다고 썼다. Interfax는 러시아 디지털발전부가 국산 AI 모델 우선 적용안을 마련했다고, RBC는 얀덱스가 '모델 선택 자유'를 요구했다고 썼다. FT는 아마존이 광고 수익 위협에도 AI 쇼핑 비서에 문을 열었다고 썼다. Interfax는 이란 혁명수비대 준장이 전쟁 재개 시 중동의 미국 AI 인프라를 타격하겠다고 경고했다고 썼다(타스님 인용).",
+   "precedent": "🔎 2019년 5월 15일 미 상무부는 화웨이를 거래제한 명단에 올렸다 — 기술 경쟁이 개별 기업 차단으로 번진 선례.",
+   "cause": "원자료: 정치적 압박(SCMP), 국산 AI 우선(Interfax). 🔎 해석: 미중이 AI 공급망을 진영별로 나누자 러시아도 '주권 AI'를 정부 결의안으로 밀고, AI 인프라는 군사적 표적이 된다.",
+   "essence": "🔎 AI는 칩·데이터·인프라 모두에서 진영 자산이 됐다 — 데이터 업체 철수(SCMP), 국산 AI 우선(Interfax), AI 인프라 타격 경고(Interfax)(해석).",
+   "counter": "이 해석이 틀렸다면: 아마존은 외부 AI 에이전트에 문을 여는 개방 쪽으로 움직였다(FT). 혁명수비대 경고는 '전쟁 재개 시'라는 조건부이고 타스님 인용이다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "AI 공급망 진영화 지속.",
+     "signal": "추가 미국 AI 업체 중국 철수"
+    },
+    {
+     "name": "상방",
+     "desc": "AI 표준·데이터 협력 대화 재개.",
+     "signal": "미중 기술 대화 일정"
+    },
+    {
+     "name": "하방",
+     "desc": "중동 데이터센터 물리적 공격.",
+     "signal": "걸프 AI 인프라 피격 보도"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "phenomenon": "Reuters는 이탈리아 결제업체 넥시가 해커의 결제 데이터 탈취를 밝혔다고 썼다(제목). Japan Times는 사이버 공격으로 마이넘버 30만 계정 정보 유출 가능성이 있어 정부가 마이나포털을 중단했다고, 경향·매경은 네이버클라우드 공공기관용 쿠버네티스 서비스가 공격받아 고객사 관리자 정보 일부가 유출됐다고 썼다. 요미우리는 미국이 본토 방어·중국 억지를 최우선으로 하는 새 사이버 전략을 내놨다고(제목), MBC는 미군이 대중국 사이버전 역량에 집중한다고 썼다.",
+   "precedent": "🔎 2015년 6월 4일 미 인사관리처(OPM)는 해킹으로 연방 직원 정보가 유출됐다고 공개했다 — 정부 데이터베이스가 국가 배후 해킹의 표적이 된 선례.",
+   "cause": "원자료: 공공 서비스 공격(Japan Times·경향), 미국의 대중 사이버 억지(요미우리). 🔎 해석: 사이버 공간이 국가 간 경쟁의 전선이 되며 결제·공공 인프라가 먼저 맞는다.",
+   "essence": "🔎 국가는 사이버 '전략'을 세우고, 기업과 공공기관은 실제로 털린다 — 넥시·마이넘버·네이버클라우드가 나란히 공격받았다(Reuters·Japan Times·경향)(해석).",
+   "counter": "이 해석이 틀렸다면: 세 사건의 배후는 원자료에 없고 국가 연루 근거도 없다. CNBC는 AI가 공격을 가속하지만 수법은 익숙하다고 썼다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "공공·결제 인프라 보안 투자 확대.",
+     "signal": "정부 사이버 예산 증액"
+    },
+    {
+     "name": "상방",
+     "desc": "국제 공조로 해커 조직 적발.",
+     "signal": "다국 합동 기소"
+    },
+    {
+     "name": "하방",
+     "desc": "결제망 장기 중단.",
+     "signal": "대형 결제사 서비스 중단"
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "phenomenon": "CNBC는 미국의 반도체 규제 강화 전망이 위험 선호를 꺾어 중국 우량주가 금요일 하락했고 두 달 만에 최악의 주(주간 2% 하락)가 예상된다고 썼다. WSJ는 트럼프의 규제 회의론 속 아시아 증시 혼조를 썼다(제목). 닛케이는 도쿄증권거래소 거래시간 연장 논의에서 비용 대비 효과가 쟁점이라고 썼다(제목).",
+   "precedent": "🔎 2019년 5월 6일 트럼프가 대중 관세 인상을 예고하자 상하이종합지수가 5% 넘게 급락했다 — 미국의 대중 압박이 중국 증시를 직접 친 선례.",
+   "cause": "원자료: 규제 강화 전망(CNBC). 🔎 해석: 관세 휴전에도 칩 규제는 법으로 굳어 중국 기술주 위험 프리미엄이 다시 붙는다.",
+   "essence": "🔎 관세는 멈췄지만 칩 법이 중국 증시를 친다 — 무역휴전 연장 뒤 첫 주가 두 달 만의 최악으로 향한다(CNBC)(해석).",
+   "counter": "이 해석이 틀렸다면: 주간 2% 하락은 크지 않고 연말 거래량이 적다. 아시아 증시는 '혼조'였다(WSJ).",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "중국 기술주 약세·서명 대기.",
+     "signal": "서명 일자"
+    },
+    {
+     "name": "상방",
+     "desc": "중국 부양책으로 반등.",
+     "signal": "인민은행 완화 조치"
+    },
+    {
+     "name": "하방",
+     "desc": "보복 조치로 아시아 반도체주 동반 하락.",
+     "signal": "중국 상무부 구체 조치"
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "phenomenon": "CNBC는 민주당이 UAE의 월드리버티파이낸셜 투자와 이후 미국 정책 결정을 조사하려는 가운데 UAE '스파이 셰이크' 측이 트럼프 가문 추진 암호화폐 은행 지분 49%를 포기했다고 소식통을 인용해 썼다(단일·미확인). Vedomosti는 코인베이스가 회사 자금 탈취를 확인했다고 썼다(제목만).",
+   "precedent": "🔎 2025년 2월 21일 암호화폐 거래소 바이비트가 약 15억 달러 규모 해킹을 당했다 — 대형 거래소 보안 사고가 시장 신뢰를 흔든 선례.",
+   "cause": "원자료: 민주당 조사 예고(CNBC). 🔎 해석: 의회 조사 위험이 외국 자본을 대통령 일가 암호화폐 사업에서 빼내고, 거래소 보안 사고가 신뢰를 더 깎는다.",
+   "essence": "🔎 대통령 일가 암호화폐의 외국 자본은 조사 전에 빠지고 있다 — 다만 오늘 근거는 CNBC 소식통 단일 보도다(해석).",
+   "counter": "이 해석이 틀렸다면: 지분 포기 이유는 소식통의 설명이고 UAE 측 공식 입장은 없다. 코인베이스 탈취 규모는 원자료에 없다. 스테이블코인 확산 직접 근거는 오늘도 없다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "1월 의회 조사 착수.",
+     "signal": "하원 위원회 자료 요구"
+    },
+    {
+     "name": "상방",
+     "desc": "투명성 강화로 기관 신뢰 회복.",
+     "signal": "지분 구조 공개"
+    },
+    {
+     "name": "하방",
+     "desc": "거래소 해킹 피해 확대.",
+     "signal": "코인베이스 피해 규모 공개"
+    }
+   ]
+  },
+  {
+   "id": "monetary",
+   "phenomenon": "FT는 월가 은행들이 미국 통화 완화와 중앙은행·ETF 수요로 금값이 연말 급락을 딛고 2027년 회복할 것으로 본다고, Vedomosti는 FT를 인용해 2027년 말 온스당 4500달러를 전했다. Bloomberg는 인민은행이 국채 금리를 사상 최저로 끌어내린 랠리 뒤 비이성적 거래를 감시하겠다고 밝혔다고 썼다. 조선일보는 연 4%대 예금이 돌아왔고 내년 기준금리 추가 인상이 거론된다고, Vesti(관영)는 스베르방크가 기준금리 12%에서 경기 회복을 기대한다고 전했다.",
+   "precedent": "🔎 2011년 9월 6일 금값이 온스당 1,920달러대로 당시 사상 최고를 찍었다 — 유럽 재정위기와 미국 신용등급 강등 직후 안전자산 쏠림이 정점에 달한 선례.",
+   "cause": "원자료: 미국 통화 완화 전망과 중앙은행 수요(FT), 국채 랠리(Bloomberg). 🔎 해석: 전쟁과 진영화 속에 중앙은행들이 금을 사고, 중국은 국채로 돈이 몰리는 '디플레 신호'를 경계한다.",
+   "essence": "🔎 안전자산으로 가는 돈이 금과 중국 국채로 갈라진다 — 금값 회복 전망(FT)과 인민은행의 채권 과열 경고(Bloomberg)(해석).",
+   "counter": "이 해석이 틀렸다면: 금값은 연말에 급락했고(FT) 회복은 전망일 뿐이다. 한국의 금리 인상 거론은 조선일보 단일 기사다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "금 변동성 속 중앙은행 매수 지속.",
+     "signal": "중앙은행 금 보유 통계"
+    },
+    {
+     "name": "상방",
+     "desc": "연준 인하로 금 반등.",
+     "signal": "1월 FOMC"
+    },
+    {
+     "name": "하방",
+     "desc": "중국 채권 급반락.",
+     "signal": "중국 10년물 금리 급등"
+    }
+   ]
+  },
+  {
+   "id": "legislation",
+   "phenomenon": "FT는 무역 휴전에도 트럼프가 칩 규제에 서명했다며 중국 상무부가 공급망에 '막대한 충격'을 줄 것이라고 대응했다고 썼다(Japan Times·차이나데일리는 '서명 예정'이라고 써 서명 시점은 미확인). 차이나데일리(관영)는 상무부가 '2026 수출통제 현대화법'에 '단호히 반격'하겠다고 했다고 전했다(메시지). NYT는 새 수출통제와 밀수 단속으로 미국의 우위가 약 두 달 늘어날 것이라는 분석을 썼다. 매일경제는 정유업계가 석유 최고가격제로 5조7천억 원 손해를 봤지만 정부 보전은 약 2조 원이라고 썼다.",
+   "precedent": "🔎 2024년 12월 3일 중국은 미국의 반도체 수출통제 확대 다음 날 갈륨·게르마늄·안티몬의 대미 수출을 금지했다 — 칩 통제에 광물로 즉각 맞선 선례.",
+   "cause": "원자료: 무역휴전 중 서명(FT), 우위 연장 효과(NYT). 🔎 해석: 미국은 법으로 시간을 사고, 중국은 반격을 예고하며 그 시간을 줄이려 한다.",
+   "essence": "🔎 칩 법이 사는 시간은 '약 두 달'이다(NYT) — 그 값으로 중국의 반격과 공급망 충격을 감수한다(FT)(해석).",
+   "counter": "이 해석이 틀렸다면: 중국의 '반격'은 아직 구체 조치가 없다. '약 2개월'은 NYT 분석 한 건이다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "서명 후 중국의 상징적 대응.",
+     "signal": "중국 상무부 수출통제 공고"
+    },
+    {
+     "name": "상방",
+     "desc": "무역휴전 틀 안에서 협의.",
+     "signal": "미중 실무 협의"
+    },
+    {
+     "name": "하방",
+     "desc": "희토류·광물 수출 금지.",
+     "signal": "대미 광물 수출 금지 발표"
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "phenomenon": "Reuters는 이란이 지원하는 이라크 민병대가 쿠웨이트의 미군기지를 공격했다고 주장했다고 썼다(제목, 민병대 주장). Interfax는 쿠웨이트 외무부가 12월 24일 자국을 노린 드론이 이라크에서 발사됐다며 규탄했다고 썼다. RIA Novosti(관영)는 호르무즈 해협 유조선 2척 화재를 전했다(제목만). FT는 걸프 분쟁으로 항공사 비행거리가 수백만 마일, 비용이 수십억 늘었다고 썼다. CNBC는 구리값이 1년 최저에도 2050년까지 광산 투자 3,320억 달러가 부족하다고 썼다.",
+   "precedent": "🔎 2024년 1월 28일 요르단 '타워 22' 기지가 이라크 친이란 민병대의 드론 공격을 받아 미군 3명이 숨졌다 — 민병대가 중동의 미군기지를 직접 친 선례.",
+   "cause": "원자료: 이라크발 드론(Interfax), 민병대 주장(Reuters). 🔎 해석: 미국과 이란이 직접 충돌을 미루는 사이 이라크 민병대가 대리 공격의 통로가 된다.",
+   "essence": "🔎 걸프의 위협은 이란 본토가 아니라 이라크를 통해 쿠웨이트로 온다 — 민병대 주장과 쿠웨이트의 규탄이 나란히 나왔다(Reuters·Interfax)(해석).",
+   "counter": "이 해석이 틀렸다면: 민병대 주장은 미확인이고 쿠웨이트 드론과 같은 사건인지 알 수 없다. 호르무즈 화재는 관영 매체 제목뿐이다.",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "저강도 대리 공격 지속.",
+     "signal": "쿠웨이트·이라크 드론 보고 빈도"
+    },
+    {
+     "name": "상방",
+     "desc": "이라크 정부의 민병대 통제.",
+     "signal": "이라크 총리 단속 발표"
+    },
+    {
+     "name": "하방",
+     "desc": "미군 사상자 발생·미국의 보복 공습.",
+     "signal": "미군 사상자 공식 발표"
+    }
+   ]
+  },
+  {
+   "id": "geopolitics",
+   "phenomenon": "CNBC·NYT·Reuters·FT는 핀란드가 격추한 물체가 러시아 순항미사일일 가능성이 높다고 밝혔다고 썼고, TV아사히는 Kh-101을, ZDF는 탄약고 방향 비행을, Le Monde는 NATO 회원국의 첫 격추를 썼다. 스투브 대통령은 의도적 공격으로 보이지 않는다고 했다(NYT·SCMP). Sky는 1차 성탄 휴전이 대체로 유지됐다고, FAZ는 우크라이나가 100회 넘는 공격을 호소했다고, TASS(관영)·RBC는 신년·정교회 성탄 추가 휴전을 썼다. MBC는 푸틴의 28만6천 명 징집령을, 요미우리는 쿠바 공격 판단 '수 주 이내'를, CNBC·Ynet은 아이젠코트의 미 민주당 접촉을 썼다.",
+   "precedent": "🔎 2022년 11월 15일 폴란드 프셰보두프에 미사일이 떨어져 2명이 숨졌다 — 러-우 전쟁의 포탄이 NATO 영토에 떨어진 선례(이후 우크라이나 방공 미사일로 결론).",
+   "cause": "원자료: 러시아의 NATO 영공 침범 잇따름(FT), 휴전 중 징집(MBC). 🔎 해석: 짧은 휴전이 전쟁을 멈추지 못하는 사이, 러시아의 공격 궤적은 NATO의 경계선을 시험한다.",
+   "essence": "🔎 휴전은 이틀, 미사일은 NATO 영공으로 — 전쟁은 멈추지 않고 국경을 넘었다(CNBC·Le Monde·MBC)(해석).",
+   "counter": "이 해석이 틀렸다면: 스투브는 고의가 아니라고 했고(NYT), 미군은 휴전 중 대규모 장거리 공격이 없었다고 밝혔다(Reuters, 제목). 추가 휴전 두 차례가 예정돼 있다(TASS 관영·RBC).",
+   "scenarios": [
+    {
+     "name": "기본",
+     "desc": "교전 재개 후 신년 휴전 이행.",
+     "signal": "신년 휴전 발효 여부"
+    },
+    {
+     "name": "상방",
+     "desc": "휴전 통합·연장 협상.",
+     "signal": "쿠슈너·위트코프 일정"
+    },
+    {
+     "name": "하방",
+     "desc": "NATO 영공 침범 반복·4조 협의.",
+     "signal": "NATO 4조 협의 요청"
+    }
+   ]
+  }
+ ],
+ "hypothesis_check": {
+  "support": [
+   "전쟁의 확산(복수): 핀란드의 러 순항미사일 추정체 격추·NATO 첫 격추(CNBC·NYT·Reuters·FT·Le Monde), 푸틴 28만6천 징집령(MBC·신화 관영), 패트리엇 NATO 경유 지원(한국경제TV)",
+   "칩·AI 진영화(복수): 중국 상무부 '막대한 충격'·'단호히 반격'(FT·차이나데일리 관영), 미 AI 데이터 업체 중국 철수(SCMP), 중국 증시 최악의 주(CNBC)",
+   "걸프 위협 지속(단일 혼재): 쿠웨이트 '이라크발 드론'(Interfax), 민병대 '미군기지 공격' 주장(Reuters 제목), 호르무즈 유조선 화재(RIA 관영 제목), 혁명수비대 AI 인프라 경고(Interfax·타스님)",
+   "서반구 압박(복수 혼재): 쿠바 공격 판단 '수 주 이내'(요미우리), 쿠바 개입 배제 안 함(SZ)",
+   "동맹 청구서(단일): 주일 주둔 경비 대폭 증가(요미우리, 제목)"
+  ],
+  "against": [
+   "🔎 1차 휴전 대체로 유지·미군 '대규모 장거리 공격 없어'(Sky·Reuters), 추가 휴전 두 차례 예정(TASS 관영·RBC)",
+   "🔎 스투브 '의도적 공격 아닌 듯'(NYT·SCMP)",
+   "🔎 혁명수비대 경고는 '전쟁 재개 시' 조건부 — 현재는 직접 교전 소강(Interfax)",
+   "🔎 루비오, 아바나와 대화 중(SZ)",
+   "🔎 스테이블코인 확산 직접 근거 없음; UAE 자본 트럼프 가문 암호화폐에서 철수(CNBC, 단일)"
+  ],
+  "verdict": "강화",
+  "note": "🔎 판정 '강화'(41일째) 유지. ① 기준 점검: '유지' 하향 조건은 '휴전 준수 복수 확인 + 걸프 공격 감소'다. 휴전은 대체로 지켜진 채 끝났지만(Sky·Reuters) 걸프에선 쿠웨이트가 이라크발 드론을 규탄했고(Interfax) 민병대가 미군기지 공격을 주장했다(Reuters) — 걸프 공격 감소 조건은 이틀째 미충족이다. '강화 확정' 조건(이란 영토·군함에 대한 미군 공격 복수 확인)도 미충족이다. ② 지지: 러시아 미사일의 NATO 영공 진입, 징집령, 칩·AI 진영화, 걸프 대리 공격, 쿠바 압박, 주일 경비 증가. ③ 반박: 휴전 유지와 추가 휴전, 스투브의 '고의 아님', 혁명수비대 경고의 조건부성, 쿠바와의 대화. ④ 관찰: 전쟁이 '멈춤'보다 '번짐' 쪽으로 움직였다 — 미사일은 NATO 영공으로, 걸프 위협은 이라크를 통해 쿠웨이트로 향했다. 가설의 '스테이블코인' 축은 오늘도 직접 근거가 없다(해석). ⑤ 다음 판정: 신년 휴전 이행 여부, 걸프 드론 보고 빈도, NATO의 후속 조치가 기준이다. 걸프 공격이 며칠 이어서 줄었다는 것이 복수 출처로 확인되면 '유지'로 낮춘다. 이란 영토에 대한 미군 공격이 복수 확인되면 '강화 확정'을 검토한다."
+ },
+ "top10": [
+  {
+   "headline_ko": "핀란드 '격추한 비행체는 러시아 순항미사일 Kh-101 가능성 매우 높다'(CNBC·NYT·Reuters·FT·TV아사히·Meduza) — Le Monde 'NATO 회원국 첫 격추', 탄약고 방향 비행(ZDF); 스투브 '고의는 아닌 듯'(NYT·SCMP); NATO 방어 강화 다짐(Telegraph)",
+   "importance": 5,
+   "why": "CNBC는 핀란드가 이틀 전 격추한 물체가 러시아 순항미사일일 가능성이 매우 높다고 금요일 밝혔다고, TV아사히는 핀란드 정부가 Kh-101일 가능성이 극히 높다고 발표했다고 썼다. Meduza는 공군 F/A-18이 12월 23일 격추했다고 썼다. ZDF는 비행체가 탄약고 방향으로 날아가고 있었다고, WaPo는 폭발물 탑재 미사일로 추정된다고 썼다. Le Monde는 NATO 회원국으로서 처음 있는 일이라고 썼다. NYT·SCMP는 스투브 대통령이 의도적 공격으로 보이지 않는다고 했다고, FT는 러시아의 NATO 영공 침범이 잇따르는 가운데 최근 사례라고 썼다. Telegraph는 NATO의 방어 강화 다짐을 썼다(제목 기준).",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+    },
+    {
+     "name": "テレビ朝日",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wV3FjTFhoWDhBTW9UZGdLY2hSQWl2Q3VBWVkxS1VmLU5HQVk4dlpHWlQwTWZjNmRaaGNyMjg1UWY1VkliRXlUTmFmTDgtR19FZ2t4V1dzOC1xVmF5d0kwc2dhdlNPMlJxMjg4eG9iNWhQcUtYMGxPSlRR?oc=5"
+    },
+    {
+     "name": "Meduza (독립·망명)",
+     "url": "https://meduza.io/cards/finlyandiya-sbila-rossiyskuyu-krylatuyu-raketu-neuzheli-vs-rf-reshili-udarit-po-territorii-strany-nato"
+    },
+    {
+     "name": "ZDF heute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+    },
+    {
+     "name": "SCMP (홍콩)",
+     "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
+    },
+    {
+     "name": "The Telegraph",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEJOU0pQR0tXNEg0VHRUMGpGSFRlaWJrS0pzeXBNdFNnNEF4TUZuUzJBX0FjVTdkWm1PUXVQaGxiSjdTQ2FoeG5XQzJxWkpJOVdSdWlDaVVXZ29VOVpFd2ZTX0xBa3VLTlFxVk43Ujk1UXZXUkZCcWdmd3dQSDhrYzFDRzE1QTNFYWRzN3RDcDdGQlIwai1GVmhWWEpscTNNVi0tM0t0OEVCUQ?oc=5"
+    }
+   ],
+   "fields": [
+    "geopolitics"
+   ],
+   "hypothesis": "지지"
+  },
+  {
+   "headline_ko": "1차 성탄 휴전 종료 — '대체로 유지'(Sky)·미군 '대규모 장거리 공격 보고 없어'(Reuters), 그러나 우크라 '100회 넘는 공격'(FAZ)·'2명 사망'(Telegraph·Independent); 신년·정교회 성탄 추가 휴전 예정(TASS 관영·RBC)",
+   "importance": 5,
+   "why": "Sky News는 48시간 성탄 휴전이 양측의 위반 비난에도 지금까지 유지되고 있다고 썼다. Reuters는 미군이 휴전 기간 주요 장거리 공격이 보고되지 않았다고 밝혔다고 썼다(제목 기준). 반대편: FAZ는 우크라이나가 전선에서 100회 넘는 공격을 호소했다고, Telegraph·Independent는 우크라이나가 러시아 공격으로 2명이 숨졌다고 주장했다고 썼다(제목 기준). TASS(관영)·RBC는 휴전이 끝났고 신년과 정교회 성탄절에 추가 휴전이 예정돼 있다고 썼다. franceinfo는 프랑스가 러시아의 적대 행위를 멈추도록 압박을 강화하겠다고 했다고 썼다.",
+   "sources": [
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5"
+    },
+    {
+     "name": "FAZ",
+     "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-stubb-ukraine-beklagt-mehr-als-100-angriffe-an-der-front-faz-110683325.html"
+    },
+    {
+     "name": "The Telegraph",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXBtN1g2NXBES0lfRnhsQXJJa3FrN0VURlpOS0NIYlNmeTYzTTZBRU05U1R0ODZLbDBtT1NqcWNaOHQxNk9RVzBnbVFNcFphbEY4bG43RjVFTDZmRW9ham9JelJGbUZsdUY3eXRHQTE3TXhSZ1E4eEowNnJ2Y2d1bWRPWEd2SlNtclBZRmZ6WFhJU2VJTThadXE0QQ?oc=5"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5"
+    },
+    {
+     "name": "TASS [관영]",
+     "url": "https://tass.ru/armiya-i-opk/28455299"
+    },
+    {
+     "name": "RBC",
+     "url": "https://www.rbc.ru/politics/26/12/2026/6b2e1f90a5e82139c2705f80"
+    },
+    {
+     "name": "franceinfo (France 2)",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]"
+    }
+   ],
+   "fields": [
+    "geopolitics"
+   ],
+   "hypothesis": "반박"
+  },
+  {
+   "headline_ko": "푸틴, 성탄 휴전 중 2027년 28만6천 명 징집령 서명(MBC·신화 관영) — 트럼프 '패트리엇, NATO 거쳐 우크라에 곧 지원'(한국경제TV)",
+   "importance": 4,
+   "why": "MBC는 성탄 휴전 기간 중 푸틴이 내년 28만6천 명 규모 징집령에 서명했다고 썼고, 신화(관영)도 같은 내용을 전했다(메시지). 한국경제TV는 트럼프가 패트리엇 미사일을 NATO를 거쳐 우크라이나에 곧 지원하겠다고 말했다고 썼다.",
+   "sources": [
+    {
+     "name": "MBC",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlelpycGFqajk4OXhmcHNQRHExX3RUSy1IU2FadFRYWm9jYjFQZnBlZ2d1V2tqaHFudHM1bnlCeHFlWXBYc01XVWpDQ3UtQ0RiUXF0MkZ1b0FsZ1dMOExodjR1SGhvTmVHaGRKYmFPWk5tUFF6ZWfSAXZBVV95cUxOeHJzckhsczhXa3ZlQk5Wa29SRHBDcFVoaGNFUVNJOTlUZWlpQ0N1aTZUMG9PNEZxNjl0eUVMejBxUExvXy1abEdfeWVVQ2tUZVpuSW5pdWlycHg1eWhIeXNwQzFoaWxwOVpfUTZIcUtIMlFDeFd3?oc=5"
+    },
+    {
+     "name": "Xinhua [관영]",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zWUNIeWlreWFNUUZ5dzA0ZGtaN2tyZ3VVeWRicWdzRzNLSW1ab2ZEQmVrd3ZBWnZxN3ZPRmVLa3BHZnJFU2hkVWdCLXBSWlFHcVVCbjA5eXBJNXBRWFlmZ3Q3amwwMlJ5eV9nWDRWMV93ek1DOFJlN1RsOVVndVU?oc=5"
+    },
+    {
+     "name": "한국경제TV",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVnR2VEQ2eG9zaWVGaExmcFlsRXd2ZXc4WlZrbTMzbEJyYW1KRWZkRE9NZFc1Q1FhT2VHbzk0STYzdVFEeWZ0cV9taTFpOWNYeGlGRkZld2hjYm1uYjNLa3M4UDZKaGw2ZFhQR0Z0cVVuaWlCeGp4a0ExODhRVDcyOA?oc=5"
+    }
+   ],
+   "fields": [
+    "geopolitics"
+   ],
+   "hypothesis": "지지"
+  },
+  {
+   "headline_ko": "중국 상무부 '미 칩 통제는 공급망에 막대한 충격'(FT)·'단호히 반격'(차이나데일리 관영) — 중국 증시 두 달 만에 최악의 주(CNBC); NYT '미국 우위 약 2개월 연장'; 미 AI 학습데이터 업체들 중국 철수(SCMP)",
+   "importance": 5,
+   "why": "FT는 무역 휴전에도 트럼프가 규제에 서명했다며 중국 상무부가 공급망에 '막대한 충격'을 줄 것이라고 대응했다고 썼다(Japan Times·차이나데일리는 '서명 예정'이라고 써 서명 시점은 미확인). 차이나데일리(관영)는 상무부가 '2026 수출통제 현대화법'에 단호히 반격하겠다고 했다고 전했다(메시지). Japan Times는 무역 긴장 재연 가능성을 썼다. CNBC는 규제 강화 전망에 중국 우량주가 주간 2% 하락이 예상된다고, WSJ는 아시아 증시 혼조를(제목 기준) 썼다. NYT는 새 통제와 밀수 단속으로 미국의 우위가 약 두 달 늘어날 것이라는 분석을 썼다. SCMP는 정치적 압박 속 미국 AI 데이터 공급업체들이 중국에서 철수해 경쟁이 학습 데이터로 번진다고 썼다.",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+    },
+    {
+     "name": "China Daily [관영]",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82ekVFdlphNEc5Y3BnS3kwWWhjby0xLXF6VTBqeldTRi1RRzU1Vi1xSTgtenI1eHc2YjRXQUtCU2lzcERiSmJZUlRyNGF1bDNMS1ZMOE1lckVVVzNENUNhemVBTHlNTnNoY2JkeVB6RFlnZUFVX2J1Z1A4REM?oc=5"
+    },
+    {
+     "name": "Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
+    },
+    {
+     "name": "Wall Street Journal",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
+    },
+    {
+     "name": "SCMP (홍콩)",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
+    }
+   ],
+   "fields": [
+    "legislation",
+    "geopolitics",
+    "industry",
+    "stocks"
+   ],
+   "hypothesis": "지지"
+  },
+  {
+   "headline_ko": "걸프 위협 지속 — 이라크 민병대 '쿠웨이트 내 미군기지 공격' 주장(Reuters), 쿠웨이트 '드론은 이라크에서 발사'(Interfax); 이란 혁명수비대 '전쟁 재개 시 중동 미국 AI 인프라 타격'(Interfax·타스님 인용); 호르무즈 유조선 2척 화재(RIA 관영)",
+   "importance": 5,
+   "why": "Reuters는 이란이 지원하는 이라크 민병대가 쿠웨이트의 미군기지를 공격했다고 주장했다고 썼다(제목 기준, 민병대 주장). Interfax는 쿠웨이트 외무부가 12월 24일 자국을 노린 드론이 이라크 영토에서 발사됐다고 밝히고 규탄했다고, 또 혁명수비대 준장이 미군이 전투를 재개하면 중동의 미국 AI 인프라를 타격하겠다고 경고했다고(타스님 인용) 썼다. RIA Novosti(관영)는 호르무즈 해협에서 유조선 2척에 불이 났다고 전했다(메시지, 제목 외 세부 없음). FT는 걸프 분쟁의 영공 폐쇄·우회로 항공사 비용이 수십억 늘었다고 썼다.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
+    },
+    {
+     "name": "Interfax",
+     "url": "https://www.interfax.ru/world/1139004"
+    },
+    {
+     "name": "Interfax",
+     "url": "https://www.interfax.ru/world/1139009"
+    },
+    {
+     "name": "RIA Novosti [관영]",
+     "url": "https://ria.ru/20261226/ormuz-2141419587.html"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1"
+    }
+   ],
+   "fields": [
+    "geopolitics",
+    "forecast"
+   ],
+   "hypothesis": "지지"
+  },
+  {
+   "headline_ko": "미, 쿠바 군사 압박 — 공격 판단 '수 주 이내', 쿠바 대통령 '지옥을 볼 것'(요미우리); 루비오는 아바나와 대화 중(SZ)",
+   "importance": 4,
+   "why": "요미우리는 미국이 쿠바에 군사 압박을 가하며 공격 여부 판단이 수 주 안에 내려질 수 있고 쿠바 대통령이 강하게 반발했다고 썼다. SZ는 트럼프가 쿠바 개입을 명시적으로 배제하지 않으며, 루비오 국무장관이 아바나와 대화 중이라고 썼다.",
+   "sources": [
+    {
+     "name": "読売新聞",
+     "url": "https://www.yomiuri.co.jp/world/20261226-GYT1T00052/"
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-kuba-li.3593852"
+    }
+   ],
+   "fields": [
+    "geopolitics"
+   ],
+   "hypothesis": "지지"
+  },
+  {
+   "headline_ko": "미국 새 사이버 전략 '본토 방어·중국 억지 최우선'(요미우리·MBC) — 사이버 사고 잇따라: 이탈리아 넥시 결제 데이터 탈취(Reuters), 일본 마이넘버 30만 계정 유출 가능성(Japan Times), 네이버클라우드 공공기관용 서비스 해킹(경향·매경)",
+   "importance": 4,
+   "why": "요미우리는 미국이 본토 방어와 중국 억지를 최우선으로 하는 새 사이버 전략을 내놨다고(제목 기준), MBC는 미군이 대중국 사이버전 역량에 집중하며 제1도련선을 방어한다고 썼다. Reuters는 결제업체 넥시가 해커의 결제 데이터 탈취를 밝혔다고(제목 기준), Japan Times는 마이넘버 30만 계정 유출 가능성으로 마이나포털이 중단됐다고, 경향·매경은 네이버클라우드 공공기관용 쿠버네티스 서비스가 공격받아 고객사 관리자 정보 일부가 유출됐다고 썼다. CNBC는 AI가 공격을 가속하지만 수법은 익숙하다고 썼다.",
+   "sources": [
+    {
+     "name": "読売新聞",
+     "url": "https://www.yomiuri.co.jp/world/20261226-GYT1T00046/"
+    },
+    {
+     "name": "MBC",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjMWRxb1dJeGNYVzlsOGVOQWtDQTJXMnBQZndDbmU0TkJ3S055cVdzQnRNdXJSb0tYTG5GdGo0VDV5U0ZWWmhBOVhna1RwdzNfNWxGQXg5Vmt6NkxKNWlPNDFPOEFER01mRHJaekt3M2hBR3QyS3fSAXZBVV95cUxOM0lBMzhlbGE0MWhYUmp4cjNtVXJQTEZ5VUtlTUVYNWNUc25XM2wtS3RuVVZfeU9jYzVSNFZEVGNWTm13RkJSUjNFbEtqaVpUbEMtR0o0b25tWEl5ekM0QzNkX1cxaWYwdzMyMEFaVmo5NEdiRC1R?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5"
+    },
+    {
+     "name": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
+    },
+    {
+     "name": "경향신문",
+     "url": "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+    },
+    {
+     "name": "매일경제",
+     "url": "https://www.mk.co.kr/news/it/12243067"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+    }
+   ],
+   "fields": [
+    "geopolitics",
+    "business",
+    "industry"
+   ],
+   "hypothesis": "지지"
+  },
+  {
+   "headline_ko": "아이젠코트, 슈머·제프리스와 통화해 미 민주당과 관계 재건(CNBC·Ynet) — 미·이스라엘 '이란 전쟁 장기 목표' 포럼 설치(Haaretz); 네타냐후와 정례 회동 복원(n-tv·franceinfo·Zeit); 리베르만, 네타냐후 이란 공격 명령 수사 요구(Haaretz·i24)",
+   "importance": 4,
+   "why": "CNBC는 미 하원·상원 민주당 지도자들이 목요일 아이젠코트와 통화했다고, Ynet은 이 통화가 미 군사원조 불확실성 속 초당적 외교 복귀 신호라고 썼다. Haaretz는 아이젠코트가 미국과 이란 전쟁의 장기 목표를 논의할 포럼을 설치한다고 썼다. n-tv·franceinfo·Zeit는 네타냐후와의 정례 회동 복원을, Haaretz는 리베르만이 네타냐후가 내각 결정 없이 12월 10일 시작 작전 준비를 지시했다며 수사를 요구했다고 썼다.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html"
+    },
+    {
+     "name": "Ynet News",
+     "url": "https://www.ynetnews.com/article/sy0gqvizqg"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/eisenkot-israel-u-s-to-establish-forum-to-discuss-long-term-iran-war-goals/000001a2-adc6-df37-aff6-bff6a8910000"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/politik/Eisenkot-kuendigt-regelmaessige-Treffen-mit-Netanjahu-an-id31679279.html"
+    },
+    {
+     "name": "franceinfo (France 2)",
+     "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/lieberman-asks-attorney-general-to-probe-netanyahu-over-iran-attack-plan/000001a2-ae1a-d289-adf2-ef5b261d0000"
+    },
+    {
+     "name": "i24NEWS",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTmRnRzRrUG1lWU9mM1dSNDBick4xaVlEN2kwRFAtTUlOTkhMQWMyRl9rMzlfLUhPQ3J4V2FzNUNfdG1fc0N2ZDVyVXdQTnQ2UUtESmNTa3ZZNFNHS2NqelRkNlpvc1k0bVlZdGgxVU9FRUltSno0dGpjNUpIcUNWNnpKb1Jlc2F6dU54VDEtNW1VNkZubFBXMWFPM1hxT3poUzYwaFJ3Yi0zQzJvYVR5alg2UzZSLTh2c3FQUDU4MmhNQV9ER0NhOVgwTEpLVG5HNHlz?oc=5"
+    }
+   ],
+   "fields": [
+    "geopolitics"
+   ],
+   "hypothesis": "무관"
+  },
+  {
+   "headline_ko": "월가 '금값, 연말 급락 딛고 2027년 회복'(FT; Vedomosti는 'FT, 온스당 4500달러'); 중국 인민은행, 국채 금리 사상 최저 뒤 채권시장 위험 경고(Bloomberg)",
+   "importance": 3,
+   "why": "FT는 월가 은행들이 미국 통화 완화와 중앙은행·ETF 수요로 금값이 2027년 회복할 것으로 본다고 썼고, Vedomosti는 FT를 인용해 2027년 말 온스당 4500달러를 전했다. Bloomberg는 인민은행이 금리를 사상 최저로 끌어내린 랠리 뒤 비이성적 거래를 감시하겠다고 밝혔다고 썼다. CCTV(관영)는 인민은행의 통화정책 운용 체계 개혁을 전했다(메시지).",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1"
+    },
+    {
+     "name": "Vedomosti",
+     "url": "https://www.vedomosti.ru/investments/news/2026/12/25/1424145-zoloto-mozhet-podorozhat"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide"
+    },
+    {
+     "name": "CCTV [관영]",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PZEN3YWpHR25jczVxaUhYQlRKZ201N2JUM2lXRzVBc0lMTllDd3Z6dkxJYl83aFZQRG9JejVuaW1EV3ppb3FWOEJBYldBNDFiSFNXUm1UV29IRWQxMzRuWDIwNVJYcXRFUkdzX2FLa2E0Qm82cnVKeA?oc=5"
+    }
+   ],
+   "fields": [
+    "monetary",
+    "forecast"
+   ],
+   "hypothesis": "무관"
+  },
+  {
+   "headline_ko": "UAE '스파이 셰이크', 트럼프 가문 추진 암호화폐 은행 지분 49% 포기(CNBC, 소식통) — 코인베이스, 회사 자금 탈취 확인(Vedomosti, 제목)",
+   "importance": 3,
+   "why": "CNBC는 민주당이 UAE의 월드리버티파이낸셜 투자와 이후 미국 정책 결정을 조사하려는 가운데 UAE 측이 트럼프 가문 추진 암호화폐 은행 지분 49%를 포기했다고 소식통을 인용해 썼다(단일 출처·미확인). Vedomosti는 코인베이스가 회사 자금 탈취를 확인했다고 썼다(제목만).",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+    },
+    {
+     "name": "Vedomosti",
+     "url": "https://www.vedomosti.ru/investments/news/2026/12/25/1424149-coinbase-podtverdila-hischenie-sredstv"
+    }
+   ],
+   "fields": [
+    "crypto",
+    "geopolitics"
+   ],
+   "hypothesis": "무관"
+  }
+ ],
+ "by_country": {
+  "us": [
+   {
+    "headline_ko": "트럼프 '왜 러시아겠나?' — 세르비아 폭약공장 폭발의 러시아 배후설에 의문",
+    "importance": 4,
+    "why": "NBC(미·동맹 정보기관이 러시아 연루 증거를 찾았다는 보도에도).",
+    "sources": [
+     {
+      "name": "NBC News",
+      "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "유엔 평화유지군, 약 반세기 만에 레바논 철수",
+    "importance": 3,
+    "why": "CNN(제목 기준)·WaPo.",
+    "sources": [
+     {
+      "name": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY1pvQnVvTmZnNXplaWg3MnVFM1BmYURwQ1hkcmFMMGtwZ2dqczIwUkx3eURYLVFfVUg5WmRXdGY2WGpXQ3pna0N5dG15VmZ0d2NQeVd2Y2ZvaTVlQk5PUGRBanFXeXpvTWhibWhJV2F3NzEyVnNva2VpRXNyLWhyUHFiX185c3RWX3l4U2hB?oc=5"
+     },
+     {
+      "name": "Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "구리값 1년 최저에도 2050년까지 광산 투자 3,320억 달러 부족",
+    "importance": 3,
+    "why": "CNBC.",
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
+     }
+    ],
+    "fields": [
+     "industry",
+     "forecast"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "[칼럼] 자동차 관세의 비용 1,030억 달러",
+    "importance": 2,
+    "why": "WSJ(의견, 제목 기준).",
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZXQ1NnbUd3NHBOOWJ2cl9DeGprbDMtdTQwYXF4OG9QTjZhc3BkS1BVbjVON2R3UTVpSkZqNnVnemJXV29XYlMyU3B3cHhmZjJCY2xKWURxU3Vsalk2eTlycEd2cUhwM1AtSVhObDd1QnZ6RTZXWkxTYXJnUXgwOExpSFhrdw?oc=5"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "엡스타인 파일 새 법 두고 민주당-법무부 충돌",
+    "importance": 2,
+    "why": "CNN(제목 기준)·NBC.",
+    "sources": [
+     {
+      "name": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaE5VZ19pTEtXWnljTEpzSWlycmlRMkpqeGhyMkpGT1paVFd1M3NPY3lIcGhrTXpLVHlfQmJZaHM5M1MxcUNPQV9FTlp5djVyWGE5OFE3UWI4eUcwR0NWZEliQ285YU5OOFkzM1JnanZxNnQ1RzBpRGhRYVotTU1rY3lVSzlsTllaOUNZUm4xRGc0b2plUmE3ejgwaw?oc=5"
+     },
+     {
+      "name": "NBC News",
+      "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "kr": [
+   {
+    "headline_ko": "대법원장 탄핵 '철회론'에 민주당 내홍; 중고생도 27일 '탄핵 반대' 행진",
+    "importance": 3,
+    "why": "SBS.",
+    "sources": [
+     {
+      "name": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909931"
+     },
+     {
+      "name": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909943"
+     }
+    ],
+    "fields": [
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "정유업계 '최고가격제로 5.7조 손해, 정부 보전 2조'",
+    "importance": 3,
+    "why": "매일경제.",
+    "sources": [
+     {
+      "name": "매일경제",
+      "url": "https://www.mk.co.kr/news/business/12243069"
+     }
+    ],
+    "fields": [
+     "industry",
+     "legislation"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "연 4% 예금 재등장 — 내년 기준금리 추가 인상 가능성 거론",
+    "importance": 3,
+    "why": "조선일보.",
+    "sources": [
+     {
+      "name": "조선일보",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/26/MQ4TQMLBGM2GEMBSGY2TOOLDHA/"
+     }
+    ],
+    "fields": [
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "이스라엘군, 성탄 전야 가자 공습 '무기 제조시설 파괴'; 레바논도 맹폭",
+    "importance": 3,
+    "why": "KBS·동아·한겨레.",
+    "sources": [
+     {
+      "name": "KBS",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IOTJjSm1MRENoVzZSZnM4d182NS1mb2FQZkU0MEY0SmJ1LXpKMkY1LUNncWhjZGo0SnlxUzRfNTZIdFlhaU1VYnhyUWY5LVh1TERGZ0p4SThveWl6bW0zQUFYb0ZUdw?oc=5"
+     },
+     {
+      "name": "동아일보",
+      "url": "https://www.donga.com/news/Inter/article/all/20261226/135268645/1"
+     },
+     {
+      "name": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11dHZQUTJLei0wWE1iUm9EbjQ5S19jOGZndDkwd1dYQThyekV1MzhRM1BBS2hRUXpodFdvQnhPUUw1UDFyck03eDNibXNJMVdmZ3R3V1Y3QWRvZ0dueFdVdi1yVWl6QWc2ZHllTHlCWnludms?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "지지"
+   },
+   {
+    "headline_ko": "남·북·일 핵잠수함 '삼국지' — 실제 도입 가능성은",
+    "importance": 2,
+    "why": "YTN(해설).",
+    "sources": [
+     {
+      "name": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90YjN5WXBzTGtUMEpHdXhlanhEN0NLb2tXaVBpMEtyLTZrSWtfaVFoU2FBRDFOQ2pMekpLSXc5T1JyQUF0cGJvTkNmQnlPUktUQ2JCMVY0NHdIUmNRenc?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "jp": [
+   {
+    "headline_ko": "세수에 기댄 151조 엔 예산 — 재정건전화 의지 약해",
+    "importance": 3,
+    "why": "아사히·테레비도쿄.",
+    "sources": [
+     {
+      "name": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDT4VQ6VDTULFA01DM.html?ref=rss"
+     },
+     {
+      "name": "テレビ東京(日経)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuckZkQjc3SkN3QXBBTXJSRi1jNEFFTHNyODJkU0dNOW9qcUNZRFZtbnFlUU5QN3pJbVEyMTd4YUhGV3hZYUI0TzBkQThRZkFPSUd4ZGNlOXM4bDNWVnBlbTQ5Qi14NV9aNkRj?oc=5"
+     }
+    ],
+    "fields": [
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "미국 '응분 부담' 요구 대응 — 주일 주둔 경비 대폭 증가",
+    "importance": 3,
+    "why": "요미우리(제목 기준).",
+    "sources": [
+     {
+      "name": "読売新聞",
+      "url": "https://www.yomiuri.co.jp/politics/20261226-GYT1T00028/"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "지지"
+   },
+   {
+    "headline_ko": "1월 전기요금 대형 10개사 모두 인하 — 정부 보조금 증액",
+    "importance": 2,
+    "why": "NTV.",
+    "sources": [
+     {
+      "name": "日本テレビ(NTV)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLd1ZsUWRkSXJ5NzR4b0huNVU2dGpGM0kycmxEd29BZ1BvcV9tY19WVW9SNGxJQlVwTEo0dFJsTkdoM2dEMGd1dzRDUDZnVW5fOVFXd29IcGh1dzMwbUhIdW9UelF5NXdVUGdJYUtOUVlrSFJ1WWRtUXdvbjU?oc=5"
+     }
+    ],
+    "fields": [
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "대만, '탈중국 의존' 내건 드론 경기 대회",
+    "importance": 2,
+    "why": "TBS(제목 기준).",
+    "sources": [
+     {
+      "name": "TBS",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tRXhyaUdNLXZ2cUVBRk1jbnBvaTc4bzZjajFyazRobE4xRExWSktXdTZkRE4yMEltYTkxUS1OMkRJSi1GNjh4ajRQYkJfaGtyd2pxUHRDMA?oc=5"
+     }
+    ],
+    "fields": [
+     "industry",
+     "geopolitics"
+    ],
+    "hypothesis": "지지"
+   },
+   {
+    "headline_ko": "도쿄증권거래소 거래시간 연장 논의 — 초점은 비용 대비 효과",
+    "importance": 2,
+    "why": "닛케이(제목 기준).",
+    "sources": [
+     {
+      "name": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB22BVN0S6A221C2000000/"
+     }
+    ],
+    "fields": [
+     "stocks"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "de": [
+   {
+    "headline_ko": "잘루즈니 전 총사령관 깜짝 귀국 발표 — 젤렌스키에 도전하나",
+    "importance": 4,
+    "why": "Handelsblatt.",
+    "sources": [
+     {
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-fordert-dieser-kriegsheld-praesident-selenskyj-heraus/100279377.html"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "후티 공격, 사우디 탈석유 전략에 타격",
+    "importance": 3,
+    "why": "FAZ.",
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/wie-die-huthi-rebellen-saudi-arabiens-zukunft-angreifen-accg-201782827.html"
+     }
+    ],
+    "fields": [
+     "geopolitics",
+     "industry"
+    ],
+    "hypothesis": "지지"
+   },
+   {
+    "headline_ko": "구리 2027 — AI 붐 최고치 뒤 급락",
+    "importance": 3,
+    "why": "Handelsblatt.",
+    "sources": [
+     {
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html"
+     }
+    ],
+    "fields": [
+     "forecast",
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "2027 독일 M&A 전망 — 전 세계 4조7000억 달러 대기",
+    "importance": 2,
+    "why": "Handelsblatt(단일).",
+    "sources": [
+     {
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/ma-markt-das-jahr-der-uebernahmen-was-experten-fuer-deutschland-erwarten/100274044.html"
+     }
+    ],
+    "fields": [
+     "business",
+     "forecast"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "연방군, 유사시 하루 최대 1000명 부상자 수송 병원열차 구상",
+    "importance": 2,
+    "why": "Handelsblatt.",
+    "sources": [
+     {
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/bundeswehr-bis-zu-1000-verwundete-am-tag-wettstreit-um-neuen-lazarettzug/100276373.html"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "지지"
+   }
+  ],
+  "uk": [
+   {
+    "headline_ko": "수단 정부군·RSF, 에티오피아 국경 인근서 교전",
+    "importance": 3,
+    "why": "Reuters(제목 기준).",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "지지"
+   },
+   {
+    "headline_ko": "세르비아 대선 선두주자 '폭발 원인 불명, 러시아 탓 이르다'",
+    "importance": 3,
+    "why": "Reuters 단독(제목 기준).",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "아마존, 광고 수익 위협에도 AI 쇼핑 비서에 문호 개방",
+    "importance": 3,
+    "why": "FT.",
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
+     }
+    ],
+    "fields": [
+     "business",
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "레오 교황, 성탄 축복서 우크라이나·가자·수단 어린이 위해 기도",
+    "importance": 2,
+    "why": "BBC.",
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "Economist 2027 미리보기: 트럼프 이후의 시대",
+    "importance": 2,
+    "why": "The Economist(제목 기준).",
+    "sources": [
+     {
+      "name": "The Economist",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzZHek9PV1RwSlAzdWNCLWN5YjVuRXAwbnNsOG5JV2E1NHdDUEU1NkNVUm8zSDhpRi1ia2xkQVdZb3IxUWQ4TlhLTWZkd3ZMb09pajZlNEJHVlczU0NJWDE0OW80UFlfMXhsTk4zbW9laEFPYTZNX0l4NGM3ZWlKd3gtUjFHci0xMk5zNk91eDBiZ3VqYWJj?oc=5"
+     }
+    ],
+    "fields": [
+     "forecast"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "fr": [
+   {
+    "headline_ko": "수단-에티오피아 국경 충돌 3명 사망 — 수단군 '드론 공격은 에티오피아發'",
+    "importance": 3,
+    "why": "France 24.",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "지지"
+   },
+   {
+    "headline_ko": "재무부, 2027 대선 앞 적자 감축안 위해 경제학자 4명 위촉",
+    "importance": 3,
+    "why": "Le Monde·Le Figaro.",
+    "sources": [
+     {
+      "name": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
+     },
+     {
+      "name": "Le Figaro",
+      "url": "https://www.lefigaro.fr/economie/dette-deficit-bercy-missionne-quatre-economistes-pour-sortir-la-france-du-piege-budgetaire-20261225"
+     }
+    ],
+    "fields": [
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "밀레이 '인플레 211%→약 32%' 자찬, '불가피한 종식' 예측",
+    "importance": 2,
+    "why": "BFMTV(물가는 정부 전망 상회).",
+    "sources": [
+     {
+      "name": "BFMTV",
+      "url": "https://www.bfmtv.com/economie/international/argentine-javier-milei-predit-une-fin-inevitable-de-l-inflation-et-defend-son-bilan-economique-a-dix-mois-des-elections-presidentielles-de-2027_AD-202612250275.html"
+     }
+    ],
+    "fields": [
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "찰스 3세 성탄 연설 '기술이 인간성을 가리게 두지 말자'",
+    "importance": 2,
+    "why": "BFMTV.",
+    "sources": [
+     {
+      "name": "BFMTV",
+      "url": "https://www.bfmtv.com/international/video-discours-de-noel-le-roi-charles-iii-met-en-garde-contre-les-effets-des-nouvelles-technologies_VN-202612250287.html"
+     },
+     {
+      "name": "BFMTV",
+      "url": "https://www.bfmtv.com/international/video-face-a-l-ia-le-roi-charles-iii-appelle-a-ne-pas-laisser-la-technologie-eclipser-notre-humanite_VN-202612250273.html"
+     }
+    ],
+    "fields": [
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "췌장암 신약 라손크, 보건청 승인 조건부 조기 접근",
+    "importance": 2,
+    "why": "franceinfo·Libération.",
+    "sources": [
+     {
+      "name": "franceinfo (France 2)",
+      "url": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]"
+     },
+     {
+      "name": "Libération",
+      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/"
+     }
+    ],
+    "fields": [
+     "business"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "il": [
+   {
+    "headline_ko": "IDF·신베트, 가자 공습으로 하마스 무기 생산시설 파괴",
+    "importance": 3,
+    "why": "Jerusalem Post(제목 기준).",
+    "sources": [
+     {
+      "name": "Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qWGhUV3dfLTBvRWQ4NS0ya2VPdkpPTkIyNXpPT3dtek1SUVZKajc0WExWMGFneDhkdE1MUjVDckkyZ05hcnpRcVZQSWFLRDRqMVc1dlQ3TTFQbzJzb1oxVmw2enVEVk9FcUcwN21n?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "지지"
+   },
+   {
+    "headline_ko": "네타냐후의 2025년 11월 가자 각서, 새 레드라인과 모순 — 미 당국자 비판",
+    "importance": 3,
+    "why": "Ynet.",
+    "sources": [
+     {
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/s1bgdhib7g"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "그리스 프레데터 스파이웨어 스캔들 — 이스라엘 사업가 550쪽 문서, 총리 조카 체포",
+    "importance": 3,
+    "why": "Ynet.",
+    "sources": [
+     {
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/hkkuwk5zxg"
+     }
+    ],
+    "fields": [
+     "geopolitics",
+     "industry"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "IDF 조사: 인질 님로디, 이스라엘 공습으로 숨졌을 가능성 커",
+    "importance": 3,
+    "why": "Ynet(사실상 단일).",
+    "sources": [
+     {
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/hyjxqts11ml"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "바르네아 전 모사드 국장, 호출기 작전 비화 공개",
+    "importance": 2,
+    "why": "i24NEWS.",
+    "sources": [
+     {
+      "name": "i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVo2M3lLcVRaYWYzU2RQdUM5cUI1UnNGN3k5Uk52SmNsRzZUb3FjUUtRYmFGNGdaRk9hVV9JTWFFLWtkMWFjd0k1Zl9hYlZxaVJDV0hIalg3RmpkOWI1SVp6MHMyQnVUaXR5WEd5WFpuVllxWC1NeXBVSlFiVGtxWHR4YV9xeEs4R1JZTUZjOFhPVnZDTXhXUUlWXzI0LWJPMFRYc0ROODNWS010TUhDRFQ4eFJDNDhQNzJuS0dDZEg4TTlOZ281UEM5NVdveS1IU1E?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "ru": [
+   {
+    "headline_ko": "스베르방크 '고금리·세제 변경에 중소기업 이중 타격, 기준금리 12%면 회복 기대'",
+    "importance": 3,
+    "why": "Vesti(관영, 메시지)·RBC.",
+    "sources": [
+     {
+      "name": "Rossiya 24 (Vesti) [관영]",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFFHZTF0YWZMSkNXQWszNkhRNEhUdFQ1M1NFS1JXcUtLUlpUdjNpOU1uMzVFakx0Y09ZdlNOWjFpTVhnVnhSSTd0dDc4TmpvT1A3MHhGTUg1ZkVGWHFtRWRhbms5Z3l0VE40dDZGT3d6ZjBFVFdrRWhPbDE1YlVyN2k4S1RSNmRsLTlYTnVXWUpBamVYdDNsaE9mcHM?oc=5"
+     },
+     {
+      "name": "RBC",
+      "url": "https://www.rbc.ru/business/25/12/2026/6b2ecc7ab58d06651f2de9ee"
+     }
+    ],
+    "fields": [
+     "monetary"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "디지털부, 국산 AI 우선 적용안 — 얀덱스 '모델 선택 자유 보장해야'",
+    "importance": 3,
+    "why": "Interfax·RBC.",
+    "sources": [
+     {
+      "name": "Interfax",
+      "url": "https://www.interfax.ru/russia/1139003"
+     },
+     {
+      "name": "RBC",
+      "url": "https://www.rbc.ru/technology_and_media/25/12/2026/6b2ec88a59d1f243a33080d2"
+     }
+    ],
+    "fields": [
+     "industry",
+     "legislation"
+    ],
+    "hypothesis": "지지"
+   },
+   {
+    "headline_ko": "쿠슈너, 우크라이나 휴전 지지자들에 감사",
+    "importance": 3,
+    "why": "Vedomosti(제목 기준).",
+    "sources": [
+     {
+      "name": "Vedomosti",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/25/1424141-kushner-poblagodaril"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "반박"
+   },
+   {
+    "headline_ko": "'트럼프의 우크라이나 구상에 EU 패닉'",
+    "importance": 2,
+    "why": "RIA Novosti(관영, 메시지; 인용 매체 미상).",
+    "sources": [
+     {
+      "name": "RIA Novosti [관영]",
+      "url": "https://ria.ru/20261225/es-2141418544.html"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "러 정부, 말레이시아와 군사협력 협정안 승인",
+    "importance": 2,
+    "why": "Vedomosti(제목 기준).",
+    "sources": [
+     {
+      "name": "Vedomosti",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/25/1424148-proekt-soglasheniya"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   }
+  ],
+  "cn": [
+   {
+    "headline_ko": "중앙정치국 민주생활회 — 시진핑 주재·중요 연설",
+    "importance": 3,
+    "why": "인민일보·차이나데일리(관영, 메시지).",
+    "sources": [
+     {
+      "name": "People's Daily [관영]",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sVDBTZkhveGVXSHRiYzBNNlUtX0Rzd2p1cWpGU2dtSDhKUy1CbkxtTW52c1I5aXoxa2dqTEJJZ01MSEJTVFNVcnVPUkd1UXRUN0YwTzgtbnpPdDA4ajhabzhMWERKN2VqZDZ3?oc=5"
+     },
+     {
+      "name": "China Daily [관영]",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JblBVZktDNFVFNjdWYzZ0Y2tOU1BpRVNucnlYalc2U1cxS2pDQkdydDNwUm9tckJyX2V3TXMtLVJjRnozZURFNmVuOHRHRFlxU1Vnb0ppcUJQenJ3TmZyTERJNWNsUmZ4RjNkeFJWdzN0a211d2c5NlpIZU4?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "중·미얀마·태국, 먀와디서 사기 혐의자 478명 검거",
+    "importance": 3,
+    "why": "CCTV·차이나데일리(관영, 메시지).",
+    "sources": [
+     {
+      "name": "CCTV [관영]",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GX1ZYQTREY3FBNC0wOVIyelVHbkxoSER1SmVrRTBTSGZ0eC10OTVQbkI2Z1pYRktBVDBVVVAtMVFpenIycFB0bnhZb25FeEgydE56OFpEc01IZTYtU0FOdjRyRldSdTE1MENGaHZJWjhrV3JkZ2p5bQ?oc=5"
+     },
+     {
+      "name": "China Daily [관영]",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoNjF0Tm1pMWFyR3NZRjVGVWJVU3NLZkJYTElIanBBb09iNWwzbnJSWHpxN1U1ZHAwdDV5cFdzc1NzOXhDVHNCOTBkaUU4djF2eGJCenZoaDBlWEhVbGVNY0t0bnpRc3NzaUdHSjM2T1NUYmlKaF9JbE1LTjQ?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "무관"
+   },
+   {
+    "headline_ko": "러시아 외무부 '일본의 공격 능력 확충 좌시 않겠다'",
+    "importance": 3,
+    "why": "차이나데일리(관영, 메시지).",
+    "sources": [
+     {
+      "name": "China Daily [관영]",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUmNqcTF0c2pDOEtCeHhmbjlDLXRIWEItcTNoUzJYVTU1SnRhRWk4UnJJMWNpTldZZ0JpOHhxY1ItUjRLNExFVlBwOW9rUkU3OVQ3bW9GUUZXTmxRYkM2eTkxbkdrUnlDdm03N0JKUDhGZ1ZyaWxHSXBZZ0JIN1ZfWA?oc=5"
+     }
+    ],
+    "fields": [
+     "geopolitics"
+    ],
+    "hypothesis": "지지"
+   },
+   {
+    "headline_ko": "2026년 외국 정상 50명 이상 방중, 장강삼각주 등 산업 거점 방문",
+    "importance": 3,
+    "why": "SCMP.",
+    "sources": [
+     {
+      "name": "SCMP (홍콩)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026"
+     }
+    ],
+    "fields": [
+     "geopolitics",
+     "industry"
+    ],
+    "hypothesis": "반박"
+   },
+   {
+    "headline_ko": "내년 부동산 시장 새 추세 — '좋은 땅에 좋은 집' 지원",
+    "importance": 2,
+    "why": "CCTV(관영, 메시지, 제목 기준).",
+    "sources": [
+     {
+      "name": "CCTV [관영]",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJcTVLTDZQYnBsc0hkTTJZd2k2WE5BTGxBbnlvU1VnSnhlUWNTOTNVZ0lMaE5kUWtERkM2SjRvcTMxS3U2VHdwZzlOMkJNSjl0N09vcU5NUGEtaGZTS0UxSS11ZW5BakFZOVU5T0puX1BUWFY4ZXhEYw?oc=5"
+     }
+    ],
+    "fields": [
+     "industry",
+     "forecast"
+    ],
+    "hypothesis": "무관"
+   }
+  ]
+ },
+ "watch": [
+  "핀란드 격추 후 NATO 후속 조치(4조 협의 여부)",
+  "1차 휴전 종료 후 교전 양상과 신년 휴전 이행",
+  "푸틴 징집령 시행과 트럼프의 패트리엇 지원 일정",
+  "중국 상무부의 구체적 반격 조치(광물·희토류)",
+  "쿠웨이트·이라크발 드론과 민병대 공격 빈도",
+  "트럼프의 쿠바 공격 판단",
+  "공공·결제 인프라 사이버 사고 확산",
+  "금값과 중국 국채 금리"
+ ],
+ "coverage": {
+  "us": {
+   "headlines": 88,
+   "unavailable": []
+  },
+  "kr": {
+   "headlines": 112,
+   "unavailable": []
+  },
+  "jp": {
+   "headlines": 96,
+   "unavailable": [
+    "Nikkei Asia"
+   ]
+  },
+  "de": {
+   "headlines": 78,
+   "unavailable": []
+  },
+  "uk": {
+   "headlines": 83,
+   "unavailable": []
+  },
+  "fr": {
+   "headlines": 64,
+   "unavailable": []
+  },
+  "il": {
+   "headlines": 46,
+   "unavailable": [
+    "Kan (KAN News)",
+    "N12 (Channel 12)"
+   ]
+  },
+  "ru": {
+   "headlines": 72,
+   "unavailable": []
+  },
+  "cn": {
+   "headlines": 40,
+   "unavailable": [
+    "CGTN",
+    "Global Times",
+    "Caixin"
+   ]
+  }
+ }
+}
