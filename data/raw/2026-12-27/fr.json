@@ -1,7 +1,7 @@
 {
   "team": "fr",
   "team_name_ko": "프랑스팀",
-  "collected_at": "2026-12-27T06:13:44.126830+09:00",
+  "collected_at": "2026-12-27T08:06:24.153165+09:00",
   "headlines": [
     {
       "source": "France 24",
@@ -77,10 +77,10 @@
     },
     {
       "source": "franceinfo (France 2)",
-      "title_original": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
-      "summary_original": "L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. L'enquête privilégie la piste accidentelle.",
-      "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
-      "published": "2026-12-27T05:13:50+09:00",
+      "title_original": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
+      "summary_original": "L'Amérique du Sud est durement frappée par le phénomène climatique El Niño, particulièrement violent en cette fin d'année 2026. Après la coulée de boue qui a fait 73 morts au Pérou, un glissement de terrain a tué au moins 17 personnes en Équateur, tandis qu'au Paraguay, une ville de 7 500 habitants a dû être évacuée.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-27T07:28:44+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -89,7 +89,16 @@
       "title_original": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
       "summary_original": "L'ancien Premier ministre israélien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des députés arabes israéliens.",
       "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
-      "published": "2026-12-27T05:07:12+09:00",
+      "published": "2026-12-27T07:07:30+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+      "summary_original": "L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. L'enquête privilégie la piste accidentelle.",
+      "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-27T05:13:50+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -108,15 +117,6 @@
       "summary_original": "Attendu en Guadeloupe ce samedi 26 décembre 2026, Teddy Riner entame une visite de deux jours dans le cadre de sa campagne pour l’élection présidentielle de 2027. Au-delà de son meeting au Gosier, le champion olympique de judo doit multiplier les rencontres avec les élus, les associations, les habitants et les acteurs économiques. Vie chère, accès à l’eau, insécurité et chômage des jeunes figurent",
       "url": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html#xtor=RSS-3-[lestitres]",
       "published": "2026-12-27T04:47:11+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "franceinfo (France 2)",
-      "title_original": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
-      "summary_original": "L'Amérique du Sud est durement frappée par le phénomène climatique El Niño, particulièrement violent en cette fin d'année 2026. Après la coulée de boue qui a fait 73 morts au Pérou, un glissement de terrain a tué au moins 17 personnes en Équateur, tandis qu'au Paraguay, une ville de 7 500 habitants a dû être évacuée.",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html#xtor=RSS-3-[lestitres]",
-      "published": "2026-12-27T04:41:49+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -149,145 +149,154 @@
     },
     {
       "source": "TF1 Info",
-      "title_original": "Animaux perdus : attention aux faux vétérinaires",
-      "summary_original": "Animaux perdus : attention aux faux vétérinaires TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGJvcDlLUXJLXzkxbkY0SVBJRjFxZjY4XzZVdDhaazRUWEJIT0RKcURpeUlCV0xCQlpnNmlaYUhveU10bGVKdVQ1MWFXdjBPWUJxOHdDNGhiLU1IRDY2SE9BN3dqaWViQkQxc0Q1R3JtNk00bWJXRFZDM0xEakNrX2NtZ2hqb2I5REdCQ0d4TGw0SndOMWdFQkNmMUo3VmIwTTdPUzhFeS1VZnFI?oc=5",
-      "published": "2026-12-27T06:05:11+09:00",
+      "title_original": "20H Haddad du samedi 26 décembre 2026",
+      "summary_original": "20H Haddad du samedi 26 décembre 2026 TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdldSZnNMUFdpb1RyTHhyVXFYZmh3eEVxU0pnSS0wNlpBRkV0Zk0xakdzSUlKdGNsMnl3ZWx3QTlDMkF3UWZWTUFoMkdyRFNiVkNRYVNpdUNiZnl6T2hCLVZfUGp4VXRqaEVjOUczbExvN1lFYnBxMGZpWm91SHVBR0diejQ0X2JtNEdsNmxOYjFUSUZocmlOSnJhYXJnQQ?oc=5",
+      "published": "2026-12-27T07:50:08+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "LCI Direct du samedi 26 décembre 2026",
-      "summary_original": "LCI Direct du samedi 26 décembre 2026 TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVo3aFprNk5BMDRWOEFFVFlSSWxqWG85YklINmJrTnktbXV6RTA5OWhzREhiRHRhRnZZcmNyQ25fRjItSV9vOTBPcHl3enBlT1h3ZUxONW9hY3RIT0ZUUUdKYmhIWWw1Ry0tYXRLX1ZKaW5xQXpSaTJOaW1wN2NZV0JYeFFySWZINHJJOTJvOEFCMXg3RXhVOXdyQWRJUQ?oc=5",
-      "published": "2026-12-27T06:04:49+09:00",
+      "title_original": "La raclette a la patate !",
+      "summary_original": "La raclette a la patate ! TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGZka2piQkhlVDdSeWl5dDV5YXQ1ZzJ6bHhLYUlkVlgwRDAzNkFKOTh0Vk51NUtFUm9iWmNrX1FWSHNUVHV2Y0ZTSWY0WGcxWUtZYTVCNDloenVnc1hrMkRVdXNLcXVKS2hBQ1gwZXZ2Tk5zYXV0anJXMTktTVVFZ25tbFFJZDdoTVdhUA?oc=5",
+      "published": "2026-12-27T07:30:16+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "RER B : le trafic au sud de Paris encore suspendu \"en début de semaine\", la date de reprise incertaine",
-      "summary_original": "RER B : le trafic au sud de Paris encore suspendu \"en début de semaine\", la date de reprise incertaine TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQUpySTFyamVwZEZURGRNWHVmM1Q5RS1Galdvd0VUck94cXFYQ3lReUppb0xxUGQyYnlQSDFJRXBab1B5RXdSak53ZUxnenEzd0FvdmktUVR3SXptODZRQWUtcDhHNlVXQWlNdFBzV2Z0UDZkVE5tLXlmblRDS2Y0NTZlTjAtS2xlVWVrcEZBRU9fYXZ6d3BPNHo5bzJxX2N6aVZoOHk3cTYzVDlVWVF6eFFTRHdSU2tlenJfekxiOGZhNG5JZ0ZIUHNIakFGUlpUQ1Mtam0zdUZ1M25v?oc=5",
-      "published": "2026-12-27T06:02:05+09:00",
+      "title_original": "Le choc dans l'Eure après le dramatique accident de train qui a grièvement blessé une mère et son fils",
+      "summary_original": "Le choc dans l'Eure après le dramatique accident de train qui a grièvement blessé une mère et son fils TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNOVpnX2FvbEdFTFh4NV9YVzRmMU5RZVUtM3hwdk9VTUFZVkotSnF2eG40dXB6bWM3ZDVfODJKWkxfVS1LNkpyOFotdFV5WkI2RDZCNHItTkljMkNKV3BTUGpmOGFYWW9PdHY4R0xpdzlNQ0JjLTJ5bm5KaDFZS09rVDN1TWdyR2hiZXQ2UU1jR3pwLUVKeXBrVkE2dUFNM2ZpLUJ6QTBheGF6dUZ5RHExMGlFZ2dyeUFmR2EzWjRvTWZhaVMyOENFaXA1aFpKdm9pUHhVdXVlS1FGOVZhSjRwQ1hKUV95bUNnZ0ZDSDFib2tWQzMxYURUQ29BQkVWTEZWTFM1cXBhNlJMUGFOQ3NnV2ZFeVg?oc=5",
+      "published": "2026-12-27T07:23:55+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "Artichauts, tomates, betteraves : dans nos produits de beauté !",
-      "summary_original": "Artichauts, tomates, betteraves : dans nos produits de beauté ! TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUE1jNFJxVFdtSUVHVlhJVDhEOWUwdmUyNUlFSDRkM3F2THJMWFAwSmdLRlVGMUlKbXFyUzZTV3ljZ3p2THNvOF9TQy1Ud1ZnYVpOaW02YUMyLXBKWTlsYjFvaE1kUDR3QloyNHIxa2ZGMG55NjZVNW1rSjM0ZEQ5QmV1Y0F3cjlrZzhGd3ByeXE2Y3NzSV9KbnNZWTlFT3dseG4yTUlaWUFrNWRmVGMzUjU2MzIyQ2RybGc?oc=5",
-      "published": "2026-12-27T06:00:17+09:00",
+      "title_original": "Liban : bloqué par le Hezbollah, l'aéroport de Beyrouth annonce la suspension des vols dimanche matin",
+      "summary_original": "Liban : bloqué par le Hezbollah, l'aéroport de Beyrouth annonce la suspension des vols dimanche matin TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNkhzLVhKWElJM0c5MDJSZzhIMGFuMVVsbEZDRE1iQXRsaS1jNjJPSlFwWVlaZ3hvcXJKa3JLNWhLSVhETUgtRVJnQUt5ZWY4M2Y4LXBNSEVnUzJFNmFwYUlHNHN3dHlPa2NHRVFmeGdSRm11Z2xpa2M2a1lMaVZZM2RnZy1laTlIaTBHNjNwWDNNTnA0VktXbmhIemliaXg1MlB4cWd5Q3JYdnFiYkd2UW9USENPcnhNNGZqVkdRZkthVDI4REZ2ZkZXclpWdmFLQWVqVmRfTldRVUh0S3pVWTNB?oc=5",
+      "published": "2026-12-27T07:00:48+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "Crans-Montana : ce que l'enquête révèle",
-      "summary_original": "Crans-Montana : ce que l'enquête révèle TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUnNDazF3WklwR0lRdWFkeU1ObHgwVVk0eERvNkZrS2ZJM1BiSEF0OVF1cUx5cHFUTlpkUV9LSVNFYWFaeGtQX3FxZWE0a0tySEo1eXFBMHh5dVFSRUs0UjZ2Q25KMUFReHBtVXh3QXN5NlVUWndHdVBkcVNvUmFtVHEwc1B4dkpsUmhpMnl3bWUwY3ZhUHV0MURQdFF3d2xCOWhxUjBsRGRnQQ?oc=5",
-      "published": "2026-12-27T05:50:16+09:00",
+      "title_original": "Une photographe la tête dans les étoiles",
+      "summary_original": "Une photographe la tête dans les étoiles TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0lfUXVURDVHbEFZbjB5aU1CYTlRZVpsSGJ6N0prbzVBX0lTQzVlSk9BMFlsTHFXM3FSa2NTLW81a1lMaGd0U0pqeG5vZVJkSWViOXpiLTU3T1VJYlZQVWRHYzZ3d0tUVHN3VHhrcjZNeGJpUG5PZWdoYUZNZXVqek1fVy1MVXJ1SUk2ZEE4dy1Sd01rU0JoczE1dGhEeDhxODFERm1PWFJQc1ZPR0JhOWZjV0VSTnNxdHc?oc=5",
+      "published": "2026-12-27T06:55:08+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "Échanges, remboursements : ils se débarrassent de leurs cadeaux",
-      "summary_original": "Échanges, remboursements : ils se débarrassent de leurs cadeaux TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2lzWTQ1REZxeXpHYXJfdUVaalU1V0VOYVFpVEkxNm9ESkt2TFhPWWNPMEFtZXo1MXlwdEZrbW5pdkNqY2tVX00ySnpIVWExRDJ0TnhzYVA5cEhEamFEcTRuSURXNUFJX0lHbWJ0bFpLVGRFdGxIR0JlaTFka1VGazU5NWlBWDFMcHNfNVdzRFhVY1JpM2RuYXl0al96Y01nM196TWxCZnZHTEhEcmd1eUYwbHNMRzlqWmJLUUgyMGs?oc=5",
-      "published": "2026-12-27T05:35:11+09:00",
+      "title_original": "\"Ce n'est plus le même ski qu'avant\" : pourquoi le risque d'avalanche augmente en France ?",
+      "summary_original": "\"Ce n'est plus le même ski qu'avant\" : pourquoi le risque d'avalanche augmente en France ? TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVpNTDJ1d0tqbDFMdG1NNlhkdGI0Y1V1Z2ZVWV9KMU9ZaG5PajY5ZnF2cjBvcDAtblNvLWtuVkJRcUo3R3hFYlJ0UTJWSmtQUUlaZE1WaXAzSFJWWnAwdGNaWWZGaGNVRGFHZDZhT0RkaTF3MU1tVmhYRWIxQ3pyVEplVm9kUEl3WXlTYjY1S29XSEg2eDhmbVRZSy1pOHRrRlhxNkRfczhsRlFpVUVPeUpuZlBQN0g4MGtxc0ZvRnBzWlZlS3g2bGFYeWc?oc=5",
+      "published": "2026-12-27T06:27:29+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "Tempête de neige : le Japon paralysé",
-      "summary_original": "Tempête de neige : le Japon paralysé TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHZZWkVkYkJkQThvZDhUNno5dkNEbzlIT2VkdWhhR0hyRWU3QWxiVGNOclozcGpXRVRzcXdNSjludUh3N0lWYnRwa3JvNmRiSFhvWFdpV1NoV0w1VG9aWXctZUNuZkZWT2pSZTVQWlNjZGg3blQ4WmhTcVpVUDU0NUJHUWZwMW5qNTZWczg5WVJnM1RURTF5TjVPQTAwSnY1R0RGcjB3?oc=5",
-      "published": "2026-12-27T05:30:16+09:00",
+      "title_original": "Électricité : stocker pour payer moins cher",
+      "summary_original": "Électricité : stocker pour payer moins cher TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa0VSa3BsajFxYmVBY252dkY5SEFYN1VackloNS14QWJlRFJVQlhJT3pQTU9wNTFNcDhPTWx0eHdFTHBybDhaZWdOb3RidEx6aHVmOF9fUHhpYldteGNKaW5fZWJCNElGTXBjUEFnMktzSlRFU3RaNmVOdGs4RWp5Sm9vME9rS3ZVUEZTYmRfdXRYVVVYeEkwNzkweXI0Mkp1b2xZYw?oc=5",
+      "published": "2026-12-27T06:20:15+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "TF1 Info",
-      "title_original": "Russie-Ukraine : une trêve déjà lointaine",
-      "summary_original": "Russie-Ukraine : une trêve déjà lointaine TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkFRTVBtclF4a3NWNzBJck02dGtSNFVJYUVoNm1IRGxRZFpBMndSOE9FU0VFNVpZdk9BNVRKS2FScS1pdXNoSDVxYnQ2WDJGRHJhMG5LRjlRVzdJbXh4NDYxVTlDRzVZSXBqeER6d1d1SjlVenJ6azVrWWUzVVdWMVVRd3g4Umx4MVA4bHpUcUNReU9KM0dlczJWcld6R2VES1JHaGVVOGM3MHVt?oc=5",
-      "published": "2026-12-27T05:25:13+09:00",
+      "title_original": "Fresques préhistoriques : découverte en terre inconnue",
+      "summary_original": "Fresques préhistoriques : découverte en terre inconnue TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUHVEbzluNW1oUF9TY0tWRVA4dXZhUHE5bjMtdk9WVXhlRnBhUmNCaURINTI0WHRpSnVJMV85amJCa2xhTnhUaGRuT3R1ZGNhOGhuVEVIbmlyU0FJQkhfNmdLMmRZT3RBVVZ6NHo2dGtERzI3MlJuMUtpRTNWSUc0REtpUkZ6S0FhZFJBREkwQzlvUE9VZklsRWw4MEk3LVVlaHU5RWEwWWZBaGlpeUNRTlZLdW1Pdw?oc=5",
+      "published": "2026-12-27T06:20:14+09:00",
       "via": "google_news",
       "state_media": false
     },
     {
       "source": "BFMTV",
+      "title_original": "\"Un drone probablement russe a violé l'espace aérien polonais\", annonce sur X le Premier ministre de la Pologne Donald Tusk",
+      "summary_original": "Un drone a violé l'espace aérien de la Pologne ce samedi soir, poussant les autorités à déclencher des alertes dans plusieurs localités de l'est du pays. L'appareil est \"probablement russe\" selon le Premier ministre polonais Donald Tusk.",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-un-drone-probablement-russe-a-viole-l-espace-aerien-polonais-annonce-sur-x-le-premier-ministre-de-la-pologne-donald-tusk_VN-202612260259.html",
+      "published": "2026-12-27T07:50:12+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Manifestation à Tel-Aviv à l'appel de Benjamin Netanyahu: 13 policiers blessés, sept évacués pour soins médicaux",
+      "summary_original": "Des heurts entre manifestants et policiers ont lieu ce samedi soir à Tel-Aviv. Ils se sont rassemblés à l'appel de l'ancien Premier ministre Benjamin Netanyahu, contre le gouvernement de Gadi Eisenkot.",
+      "url": "https://www.bfmtv.com/international/moyen-orient/israel/manifestation-a-tel-aviv-a-l-appel-de-benjamin-netanyahu-13-policiers-blesses-sept-evacues-pour-soins-medicaux_AD-202612260255.html",
+      "published": "2026-12-27T07:41:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Guerre en Ukraine: \"Nous pensons que la Russie fait fi de la diplomatie et tente de dévaloriser les efforts des États-Unis\", déclare sur X Volodymyr Zelensky",
+      "summary_original": "Le président ukrainien Volodymyr Zelensky a averti samedi que la Russie se préparait à mener de nouvelles frappes \"massives\" avant la nouvelle année, appelant à une \"désescalade\" et à privilégier la diplomatie.",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-nous-pensons-que-la-russie-fait-fi-de-la-diplomatie-et-tente-de-devaloriser-les-efforts-des-etats-unis-declare-sur-x-volodymyr-zelensky_VN-202612260256.html",
+      "published": "2026-12-27T07:41:33+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Disparition de Joy: la battue citoyenne a rassemblé plus de 250 personnes",
+      "summary_original": "Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.",
+      "url": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-la-battue-citoyenne-a-rassemble-plus-de-250-personnes_VN-202612260251.html",
+      "published": "2026-12-27T07:15:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Les autorités du Mexique annoncent la saisie de 1,2 tonne de cocaïne dans le Pacifique",
+      "summary_original": "Les autorités mexicaines ont annoncé, ce samedi, la saisie de 1,2 tonne de cocaïne dans les eaux du Pacifique.",
+      "url": "https://www.bfmtv.com/international/amerique-latine/mexique/les-autorites-du-mexique-annoncent-la-saisie-de-1-2-tonne-de-cocaine-dans-le-pacifique_AD-202612260250.html",
+      "published": "2026-12-27T07:14:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Un adolescent meurt accidentellement lors d'une partie de chasse en famille dans la Somme",
+      "summary_original": "Un adolescent, âgé de 17 ans, est mort ce samedi matin lors d'une partie de chasse en famille. Il aurait été touché par un tir, causé par la chute d'une arme.",
+      "url": "https://www.bfmtv.com/police-justice/faits-divers/un-adolescent-meurt-accidentellement-lors-d-une-partie-de-chasse-en-famille-dans-la-somme_AN-202612260242.html",
+      "published": "2026-12-27T06:29:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Résultats Loto FDJ: le tirage du samedi 26 décembre 2026",
+      "summary_original": "Le troisième tirage du Loto de la semaine a été réalisé ce samedi 26 décembre 2026. Les résultats sont disponibles ci-dessous.",
+      "url": "https://www.bfmtv.com/loto/resultats-loto-fdj-le-tirage-du-samedi-26-decembre-2026_AN-202612260004.html",
+      "published": "2026-12-27T06:20:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
       "title_original": "Donald Tusk annonce qu'un drone, \"probablement russe\", a violé l'espace aérien de la Pologne",
-      "summary_original": "Un drone a violé l'espace aérien de la Pologne ce samedi soir, poussant les autorités a déclenché des alertes dans plusieurs localités de l'est du pays. L'appareil est \"probablement russe\" selon le Premier ministre polonais Donald Tusk.",
+      "summary_original": "Un drone a violé l'espace aérien de la Pologne ce samedi soir, poussant les autorités à déclencher des alertes dans plusieurs localités de l'est du pays. L'appareil est \"probablement russe\" selon le Premier ministre polonais Donald Tusk.",
       "url": "https://www.bfmtv.com/international/europe/donald-tusk-annonce-qu-un-drone-probablement-russe-a-viole-l-espace-aerien-de-la-pologne_AN-202612260232.html",
       "published": "2026-12-27T05:38:33+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "BFMTV",
-      "title_original": "Guerre en Ukraine: lors de la trêve de Noël, les Ukrainiens et les Russes se sont mutuellement reproché des milliers de violations",
-      "summary_original": "Le président ukrainien Volodymyr Zelensky a averti samedi que la Russie se préparait à mener de nouvelles frappes \"massives\" avant la nouvelle année, appelant à une \"désescalade\" et à privilégier la diplomatie.",
-      "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-lors-de-la-treve-de-noel-les-ukrainiens-et-les-russes-se-sont-mutuellement-reproche-des-milliers-de-violations_VN-202612260226.html",
-      "published": "2026-12-27T04:38:36+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "BFMTV",
-      "title_original": "Bientôt du camembert américain en Europe ? \"C'est une énorme menace\", explique Alexis Descamps, vice-président de la FNPL",
-      "summary_original": "En signant une nouvelle loi agricole, Donald Trump ouvre la voie à l'utilisation de 53 dénominations alimentaires par les producteurs américains, dont plusieurs appellations emblématiques européennes. Une décision qui fait craindre une concurrence déloyale et suscite déjà des inquiétudes au sein de l'Union européenne.",
-      "url": "https://www.bfmtv.com/societe/video-bientot-du-camembert-americain-en-europe-c-est-une-enorme-menace-explique-alexis-descamps-vice-president-de-la-fnpl_VN-202612260225.html",
-      "published": "2026-12-27T04:21:43+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "BFMTV",
-      "title_original": "Bientôt du camembert américain en Europe ? Donald Trump a signé la Farm Bill, une loi agricole majeure de 1.400 milliards de dollars",
-      "summary_original": "En signant une nouvelle loi agricole, Donald Trump ouvre la voie à l'utilisation de 53 dénominations alimentaires par les producteurs américains, dont plusieurs appellations emblématiques européennes. Une décision qui fait craindre une concurrence déloyale et suscite déjà des inquiétudes au sein de l'Union européenne.",
-      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-bientot-du-camembert-americain-en-europe-donald-trump-a-signe-la-farm-bill-une-loi-agricole-majeure-de-1-400-milliards-de-dollars_VN-202612260224.html",
-      "published": "2026-12-27T04:17:04+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "BFMTV",
-      "title_original": "Campagne présidentielle: Teddy Riner est arrivé en Guadeloupe, où il doit tenir son premier meeting",
-      "summary_original": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants.",
-      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-campagne-presidentielle-teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-son-premier-meeting_VN-202612260222.html",
-      "published": "2026-12-27T04:05:52+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "BFMTV",
-      "title_original": "Teddy Riner, candidat à l'élection présidentielle est arrivé en Guadeloupe: \"Je ne m'attendais pas à un tel accueil\"",
-      "summary_original": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants.",
-      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe-je-ne-m-attendais-pas-a-un-tel-accueil_VN-202612260221.html",
-      "published": "2026-12-27T04:03:02+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "BFMTV",
-      "title_original": "En campagne, Teddy Riner, candidat à l'élection présidentielle, est arrivé en Guadeloupe",
-      "summary_original": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants.",
-      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-campagne-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe_VN-202612260220.html",
-      "published": "2026-12-27T03:58:36+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "BFMTV",
-      "title_original": "En campagne, Teddy Riner, candidat à l'élection présidentielle, est arrivé en Guadeloupe, sa terre natale",
-      "summary_original": "Le candidat à l'élection présidentielle Teddy Riner a annoncé qu'il tiendra ce samedi 26 décembre son premier meeting de campagne en Guadeloupe, sa terre natale. Teddy Riner a eu droit à un \"grand accueil populaire\" à l'aéroport international de Pointe-à-Pitre.",
-      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-campagne-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe-sa-terre-natale_VN-202612260218.html",
-      "published": "2026-12-27T03:46:57+09:00",
+      "source": "Le Monde",
+      "title_original": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
+      "summary_original": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+      "published": "2026-12-27T06:50:29+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -296,7 +305,7 @@
       "title_original": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
       "summary_original": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature professeur Radomir Saicic. L’enjeu principal de cette élection à la fonction essentiellement représentative réside dans la participation.",
       "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
-      "published": "2026-12-27T04:31:12+09:00",
+      "published": "2026-12-27T04:31:07+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -306,15 +315,6 @@
       "summary_original": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.",
       "url": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html",
       "published": "2026-12-27T04:25:17+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Monde",
-      "title_original": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
-      "summary_original": "La RATP avait prévenu, mercredi, que le trafic pourrait reprendre au plus tôt le 28 décembre sur cette portion qui compte sept gares actuellement non desservies en train, dans les Hauts-de-Seine et en Essonne.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
-      "published": "2026-12-27T03:40:51+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -365,6 +365,33 @@
     },
     {
       "source": "Les Echos",
+      "title_original": "Changement de dirigeant - Paris - ALP01613983 - Les Echos",
+      "summary_original": "Changement de dirigeant - Paris - ALP01613983 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzljaFYzNFFyVUV4SFpPTURWMTB3dVZKb2lHMWVBMEg3NzBkdVpibVdyQVhRRUpLOXg2STVLejdBWXdUVEp4cTdxZXp0UVFTeElpTUtGRF9rck5SSHo4R1hhU2NaTmhIUHFkSHBodmUzM0YyMUh0dUlqdVdzZWkyendGdFdRZlVFMS1MaV90blJxUFFaWDdGZXdrQ0JSZw?oc=5",
+      "published": "2026-12-27T06:14:31+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Changement de dirigeant - Paris - ALP01613976 - Les Echos",
+      "summary_original": "Changement de dirigeant - Paris - ALP01613976 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNXy1nUU00Zjg5WWVwZzVGTHZIQTROSTg0elZubG5NaXlLbkNOX2VoUnl1SU9GWkVzQ1ZwSDVVckhMcWVoWG9zSm9WMDBmOGdZSTI5LXViNWN6elV3ZXlLUkFIaFVuaHM4bXhhd3NOQWF0Q1B2b0NxS1J5T3FpYmUzRTgySlpqZzNaRDdsUUVhUThsVjZxdnd4Q3lrLTVtdw?oc=5",
+      "published": "2026-12-27T05:48:33+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Changement de dirigeant - Paris - ALP01613943 - Les Echos",
+      "summary_original": "Changement de dirigeant - Paris - ALP01613943 Les Echos - Annonces légales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0FMRExNTVI5ZklqbXZaTjlfQjBJU2pYak9pLW1nMWl2eS1OT2kxVW5teHp1QjEzUWxEUUsyOVd0Mk9ZSGhzWGlYRWRKVE14US12emxZbk5OalZYNFFxV3g3RF9LejRpWDJwSE5acnBBWTJrREU4a3czbkpwUlQxck5mWFlWblBmMWMyUm1EWTl6bHFidTdDd1pLZzFVZw?oc=5",
+      "published": "2026-12-27T05:48:32+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
       "title_original": "Suzy Le Helley, le nouveau nez que tous les parfumeurs s'arrachent",
       "summary_original": "Suzy Le Helley, le nouveau nez que tous les parfumeurs s'arrachent Les Echos",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVE93Nk01VkRXLWkzR1owMlpiVFZ6ZEdLZUZObWROaS1hZVJYdm5FYkEyNHZpYlRVeFRNWFMzeTY0LUNNcVBva2FlMU5VUllleGlVNmtqaWV0NTZYZGwySGpMNll6MF9EMy0yWnBZbjlfdkxRaV8yRHhyUUVYaTBOT0dhVTZKazBUVzVLeXBHekF1TDhuVTQwWHk1bmN1R2FGQUtDZzZUeldJbVoxbEwxVm9oMDRwbjA?oc=5",
@@ -409,30 +436,21 @@
       "state_media": false
     },
     {
-      "source": "Les Echos",
-      "title_original": "Changement de dirigeant - Rhône - ALP01613924 - Les Echos",
-      "summary_original": "Changement de dirigeant - Rhône - ALP01613924 Les Echos - Annonces légales",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEFYaUJlZUNxclNoUDVpczJBZ25DWllvVFhrTk9jRkZzUjhhNV9COTh0Vm94NVJyeTJ5bDlYY2dzMlo1NDA1WkVJaWE5RmxGN2txc0lCTlRBc1ZvZzlLVVc2YmFaSTRKWE14d1FzSEFvSHRfNG9WelBrbXVORzlUVDB2RngwdjlXXzhPRVY0UzhnOVFvQkMtN3I0bmtiQQ?oc=5",
-      "published": "2026-12-26T22:15:38+09:00",
-      "via": "google_news",
+      "source": "Le Figaro",
+      "title_original": "De 25°C à Noël à de la neige pour le Nouvel An… La météo s’apprête à changer en France",
+      "summary_original": "Si le mercure a frôlé les 25°C dans les Pyrénées-Orientales ce 25 décembre, il n’a pas dépassé les 5°C à Chambéry. La douceur devrait progressivement céder la place à un temps froid et agité pour la Saint-Sylvestre.",
+      "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226",
+      "published": "2026-12-27T06:46:07+09:00",
+      "via": "rss",
       "state_media": false
     },
     {
-      "source": "Les Echos",
-      "title_original": "Ukraine : la Russie frappe Kiev après la trêve de Noël",
-      "summary_original": "Ukraine : la Russie frappe Kiev après la trêve de Noël Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNDYxWElYRVg3aUtKSTZId2FEYzEybEJ1WFdmeUpNSmN3Q0lXcUJUY0VXcFMtZC1jZUxfQV9vZjdpVHViaDMtUDRfWGhzVzRqQ2VrTjJ6WXlkcjh6MFh3TzFSNlloRzdKSnpndjZ6eHk3c1g5UnM0MC14c0RVUk93d2VEcXBFcVp4T3YyOVBpUlltTEtYS1o2dnhxN1RaQQ?oc=5",
-      "published": "2026-12-26T22:00:48+09:00",
-      "via": "google_news",
-      "state_media": false
-    },
-    {
-      "source": "Les Echos",
-      "title_original": "« La démocratie est une technologie sociale qui peut être améliorée, comme un logiciel » : Audrey Tang, hackeuse et pionnière de la démocratie participative à Taïwan",
-      "summary_original": "« La démocratie est une technologie sociale qui peut être améliorée, comme un logiciel » : Audrey Tang, hackeuse et pionnière de la démocratie participative à Taïwan Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNaklzcjhTdTJnd3hmbWRVc2NfRE1yVFkxNE9HWEVKMEpmcHZXVDYtdjk3aEYtMFVjM2pkZUdEa3pzeVc1eUs0OUZPeVFlNWdsSXpRb1hUdmQ2WG9kek5NOHUzZmFDWUkwSWZ1WUlNNkZhRUdWaXEzUDZocFgyX04zUmJiektHQjFvN0M5WF9DcnpRR25XZWNZQjdHX3VTMDdDdzZNQjRiVFhWQWpsMEVxbDc0NHhnMnFVV0JFNnFtM29aUG1Qa3VYblhoZ3Z2b0xtd1lRa1ZHOHIzV1pYbWsxLW1IM1ZpTnEtUGxzaFpQa0t2a182OVBra0N5eGtNbGV2UV9Pc2dzUTZ0OWtSWkhfWGxJUldxcG02VFF0ZkFWelNveFdyM0hFVXZIWm1YNzJRY1V6NmpjQQ?oc=5",
-      "published": "2026-12-26T20:30:08+09:00",
-      "via": "google_news",
+      "source": "Le Figaro",
+      "title_original": "Guerre au Moyen-Orient : un haut responsable militaire du Hezbollah visé par l’armée israélienne",
+      "summary_original": "Cette opération a été réalisée «afin d’éliminer une menace immédiate», a indiqué l’armée dans un communiqué.",
+      "url": "https://www.lefigaro.fr/international/guerre-au-moyen-orient-un-haut-responsable-militaire-du-hezbollah-vise-par-l-armee-israelienne-20261226",
+      "published": "2026-12-27T06:26:35+09:00",
+      "via": "rss",
       "state_media": false
     },
     {
@@ -441,15 +459,6 @@
       "summary_original": "L’armée polonaise a annoncé ce samedi soir qu’un drone avait pénétré dans l’espace aérien du pays. L’appareil, «probablement russe» selon le ministre de la Défense, a parcouru une vingtaine de kilomètres avant de s’écraser à l’écart des habitations.",
       "url": "https://www.lefigaro.fr/international/un-drone-tres-probablement-russe-a-viole-l-espace-aerien-polonais-avant-de-s-ecraser-pres-de-la-frontiere-ukrainienne-20261226",
       "published": "2026-12-27T06:06:50+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "De 25°C à Noël à de la neige pour le Nouvel An… Un changement de temps se prépare en France",
-      "summary_original": "Si le mercure a frôlé les 25°C dans les Pyrénées-Orientales ce 25 décembre, il n’a pas dépassé les 5°C à Chambéry. La douceur devrait progressivement céder la place à un temps froid et agité pour la Saint-Sylvestre.",
-      "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226",
-      "published": "2026-12-27T05:53:11+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -468,15 +477,6 @@
       "summary_original": "ENQUÊTE - Le rappeur congolais, artiste le plus écouté en France l’an passé, traverse une période de creux dans sa carrière. Pour des « raisons médicales », il a reporté tous ses concerts de cet automne, dont deux dates à la Plenitude Arena.",
       "url": "https://www.lefigaro.fr/musique/proces-burn-out-recette-epuisee-chute-des-ventes-la-descente-aux-enfers-de-gims-le-faiseur-de-tubes-de-2025-20261226",
       "published": "2026-12-27T04:04:32+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Le Figaro",
-      "title_original": "Un grand cabinet d’avocats parisien, avec plusieurs clients de renom, victime d’une cyberattaque",
-      "summary_original": "Les cybercriminels affirment avoir dérobé près d’un téraoctet de données, dont des documents judiciaires, financiers et commerciaux confidentiels, selon le site spécialisé FrenchBreaches.",
-      "url": "https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226",
-      "published": "2026-12-27T03:20:23+09:00",
       "via": "rss",
       "state_media": false
     },

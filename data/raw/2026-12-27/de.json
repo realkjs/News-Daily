@@ -1,8 +1,17 @@
 {
   "team": "de",
   "team_name_ko": "독일팀",
-  "collected_at": "2026-12-27T06:13:44.126830+09:00",
+  "collected_at": "2026-12-27T08:06:24.153165+09:00",
   "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "Erneut Auseinandersetzungen mit der Polizei bei Protesten gegen die neue Regierung in Israe",
+      "summary_original": "Erneut Auseinandersetzungen mit der Polizei bei Protesten gegen die neue Regierung in Israe",
+      "url": "https://www.tagesschau.de/video/video-1707144.html",
+      "published": "2026-12-27T07:22:40+09:00",
+      "via": "rss",
+      "state_media": false
+    },
     {
       "source": "ARD Tagesschau",
       "title_original": "Erneut Proteste gegen Regierung in Israel",
@@ -41,15 +50,6 @@
     },
     {
       "source": "ARD Tagesschau",
-      "title_original": "Versorgungslage angespannt: DRK bietet zusätzliche Blutspende-Termine",
-      "summary_original": "Versorgungslage angespannt: DRK bietet zusätzliche Blutspende-Termine",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707116.html",
-      "published": "2026-12-27T04:44:50+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ARD Tagesschau",
       "title_original": "Größter Ebola-Ausbruch in der Demokratischen Republik Kongo",
       "summary_original": "Größter Ebola-Ausbruch in der Demokratischen Republik Kongo",
       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707112.html",
@@ -77,10 +77,10 @@
     },
     {
       "source": "ZDF heute",
-      "title_original": "Tausende demonstrieren in Israel gegen Regierung Eisenkot",
-      "summary_original": "Es ist die dritte Samstagsdemonstration von Regierungsgegnern in Israel. Dazu aufgerufen hat auch Ex-Premier Netanjahu. Die Polizei wappnet sich gegen Ausschreitungen.",
+      "title_original": "Ausschreitungen in Israel bei Demo gegen Regierung Eisenkot",
+      "summary_original": "Es ist die dritte Samstagsdemonstration von Regierungsgegnern in Israel. Dazu aufgerufen hat auch Ex-Premier Netanjahu. Die Polizei ging gegen gewaltvolle Ausschreitungen vor.",
       "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html",
-      "published": "2026-12-27T05:47:00+09:00",
+      "published": "2026-12-27T07:46:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -89,7 +89,16 @@
       "title_original": "Aktuelles zum Krieg in der Ukraine",
       "summary_original": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
       "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-      "published": "2026-12-27T05:30:00+09:00",
+      "published": "2026-12-27T07:14:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ZDF heute",
+      "title_original": "Hürzelers Team weiter im Erfolgsrausch",
+      "summary_original": "Brighton & Hove Albion mit dem deutschen Trainer Fabian Hürzeler hat ohne Probleme beim FC Fulham gewonnen. Damit bleibt das Überraschungsteam der Premier League im Titelrennen.",
+      "url": "https://www.zdfheute.de/sport/fussball-fulham-brighton-hove-albion-premier-league-100.html",
+      "published": "2026-12-27T07:00:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -99,15 +108,6 @@
       "summary_original": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
       "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
       "published": "2026-12-27T05:19:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Hürzelers Team weiter im Erfolgsrausch",
-      "summary_original": "Brighton & Hove Albion mit dem deutschen Trainer Fabian Hürzeler hat ohne Probleme beim FC Fulham gewonnen. Damit bleibt das Überraschungsteam der Premier League im Titelrennen.",
-      "url": "https://www.zdfheute.de/sport/fussball-fulham-brighton-hove-albion-premier-league-100.html",
-      "published": "2026-12-27T05:10:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -221,6 +221,60 @@
     },
     {
       "source": "n-tv",
+      "title_original": "\"Kommunikation inakzeptabel\": Netzagentur-Chef wirft Bahn Baustellen-Chaos vor",
+      "summary_original": "Die vielen Großbaustellen der Bahn rufen die Behörden auf den Plan. Netzagentur-Chef Müller bemängelt eine unzureichende Kommunikation und kündigt Entschädigungszahlungen an die Wettbewerber an, die schlecht informiert werden.",
+      "url": "https://www.n-tv.de/wirtschaft/Netzagentur-Chef-wirft-Bahn-Baustellen-Chaos-vor-id31680558.html",
+      "published": "2026-12-27T08:03:43+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Hilft nur in dringenden Fällen\": Krankenkassen zweifeln an Linnemanns 7-Tage-Garantie",
+      "summary_original": "Gesundheitsminister Linnemann will gegen lange Wartezeiten bei Facharztterminen vorgehen. Seine 7-Tage-Frist kommt bei den Krankenkassen aber nicht gut an. Ziel müsse es sein, dass alle Patienten so schnell versorgt würden, wie es medizinisch angemessen sei.",
+      "url": "https://www.n-tv.de/politik/Krankenkassen-zweifeln-an-Linnemanns-7-Tage-Garantie-id31680594.html",
+      "published": "2026-12-27T08:03:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "\"Wer wird Millionär?\": WWM-Gewinn finanziert das \"Bauer sucht Frau\"-Liebesglück",
+      "summary_original": "Was lange währt, wird auch dank \"Wer wird Millionär?\" endlich gut. Ein Liebespaar aus \"Bauer sucht Frau\" sichert bei Günther Jauch die Finanzierung seines Glücks. Ein 19-Jähriger räumt an Weihnachten ab wie niemand sonst.",
+      "url": "https://www.n-tv.de/leute/tv/WWM-Gewinn-finanziert-das-Bauer-sucht-Frau-Liebesglueck-id31675629.html",
+      "published": "2026-12-27T07:59:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Luftangriff auf Großraum Beirut: Israel meldet Tod von Hisbollah-Generalstabschef",
+      "summary_original": "Erstmals greift die israelische Armee unter dem neuen Premier Eisenkot die libanesische Hauptstadt Beirut an. Dabei soll der Generalstabschef der Hisbollah getötet worden sein. Es wäre bereits der dritte Kommandeur in Folge, den Israel ausschaltet.",
+      "url": "https://www.n-tv.de/politik/Israel-meldet-Tod-von-Hisbollah-Generalstabschef-id31680585.html",
+      "published": "2026-12-27T07:25:28+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Donnarumma völlig wild: Außenrist-Traumtor bestraft Citys Mega-Patzer nur kurz, Thiaw blutet",
+      "summary_original": "Den Abschluss am Boxing Day in der Premier League machen Newcastle und Manchester City - und natürlich knipst Erling Haaland zuerst. Danach aber leistet sich Gianluigi Donnarumma gleich mehrere irrwitzige Patzer.",
+      "url": "https://www.n-tv.de/sport/fussball/Aussenrist-Traumtor-bestraft-Citys-Mega-Patzer-nur-kurz-Thiaw-blutet-id31680556.html",
+      "published": "2026-12-27T07:01:03+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
+      "title_original": "Trotz Ehe-Aus : Pink und Carey Hart feiern zusammen Weihnachten mit Kindern",
+      "summary_original": "Die Scheidung läuft, die Feiertage haben Pink und Carey Hart trotzdem nicht getrennt verbracht. Bei Instagram gewährt die Sängerin einen Einblick in ihr Weihnachtsfest. Wie es für die Familie weitergehen soll, hatte das frühere Paar schon vor einigen Wochen erklärt.",
+      "url": "https://www.n-tv.de/leute/Pink-und-Carey-Hart-feiern-zusammen-Weihnachten-mit-Kindern-id31680571.html",
+      "published": "2026-12-27T06:55:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
       "title_original": "Spekulationen um Militäreinsatz: USA ziehen Tankflugzeuge nahe Kuba zusammen",
       "summary_original": "Rund 20 US-Tankflugzeuge landen binnen weniger Stunden auf Militärstützpunkten in Florida. Das Pentagon schweigt zu den Hintergründen. Zugleich kreuzen US-Kriegsschiffe bereits vor Kubas Nordküste.",
       "url": "https://www.n-tv.de/politik/USA-ziehen-Tankflugzeuge-nahe-Kuba-zusammen-id31680540.html",
@@ -238,56 +292,38 @@
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Unser täglich \"Tatort\"-Brot: Kölner Kommissare zwischen Kruste und Katastrophe",
-      "summary_original": "Über die Feiertage ballt sich traditionell das \"Tatort\"-Geschehen, da ist buchstäblich für jeden etwas dabei. Ballauf und Schenk nahmen in ihrem Fall \"Die guten Leute\" aufs Korn - und offenbarten am Schluss Erstaunliches.",
-      "url": "https://www.n-tv.de/leute/tv/Koelner-Kommissare-zwischen-Kruste-und-Katastrophe-id31675583.html",
-      "published": "2026-12-27T05:46:36+09:00",
+      "source": "WELT",
+      "title_original": "Schwere Ausschreitungen in Tel Aviv – Netanjahu ruft zum Sturz der Regierung auf",
+      "summary_original": "Feuer auf der Autobahn, Angriffe auf die Polizei: Anhänger Netanjahus randalieren in Tel Aviv. Netanjahu ruft zu Gewaltverzicht auf. Doch Nachfolger Eisenkot wirft ihm vor, mit „Hassparolen“ Gewalt anzuzetteln.",
+      "url": "https://www.welt.de/politik/ausland/article6b3040a65a25007e0a36c6df/israel-schwere-ausschreitungen-in-tel-aviv-netanjahu-ruft-zum-sturz-der-regierung-auf.html",
+      "published": "2026-12-27T07:51:45+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Unfall auf der B51: Autofahrerin gerät in Gegenverkehr - drei Schwerverletzte",
-      "summary_original": "Auf der B51 bei Bassum stoßen zwei Autos frontal zusammen. Die Feuerwehr muss drei Eingeklemmte aus den Wracks holen. Was die 64-Jährige auf die falsche Spur brachte, beschäftigt nun die Ermittler.",
-      "url": "https://www.n-tv.de/panorama/Autofahrerin-geraet-in-Gegenverkehr-drei-Schwerverletzte-id31680525.html",
-      "published": "2026-12-27T05:41:57+09:00",
+      "source": "WELT",
+      "title_original": "„Stopp der Enteignungspläne“ – Thilo Sarrazin fordert Haushaltssperre und Einstellungsstopp",
+      "summary_original": "Berlins Ex-Finanzsenator sieht die Hauptstadt wirtschaftlich im Rückstand. Sarrazin fordert weniger Ausgaben und Personal sowie ein Ende aller neuen Projekte. Rot-Grün-Rot könne Berlins wirtschaftliche Entwicklung bremsen.",
+      "url": "https://www.welt.de/politik/deutschland/article6b303602a11b8fcd3184a067/berlins-ex-finanzsenator-stopp-der-enteignungsplaene-thilo-sarrazin-fordert-haushaltssperre-und-einstellungsstopp.html",
+      "published": "2026-12-27T07:51:07+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Rashford-Leihe im Winter?: FC Bayern hat Kane-Ersatz von Man United im Visier",
-      "summary_original": "Die Weihnachtsfesttage dürfen natürlich auch nicht ohne ein Gerücht um den FC Bayern vergehen: Diesmal geht es um Marcus Rashford. Der Angreifer von Manchester United soll als Ersatz für den verletzten Harry Kane kommen - aber als Leihe oder fest verpflichtet?",
-      "url": "https://www.n-tv.de/sport/fussball/FC-Bayern-hat-Kane-Ersatz-von-Man-United-im-Visier-id31680524.html",
-      "published": "2026-12-27T05:00:49+09:00",
+      "source": "WELT",
+      "title_original": "Alarm an der Ostgrenze – russische Drohne gerät in polnischen Luftraum",
+      "summary_original": "Polen vermutet, dass die russische Drohne durch die ukrainische Luftabwehr gestört wurde und von ihrer Bahn abkam. Kurz vor dem Zwischenfall wurde wegen russischer Angriffe auf grenznahe Gebiete der Ukraine Luftalarm für die Woiwodschaft Lublin ausgerufen.",
+      "url": "https://www.welt.de/politik/ausland/article6b3031225a25007e0a36c652/ukraine-krieg-alarm-an-der-ostgrenze-russische-drohne-geraet-in-polnischen-luftraum.html",
+      "published": "2026-12-27T06:45:54+09:00",
       "via": "rss",
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Bademantel, Pizza und Co.: Hotel-Knigge: Was Gäste dürfen - und was nicht",
-      "summary_original": "Ein Hotelzimmer ist kein Lagerraum und der Bademantel kein Souvenir. Bei manchem Wunsch und Verhalten kommt es auf Hausordnung und Hoteltyp an, anderes ist eine Frage des Anstands - oder des Gesetzes.",
-      "url": "https://www.n-tv.de/ratgeber/Hotel-Knigge-Was-Gaeste-duerfen-und-was-nicht-id31551768.html",
-      "published": "2026-12-27T04:42:33+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "n-tv",
-      "title_original": "DFB-Star angeschlagen: Wirtz schmort 70 Minuten auf der Bank, Liverpool stolpert über Aufsteiger",
-      "summary_original": "Am Boxing Day lässt der FC Liverpool bei Hull City in der ersten Hälfte viele Chancen liegen. Dann schlägt der immer stärker werdende Aufsteiger zurück - und der angeschlagene Florian Wirtz darf erst spät sein Glück versuchen.",
-      "url": "https://www.n-tv.de/sport/fussball/Wirtz-schmort-70-Minuten-auf-der-Bank-Liverpool-stolpert-ueber-Aufsteiger-id31680505.html",
-      "published": "2026-12-27T04:27:04+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "n-tv",
-      "title_original": "Doppelte Tragödie in Nigeria: Mindestens 40 Menschen sterben bei weihnachtlichen Essensausgaben",
-      "summary_original": "In Nigeria sind rund 35 Millionen Menschen von Ernährungsunsicherheit betroffen. Entsprechend groß ist der Andrang bei den an Weihnachten üblichen Essensausgaben. Weil dabei Panik ausbricht, kommen mehrere Dutzend Menschen zu Tode.",
-      "url": "https://www.n-tv.de/panorama/Nigeria-Massenpanik-bei-Essensausgabe-an-Weihnachten-fordert-40-Tote-id31680464.html",
-      "published": "2026-12-27T04:26:33+09:00",
+      "source": "WELT",
+      "title_original": "Israel tötet hochrangiges Hisbollah-Mitglied im Libanon",
+      "summary_original": "Der Luftangriff erfolgte nach Angaben libanesischer Medien im Gebiet von Dohat al-Hoss nahe Beirut. Es ist der erste derartige Angriff auf einen hochrangigen Hisbollah-Kommandeur unter der neuen israelischen Führung des Ministerpräsidenten Gadi Eisenkot.",
+      "url": "https://www.welt.de/politik/ausland/article6b302f97a11b8fcd3184a002/terror-miliz-israel-toetet-hochrangiges-hisbollah-mitglied-im-libanon.html",
+      "published": "2026-12-27T06:25:48+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -324,42 +360,6 @@
       "summary_original": "Lange Schlangen, Chaos und verspätete Flüge prägten den zweiten Weihnachtsfeiertag am Düsseldorfer Flughafen. Weil die Gepäckprüfanlagen der Bundespolizei gestört waren, brauchten Reisende Geduld und gute Nerven.",
       "url": "https://www.welt.de/vermischtes/article6b300a5da11b8fcd31849dbd/duesseldorf-warteschlangen-und-bewachte-koffer-stoerung-an-der-gepaeckaufgabe-sorgt-am-flughafen-fuer-chaos.html",
       "published": "2026-12-27T05:04:33+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Französisch-marokkanischer Rapper soll Morde in Pariser Vororten in Auftrag gegeben haben",
-      "summary_original": "Die französische Justiz verdächtigt Maes, 2023 und 2024 drei Angriffe im Norden von Paris mit zwei Toten in Auftrag gegeben zu haben. Hintergrund sollen Bandenkämpfe gewesen sein. Der 31-jährige Rapper war gerade erst aus dem Gefängnis freigekommen.",
-      "url": "https://www.welt.de/politik/ausland/article6b3006b883647fe0716fd7e4/maes-franzoesisch-marokkanischer-rapper-soll-morde-in-pariser-vororten-in-auftrag-gegeben-haben.html",
-      "published": "2026-12-27T04:33:19+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Eigentor aus 25 Metern entscheidet Verfolgerduell in der Premier League",
-      "summary_original": "Aston Villa gewinnt das Verfolger-Duell in der Premier League gegen Leeds United. Das Team profitiert von einem kuriosen Eigentor. Leeds’ Trainer Daniel Farke versucht, den Unglücksraben wieder aufzubauen.",
-      "url": "https://www.welt.de/sport/fussball/article6b3001645a25007e0a36c37f/aston-villa-siegt-eigentor-aus-25-metern-entscheidet-verfolgerduell-in-der-premier-league.html",
-      "published": "2026-12-27T04:02:21+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "CDU liegt in Baden-Württemberg nur noch knapp vor AfD, Grüne bleiben stabil",
-      "summary_original": "Seit der Landtagswahl hat sich das Kräfteverhältnis in Baden-Württemberg verschoben: Die Grünen von Ministerpräsident Özdemir bauen ihren Vorsprung aus, die CDU verliert deutlich. Gleichzeitig kann die AfD zulegen.",
-      "url": "https://www.welt.de/politik/deutschland/article6b2ff6625a25007e0a36c2d1/insa-umfrage-cdu-liegt-in-baden-wuerttemberg-nur-noch-knapp-vor-afd-gruene-bleiben-stabil.html",
-      "published": "2026-12-27T03:03:08+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "Dutzende Menschen sterben bei Massenpaniken während weihnachtlicher Essensausgabe",
-      "summary_original": "Bei einer Weihnachtsfeier im Norden Nigerias stürmte eine Menschenmenge das Gelände des Gouverneurs; etwa 20 Frauen wurden zu Tode getrampelt. Schon am Vortag hatte es bei einer ähnlichen Situation viele Tote gegeben.",
-      "url": "https://www.welt.de/vermischtes/article6b2fed0763317b0431e5b1cd/nigeria-dutzende-menschen-sterben-bei-massenpaniken-waehrend-weihnachtlicher-essensausgabe.html",
-      "published": "2026-12-27T02:26:49+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -437,6 +437,15 @@
     },
     {
       "source": "Der Spiegel",
+      "title_original": "Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv",
+      "summary_original": "Die Demonstrationen gegen die neue israelische Regierung sind wieder eskaliert. Premier Eisenkot und sein Sicherheitsminister planen eine Dringlichkeitssitzung wegen der steigenden Zahl versuchter Lynchmorde.",
+      "url": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss",
+      "published": "2026-12-27T07:03:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
       "title_original": "Libanon: Israel meldet Tötung von Hisbollah-Generalstabschef",
       "summary_original": "Bei einem israelischen Luftschlag nahe Beirut soll ein hochrangiger Anführer der Hisbollah getötet worden sein. Der Angriff könnte die ohnehin angespannte Lage im Libanon weiter verschärfen.",
       "url": "https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss",
@@ -499,11 +508,38 @@
       "state_media": false
     },
     {
-      "source": "Der Spiegel",
-      "title_original": "Südsudan: 15 Tote bei Absturz von Armeehubschrauber",
-      "summary_original": "Er explodierte in der Luft: Im Südsudan ist ein Hubschrauber abgestürzt, in dem verwundete Militärangehörige transportiert wurden. Grund war offenbar ein technischer Defekt.",
-      "url": "https://www.spiegel.de/ausland/suedsudan-15-tote-bei-absturz-von-armeehubschrauber-a-cb901b25-547b-4f49-a039-c7a3c68cecac#ref=rss",
-      "published": "2026-12-27T03:59:00+09:00",
+      "source": "FAZ",
+      "title_original": "Premier League: Manchester City besiegt Jaissles Newcastle",
+      "summary_original": "Alle Augen gehen am zweiten Weihnachtstag traditionell zum Fußball nach England. In Leeds sehen sie am Boxing Day ein Kuriosum, während der Höhenflug von Fabian Hürzeler und Brighton & Hove Albion weiter geht.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/manchester-city-besiegt-jaissles-newcastle-accg-201806341.html",
+      "published": "2026-12-27T07:08:06+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Was kommt 2027: Klar und hell die eigenen Probleme durchbuchstabieren",
+      "summary_original": "Auch wenn Rainald Goetz ihn „old“ findet: Den Dichter und Dramatiker Heinrich von Kleist und seine Werke zu verstehen, ist auch 250 Jahren nach seiner Geburt nicht so einfach.",
+      "url": "https://www.faz.net/aktuell/feuilleton/wie-kann-man-kleist-250-jahre-nach-seiner-geburt-verstehen-accg-201799664.html",
+      "published": "2026-12-27T06:16:38+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Gefahr in der Moderne: Der Nervenkitzel wird zur Konfektionsware",
+      "summary_original": "Weil die Moderne viele Gefahren beseitigt und durch kalkulierbare Risiken ersetzt, wächst die Faszination für das Unberechenbare, meint der Kulturwissenschaftler Heiko Christians. Doch nun ist die echte Gefahr zurück.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/heiko-christians-das-moderne-sicherheitsstreben-wird-die-gefahr-nicht-los-201666833.html",
+      "published": "2026-12-27T06:16:06+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "FAZ",
+      "title_original": "Streit vor Imbiss: Festnahme nach tödlichen Schüssen in Dresden",
+      "summary_original": "In Dresden wird bei einem Streit vor einem Imbiss eine Schusswaffe eingesetzt. Zwei Männer werden schwer verletzt - einer stirbt wenig später im Krankenhaus.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/schuesse-vor-imbiss-in-dresden-ein-toter-tatverdaechtiger-festgenommen-accg-201806568.html",
+      "published": "2026-12-27T06:10:31+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -513,15 +549,6 @@
       "summary_original": "Angriff südlich von Beirut +++ Tödliche Huthi-Angriffe auf Riad und eine Schule im Jemen +++ Kataib Hizbullah warnt Anwohner nahe US-Botschaft in Bagdad +++ alle Entwicklungen im Liveblog",
       "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-ranghohes-hisbollah-mitglied-im-libanon-getoetet-faz-200583539.html",
       "published": "2026-12-27T05:14:15+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "FAZ",
-      "title_original": "Premier League: Wirtz und Liverpool verpassen Sieg gegen Hull",
-      "summary_original": "Alle Augen gehen am zweiten Weihnachtstag traditionell zum Fußball nach England. In Leeds sehen sie am Boxing Day ein Kuriosum, während Fabian Hürzeler mit Brighton & Hove Albion auf Platz zwei stürmt .",
-      "url": "https://www.faz.net/aktuell/sport/fussball/wirtz-und-liverpool-verpassen-sieg-gegen-hull-accg-201806341.html",
-      "published": "2026-12-27T04:58:12+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -553,29 +580,11 @@
       "state_media": false
     },
     {
-      "source": "FAZ",
-      "title_original": "Kriegsführung: Russlands Sabotage wird billiger",
-      "summary_original": "Künstliche Intelligenz und Robotik werden zukünftige Kriege radikal verändern. Es ist höchste Zeit, die europäische Verteidigungsarchitektur anzupassen.",
-      "url": "https://www.faz.net/premium/weltwirtschaft/sicherheit/ki-und-robotik-veraendern-kriegsfuehrung-wie-europa-reagieren-muss-accg-201799120.html",
-      "published": "2026-12-27T02:51:59+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "FAZ",
-      "title_original": "Brasilien: Mindestens 14 Tote bei Brand in Seniorenheim an Weihnachten",
-      "summary_original": "Die Flammen verbreiten sich schnell in der weihnachtlichen Nacht. Ältere Menschen fallen ihnen zum Opfer. Sauerstoffflaschen dürften zum Ausmaß des Brandes beigetragen haben.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/brandkatastrophe-in-brasilien-14-tote-in-seniorenheim-an-weihnachten-accg-201806488.html",
-      "published": "2026-12-27T02:44:31+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "FAZ",
-      "title_original": "Rheinland-Pfalz: Eine Koalition in Geberlaune",
-      "summary_original": "Der rheinland-pfälzische Ministerpräsident Gordon Schnieder hat bundespolitisch an Statur gewonnen. Doch im Land setzt er auf hohe Verschuldung und geht Konflikten aus dem Weg.",
-      "url": "https://www.faz.net/aktuell/politik/inland/rheinland-pfalz-neue-schulden-statt-priorisierung-accg-201777185.html",
-      "published": "2026-12-27T02:21:28+09:00",
+      "source": "Süddeutsche Zeitung",
+      "title_original": "Krieg in der Ukraine: Polnische Luftwaffe fängt russisches Aufklärungsflugzeug ab",
+      "summary_original": "Das Flugzeug sei ohne eingeschaltete Identifikationssignale und ohne Flugplan über die Ostsee geflogen.",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-russland-nato-luftraum-verletzt-ostsee-li.3597521",
+      "published": "2026-12-27T06:57:52+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -599,15 +608,6 @@
     },
     {
       "source": "Süddeutsche Zeitung",
-      "title_original": "Krieg in der Ukraine: Nach Ende der Waffenruhe: Russische Luftangriffe auf die Ukraine, Kiew meldet Opfer",
-      "summary_original": "In der Hauptstadt ist nach ukrainischen Angaben ein Mensch getötet worden, mehrere weitere wurden verletzt. Auch die Energieinfrastruktur des Landes nahm schweren Schaden.",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-angriffe-russland-li.3597521",
-      "published": "2026-12-26T17:55:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Süddeutsche Zeitung",
       "title_original": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
       "summary_original": "An Heiligabend wird erneut versucht, die syrische Mutter und ihre vierjährige Tochter vom Münchner Flughafen nach Syrien zu fliegen. Zuvor hatte der UN-Kinderrechteausschuss gefordert, sie zum Vater einreisen zu lassen. Die Bundespolizei hält den Beschluss aber für nicht bindend.",
       "url": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203",
@@ -617,73 +617,73 @@
     },
     {
       "source": "Die Zeit",
-      "title_original": "»Tatort« Köln: Alles mit der Brechstange",
-      "summary_original": "Im Kölner Weihnachts-»Tatort« wird zwischen Mehl und Milch ein Bäckergeselle erschlagen. So recht mag hier nichts aufgehen.",
-      "url": "https://www.zeit.de/feuilleton/film/2026-12/tatort-koeln-ard-die-guten-leute-baeckerei",
-      "published": "2026-12-27T06:10:10+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Basketball-Bundesliga: Chemnitz bleibt Angstgegner des MBC",
+      "title_original": "Unterstützung für AfD-Vorhaben: SPD-Generalsekretär warnt CDU in Sachsen-Anhalt",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/26/chemnitz-bleibt-angstgegner-des-mbc",
-      "published": "2026-12-27T06:09:47+09:00",
+      "url": "https://www.zeit.de/news/2026-12/27/spd-generalsekretaer-warnt-cdu-in-sachsen-anhalt",
+      "published": "2026-12-27T08:01:04+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Kriminalität: Tödliche Schüsse vor Imbiss in Dresden - Festnahme",
+      "title_original": "Kalenderblatt: Was geschah am 27. Dezember?",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/26/schuesse-in-dresden-grosseinsatz-der-polizei",
-      "published": "2026-12-27T06:07:20+09:00",
+      "url": "https://www.zeit.de/news/2026-12/26/was-geschah-am-27-dezember",
+      "published": "2026-12-27T07:55:04+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Gewaltige Detonation: Explosion in Wohnhaus - Vermisstensuche dauert an",
+      "title_original": "Polizeieinsatz: Schussgeräusch in München - ein Verletzter",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/26/explosion-in-wohnhaus-vermisstensuche-dauert-an",
-      "published": "2026-12-27T06:00:58+09:00",
+      "url": "https://www.zeit.de/news/2026-12/26/schussgeraeusch-in-muenchen-ein-verletzter",
+      "published": "2026-12-27T07:13:35+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Demonstrationen: Auseinandersetzungen bei Protesten in Israel",
+      "title_original": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
       "summary_original": "",
       "url": "https://www.zeit.de/news/2026-12/26/polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf",
-      "published": "2026-12-27T05:55:29+09:00",
+      "published": "2026-12-27T07:13:19+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Stade: Auto von Großmutter weg - Ermittlungen gegen Enkel",
+      "title_original": "Premier League: Nach Babynachricht: Vuskovic gewinnt mit Brighton bei Fulham",
       "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/26/auto-von-grossmutter-weg-ermittlungen-gegen-enkel",
-      "published": "2026-12-27T05:42:15+09:00",
+      "url": "https://www.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa",
+      "published": "2026-12-27T07:00:19+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Tel Aviv: Erneute Auseinandersetzungen bei Protesten gegen israelische Regierung",
-      "summary_original": "Ein großes Polizeiaufgebot begleitet neue Proteste gegen die Regierung unter Ministerpräsident Gadi Eisenkot in Tel Aviv. Wieder kommt es zu Ausschreitungen.",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu",
-      "published": "2026-12-27T05:35:56+09:00",
+      "title_original": "Libanon: Israel fliegt erstmals seit Monaten wieder Angriff nahe Beirut",
+      "summary_original": "Das israelische Militär gibt an, den Generalstabschef der Hisbollah im Großraum Beirut angegriffen zu haben. Über mögliche Verletzte gab es zunächst keine Angaben.",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
+      "published": "2026-12-27T06:59:47+09:00",
       "via": "rss",
       "state_media": false
     },
     {
       "source": "Die Zeit",
-      "title_original": "Nahost: Israel: Hochrangiges Hisbollah-Mitglied im Libanon getötet",
+      "title_original": "Konflikt im Libanon: Hisbollah-Proteste im Libanon - Flüge werden gestrichen",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/26/nach-kurzer-pause-hisbollah-im-libanon-protestiert-weiter",
+      "published": "2026-12-27T06:59:01+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Israel-Hisbollah-Konflikt: Erstmals seit Monaten greift Israel wieder nahe Beirut an",
       "summary_original": "",
       "url": "https://www.zeit.de/news/2026-12/26/israel-hochrangiges-hisbollah-mitglied-im-libanon-getoetet",
-      "published": "2026-12-27T05:32:49+09:00",
+      "published": "2026-12-27T06:54:23+09:00",
       "via": "rss",
       "state_media": false
     }
