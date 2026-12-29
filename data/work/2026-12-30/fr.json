@@ -1,0 +1,821 @@
+{
+  "team": "fr",
+  "headlines": [
+    {
+      "source": "France 24",
+      "title_original": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
+      "title_ko": "쿠바 위기: 유엔은 거부권에 갇혔나?",
+      "summary_ko": "유엔 안보리가 미국의 쿠바 공습 후 화요일 긴급 소집됐다. 군사 개입 당사국이 거부권을 가진 상황에서 안보리가 실제로 무엇을 할 수 있는지 짚는다.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
+      "published": "2026-12-30T05:52:58+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+      "title_ko": "실제 위협인가 허세인가? 트럼프가 공유한 쿠바 드론 영상이 보여주는 것",
+      "summary_ko": "트럼프는 12월 28일 쿠바 공습을 정당화하려 맥락 없는 쿠바 드론 영상을 공유했고, 루비오 국무장관은 쿠바 드론 프로그램이 국가안보 위협이었다고 밝혔다. 영상 분석으로는 위협을 확인하기 어렵다는 내용이다.",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
+      "published": "2026-12-30T05:43:57+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+      "title_ko": "코르시카 조직범죄 거물 조제프 멘코니, 칸에서 피살",
+      "summary_ko": "코르시카 조직범죄의 상징적 인물 조제프 멘코니가 화요일 칸에서 운전 중 총격으로 숨졌고 1명이 다쳤다고 그라스 검사가 밝혔다.",
+      "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+      "published": "2026-12-30T04:38:15+09:00",
+      "tags": [],
+      "event": "menconi-killed-cannes",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Bousculade au concert de Tiakola : le Cameroun sous le choc, les familles en deuil",
+      "title_ko": "티아콜라 콘서트 압사 사고: 카메룬 충격, 유족 애도",
+      "summary_ko": "프랑스-콩고 가수 티아콜라 콘서트에서 발생한 압사 사고로 21명이 숨져 카메룬이 애도 중이다. 정부는 주최 측을 수사 목적으로 체포했다고 밝혔다.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
+      "published": "2026-12-30T03:24:09+09:00",
+      "tags": [],
+      "event": "tiakola-concert-crush-cameroon",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Côte d'Ivoire : plus de 700 soldats déployés en Haïti pour la lutte anti-gang",
+      "title_ko": "코트디부아르, 갱단 소탕 위해 아이티에 병력 700여 명 파견",
+      "summary_ko": "코트디부아르 군 700여 명이 아이티 무장 갱단 대응에 합류할 예정이다. 아프리카 밖으로는 최대 규모 파병이 될 것으로 전해졌다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
+      "published": "2026-12-30T03:15:46+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ivory-coast-troops-haiti",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "En images : comment la jeunesse française a réveillé la Gen Z européenne",
+      "title_ko": "[사진] 프랑스 청년들은 어떻게 유럽 Z세대를 깨웠나",
+      "summary_ko": "2026년 유럽 곳곳에서 이어진 시위는 교육·생활 여건 개선을 요구한 프랑스 청년들에게서 시작돼 생활비 등 더 넓은 요구로 확산됐다는 회고 기사다.",
+      "url": "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026",
+      "published": "2026-12-30T02:53:41+09:00",
+      "tags": [],
+      "event": "europe-gen-z-protests-2026-review",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Comment les États-Unis cherchent à s'approprier le cobalt et le nickel cubains",
+      "title_ko": "미국은 어떻게 쿠바의 코발트·니켈을 손에 넣으려 하나",
+      "summary_ko": "미국의 쿠바 공습 배경을 둘러싼 추측 속에, 수개월 전 시작된 경제 협상이 미국에 유리하게 진행되고 있다. 쿠바 동부 모아 광산의 니켈·코발트가 한 투자자의 손에 들어갈 상황이라는 내용이다.",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-comment-%C3%A9tats-unis-cherchent-apprprier-nickel-cuba",
+      "published": "2026-12-30T02:43:10+09:00",
+      "tags": [
+        "geopolitics",
+        "industry",
+        "business"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "France 24",
+      "title_original": "Cuba-Venezuela : peut-on comparer Díaz-Canel et Maduro ?",
+      "title_ko": "쿠바-베네수엘라: 디아스카넬과 마두로를 비교할 수 있나",
+      "summary_ko": "미겔 디아스카넬과 니콜라스 마두로의 프로필을 비교한다. 콜롬비아 특파원은 마두로가 마약 밀매 혐의를 받았으나 이후 입증되지 않았다고 전했다.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-venezuela-peut-on-comparer-d%C3%ADaz-canel-et-maduro",
+      "published": "2026-12-30T02:28:40+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Après les frappes américaines sur La Havane, Cuba appelle l'ONU à \"empêcher toute nouvelle agression\" des Etats-Unis",
+      "title_ko": "미국의 아바나 공습 후 쿠바, 유엔에 미국의 '추가 침략 저지' 요청",
+      "summary_ko": "미국의 쿠바 공습 다음 날 유엔 안보리가 긴급 소집됐다.",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-30T06:07:44+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Le navigateur Kevin Escoffier, condamné pour agressions sexuelles, renonce à faire appel",
+      "title_ko": "성추행 유죄 판결 받은 항해사 케빈 에스코피에, 항소 포기",
+      "summary_ko": "브르타뉴 출신 스키퍼 에스코피에는 12월 중순 여성 2명 성추행으로 징역 2년 집행유예를 선고받았다. 법정에서는 모든 혐의를 부인했었다.",
+      "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-pour-agressions-sexuelles-renonce-a-faire-appel_8349056.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-30T05:46:43+09:00",
+      "tags": [],
+      "event": "escoffier-drops-appeal",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Violences conjugales : au Royaume-Uni, un homme condamné à 11 ans grâce à un geste discret d'appel à l'aide",
+      "title_ko": "가정폭력: 영국서 '도움 요청 손동작'으로 남성에 징역 11년",
+      "summary_ko": "가정폭력 피해자가 도움을 요청하는 국제 손동작을 영국의 한 여성이 동거인 몰래 사용해, 가해 남성이 징역 11년을 선고받았다.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/violences-conjugales-au-royaume-uni-un-homme-condamne-a-11-ans-grace-a-un-geste-discret-d-appel-a-l-aide_8349023.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-30T05:33:44+09:00",
+      "tags": [],
+      "event": "uk-domestic-violence-hand-signal",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
+      "title_ko": "항해 게임 '버추얼 레가타' 사이버 공격으로 이용자 개인정보 유출",
+      "summary_ko": "게임사는 이메일 주소·닉네임·국가 정보가 복제됐다고 밝혔다. 공격은 일요일에서 월요일 사이 발생했다.",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-30T05:30:33+09:00",
+      "tags": [
+        "industry"
+      ],
+      "event": "virtual-regatta-cyberattack",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Sébastien Lecornu souhaite que la question du logement soit au cœur de la campagne présidentielle",
+      "title_ko": "르코르뉘 총리, 주택 문제를 대선 캠페인 핵심 의제로 원해",
+      "summary_ko": "주택난 대응 법안 타협에 실패한 르코르뉘 총리는 법안이 '겨울이 끝나기 전' 통과되길 바란다고 밝혔다.",
+      "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-30T05:23:30+09:00",
+      "tags": [
+        "legislation"
+      ],
+      "event": "france-housing-bill-lecornu",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion",
+      "title_ko": "도마뱀붙이·앵무새·고양잇과… 야생동물 밀매 급증",
+      "summary_ko": "새로운 반려동물 인기에 힘입어 야생동물 밀매가 늘고 있으며, 국제 범죄망을 통해 거래된다. 프랑스 세관은 압수를 늘리고 있다.",
+      "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/geckos-perroquets-felins-le-trafic-d-especes-sauvage-est-en-pleine-expansion_8348993.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-30T04:58:07+09:00",
+      "tags": [],
+      "event": "wildlife-trafficking-rise",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "\"On commençait à avoir très chaud\" : le témoignage des passagers du TGV Paris-Toulon retardé de ! heures",
+      "title_ko": "\"점점 너무 더워졌다\": 수 시간 지연된 파리-툴롱 TGV 승객들의 증언",
+      "summary_ko": "파리-툴롱 TGV 승객 450명이 고장으로 밤새 갇혀 4시간 거리를 12시간 걸려 도착했다. 12월 29일 파리-남동부 구간 운행이 크게 차질을 빚었다.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-30T04:57:18+09:00",
+      "tags": [],
+      "event": "tgv-paris-toulon-breakdown",
+      "state_media": false
+    },
+    {
+      "source": "franceinfo (France 2)",
+      "title_original": "Frappes américaines sur Cuba : à l'ONU, les Etats-Unis exhortés à s'abstenir de toute nouvelle attaque",
+      "title_ko": "미국의 쿠바 공습: 유엔서 미국에 추가 공격 자제 촉구",
+      "summary_ko": "미국은 '증대하는 공세적 군사 위협으로부터 미국 영토를 보호하기 위해 행동했다'고 주장했다.",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-cuba-a-l-onu-les-etats-unis-sont-exhortes-a-s-abstenir-de-toute-nouvelle-attaque_8348966.html#xtor=RSS-3-[lestitres]",
+      "published": "2026-12-30T04:55:30+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Deux grimpeurs bloqués sur une paroi en Corse : pour ce sauvetage périlleux, les secours ont utilisé une technique spécifique",
+      "title_ko": "코르시카 절벽에 고립된 등반객 2명: 위험한 구조에 특수 기법 동원",
+      "summary_ko": "제목 외 정보 없음: 코르시카에서 암벽에 고립된 등반객 2명을 구조대가 특수 기법으로 구조했다.",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNX3JNMXQxemJ5eXh4WGFIc2NselNSV2ctajQyRXUtOVpyaFB4UGNzN2lIYkoxTU5pYU1GYTNtQjNSdkN0UnowMmlZMkZhR1BsMmQ2MktMeXdXNWMzUV9KZmFuWnE2U2lOZEtzc1psSVhqWUFuUXdTVmNKNXVsZkdTN1dDcEdrbmJvT3JjdktZTUlwSTlXM2ZJOEpsZGptMXFmNmZORE5DV0VScjViYW1ZM2JSU0VBSkdncHFOVWFOVzhTV0hNTzA0STAyYkRkX1RMVzM5S1E4ODdoUXRDMy1SUlNDOUduMTNHc1A3SFQ0U19sMzdiaV9nc29uaGxFcl9UU2NnOW1UNUxxaWRLbFdHWlFVWklrUFli?oc=5",
+      "published": "2026-12-30T05:47:35+09:00",
+      "tags": [],
+      "event": "corsica-climbers-rescue",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Fiers d'être bretons !",
+      "title_ko": "브르타뉴인이라 자랑스럽다!",
+      "summary_ko": "제목 외 정보 없음.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGZoZU9yQWRHd2t4LUJnM1BMZUlCZy1Db2hmYWZ6X0YyZGR6N3BXNkFQMkxVMndLaWxVZzc1YVBLRkRlbGhJYW9ldDJsa0c1MHFFbzlyOGtWQW5ocEUwdTl6Uks1eFVzNlRMbHBhWV90OGhrd1JrM0U4VGs0UjJfZm5SWWpLZlNuUmVJ?oc=5",
+      "published": "2026-12-30T05:25:12+09:00",
+      "tags": [],
+      "event": "tf1-proud-bretons",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Six jours enfermées dans leur appartement !",
+      "title_ko": "6일간 아파트에 갇힌 사람들!",
+      "summary_ko": "제목 외 정보 없음: 6일 동안 아파트에 갇혀 있었던 사례를 다룬다.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDIyS2F0a0FlV2wyTjhwRGZzMGlnN1BKd3FIS01pckxWSXFCY2FtSWoxNG40V21tWHRJT1RtR09pUGk2VXZfR0tIQ0dvNnBkamVNblAxdThHWXExSlRMM0Y4VklGSFkyLXFuVmt2UDVuajZYMzllWEpJNmdneDFBQm9KNEdlbFpqbzZsN08tdmVyYVc4eVEyUVVoaUVxYXc0NHBNUTRBOA?oc=5",
+      "published": "2026-12-30T05:25:11+09:00",
+      "tags": [],
+      "event": "tf1-six-days-locked-apartment",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Mortiers d'artifice : les saisies se multiplient à l'approche du Nouvel An",
+      "title_ko": "폭죽 박격포: 새해 앞두고 압수 잇따라",
+      "summary_ko": "제목 외 정보 없음: 새해를 앞두고 폭죽(박격포형) 압수가 늘고 있다.",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWW14Mk5mQXJaZm1aQkJMMEtZQUk1aXRpT1E4ak5vamtuUVA2dXV1cUFZSVdvZnNRUE02dmptSFJkdkdiUWRfazNMU2Y3amh5SWdpeU5FQUFHZnpVYTFLRVlpZ3oxTmdfMy10V00zWkk2SHV4ZmhCUldwXzg1Z29fNkJSTEhDd2l3NnVzTUJDNXFPSjJMLUhUYTNuOVNKV09GZUhPNGVpdXNjUnNLZTdIVU9lUmVFM0tVelZaaUpxT0pJMmxCc2JlRk5yOE9FSVRoSm1XNTlBek1laVpkdjZIQ3hR?oc=5",
+      "published": "2026-12-30T05:15:07+09:00",
+      "tags": [],
+      "event": "new-year-fireworks-seizures",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "LCI Direct du mardi 29 décembre 2026",
+      "title_ko": "LCI 다이렉트 2026년 12월 29일(화)",
+      "summary_ko": "제목 외 정보 없음: LCI 생방송 편성 페이지.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORkVtVUFmUXAwS0dPMlhIYnNydklSUGRydTA4OE9IWWxqaDRHV1RfcnNpc0hJa2pmRVNTd1BYTTJ0XzY3YWtZcXFwcjZjaWdsTzJoNHdVWlYyMXA4STNQYW13RGhLV2hkNE9ZRGl0WF8xamdYVEpmeGZOYlRkaE02ZVU4OUd2SjMyN0FtaVdFUndUbXdaU3pGNW5qTkY?oc=5",
+      "published": "2026-12-30T05:03:59+09:00",
+      "tags": [],
+      "event": "lci-live-2026-12-29",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "LCI en direct : info du jour en direct",
+      "title_ko": "LCI 생중계: 오늘의 뉴스 실시간",
+      "summary_ko": "제목 외 정보 없음: LCI 생방송 페이지.",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mRGd5UklDQ2I5eDMxOTR3ZzFLRkJJcEtPOUxCdmJWeEg5R3B0c29nbHItd1VSNWlRRVFycm9rREtqZzFV?oc=5",
+      "published": "2026-12-30T05:00:50+09:00",
+      "tags": [],
+      "event": "lci-live-stream",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "\"C'est de la méconnaissance d'affirmer que les autres sont toxiques\" : pourquoi il faut toujours se souvenir que seule une relation est toxique",
+      "title_ko": "\"남들이 해롭다고 단정하는 건 무지\": 해로운 건 관계일 뿐이라는 점을 기억해야 하는 이유",
+      "summary_ko": "제목 외 정보 없음: 이른바 '독성' 관계에 관한 심리 기사.",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdUlpRTFwRXVTWHZSbVR2UXBoYjNkMHpyZzI4Z2NMaDg2d0I3R08wWTJ3cFR6UnFtSl80S3dfSnYwUEVSdnA2dHEtaWRUZGxRY0hzSmMtTjZGMktCQ3hqQ0xpcjEwLXpfNDBCNGpvSy1SOVpXZlNkcjhNSG1vOE9MbmFVaXA4dE9QVXJOVDNsUGtfcFZaNzY1YU5DRzd0SURIendpbHFXT3Q4ODJ0aWx6dkplVWs5VVU5STRxMF93M2xBTUVVZnBuYmUzM0NzS1h4Ykd0M1FuYW5KMHZzQkRJR1VsRWh6V193by1tcWtYcFc1bFB6VGt3cXppTUsxOWFzVVMzdXl2Qk5ZZnlIc3F5Rg?oc=5",
+      "published": "2026-12-30T05:00:18+09:00",
+      "tags": [],
+      "event": "toxic-relationships-feature",
+      "state_media": false
+    },
+    {
+      "source": "TF1 Info",
+      "title_original": "Colère des habitants : des factures d'eau salées",
+      "title_ko": "주민들 분노: 비싼 수도 요금 고지서",
+      "summary_ko": "제목 외 정보 없음: 과도한 수도 요금에 주민들이 반발하고 있다.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamdqa0hyTE1PQ25JaUVYTy1fN3JpZHpvclBqZW90Y0tIN0lLdVZxcUNsdi1HU3JsYlpWZzJVTDlONk12eEVSY3RET2hpUElJYkJKSk5IMTM5NU9BUXhDQ3pGRmZhaHByU1hsV1NsTWp5OUN0TlEyLXRseTRQUzJWMWx5OFN0TXBQXzZqclh2ZzJnLTh2cm1YMUNtT1dLdGp6X1M5Q21kNUlWLUgx?oc=5",
+      "published": "2026-12-30T04:55:11+09:00",
+      "tags": [],
+      "event": "water-bills-anger",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "LIGNE ROUGE - Ambition Élysée: Marine Le Pen, favorite envers et contre tout",
+      "title_ko": "[레드라인] 엘리제궁을 향한 야망: 마린 르펜, 모든 악재에도 선두",
+      "summary_ko": "세 차례 대선 패배 후 마린 르펜은 여론조사 선두를 굳히고 있다. 진영의 논란과 사법 리스크에도 불구하고 우위를 유지하고 있다는 내용이다.",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-marine-le-pen-favorite-envers-et-contre-tout_VN-202612290503.html",
+      "published": "2026-12-30T05:39:51+09:00",
+      "tags": [
+        "forecast"
+      ],
+      "event": "le-pen-presidential-frontrunner",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Kenya: un artiste peint pendant 254 heures d'affilée et bat un record du Guiness Book",
+      "title_ko": "케냐 화가, 254시간 연속 그림 그려 기네스 기록 경신",
+      "summary_ko": "알프레드 므와티카가 12월 28~29일 밤 254시간 페인팅 마라톤을 마쳐 기네스 기록을 세웠다. 254는 케냐 국제전화 국가번호다.",
+      "url": "https://www.bfmtv.com/international/video-kenya-un-artiste-peint-pendant-254-heures-d-affilee-et-bat-un-record-du-guiness-book_VN-202612290502.html",
+      "published": "2026-12-30T05:32:59+09:00",
+      "tags": [],
+      "event": "kenya-painting-record",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Panne sur l'ISS: deux astronautes sont sortis dans l'espace pour achever la réparation d'un système de refroidissement défectueux",
+      "title_ko": "ISS 고장: 우주비행사 2명 선외활동으로 냉각 시스템 수리 완료",
+      "summary_ko": "NASA의 아닐 메논과 캐나다우주국의 조슈아 쿠트릭이 12월 29일 다시 선외활동에 나서 ISS 외부 냉각 회로 하나를 복구했다.",
+      "url": "https://www.bfmtv.com/sciences/panne-sur-l-iss-deux-astronautes-sont-sortis-dans-l-espace-pour-achever-la-reparation-un-systeme-de-refroidissement-defectueux_AD-202612290499.html",
+      "published": "2026-12-30T05:31:17+09:00",
+      "tags": [],
+      "event": "iss-cooling-repair-spacewalk",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Un suspect confondu par l'ADN et arrêté 56 ans après le meurtre d'une adolescente dans le Colorado",
+      "title_ko": "콜로라도 10대 살해 56년 만에 DNA로 용의자 체포",
+      "summary_ko": "1970년 2월 숨진 채 발견된 15세 마릴리 버트 살해 혐의로, 당시 18세였던 윌리엄 폴 루이스가 지난주 체포·기소됐다.",
+      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/un-suspect-confondu-par-l-adn-et-arrete-56-ans-apres-le-meurtre-d-une-adolescente-dans-le-colorado_AN-202612290492.html",
+      "published": "2026-12-30T05:19:53+09:00",
+      "tags": [],
+      "event": "colorado-cold-case-arrest",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "INFO BFMTV. Mort de Jospeh Menconi: \"il voulait sa tranquillité, il n'avait aucune vendetta à faire\", selon son avocat",
+      "title_ko": "[BFMTV 단독] 조제프 멘코니 사망: 변호인 \"조용히 살고 싶어 했고 복수할 일도 없었다\"",
+      "summary_ko": "12월 29일 칸 도심에서 멘코니가 총격으로 숨졌다. 변호인은 그가 보복할 이유가 없었다고 말했다.",
+      "url": "https://www.bfmtv.com/police-justice/info-bfmtv-mort-de-jospeh-menconi-il-voulait-sa-tranquilite-il-n-avait-aucune-vendetta-a-faire-selon-son-avocat_AN-202612290487.html",
+      "published": "2026-12-30T05:08:36+09:00",
+      "tags": [],
+      "event": "menconi-killed-cannes",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Birmanie: une star de la K-pop appelée à annuler un concert du Nouvel an",
+      "title_ko": "미얀마: K팝 스타에 새해 콘서트 취소 요구",
+      "summary_ko": "본명 정지훈인 가수가 양곤 새해 행사에서 현지 아티스트들과 공연할 예정이다. 미얀마는 2021년 쿠데타 이후 군정이 통치하고 있으며 민아웅흘라잉이 통제된 선거로 대통령이 됐다.",
+      "url": "https://www.bfmtv.com/international/video-birmanie-une-star-de-la-k-pop-appelee-a-annuler-un-concert-du-nouvel-an_VN-202612290484.html",
+      "published": "2026-12-30T04:59:35+09:00",
+      "tags": [],
+      "event": "myanmar-kpop-new-year-concert",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Frappes américaines sur Cuba: l'analyse d'Hubert Védrine, ancien ministre des Affaires étrangères",
+      "title_ko": "미국의 쿠바 공습: 위베르 베드린 전 외무장관의 분석",
+      "summary_ko": "수일간 미-쿠바 긴장 고조 끝에 트럼프는 12월 28일 '정밀 공격'으로 목표를 달성했다고 자평했다. 유엔 안보리 긴급회의가 12월 29일 열릴 예정이었다.",
+      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-l-analyse-d-hubert-vedrine-ancien-ministre-des-affaires-etrangeres_VN-202612290485.html",
+      "published": "2026-12-30T04:56:03+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "BFMTV",
+      "title_original": "Évasion de Mohamed Amra: 51 suspects entre les mains de la justice après deux nouvelles mises en examen",
+      "title_ko": "모하메드 아므라 탈주 사건: 추가 기소 2건으로 피의자 51명",
+      "summary_ko": "국가조직범죄검찰청(PNACO)에 따르면 이 사건으로 현재 51명이 예심 기소됐다(RTL 보도도 확인).",
+      "url": "https://www.bfmtv.com/police-justice/video-evasion-de-mohamed-amra-51-suspects-entre-les-mains-de-la-justice-apres-deux-nouvelles-mises-en-examen_VN-202612290482.html",
+      "published": "2026-12-30T04:50:05+09:00",
+      "tags": [],
+      "event": "mohamed-amra-escape-probe",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+      "title_ko": "항해사 케빈 에스코피에, 성추행 유죄 판결 항소 포기",
+      "summary_ko": "1심에서 혐의를 부인했던 에스코피에는 '절차로 크게 고통받은' 가족과 지인을 지키기 위한 결정이라고 밝혔다.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
+      "published": "2026-12-30T05:38:08+09:00",
+      "tags": [],
+      "event": "escoffier-drops-appeal",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Mort d’une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour « homicide involontaire »",
+      "title_ko": "라그랑드모트 놀이기구 여아 사망: 3명 '과실치사' 혐의 예심 기소",
+      "summary_ko": "놀이기구 운영자와 배우자, 미성년 직원이 기소됐으며 성인 2명은 사법 통제 처분을 받았다고 몽펠리에 검찰이 밝혔다.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_6826294_3224.html",
+      "published": "2026-12-30T04:21:35+09:00",
+      "tags": [],
+      "event": "grande-motte-carousel-death",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »",
+      "title_ko": "미국의 쿠바 폭격: \"축하 장면은 쿠바계 미국인 소수의 정서일 뿐\"",
+      "summary_ko": "사회학자 기예르모 그레니에는 쿠바의 변화를 바라면서도 추가 공격 시 가족 안위를 걱정하는 플로리다 쿠바계 사회의 우려를 설명한다. 쿠바의 인도적 상황은 심각하다고 전했다.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html",
+      "published": "2026-12-30T04:00:05+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "Joseph Menconi, figure du grand banditisme en Corse, a été abattu à Cannes",
+      "title_ko": "코르시카 조직범죄 거물 조제프 멘코니, 칸에서 총격 피살",
+      "summary_ko": "60대인 멘코니는 1990년대 코르시카 범죄조직 '브리즈 드 메르'의 신세대를 대표했으며, 이후 조직은 여러 갱단으로 분열됐다.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/joseph-menconi-figure-du-grand-banditisme-en-corse-a-ete-abattu-a-cannes_6826289_3224.html",
+      "published": "2026-12-30T02:55:48+09:00",
+      "tags": [],
+      "event": "menconi-killed-cannes",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes",
+      "title_ko": "콩고민주공화국, 대통령궁 지하 비밀감옥 의혹",
+      "summary_ko": "킨샤사 '대리석궁'에 수감자로 추정되는 이들의 영상이 온라인에 퍼지자 대통령이 조사를 지시했으나, 건물 경비 요원들이 즉시 조사를 방해했다.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-rdc-les-sous-sols-du-palais-presidentiel-soupconnes-d-abriter-des-prisons-secretes_6826288_3212.html",
+      "published": "2026-12-30T02:37:10+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "drc-presidential-palace-secret-prisons",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "« You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action",
+      "title_ko": "엘리자베스 홈스의 세계에 들어간 'You Can See Everything': 인포테인먼트의 현장",
+      "summary_ko": "투자자 사기로 11년 넘는 형을 받은 테라노스 창업자가 수감 34일 전 감독 네이선 필더·랜스 오펜하임에게 일상 촬영을 맡겼고, 촬영은 3년간 이어졌다는 다큐 리뷰다.",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html",
+      "published": "2026-12-30T02:30:00+09:00",
+      "tags": [],
+      "event": "elizabeth-holmes-documentary",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "« J’enfile un tee-shirt, je sens le contact du tissu sur mon nouveau corps, et je m’effondre » : le jour où Arthur a pleuré de joie",
+      "title_ko": "\"티셔츠를 입고 새 몸에 닿는 천을 느끼자 무너졌다\": 아르튀르가 기쁨에 운 날",
+      "summary_ko": "그랑테스트에서 구직 중인 24세 아르튀르가 성전환 과정 중 유방 절제 수술 후의 감정을 회고한다.",
+      "url": "https://www.lemonde.fr/intimites/article/2026/12/29/j-enfile-un-tee-shirt-je-sens-le-contact-du-tissu-sur-mon-nouveau-corps-et-je-m-effondre-le-jour-ou-arthur-a-pleure-de-joie_6826283_6190330.html",
+      "published": "2026-12-30T02:00:11+09:00",
+      "tags": [],
+      "event": "le-monde-happy-tears-series",
+      "state_media": false
+    },
+    {
+      "source": "Le Monde",
+      "title_original": "En Israël, les ambitions militaires du nouveau gouvernement se heurtent aux exigences budgétaires",
+      "title_ko": "이스라엘 신정부의 군사적 야심, 예산 제약에 부딪혀",
+      "summary_ko": "3년 전쟁 뒤 새 정부는 국방비를 더 늘리려 하면서 연정 파트너들과의 재정 약속도 지켜야 한다. 정부 존속이 걸린 예산안 통과가 험난할 전망이다.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/29/en-israel-les-ambitions-militaires-du-nouveau-gouvernement-se-heurtent-aux-exigences-budgetaires_6826281_3210.html",
+      "published": "2026-12-30T01:30:06+09:00",
+      "tags": [
+        "geopolitics",
+        "legislation"
+      ],
+      "event": "israel-new-government-budget",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Rectificatif ou Additif - Paris - ALP01615452 - Les Echos",
+      "title_ko": "정정 또는 추가 공고 - 파리 - ALP01615452",
+      "summary_ko": "제목 외 정보 없음: 레제코 법정 공고란 게시물.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGItZTRIdW5wc2NNdEltRzBCenRIa0U2OTBha1NLMzV0TkdwSko0UE0wU2hQdHpqZzQxbGh3eDNaV1NVQW1PSlJROHlNNllrSWlyTGlCWThJYkN6MUxnbjZJdXdDUXlkcnYzLU9pOHRfakhMZzdYbHl5STJpR085WWk3ZkxHbHVNN0RXdXdtdWt5NWtyRFpYd09DTlVvUQ?oc=5",
+      "published": "2026-12-30T05:37:01+09:00",
+      "tags": [],
+      "event": "les-echos-legal-notice",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Décès de Paul Jorion, l'un des rares économistes à avoir prédit la crise des subprimes",
+      "title_ko": "서브프라임 위기를 예견한 드문 경제학자 폴 조리옹 별세",
+      "summary_ko": "제목 외 정보 없음: 서브프라임 위기를 예견한 경제학자 폴 조리옹이 사망했다.",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVG5MSVJWMHhrd0gxc0k3LWd6NUxxS3ZrczNKeXFKVllRQk0xT3BNVVBrR3k3SXJxdEFuYkJwMlN6OEl0dmtaM3kwN1VhNG9QS3Jod3lIYXVJTjloOWNqcDFkeXJFSjJFX2NCVUl6VjROaUdoMV81WmVJRHdhcFlHTDBOS0lmb3o1aHU1d2s5bFlKWnF3NVYtLXRuVEFFSkowZWxhMEdEQTVYeVhMcE0yLXc0V2k5TnJmaXJSRmo4cTNqamFTN2p5N1l6V0duUFB3d1l6VlZjN2hCZ2JTMFU2bmg4eGQ1Zw?oc=5",
+      "published": "2026-12-30T05:35:00+09:00",
+      "tags": [],
+      "event": "paul-jorion-death",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Cours négatifs, records de prix : la folle année du marché français de l'électricité",
+      "title_ko": "마이너스 가격, 기록적 가격: 프랑스 전력시장의 격동의 한 해",
+      "summary_ko": "제목 외 정보 없음: 마이너스 가격과 사상 최고가가 교차한 프랑스 전력시장의 2026년을 다룬다.",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaHZJYzU0QnhLNl9KbHBISUdlY01XcGJxOU94RkpieFVLQW9TSnZDZEFhWEcyeUZqZVVSQ1RCYXBNSFpaaGhYRGR4N2NxVDdBalhWd0F4SGlhV0EtazF3ZlpHTXFIdURFdlI2ZkY2LTV0b0FQM29zSkZtdFhHckFlVHhhTXRWbXF5dzdhOWRZMzdaSDVPMjB1eWRWSEVhTWNFMWZhRVozbnVDbUI0d1J0Rko0VXhpV1B6SDI1dkdrTk5sYUlBSGc4NnJ0WnhMc28wVnZkbFpMdVJVXzJ0VXFlUVNHQmRNeU85?oc=5",
+      "published": "2026-12-30T03:42:34+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "france-electricity-market-2026",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Asics, à la vitesse des pointes",
+      "title_ko": "아식스, 스파이크의 속도로",
+      "summary_ko": "제목 외 정보 없음: 일본 스포츠용품 업체 아식스를 다룬 기사.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNm9CTEI2MXlBM2NTck16OGprck5sUGhySWpMRmR3UnNhbnprclFGbFpxSGNlXzdOVWRaSDFNZUtnV3VUM05BS3JfSGJvaXBjeFQtYzQyczZPQWlqTVRCdlVvVW5RLUZwM3RzTERoYl9ZWjJXRXdDM0o0S18weDdqcDJrN2JIVGtCTVYzeTczbXNBRk5VZHJHYjRLeV80NzUw?oc=5",
+      "published": "2026-12-30T03:42:18+09:00",
+      "tags": [
+        "business"
+      ],
+      "event": "asics-profile",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Taxes douanières, guerre en Iran, élections américaines, embargo… Les métaux industriels ballottés dans tous les sens",
+      "title_ko": "관세, 이란 전쟁, 미국 선거, 금수조치… 이리저리 흔들린 산업용 금속",
+      "summary_ko": "제목 외 정보 없음: 관세·이란 전쟁·미국 선거·금수조치로 산업용 금속 시장이 크게 요동쳤다.",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUWRyb0l2QVdwNmk0VURDV0VZcW91eWdtWEYyYy1hT0VSaF9vSVhuajdKblBDUkk2QmUyLVlVd29VTlVnSVlVTk92eFF3bGQ3RWtLWWkxT1liUkRTeG1nRnN0Rlpfd1prbG0xaGZ5S0djV3cyeUhLcmJ2VFlzMklZVVdzaFZrX0loS1VqN051TG1XUm9lT1oyT2FXTG8ybzdnWEN3UDVrRlp0T1lkMUEzcGpFQkRpWTNmMjE4Rkh5dngyVjdybE1tM3hWNEdMN25DU29TeUxXeFl6UEhPZmVoX3hGY3NGMWxLVFdRY2dXTEd1NzhRWDFwVWVVVzE5ck5fY0FLU0pzNF9DNlBP?oc=5",
+      "published": "2026-12-30T02:36:31+09:00",
+      "tags": [
+        "industry",
+        "geopolitics",
+        "business"
+      ],
+      "event": "industrial-metals-volatility-2026",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Raffinage pétrolier, une manne juteuse et capricieuse",
+      "title_ko": "석유 정제, 짭짤하지만 변덕스러운 노다지",
+      "summary_ko": "제목 외 정보 없음: 수익성이 높지만 변동이 큰 석유 정제업을 다룬다.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaERKOVh6NlUxeWJ2RUgzTllCMG5XR0owY1VNOWk2c2Ryekd6TGNhMjFscU9xWjhBRXlLaE9BelJNOGxKZ1NXcjdlTTB2cGdOanVtYjQwTm9kSDNYbG1qcHNyd2NzN2tjc1NYdmVyaC0yMnh5NElQLWhvbkRjeWEtbmp3UVdDdGMxYVpaVUNiSFB5WWxoUU5iTXVxQUtOc3lhTlh6S2FLazB2ajJpcEZBRkszVFdidVN2ajJoMUt3?oc=5",
+      "published": "2026-12-30T02:26:33+09:00",
+      "tags": [
+        "industry",
+        "business"
+      ],
+      "event": "oil-refining-margins",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "Leboncoin, Vinted : pourquoi l'Urssaf renforce ses contrôles",
+      "title_ko": "르봉쿠앵·빈티드: 위르사프가 단속을 강화하는 이유",
+      "summary_ko": "제목 외 정보 없음: 사회보장기여금 징수기관 위르사프가 중고거래 플랫폼 판매자 단속을 강화하는 배경을 다룬다.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzlDZXdTWDVUcHBONlZTV0VvVDUyRVFBbEVpT1oweVYydzJwQkNqdzlnOHRZYTk3c3hLQ1pxUXVyX0RhTDF0dlpIanZJcHhWWnJyYW85U0NsT21LSVFOZFZhay1Zc182UWFpQkwxQlhOS2N3ZkFmQWxMZldtaUR0Tm1ONXBISGlXRnBKRlVUUEJkVVJZUnhtVXJJMGZYT3BzWUI4aXcyVzRsT3FKMDJhZnk4X0JRaVd2R2dmc3FR?oc=5",
+      "published": "2026-12-30T02:18:20+09:00",
+      "tags": [
+        "business",
+        "legislation"
+      ],
+      "event": "urssaf-platform-controls",
+      "state_media": false
+    },
+    {
+      "source": "Les Echos",
+      "title_original": "CFDT, CGT, FO… Quels sont les enseignements du nouveau paysage syndical ?",
+      "title_ko": "CFDT, CGT, FO… 새로운 노조 지형이 주는 교훈은?",
+      "summary_ko": "제목 외 정보 없음: 프랑스 노조 대표성 지형 변화를 분석한다.",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclJsTHVmLVcycmlFMC01cjBGUmU2bVcyb1ZBbUhPVy13eldGcDhOd2t4YnhZa2QwbHVlSzg3V3pMdDFkYjE4X3k4NW85SjdoQTRsSzBDcTNGREF5N2VaWVpnT1NBbTRmWTV4VWdRbG5FN2FCdko2ZDYzblVLeW1SYnZNMHFrU2Y2UXF4ZkVzS0pxN2lRMXhrYURIcXdPLXBjUmQtMDl1dzUtVnlGdjJrMzRobHlnLXBaaExwS3dZY0tKWXk5UENZenEzOUc0S1pRLUhrS1d2bU1XTlpNUklmVnB3?oc=5",
+      "published": "2026-12-30T02:11:06+09:00",
+      "tags": [],
+      "event": "france-union-landscape",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Guerre en Ukraine : Moscou prépare une «attaque massive» avant la trêve du Nouvel An, alerte Zelensky",
+      "title_ko": "우크라이나 전쟁: 젤렌스키 \"모스크바, 새해 휴전 전 '대규모 공격' 준비\"",
+      "summary_ko": "48시간 새해 휴전을 앞두고 젤렌스키는 12월 29일 러시아가 우크라이나 도시들에 대한 '대규모 공격'을 위해 미사일 약 70기를 준비했다고 경고했다.",
+      "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-moscou-prepare-une-attaque-massive-avant-la-treve-du-nouvel-an-alerte-zelensky-20261229",
+      "published": "2026-12-30T06:08:10+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-new-year-truce-attack-warning",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Trente-cinq millions de propriétaires pourraient avoir été piratés après la cyberattaque des services du cadastre",
+      "title_ko": "지적(地籍) 서비스 사이버 공격으로 소유주 3,500만 명 정보 해킹 가능성",
+      "summary_ko": "전문 사이트 FrenchBreaches가 입수한 '기술 문서'에 따르면 한 해커가 지적 기록 8,100만 건 탈취를 주장했으며, 이 중 3,500만 건이 개인 식별정보다.",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229",
+      "published": "2026-12-30T06:05:50+09:00",
+      "tags": [],
+      "event": "france-cadastre-cyberattack",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Algérie française, institutrice, exilée en 1962 : qui est Marie-Louise Bresson, la nouvelle doyenne connue des Français ?",
+      "title_ko": "프랑스령 알제리 출신 교사, 1962년 망명: 새 최고령자 마리루이즈 브레송은 누구",
+      "summary_ko": "113세의 새 최고령자는 오드 지역 공립 요양원에 살며 2017년 대퇴골 골절 후 입소했다.",
+      "url": "https://www.lefigaro.fr/actualite-france/algerie-francaise-institutrice-exilee-en-1962-qui-est-marie-louise-bresson-la-nouvelle-doyenne-connue-des-francais-20261229",
+      "published": "2026-12-30T06:04:05+09:00",
+      "tags": [],
+      "event": "france-oldest-person",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes",
+      "title_ko": "\"몇 달 안에 크라마토르스크는 완전히 파괴될 것\": 돈바스 요새 도시를 지키는 우크라이나인들",
+      "summary_ko": "[르포] 우크라이나군이 전선을 지키고 있지만 러시아는 폭탄·미사일·드론으로 피해 범위를 넓히며 민간인을 굴복시키려 한다.",
+      "url": "https://www.lefigaro.fr/international/dans-quelques-mois-kramatorsk-sera-entierement-rasee-dans-le-donbass-les-ukrainiens-s-accrochent-aux-villes-forteresses-pilonnees-par-les-russes-20261229",
+      "published": "2026-12-30T05:59:00+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "ukraine-donbas-kramatorsk-reportage",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Cyberattaques : pour les fêtes, le canton de Genève se barricade et ferme plusieurs de ses sites internet",
+      "title_ko": "사이버 공격: 연휴 맞아 제네바주, 웹사이트 여러 곳 폐쇄",
+      "summary_ko": "제네바주 여러 공공기관 웹사이트가 예방 조치로 12월 23일부터 1월 4일까지 접속 차단된다.",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-pour-les-fetes-le-canton-de-geneve-se-barricade-et-ferme-plusieurs-de-ses-sites-internet-20261229",
+      "published": "2026-12-30T05:49:17+09:00",
+      "tags": [],
+      "event": "geneva-websites-closed-cyber",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes au volant de sa voiture",
+      "title_ko": "코르시카 조직범죄 거물 조제프 멘코니, 칸에서 운전 중 피살",
+      "summary_ko": "[르피가로 단독] 피해자는 또 다른 거물 요한 카르타와 함께 있었으며 카르타도 총상을 입었다. 총격범은 체포됐다.",
+      "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+      "published": "2026-12-30T05:44:27+09:00",
+      "tags": [],
+      "event": "menconi-killed-cannes",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Kévin Escoffier, condamné pour agressions sexuelles, ne fera pas appel",
+      "title_ko": "성추행 유죄 판결 케빈 에스코피에, 항소하지 않기로",
+      "summary_ko": "11월 공판에서 에스코피에는 모든 혐의를 부인하며 '거칠' 수 있었다는 점만 인정했다.",
+      "url": "https://www.lefigaro.fr/flash-actu/kevin-escoffier-condamne-pour-agressions-sexuelles-ne-fera-pas-appel-20261229",
+      "published": "2026-12-30T05:43:38+09:00",
+      "tags": [],
+      "event": "escoffier-drops-appeal",
+      "state_media": false
+    },
+    {
+      "source": "Le Figaro",
+      "title_original": "Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo",
+      "title_ko": "2027 대선: 리스나르 지지 카스바리안, 사라 크나포 합류에 '레드라인' 제시",
+      "summary_ko": "리스나르 후보 지지로 돌아선 마크롱계 의원 카스바리안은 크나포의 AfD와의 유럽 연대가 '누벨 에네르지' 후보와의 결합을 막을 수 있다고 말했다.",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-soutien-de-david-lisnard-guillaume-kasbarian-fixe-une-ligne-rouge-au-ralliement-de-sarah-knafo-20261229",
+      "published": "2026-12-30T05:37:01+09:00",
+      "tags": [],
+      "event": "kasbarian-knafo-red-line",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "En Allemagne, l’effondrement d’un immeuble fait quatre morts",
+      "title_ko": "독일 레버쿠젠 건물 붕괴로 4명 사망",
+      "summary_ko": "한 남성이 강력한 폭발을 일으킨 것으로 의심되나 동기는 아직 밝혀지지 않았다. 4명이 여전히 실종 상태다.",
+      "url": "https://www.liberation.fr/international/europe/en-allemagne-leffondrement-dun-immeuble-fait-quatre-morts-20261229_I6M7UTESY5DNJFNUOFTZ2GQY4Q/",
+      "published": "2026-12-30T05:53:56+09:00",
+      "tags": [],
+      "event": "leverkusen-building-collapse",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Frappes américaines sur La Havane : Trump a «fait son devoir» selon les Etats-Unis, Cuba appelle l’ONU à «empêcher toute nouvelle agression»",
+      "title_ko": "미국의 아바나 공습: 미국 \"트럼프는 의무를 다했다\", 쿠바는 유엔에 '추가 침략 저지' 요청",
+      "summary_ko": "미국의 아바나항 폭격 다음 날 쿠바·러시아·중국 요청으로 안보리 회의가 열렸으나 구체적 조치는 나오지 않았다.",
+      "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/",
+      "published": "2026-12-30T05:45:35+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Cyberattaque du cadastre : les données de 35 millions de propriétaires potentiellement piratées",
+      "title_ko": "지적 서비스 사이버 공격: 소유주 3,500만 명 정보 유출 가능성",
+      "summary_ko": "경제부는 지적도 열람 서비스가 12월 23~24일 밤 사이버 공격을 받았다고 발표했다.",
+      "url": "https://www.liberation.fr/societe/police-justice/le-fisc-a-nouveau-victime-dun-vol-de-donnees-20261228_5MES3ZZ2UZFLDGPINRTCS5PHPA/",
+      "published": "2026-12-30T05:43:44+09:00",
+      "tags": [],
+      "event": "france-cadastre-cyberattack",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "A Cuba, des ONG alertent sur plusieurs arrestations d’opposants politiques après les frappes américaines",
+      "title_ko": "쿠바, 미국 공습 이후 야권 인사 잇단 체포… NGO 경고",
+      "summary_ko": "Cubalex와 Justicia 11J에 따르면 월요일 이후 7명이 당국에 체포됐고 그중 1명은 석방됐다.",
+      "url": "https://www.liberation.fr/international/amerique/a-cuba-des-ong-alertent-sur-plusieurs-arrestations-dopposants-politiques-apres-les-frappes-americaines-20261229_A7LB3I57TRAMFEOGAVUQGG3SCA/",
+      "published": "2026-12-30T04:57:19+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "us-strikes-on-cuba",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Après la mort d’une fillette de 6 ans dans un accident de manège à la Grande-Motte, trois personnes mises en examen",
+      "title_ko": "라그랑드모트 놀이기구 사고로 6세 여아 사망, 3명 예심 기소",
+      "summary_ko": "운영자와 배우자는 사법 통제 처분을 받았으나 함께 기소된 미성년 직원은 받지 않았다고 몽펠리에 검찰이 화요일 밝혔다.",
+      "url": "https://www.liberation.fr/societe/police-justice/apres-la-mort-dune-fillette-de-6-ans-dans-un-accident-de-manege-a-la-grande-motte-trois-personnes-mises-en-examen-20261229_6AQCZNKHEJG4XPOO2SJOYJ4JSA/",
+      "published": "2026-12-30T04:44:03+09:00",
+      "tags": [],
+      "event": "grande-motte-carousel-death",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Nétanyahou refuse de quitter son logement de fonction de Premier ministre, Einsenkot contraint de dormir à l’hôtel",
+      "title_ko": "네타냐후, 총리 관저 퇴거 거부… 아이젠코트는 호텔 신세",
+      "summary_ko": "퇴임하는 이스라엘 총리는 '보안 공사' 때문에 아직 사저로 돌아갈 수 없다고 주장한다.",
+      "url": "https://www.liberation.fr/international/moyen-orient/netanyahou-refuse-de-quitter-son-logement-de-fonction-de-premier-ministre-einsenkot-contraint-de-dormir-a-lhotel-20261229_BBHTRIA2YFCETFMZQORSG4ZSLM/",
+      "published": "2026-12-30T04:42:23+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "israel-netanyahu-residence",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère",
+      "title_ko": "가족계획협회 70년: 해로운 환경 속 필요한 버팀목",
+      "summary_ko": "예산 삭감과 국민연합(RN)의 위협에 맞서 70년간 여성의 삶을 지켜온 단체를 옹호해야 한다는 논평이다.",
+      "url": "https://www.liberation.fr/idees-et-debats/editorial/70-ans-du-planning-familial-un-pilier-necessaire-face-a-un-climat-deletere-20261229_IL4MB5EAVNC7ZI5CZP63BX2XHQ/",
+      "published": "2026-12-30T03:38:28+09:00",
+      "tags": [],
+      "event": "planning-familial-70-years",
+      "state_media": false
+    },
+    {
+      "source": "Libération",
+      "title_original": "Affrontements entre jihadistes au Sahel : «Le Jnim a connu une évolution pragmatique, l’Etat islamique prétend appliquer la charia tout de suite»",
+      "title_ko": "사헬 지하디스트 간 충돌: \"JNIM은 실용적으로 진화, IS는 즉각적 샤리아 적용 주장\"",
+      "summary_ko": "알카에다 지역 지부와 경쟁 조직 IS 간 전쟁으로 2026년 700명 넘게 숨졌다. 연구자가 두 조직의 이념적 차이와 정치적 야심을 분석한다.",
+      "url": "https://www.liberation.fr/international/afrique/affrontements-entre-jihadistes-au-sahel-le-jnim-a-connu-une-evolution-pragmatique-letat-islamique-pretend-appliquer-la-charia-tout-de-suite-20261229_2B7PHDBZMJA27MYHORAK6FZ4XI/",
+      "published": "2026-12-30T03:36:30+09:00",
+      "tags": [
+        "geopolitics"
+      ],
+      "event": "sahel-jihadist-infighting",
+      "state_media": false
+    }
+  ],
+  "events": [
+    {
+      "event": "us-strikes-on-cuba",
+      "title_ko": "미국의 쿠바(아바나) 공습과 유엔 안보리 긴급회의",
+      "sources": [
+        "France 24",
+        "franceinfo (France 2)",
+        "BFMTV",
+        "Le Monde",
+        "Libération"
+      ],
+      "count": 10
+    },
+    {
+      "event": "menconi-killed-cannes",
+      "title_ko": "코르시카 조직범죄 거물 멘코니 칸에서 피살",
+      "sources": [
+        "France 24",
+        "BFMTV",
+        "Le Monde",
+        "Le Figaro"
+      ],
+      "count": 4
+    },
+    {
+      "event": "escoffier-drops-appeal",
+      "title_ko": "항해사 에스코피에 성추행 유죄 항소 포기",
+      "sources": [
+        "franceinfo (France 2)",
+        "Le Monde",
+        "Le Figaro"
+      ],
+      "count": 3
+    },
+    {
+      "event": "grande-motte-carousel-death",
+      "title_ko": "라그랑드모트 놀이기구 여아 사망 3명 기소",
+      "sources": [
+        "Le Monde",
+        "Libération"
+      ],
+      "count": 2
+    },
+    {
+      "event": "france-cadastre-cyberattack",
+      "title_ko": "프랑스 지적 서비스 사이버 공격(3,500만 명 정보 유출 가능성)",
+      "sources": [
+        "Le Figaro",
+        "Libération"
+      ],
+      "count": 2
+    }
+  ],
+  "unavailable_sources": []
+}
