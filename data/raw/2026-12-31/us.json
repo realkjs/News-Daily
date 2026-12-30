@@ -1,0 +1,801 @@
+{
+  "team": "us",
+  "team_name_ko": "미국팀",
+  "collected_at": "2026-12-31T08:43:47.009274+09:00",
+  "headlines": [
+    {
+      "source": "CNN",
+      "title_original": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+      "summary_original": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes CNN",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa3JaQ3BYWVVHVzRNWlRrSzhnY3pBSXRDVWp6ZG8yQzR6RzFvXzN2RjBZNlZOdk9KTURlQWVScTRaUkVidUFTLVVNMFE0YkNtWW9hLTlBWFpEQTVzUHpQZUlIZlAzVFktSmI1aUxXTnl4cmh1VkxhYlFtWmhzaVZhTEx3?oc=5",
+      "published": "2026-12-31T07:23:01+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch",
+      "summary_original": "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch CNN",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFIyNmFERjJkam5FVGduVlBxSXJMcmNWSmtFSHF1WF9nbkRiRDBaWFdGQWJSVnN3UGpwNzhaOW1zT2czeWdQeGd1ZkdOSk1kOGxpNUZKbjdBNl9EQS1Sd21rUXVjRkVJY05ac3I3ZVRlUVdmNlpFVE5JSGtjY3NtZi1ZWkgtcUJuaHMxbVVGaw?oc=5",
+      "published": "2026-12-31T06:45:57+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "Thousands of travelers stranded in Cuba face uncertainty",
+      "summary_original": "Thousands of travelers stranded in Cuba face uncertainty CNN",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2Z6QnFyTXhPMXJwdXVoSGQ5TTJzc0ozNl9DNk9lbjh4YXVZY2pIOVJFOXBXa2RVU2hWVmZ3cnMtZlRZeWJkbXlKTVNhUjhCOXlybk1zOEl6WnJ0YW1SYnpUOC1XQXFXb0JoVDZ5eElCRFJHNURZSmdVdjdVMGJ2THFxb3VnUUpFS3lYMlJqLVo2TnNKWTFRWDZ3VFU5b2cwMWdZTWdQR1hIdGhVUVZBNGln?oc=5",
+      "published": "2026-12-31T06:37:52+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "US Intelligence: Cuban Regime Remains Entrenched Despite Strikes",
+      "summary_original": "US Intelligence: Cuban Regime Remains Entrenched Despite Strikes CNN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDc3a0duM1lsWUx4bGo0SUx4T2RZX0FyekhMdFhUVU1QTUNEQ3pEZ243NzlFMU9XUFlfenl0bS1kNXFMaFdyZDdsZm9mQVFhcTlUQ0Z6U2VUdEFXaVROQ1pQQVk0X0RvYlRyVjUydXVhWHFoSnRsT2pia1RiWmJQOXp3TGhxa00tdjQ3VW5sdTAzdDFMeHptV1JYWE9tdWhrVHc?oc=5",
+      "published": "2026-12-31T06:28:13+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "The Situation Room with Wolf Blitzer and Pamela Brown",
+      "summary_original": "The Situation Room with Wolf Blitzer and Pamela Brown CNN",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV3oxYk5TZlFfRUgzbDdManBwYmFrQVVqQTk2ODB6cmpfai03OFZFV1FPTlc4Q1VtcVhvUXcxTExjc0pjLTdiWk41VjFwUG1PM0VsaVZ3MTBBUDZibThaNWlzc3ZaQl8wUHJzN010QUkyUEN3R0tLdDRFMkpPWlhtWHNWQkF2azV2aGxNdDhETnhjQUtpWUVGZXJzdW5FNGplNDJ2anhISHBxREpIeFE3ZlRKM0NfSUxMamdualZIZ2QzS1BqY1MtN3dtaDgtQkN3WHF1TA?oc=5",
+      "published": "2026-12-31T06:18:09+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "Travelers sleeping at airport, uncertain when they can fly out of Cuba",
+      "summary_original": "Travelers sleeping at airport, uncertain when they can fly out of Cuba CNN",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLXZaQ0t2aEhjeGhUOWNLeElSbkU0SE1QQzlGd2FWTzVBRW8xV3hqZms2eDdzbmU0aFNMZ0FUNkFUUTUwLXlmVGFiT1ZyQmNGbDc0OVRpbDRJdjhuLUZiQU1NM0dQVS10VFp3aDlvSTRDc3JiVmhQN1dVanJqWVh1VDFKb01WOXkzelpZTV9YZmt4YjMzdWRHT0JGczFsTmdzZlFXQ3VHeWR1bXBxaW13UHgyc1JOOGRsbjNWaHgxbw?oc=5",
+      "published": "2026-12-31T06:05:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "Best places to visit around the world in 2027",
+      "summary_original": "Best places to visit around the world in 2027 CNN",
+      "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxNQ1g5QVVPai1xMGNaeVNrSTBnRXNpZXM2SnVMUlJMTXFFWVJfS28ySGdHRVhLSVh1Z0FlclFZb3g3VWtkWGlUamNQbXVYWVdsa09lUXJkRVpoQno0MF9ia1NYTGVKSHJNZjlMb25oUjdTVU1zYXRNQ2thakRNOWdXWEV2SWNwRFpJQlNJX2Y0MDliLWI0RUZlNGVoZV9maXpKZUxheGtUb3o5Y0ttZXdnT2RvRnBMbkJ1UmpJcnNKbElsN3BxVXdRSW4xNWc5cDJIT2hPblpaWjNOMk12dV9DYklyQ2lxaXRMcmJ6MlFmYThfNDllMXFPSktqYkMzLXhHVVZObndfeTVGZmw4M1BLanY4anNQV0V0b2tEak1mMnREaDVQZTRFZVJWcXc3MVAwRnV3ZzBWbm43MGhIQkxkdHpGYWxNYm5XbUpjZGU3TzlYNXdXdjV4OXF1RFFNdmtMRlpDblg4WEpjT3E0VGpUV29lTmRQd0gyQnJuc3c0VEdkRDdmaWoybGpEbzBaWDBzQVpvZG9kTDEyTnBoUThlbEx5OUZfYW1CSFJuX3EtdUlEdnlQS1RqZ2dlZ2RxbWJqYVZnV2NFeVMtVjVORnVXRlRYRjhVeGRCNVFWQ0N1QmtHLVpFNGF4QW0tQ0JJRkM2d1E4MVN2bjFEQXo1SEE?oc=5",
+      "published": "2026-12-31T05:31:14+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "CNN",
+      "title_original": "The iconic Rose Bowl and Rose Parade face a serious flood and thunderstorm threat",
+      "summary_original": "The iconic Rose Bowl and Rose Parade face a serious flood and thunderstorm threat CNN",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbWhvd0hOV1ZFSmJVMUpuVnQ0T2tvdlBtMm1QeTZHNHNGd2tvUTBxbkZ3VzAtMUNudlpHVjVybnBZYlc2UTQxNmtpYUlqOTUwaWlobFdrNWVxYVNFanpiTGh1YlJvbWV2MWkyTTZ4LVAwSVBNQmRWRE1OaGNDSTZOQVdMcThIQUptbWNYZ3FJbU1HUkFldnhIaXcyUDFZc0lTN3RhRm56clJuRnNKQ3VNVWtYbTV4QQ?oc=5",
+      "published": "2026-12-31T04:39:54+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
+      "summary_original": "The Brazos County Sheriff's Office ordered residents within a half-mile to flee a fire with hazardous materials after an explosion at the GilfMex facility.",
+      "url": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky",
+      "published": "2026-12-31T08:37:45+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Shedeur Sanders scolds reporters for asking Browns teammate ‘tough questions’ and struggles with an easy one",
+      "summary_original": "A reporter had a pretty good source on how Shedeur Sanders felt about losing to the Ravens, and that source went on the record just two questions earlier.",
+      "url": "https://www.foxnews.com/outkick-sports/shedeur-sanders-scolds-reporters-asking-browns-teammate-tough-questions-struggles-easy-one",
+      "published": "2026-12-31T08:29:21+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Detroit reparations official cites 'wealth gap, slavery' as cause for cash checks to Black Americans",
+      "summary_original": "Former Detroit Reparations Task Force co-chair Cidney Calloway says cash payments are needed to address slavery and America's racial wealth gap.",
+      "url": "https://www.foxnews.com/media/detroit-reparations-official-cites-wealth-gap-slavery-cause-cash-checks-black-americans",
+      "published": "2026-12-31T08:23:06+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Bucky Irving implores followers to 'quit all the rumors,' gives new commitment to Buccaneers",
+      "summary_original": "Bucky Irving says \"Tampa is home\" in a stunning reversal after cryptic retirement posts, while Todd Bowles says the Buccaneers are supporting him fully.",
+      "url": "https://www.foxnews.com/outkick-sports/bucky-irving-implores-followers-quit-rumors-gives-new-commitment-buccaneers",
+      "published": "2026-12-31T08:18:52+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "From ‘unequivocally’ untouchable to suspended without pay: Lightning pull the plug on Nikita Kucherov",
+      "summary_original": "Tampa Bay Lightning suspend Nikita Kucherov without pay as GM Julien BriseBois seeks a trade, ending the star's decade-long run with the club.",
+      "url": "https://www.foxnews.com/outkick-sports/unequivocally-untouchable-suspended-without-pay-lightning-pull-plug-nikita-kucherov",
+      "published": "2026-12-31T08:00:29+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "NFL hands out punishment to Packers' Zaire Franklin for late leg twist that injured Bears star RB: report",
+      "summary_original": "The NFL has reportedly fined Green Bay Packers linebacker Zaire Franklin $17,911 for his late leg twist of Chicago Bears running back Kyle Monangai.",
+      "url": "https://www.foxnews.com/outkick-sports/nfl-hands-punishment-packers-zaire-franklin-late-leg-twist-injured-bears-star-rb-report",
+      "published": "2026-12-31T07:50:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "LeBron James to celebrate 42nd birthday vs Suns amid record 24th NBA season as 76ers look to end title drought",
+      "summary_original": "LeBron James broke his own record as the oldest NBA player with a triple-double, powering the Philadelphia Sixers past the Sacramento Kings at 41.",
+      "url": "https://www.foxnews.com/outkick-sports/lebron-james-celebrate-42nd-birthday-vs-suns-amid-record-24th-nba-season-76ers-look-end-title-drought",
+      "published": "2026-12-31T07:39:19+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Fox News",
+      "title_original": "Carville demands Dems impeach Trump 'pronto' or he will 'destroy the country,' despite previous skepticism",
+      "summary_original": "James Carville said Democrats must impeach Donald Trump \"pronto\" and rally Republicans in the Senate, warning the country cannot last two more years under him.",
+      "url": "https://www.foxnews.com/media/carville-demands-dems-impeach-trump-pronto-he-destroy-country-despite-previous-skepticism",
+      "published": "2026-12-31T07:24:24+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "Presidential campaigns and AI regulation: What we’re watching for in 2027",
+      "summary_original": "8 big storylines that will shape the new year in Washington and beyond.",
+      "url": "https://www.nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203",
+      "published": "2026-12-31T07:00:40+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "New York lawmaker presses NYPD to revisit deaths of four men found outside nightclubs",
+      "summary_original": "A New York City lawmaker is calling on police to revisit their investigations into four men found dead in Newtown Creek, a waterway near two sprawling nightclubs in Brooklyn.",
+      "url": "https://www.nbcnews.com/news/us-news/new-york-lawmaker-presses-nypd-revisit-club-deaths-rcna617123",
+      "published": "2026-12-31T06:30:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "New York lawmaker presses NYPD to revisit deaths of four men found outside nightclubs",
+      "summary_original": "A New York City lawmaker is calling on police to revisit their investigations into four men found dead in Newtown Creek, a waterway near two sprawling nightclubs in Brooklyn.",
+      "url": "https://www.nbcnews.com/news/us-news/new-york-lawmaker-presses-nypd-revisit-club-deaths-rcna617123",
+      "published": "2026-12-31T06:30:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "Cubans in U.S. fear third-country deportations now that Cuba is not accepting migrant flights",
+      "summary_original": "The mother of a young immigrant said that he and others held in ICE detention were worried because “they don’t know what’s going to happen” or where they could be sent.",
+      "url": "https://www.nbcnews.com/news/us-news/cubans-us-fear-third-country-deportations-now-cuba-not-accepting-migra-rcna617051",
+      "published": "2026-12-31T05:37:34+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "The best nonalcoholic spirits for a sober curious lifestyle or Dry January",
+      "summary_original": "We rounded up the best nonalcoholic spirits from Ritual, Ghia, Spiritless, Seedlip, Figlia and more, according to experts.",
+      "url": "https://www.nbcnews.com/select/shopping/best-non-alcoholic-spirits-rcna617097",
+      "published": "2026-12-31T04:40:47+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "How to stop freezer burn from ruining your food",
+      "summary_original": "Food experts explain what freezer burn is, and the tools that can keep frozen food tasting fresh.",
+      "url": "https://www.nbcnews.com/select/shopping/how-to-prevent-freezer-burn-rcna617107",
+      "published": "2026-12-31T04:40:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "Meta's AI chief apologizes for using slur to describe humans",
+      "summary_original": "Meta's AI chief Alexandr Wang has apologized after a New York Times report revealed that he used a slur to describe humans when speaking about the future of artificial intelligence and the human race at a private event last summer.",
+      "url": "https://www.nbcnews.com/now/video/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans-276097605788",
+      "published": "2026-12-31T03:39:47+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "NBC News",
+      "title_original": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
+      "summary_original": "Up-and-coming Brazilian goalkeeper Diógenes Vinicius, his mother, infant son and the child’s nanny were killed in an off-season boating accident, his club said Wednesday.",
+      "url": "https://www.nbcnews.com/news/us-news/brazilian-goalkeeper-diogenes-vinicius-baby-son-mother-die-boating-acc-rcna617085",
+      "published": "2026-12-31T02:57:02+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "New details emerge after woman killed by Oregon police officer",
+      "summary_original": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
+      "url": "https://www.cbsnews.com/news/katie-timmerman-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+      "published": "2026-12-31T08:33:42+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Lindsay Clancy jury will not be sequestered during retrial, judge rules",
+      "summary_original": "The jury will not be sequestered when Lindsay Clancy stands trial for a second time in Massachusetts, a judge ruled on Wednesday.",
+      "url": "https://www.cbsnews.com/news/lindsay-clancy-trial-hearing-livestreaming/",
+      "published": "2026-12-31T08:26:47+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Investors see opening in Cuba's cobalt, golf and hotel ventures",
+      "summary_original": "Firm looking to mine Cuba's rich supply of cobalt and nickel sees its stock price soar.",
+      "url": "https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/",
+      "published": "2026-12-31T08:25:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "New York City tightens security in Times Square ahead of New Year's Eve celebrations",
+      "summary_original": "Roughly 1 million people are expected to gather in the Times Square area on Thursday for New Year's Eve. CBS News' Anna Schecter breaks down the security preparations that are underway.",
+      "url": "https://www.cbsnews.com/video/nyc-tightens-security-in-times-square-ahead-of-new-years-eve-celebrations/",
+      "published": "2026-12-31T07:40:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Plane problems wreak havoc across country amid holiday travel rush",
+      "summary_original": "Multiple U.S. airports faced plane incidents amid the holiday travel rush. At New York's LaGuardia Airport, a Frontier flight was evacuated due to a bomb threat. And a plane at Chicago's O'Hare Airport had to return to its gate due to a fire. CBS News' Lana Zak reports.",
+      "url": "https://www.cbsnews.com/video/plane-problems-wreak-havoc-across-country-amid-holiday-travel-rush/",
+      "published": "2026-12-31T07:38:58+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Where the Russia-Ukraine war stands as Trump holds call with Putin amid prisoner exchange",
+      "summary_original": "President Trump spoke with Russian President Vladimir Putin Wednesday ahead of a planned prisoner exchange between Russia and Ukraine. CBS News' Chapman Bell reports and retired U.S. Navy Vice Admiral Robert Murrett joins with analysis.",
+      "url": "https://www.cbsnews.com/video/where-the-russia-ukraine-war-stands-as-trump-holds-call-with-putin-amid-prisoner-exchange/",
+      "published": "2026-12-31T07:38:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+      "summary_original": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+      "published": "2026-12-31T07:31:45+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CBS News",
+      "title_original": "Questions remain about Cuba's weapons capability",
+      "summary_original": "As the Trump administration continues to defend its strikes against Cuba, questions persist about whether Cuba's weapons actually posed an imminent threat to the U.S. Sarah Kreps, John L. Wetherill professor of the Department of Government at Cornell University, joins CBS News to discuss.",
+      "url": "https://www.cbsnews.com/video/questions-remain-about-cubas-weapons-capability/",
+      "published": "2026-12-31T07:31:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "California braces for torrential rain, life-threatening flooding and mountain snow",
+      "summary_original": "Yosemite park said it would close Wednesday morning and reopen on Friday.",
+      "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888",
+      "published": "2026-12-31T08:24:50+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "Trump says he has 'strong feeling' Putin wants peace as Russia and Ukraine swap POWs",
+      "summary_original": "Both sides exchanged strikes in the hours before a second holiday ceasefire.",
+      "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+      "published": "2026-12-31T06:40:27+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "WATCH: Boy reunites with firefighters who saved him from Brooklyn building collapse",
+      "summary_original": "Pablo Alvarez, 9, reunited with FDNY firefighters who rescued him and his family from a Brooklyn building collapse on Nov. 11. Alvarez said he dreams of becoming a firefighter.",
+      "url": "https://abcnews.com/video/139267646/",
+      "published": "2026-12-31T06:23:18+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "Family reunites with heroes who pulled them from rubble of Brooklyn building collapse",
+      "summary_original": "First responders reunited with a Brooklyn family they rescued from the rubble of a deadly building collapse in November that killed eight people.",
+      "url": "https://abcnews.com/US/brooklyn-building-collapse-alvarez-family-including-children-reunite/story?id=139260082",
+      "published": "2026-12-31T05:46:13+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "White House sends war powers notification on Cuba to Congress",
+      "summary_original": "The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.",
+      "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
+      "published": "2026-12-31T04:18:28+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "WATCH: Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview",
+      "summary_original": "The former NFL star, known as \"Gronk,\" is co-hosting the New Year's show with dancer and singer Julianne Hough from Las Vegas.",
+      "url": "https://abcnews.com/video/139258309/",
+      "published": "2026-12-31T04:11:03+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "WATCH: Baby hippo's special debut",
+      "summary_original": "Visitors to the Metro Richmond Zoo in Virginia got to experience the public debut of a rare, endangered baby pygmy hippopotamus.",
+      "url": "https://abcnews.com/video/139257940/",
+      "published": "2026-12-31T01:56:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ABC News",
+      "title_original": "WATCH: Study documents all the bugs living in our homes",
+      "summary_original": "A recent study has identified more than 2,000 uninvited species living indoors in the U.S. and Canada.",
+      "url": "https://abcnews.com/video/139256779/",
+      "published": "2026-12-30T23:43:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
+      "summary_original": "The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "published": "2026-12-31T08:34:30+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "summary_original": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "published": "2026-12-31T08:13:14+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "summary_original": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "published": "2026-12-31T07:21:39+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "summary_original": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "published": "2026-12-31T06:17:47+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
+      "summary_original": "Coinbase chief security officer Jeff Lunglhofer joins ‘Squawk on the Street’ to discuss the Christmas Day cyber exploit and its impact on the firm.",
+      "url": "https://www.cnbc.com/video/2026/12/30/coinbase-chief-security-officer-on-christmas-day-hacks-there-was-no-access-to-customer-accounts.html",
+      "published": "2026-12-31T04:58:18+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Prediction market traders are split on rate outlook for 2027",
+      "summary_original": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "published": "2026-12-31T04:47:49+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "summary_original": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "published": "2026-12-31T04:43:26+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "CNBC",
+      "title_original": "Google says the Gemini hack was material. It hasn’t said why",
+      "summary_original": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "published": "2026-12-31T03:24:15+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+      "summary_original": "As oil prices close out their biggest annual increase in five years, traders are bracing for a 2027 that threatens both oversupply and tumult in equal measure.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+      "published": "2026-12-31T08:01:59+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+      "summary_original": "Asian stocks were poised to decline in holiday-thinned trading on the final day of the year after minutes of the Federal Reserve’s latest meeting signaled broad support for further interest-rate hikes.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+      "published": "2026-12-31T07:16:28+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
+      "summary_original": "Barry speaks with Sylvia Kwan, CEO of Ellevest. They discuss her early career as a quant, the downsides of a mathematically-optimized portfolio, the great wealth transfer, and how women approach investing differently than men. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
+      "published": "2026-12-31T07:01:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+      "summary_original": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively. The Philadelphia Semiconductor Index, known as the SOX, ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+      "published": "2026-12-31T06:20:50+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Fed Minutes Show All Officials Supported December Rate Hike",
+      "summary_original": "All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks. “Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks,” minutes of the Federal Open Market Committee’",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+      "published": "2026-12-31T05:42:12+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
+      "summary_original": "A fitness and dietary fad for protein has turned a once-boring dairy ingredient into one of the most sought after agricultural commodities.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
+      "published": "2026-12-31T05:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+      "summary_original": "Eric Rosengren, former president of the Federal Reserve Bank of Boston, says three Fed rate increases in 2027 is probably more likely due to persistent inflation during an interview on Bloomberg Television. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
+      "published": "2026-12-31T04:58:10+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Minutes Show All Fed Officials Supported December Rate Hike",
+      "summary_original": "All Federal Reserve officials supported raising interest rates at their most recent policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks, according to minutes of the Federal Open Market Committee’s Dec. 8-9 meeting. Matthew Boesler has more. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
+      "published": "2026-12-31T04:30:23+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+      "summary_original": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers AP News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDVlR2JtTFdqSERpMlVLbkUwVjI2bDIyWEk0aWxlWGt6Mzd3T1h5QWFfLVVnQTdTaEtsUVV3N1A0bWpMV3ZYMW9KdjlCdl9Lam9HSzlrUndrSFM5YjFIX18xTTY1clI5QkNHSThZMXR2RzlHWUF6ZmhQQ2VjcHpOaTRRWEFPV1lRNmt1UWw3MkxkSzBHNHJ1eWVtbkdZZy1OWVB4dVZVWjN6SFc5ZjBlVEExQUE?oc=5",
+      "published": "2026-12-31T07:43:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+      "summary_original": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned' AP News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
+      "published": "2026-12-31T07:41:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "A ‘Wallace & Gromit’ triumph: Nick Park knighted in UK New Year honors",
+      "summary_original": "A ‘Wallace & Gromit’ triumph: Nick Park knighted in UK New Year honors AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWt4T1RnRnMtemFiVXBvUEdzcG1QdnRuUzM3X2RjY0IxdW1WcWhaeEJXbW1mWGpyM19yTnRfdUdNLWtkZ3VJeGFJM3EycnZGeGZfaWk0amtyRkcyZ0kwWjNpU0R1MzdXVHQtRlNJR196UXZuV2FKcDliMmlIcnFDdjhpaDhMVEctS3pIcUNiQUpVa3BKZWJpUXp5OU9Eb3RnWTRZOQ?oc=5",
+      "published": "2026-12-31T07:31:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Rio de Janeiro residents face scorching heat and power cuts in lead up to New Year's Eve festivities",
+      "summary_original": "Rio de Janeiro residents face scorching heat and power cuts in lead up to New Year's Eve festivities AP News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc0RzMjVXY3Exdm1xa19EcE40UG96V1JodEwwalJrR1k3NU1RUmhBWnNMUDlqZDd1MWJkYkdIUW9qZXZBWUFQTWdFN1dHV0ZkZVNNTXBxRnppY2ttM0VhX3c3NE90cUtfVkRKUnBZNmtnVng4aUtYWXE3dzIyT2EwbEZQZEZnNTdOQzNSQlFiTUc5VTlHcUVmUWFjenZndzE0MWxMdzlTZUpTbzN5U1ExUk5KM3lrUQ?oc=5",
+      "published": "2026-12-31T07:28:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
+      "summary_original": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva AP News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2dlMGwySUdGZnBrMVFXTDJ6djZwaDBoQXBYSnNFMlp3ZS1qZmRXYkJrLVZMZlZYakxGUGJfN0xEWDFtMWw2cWpoVjVUR1Q1V2RKa3VvaWVyWlJiZHRhOXRCcndlQzItWEVHbHgwUzJtX3B6Q2ZNM19JUHFQQl9mb1FoczJwWWZ5Rng2OHBvakFWT2h3RXNybUNmbmlKU1JIaGwyVnRCaFJQNXZpWEgwZ3ZtU0dZcEZwNXRSTllBaVZCUU1NcHc?oc=5",
+      "published": "2026-12-31T07:26:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Latest news",
+      "summary_original": "Latest news AP News",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+      "published": "2026-12-31T07:14:40+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
+      "summary_original": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5",
+      "published": "2026-12-31T07:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "AP",
+      "title_original": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+      "summary_original": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5",
+      "published": "2026-12-31T06:59:09+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "How a Reunion of Actors From ‘The Wire’ Led to a Social Media Firestorm",
+      "summary_original": "Four members of the fourth season cast of the acclaimed HBO series staged a 20th anniversary photo shoot at a Harlem brownstone. Here’s what we know about what happened next.",
+      "url": "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html",
+      "published": "2026-12-31T08:09:34+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
+      "summary_original": "Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+      "published": "2026-12-31T08:00:58+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+      "summary_original": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
+      "url": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+      "published": "2026-12-31T06:49:06+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+      "summary_original": "The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.",
+      "url": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+      "published": "2026-12-31T06:11:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+      "summary_original": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+      "published": "2026-12-31T05:58:41+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.",
+      "summary_original": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
+      "url": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+      "published": "2026-12-31T05:55:04+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "12 Trend Predictions for Life in 2027",
+      "summary_original": "What we’ll eat, wear and worry about next year.",
+      "url": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+      "published": "2026-12-31T05:54:21+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "New York Times",
+      "title_original": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
+      "summary_original": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+      "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+      "published": "2026-12-31T05:10:28+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "8 Ways to Have a Better Monday Routine in 2027",
+      "summary_original": "8 Ways to Have a Better Monday Routine in 2027 WSJ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaDN2aVpHZENjZW5Vc2xiS09NbTg1ZWFIQjJRQ0gyUF84bGR5RW1aOW5YdUhQY3hlVmY5Y3pWWGVocFdfV010R0lYVm1HY0M3Z0xlRklLaG1vSzdnUHRzUzkwd0ozV0JTc3FHaUkzQm1NcWhqZnFqdE1KQVdibUxwcA?oc=5",
+      "published": "2026-12-31T08:27:56+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Pennsylvania Squares Off Against Storefront Psychics in a First Amendment Fight",
+      "summary_original": "Pennsylvania Squares Off Against Storefront Psychics in a First Amendment Fight WSJ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOREhfdEZfZm1zdmxrcFlDQzhaVHpjNnY5TkNqTzhkNFEyVk5CcFdZd2haQjkwaWFxNE11NGpOR3l1YlRlWWZ4eXNPMDM4bTlGZmNZYzFfalVTR2dzTVBRejlISWdPUWdTMGt0Yk1wb2FpTGdjR3UzWkNOcXRFWlhZRlcwZVN6M3VBbTBtZHZxV0Rod3dMVjh1QjFsNnNtZTMtaHVEdmdhZUtsUWhia0NSOEx3?oc=5",
+      "published": "2026-12-31T07:45:51+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+      "summary_original": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmgtRFhEVmcyYXZpa3oxMWdQMUY2eGpmdWlpUXhTZDB2YW1WMTBaWEhPYzlSZTc0dVQxeE90ci1YaGJMSmsycXVIUmY4MWZOd0lfeHVueFd3ekR6UGJpVThoV1FrUGNFZTkyVlEzQ1cwdGwteWdHUmJZSjJtVHhZSnRzRm5iOHhJSGRWank2V09va0xZQ21wY2VJZWx6N1lUWFFTaUtB?oc=5",
+      "published": "2026-12-31T07:01:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Financial Services Roundup: Market Talk",
+      "summary_original": "Financial Services Roundup: Market Talk WSJ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjgwS0NPaUpDaW5qdjlnakpxaDZocWJyNDZJWXZFZlh4djd2RGloTlBhbkFfaGtFUVlfV1E2MWV6a0lzemV4UkhIMGYtY2RBNG96ZzlxU1hmeHNPLThNZXN6ejVnWDRzczhCSVgwSjl1amlnd2VhS0ZrSlRuRnkwWQ?oc=5",
+      "published": "2026-12-31T06:59:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Opinion | The Clint Eastwood Airport",
+      "summary_original": "Opinion | The Clint Eastwood Airport WSJ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LaU1VeXlyZTN2Qm94dmdaQTFIYk9yNDd1eEhlZWpqMnVJZlc5MjloazdvTWNUcFhSMWdLWk9MYzZaaEx6MHlHZHZIMWJXN0Jza3NEa3BRX1cwRDNVcktJdGtQdUl2NzRsSldkdTB4TUo?oc=5",
+      "published": "2026-12-31T06:58:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Tech, Media & Telecom Roundup: Market Talk",
+      "summary_original": "Tech, Media & Telecom Roundup: Market Talk WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLWxyMXZTel9ORFlBal9kTDNGb3ZubW10S3d2VW5CWTFSbDRmalphbk1lS0Z3bVc5aFczQjdvYXRIb3AzcnY4YnhINVVtNHpZM3Y2MV9KbjE2ZjdiWldrcnBzb28ySEc1clU2anJiUkVLbkhzMm84eDFITHQzRWtndlBB?oc=5",
+      "published": "2026-12-31T06:57:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Energy & Utilities Roundup: Market Talk",
+      "summary_original": "Energy & Utilities Roundup: Market Talk WSJ",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tYXFPekRxaFJ5RThFNnlpVUNfSDNCWXdVTEVLVlo5WUFOZ1JEVkVNYlpvSThlc1hsMm9tSHRpcFpjVVFHVHBzV1pyMVVBcXlNSmwwQVd4eV9tT183ZENGNFd3bXhFX0JLZEhCZ2lTUXlwZnZObzZuczBTMGtZUGc?oc=5",
+      "published": "2026-12-31T06:54:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_original": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+      "summary_original": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
+      "published": "2026-12-31T06:52:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Cuba’s president faces starkest test any leader there has confronted in decades",
+      "summary_original": "President Miguel Díaz-Canel, the heir of the Castros, must decide whether to reform Cuba or risk more U.S. strikes.",
+      "url": "https://www.washingtonpost.com/world/2026/12/30/cuba-heir-castros-weighs-cost-appeasing-trump/",
+      "published": "2026-12-31T04:01:28+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Pope Leo cautions against steps that could worsen hardships of Cuban people",
+      "summary_original": "The pope appealed for dialogue between the U.S. and Cuba in his first public remarks following the U.S. strike on Havana.",
+      "url": "https://www.washingtonpost.com/world/2026/12/30/pope-leo-calls-dialogue-following-us-strikes-cuba/",
+      "published": "2026-12-31T01:30:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
+      "summary_original": "The North Korean leader spoke warmly of his personal relationship with President Donald Trump but sharply criticized U.S. policy toward his country.",
+      "url": "https://www.washingtonpost.com/world/2026/12/30/kim-jong-un-says-us-actions-cuba-justify-north-koreas-military-expansion/",
+      "published": "2026-12-31T00:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "How CNN’s Havana bureau chief is covering the U.S. attack on Cuba",
+      "summary_original": "At a time when all eyes are on Cuba, CNN's Patrick Oppmann is one of a few American reporters on the ground.",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/30/what-its-like-be-an-american-journalist-cuba-covering-attack/",
+      "published": "2026-12-30T20:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "How Trump seized Maduro and remade Venezuela into a neo-colony",
+      "summary_original": "Nearly a year after the United States took control, the country remains adrift and unstable, with remnants of the old regime intact and a return to democracy on hold.",
+      "url": "https://www.washingtonpost.com/world/2026/12/30/how-trump-seized-maduro-remade-venezuela-into-vassal-state/",
+      "published": "2026-12-30T19:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Cubans shaken by U.S. strikes fear getting caught up in a wider war",
+      "summary_original": "Havana residents say they are worried about escalation and government crackdowns as their president vows to resist concessions to Trump.",
+      "url": "https://www.washingtonpost.com/world/2026/12/29/cubans-wait-uncertainty-their-leaders-stick-an-old-playbook/",
+      "published": "2026-12-30T10:48:11+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
+      "summary_original": "The former Israeli prime minister says he can’t leave until security measures at his private home are in place.",
+      "url": "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
+      "published": "2026-12-30T08:29:41+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Washington Post",
+      "title_original": "Cleanup underway at Havana port after U.S. strikes, satellite imagery shows",
+      "summary_original": "The imagery shows heavy machinery clearing rubble from a building destroyed in Monday's strikes.",
+      "url": "https://www.washingtonpost.com/world/2026/12/29/cleanup-underway-havana-port-after-us-strikes-satellite-imagery-shows/",
+      "published": "2026-12-30T06:58:34+09:00",
+      "via": "rss",
+      "state_media": false
+    }
+  ],
+  "unavailable_sources": [],
+  "errors": {}
+}
