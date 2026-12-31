@@ -1,0 +1,661 @@
+{
+  "team": "ru",
+  "team_name_ko": "러시아팀",
+  "collected_at": "2027-01-01T06:13:08.225588+09:00",
+  "headlines": [
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Новогодняя ночь на Первом. После боя курантов. Выпуск от 01.01.2027",
+      "summary_original": "Новогодняя ночь на Первом. После боя курантов. Выпуск от 01.01.2027 Первый канал",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVDNUWDh0bVdwX0N3WkR2dllvVHRjZEh0N1pxQm9pMGEzNm14WmFNVjlreWNTTThKUjNZQnI5RHI5QXN1REg3RHVKd0xsclpPOVYxSkItQTVIZjlEb3hXT3M3cnExU0NTSE9tdDBRUHltQ3M4RkpkNW12SDhVazRpYzNfVTdDRFFjQVZBcGx4SVdUYmIwc1hSUE11OHNxbkpWeGFWSFdFdmNGWmFCVVhfYzBiMnFRNVVyOU9fSG5ONDdfNmpv?oc=5",
+      "published": "2027-01-01T06:12:03+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Авиатор. Художественный фильм",
+      "summary_original": "Авиатор. Художественный фильм Первый канал",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rV01VeEgyQlZxMDljUnZmX2I4cWtzTDlhU0o0ODZUUmJOb1pjM193UUVQakdRek9uVEJ4bWhsXzhHUTdiZUxJX1FWT2NHYVEyZEpoY2ZVUVQ5aDZuWW14ZDJ2WWF4dTA0NWxqUVhHdUtUUQ?oc=5",
+      "published": "2027-01-01T05:56:05+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "«Фильм наверняка поразит как фанатов, так и рядовых зрителей». Чего ждать от музыкальной биографии Майкла Джексона",
+      "summary_original": "«Фильм наверняка поразит как фанатов, так и рядовых зрителей». Чего ждать от музыкальной биографии Майкла Джексона Первый канал",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWU1XcFpmVmFXZWRqTTdOdmE2NC0zTlAzTFlReUdLM29zdkc0dDczVjVoRXN5TUxpaE5UZ0N2ZS0wV21lWmZyeFBydWlEWW5TN3ZvR2cyUWdsMEdlVUNhT0R1WXdEOTRRNUc1OFpLZUlEMEtmdjRlaEFzaTAyUGJacXVnNVY3MENFMDNDRFNLaUJyU3ZDVDl1ek5SUXBnMXFjMHd2LWxETlAzQWxnbzZOX0dzcEw1TGhGSE9pdkNmb1pvRi1CTUpGeEVGNXRLMnRDd2hkakpGR0N0dkFIdWc?oc=5",
+      "published": "2027-01-01T05:35:57+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "SHAMAN. «Седая ночь». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026",
+      "summary_original": "SHAMAN. «Седая ночь». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026 Первый канал",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS3FtQzljRVZDajNoUFNmZUhpX2VHOHV3T1FfemlkNjlnVjBkdWd5SmVHOTRjUWRXcUg2cmlHNjlzSlplMlBaNTdjNERtU2RKb29TYkVsM0h6b1RPS21TcS00RkxlVmdWa2ZicEdEYW1QTkhUdWJQd0hLeml5dk1Ed1JaX1JveUotVTJuT1dIT2NwSkl1Z2V6SHhNZmJMUVI4NFhCU1hUV2Q0ZjFhSG50VG5DZnR4UUI2UlhiS0c0NDl6c0l3TGFPNElwTExfa202?oc=5",
+      "published": "2027-01-01T04:47:40+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Ваня Дмитриенко. «Шелк». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026",
+      "summary_original": "Ваня Дмитриенко. «Шелк». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026 Первый канал",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQUtBTHUtWGxSZnVuSTVLLTJVY3ZEUlhVOUF4dDN2U0JoT2NUV2lINGxENm5xeUtuWGRuMV9INWVCSmZ1dG9oRXdwbmkwY05OVGE0QVk4cUtOa29xR09fTGZMYTNScHdnN3dFczBWN1JuU3lacS0yNjN2bmRjMEhPd24tZ18xSE5fVHo5OHlTaXBJWmh0ZlNuSXJ4aHJDZHBnelV2bTFrdTJadVBINkMwN1ZrNGpqYjZQZTdQZ0FjeDJUd3EzYjNta3lCSGhZQ2xtSDRDaWVB?oc=5",
+      "published": "2027-01-01T04:47:39+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Ваня Дмитриенко и Анна Пересильд. «Силуэт». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026",
+      "summary_original": "Ваня Дмитриенко и Анна Пересильд. «Силуэт». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026 Первый канал",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOFBkOHZZcjJ6RVJ6czBBR2dkMTJFeXVWNklUNlAtb0V0STRkUklIYTQwX09JRlYxMnc4amI0RlRadlVDNmZYUkZFaUV4LTB5eGZCRnZDM3lZd2dOby0yTkpLOXBGQzVDbWRFeklXOXd4eHZRT3Y5eGIwNWFqbVJNbjlralFWYWV2V3M4Qko5My0wX096c1A3dlhGd011VFRNWENZb1I1VU4xSHRLZmpoQ0Z2SWFkWVp1dW5IMUFHcV9tVy0xMW1CYUFTbFFHc0FEMHZQZWg1SDVJeFJhRVFxRGtuQkdlTmVaT0FqcQ?oc=5",
+      "published": "2027-01-01T04:47:39+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Юрий Антонов. «Я вспоминаю». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026",
+      "summary_original": "Юрий Антонов. «Я вспоминаю». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026 Первый канал",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc1JIcERzVW5HT2xhWmdMYjNtMWNPS0JVR2djS0pCU05ieVhjbVdYTmhyMldUc1BlQ1NpTzJqRGFuQUl2aTdHeEI3UXpMLTQ0TEhtTHllbFQ1R0tCOGw1MExjczJuelAtYm9EQldXMTNUamdiRTJWbU13VUtTSEM2dEhJRXc5eWMwbUxrQ1lOLVFmWk5BUjJvaFRrODZoVVoxd1RpcG1sbnN3WXh4Vy1RalNDcTlicVhoR01iVHR4Z1kzQ2VLZFE4RG5RUEZXQXhVc2VnNWFxTmc1SnRO?oc=5",
+      "published": "2027-01-01T04:47:39+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Григорий Лепс, Олег Газманов и SHAMAN. «Офицеры». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026",
+      "summary_original": "Григорий Лепс, Олег Газманов и SHAMAN. «Офицеры». Новогодняя ночь на Первом. Фрагмент выпуска от 31.12.2026 Первый канал",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV3Rrc1EyWlNEMmUxNmRVT1NRX1hNbkk3TFNodU14dVZ3cUpMNFQ1Q0pkTGthMmhZYkVPTWQyQTUtZlFLR1J1ck1zSWhySnIwVzlaZVM2X01qUWJ3M1drRnd0dGQzUDNkZkFXNS1LTllMTUM1dzJjU2ROUVRtWGpJUWhzbzZoZzRMX3IzaXpubTVwSDRwMjRsclh0S190ZjR0NGtZQzVhcF9PZUZsNDF3Qk5qWWsxNHVFRzJDZ0sta05ldzBnRVM2UUF1Tmp1YXBXYWpkb0pKdEtTRUFsU1pqNk4tWTVucU5RaXVkalhoZlBQWUk?oc=5",
+      "published": "2027-01-01T04:47:39+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Мастусова считает, что тяга к детско-семейному кино будет всегда",
+      "summary_original": "Мастусова считает, что тяга к детско-семейному кино будет всегда vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWlsSXhiTnRfb3pGcjNvbzloUUczS2xHYzl1NWphYUxQVS13NDNJMHRoQTdiWERkMnAyUGlDdWR6Wk9oQWVvajJlTHNQZW5lSlcxc1EzdFh6aTRwcHlfRTlhNlA2elZXUmZjOWVfcTlXQVM5ZWlscEI2TEZfY25PUEJGYmNyOEhOVHJFNUZXbUNJMVVh?oc=5",
+      "published": "2027-01-01T04:49:21+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Культурный проект \"Гостиная Метрополя\" расширят в 2027 году",
+      "summary_original": "Культурный проект \"Гостиная Метрополя\" расширят в 2027 году vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3ZlZE9pX2VmaW9uX3Z3SXYzRXBhdEh2ZnFHR0hwUjVjUnhwWldERzBfdDd5dVFpcC1fVk53WV9HOF9SZU9LY1AyRXN5RExKQ0o5Ynk1cThBZGNEcUpKZGVkUFVxbGV6ejNQRWNuLWNYX3VFTXRDSTFtSGcxYjJDQTBsek1ydzJIQVkxNA?oc=5",
+      "published": "2027-01-01T03:24:28+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Гендиректор \"Метрополя\" рассказал, кто в основном останавливается в отеле",
+      "summary_original": "Гендиректор \"Метрополя\" рассказал, кто в основном останавливается в отеле vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSjN1ZGxZLWs1R0lyb09zc2l6bjFLVlpQaTloWGo3cjBST2JuLVhsakp2b3M0REdHdFpianVfejVvbGhLaGNfb2hFY2tVQ1FvU3JoTml2M0JkZFV4MVYxSWlHbHhnbndxSjZ2cklScncxaHhVbENsMGN1bXpINXVlcFRYdmhPOFBjdVE3Q1BSQ2dtSUllR0lvWFVuaDA?oc=5",
+      "published": "2027-01-01T03:24:00+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Адвокат Жорин рассказал, почему не может вернуться в Россию на Новый год",
+      "summary_original": "Адвокат Жорин рассказал, почему не может вернуться в Россию на Новый год vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGtwN0lxeXFSWGtXZ3VDbjJxNW9XYkFkTEhoTU1sSlQwM21rVTlyZnBsSlBtM09jZEJhd1g5S3ZMdzgydHFrbXlHTXVJd0RnLVQ2SnlwdzVnY1YwX3RrU1g1Q1dMQmJPdndzRnZkdGdPRlFQX0JFcFgxODZqSEVpZ2tOUjkyejdsYU93TWpsWUc0LTdHQmtnMXhXTzRDcWJG?oc=5",
+      "published": "2027-01-01T02:49:05+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Минздрав изменит условия обязательного психиатрического осмотра",
+      "summary_original": "Минздрав изменит условия обязательного психиатрического осмотра vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzBWbDBySTFwM2hCTGlTN3pnU2tGdHdLeFRCZkgyWHdFbUFhUGFRYncwNVlFWkpaMnFNZ1NueHVDWEYwMlBwWmVYMG9PNjBSUnV4SW5QbGhxN1lSOXlmRk1BWDB4Xzl0Ny1qRHlDYmMxT0J4bGVvR0dyZmlkY3g0Z3p0YW01SHl6N0hGbDhHTXVEenhw?oc=5",
+      "published": "2027-01-01T02:34:42+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Убийца мирных жителей возглавил бригаду ВСУ",
+      "summary_original": "Убийца мирных жителей возглавил бригаду ВСУ vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4QTQ1M0pJMGxFYTBEeUZNWC1xSS1QNkR3RThPYUxCVF9WN0IxT1BiZFMyQlYyMVhnMVdVSEFZc3lBYko5SExhNEpWd2NvZUpOd2ZMd1JWa1dIbEhRd1Ftdk1PT1l5cWtxa1hncFo1MVpyM3NoSlp3Rw?oc=5",
+      "published": "2027-01-01T02:09:07+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "В Ирландии раскритиковал заявление премьера Польши о России",
+      "summary_original": "В Ирландии раскритиковал заявление премьера Польши о России vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVpQX2JXTGw1OURwM1JvLThhWjBnTlRCcjI2cm14MnA3TU1UMFhFU2FpNmJ6eFlpZ3VIOHVEX1hRakxZblhiN3hjNGZtQW1Fb3JlTjZxd0NsajNGM1BVTVNHZldrcFg1ejlTVzVWRWV2dEp6alN2TFlZZ3VuLVVWeWRkWnE1WlR2U19r?oc=5",
+      "published": "2027-01-01T01:41:55+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Файзуллин пробудет в Дудинке до восстановления всех систем ЖКХ, сообщил Песков",
+      "summary_original": "Файзуллин пробудет в Дудинке до восстановления всех систем ЖКХ, сообщил Песков vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaERGM21SN3RuaGJRbnFEN1A2NlppTGJ3WXlVaFVMVDBjeENrS1NvbjhsLXVKUlJ1dndEV0hKLWd2Wml0MWNtUE94Sm9FZUtwMDNyNEZxREFvZmFOUlZuQ01wZ2dSdVk3NFY2R0xFbUVPeXdWczJGOXBmajdkVUl2Tnlmdzlmb2M0dVlHMmVnVHAxUFN5NHhpMGpZLUI1QkJ2cGZFOTY2b2xSeGFV?oc=5",
+      "published": "2027-01-01T01:40:55+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В Московском регионе установили минимальный уровень доходов для мигрантов",
+      "summary_original": "Сумма составляет не менее 60 тыс. рублей для семьи до двух человек и 80 тыс. рублей - для семьи из трех и более человек",
+      "url": "https://tass.ru/ekonomika/28464585",
+      "published": "2027-01-01T06:10:00+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В РФ вступил в силу закон, запрещающий относить состав вейпов к коммерческой тайне",
+      "summary_original": "",
+      "url": "https://tass.ru/ekonomika/28470365",
+      "published": "2027-01-01T06:09:01+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В Германии тысячи человек приняли участие в молодежных новогодних протестах",
+      "summary_original": "В Берлине у станции метро Frankfurter Tor на востоке города против призыва в армию и сокращения расходов в соцсфере протестовали около 350 человек",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28470301",
+      "published": "2027-01-01T06:07:58+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Вступил в силу указ Путина о локализации материалов для формы ВС РФ",
+      "summary_original": "",
+      "url": "https://tass.ru/armiya-i-opk/28470363",
+      "published": "2027-01-01T06:07:03+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Председательство в СНГ перешло к Узбекистану",
+      "summary_original": "Страна намерена поставить в центр внимания вопросы экономики, новых технологий, транспорта, безопасности, образования, науки и развития человеческого капитала",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28465187",
+      "published": "2027-01-01T06:07:00+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Кэтрин Поллард вступила в должность и.о. генерального секретаря ООН",
+      "summary_original": "",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28470359",
+      "published": "2027-01-01T06:06:24+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Стоимость патента на работу для иностранцев в Москве и Подмосковье возросла",
+      "summary_original": "",
+      "url": "https://tass.ru/ekonomika/28470345",
+      "published": "2027-01-01T06:06:18+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В двух аэропортах Казахстана у россиян могут проверить разрешение на въезд",
+      "summary_original": "Речь идет об аэропортах Астаны и Алма-Аты",
+      "url": "https://tass.ru/obschestvo/28469827",
+      "published": "2027-01-01T06:06:01+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Средний размер пенсии неработающих пенсионеров составит 29,9 тысячи рублей",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/pensiya-2142753997.html",
+      "published": "2027-01-01T06:12:20+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "ВС России в 2026 году освободили 318 населенных пунктов в зоне СВО",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/svo-2142753794.html",
+      "published": "2027-01-01T06:12:11+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Ежегодную семейную выплату в 2027 году получат 1,5 миллиона родителей",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/vyplata-2142753630.html",
+      "published": "2027-01-01T06:10:08+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "ЕС полностью запрещает импорт российского СПГ, несмотря на энергокризис",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/evrosoyuz-2142753420.html",
+      "published": "2027-01-01T06:08:49+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Маткапитал впервые превысит один миллион рублей в 2027 году",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/matkapital-2142753269.html",
+      "published": "2027-01-01T06:07:48+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Иран задействовал секретный план после ударов США и Израиля, пишут СМИ",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/iran-2142753068.html",
+      "published": "2027-01-01T06:05:45+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "МРОТ в России с 1 января превысил 28 тысяч рублей",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/mrot-2142752902.html",
+      "published": "2027-01-01T06:05:06+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Трудовые мигранты с 2027 года будут содержать себя и членов семьи",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/migranty-2142752713.html",
+      "published": "2027-01-01T06:04:35+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Кушнер надеется на обмены гражданскими между Украиной и РФ в 2027 году",
+      "summary_original": "Спецпосланник президента США Джаред Кушнер выразил надежду на обмены гражданскими между Украиной и РФ в 2027 году. \"Украина, среди прочего, вернула 10 российских гражданских лиц.",
+      "url": "https://www.interfax.ru/russia/1140000",
+      "published": "2027-01-01T05:39:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "КСИР сообщил о подрыве четырех танкеров в Ормузском проливе",
+      "summary_original": "Корпус стражей Исламской революции Ирана (КСИР) завил о подрыве в четверг в общей сложности четырех нефтяных танкеров на морских минах районе Ормузского пролива, передает государственная телерадиокомпания IRIB.",
+      "url": "https://www.interfax.ru/world/1139999",
+      "published": "2027-01-01T05:08:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Президент Кубы выступает за диалог с США, но на равных и без предварительных условий",
+      "summary_original": "Президент Кубы Мигель Диас-Канель заявил, что считает возможным диалог с США по спорным вопросам, но только на равных и при условии невмешательства Вашингтона во внутренние кубинские дела.",
+      "url": "https://www.interfax.ru/world/1139998",
+      "published": "2027-01-01T05:07:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "США работают над эвакуацией застрявших на Кубе американцев - Трамп",
+      "summary_original": "Президент США Дональд Трамп заявил, что его администрация принимает меры, чтобы вывезти на родину американцев, застрявших на Кубе.\"Мы работаем над тем, чтобы они оттуда уехали\", - сказал он в интервью NBC News.",
+      "url": "https://www.interfax.ru/world/1139997",
+      "published": "2027-01-01T04:41:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Трамп заявил, что пока не решил, возобновлять ли удары по Ирану",
+      "summary_original": "Президент США Дональд Трамп заявил, что пока не определился, следует ли ему возобновлять нанесение ударов по Ирану. \"Мы не приняли решений.",
+      "url": "https://www.interfax.ru/world/1139996",
+      "published": "2027-01-01T03:58:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Тимур Ревенко назначен председателем Верховного суда Дагестана",
+      "summary_original": "Президент РФ Владимир Путин назначил Тимура Ревенко председателем Верховного суда Дагестана, соответствующий указ размещен на официальном портале правовой информации. \"Назначить на 6-летний срок полномочий в Верховном Суде Республики Дагестан и областных судах: председателем Верховного Суда Республики Дагестан Ревенко Тимура Михайловича\", - говорится в тексте документа.",
+      "url": "https://www.interfax.ru/russia/1139995",
+      "published": "2027-01-01T03:57:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "В CENTCOM сообщили об изъятии иранских криптовалютных активов на сумму $475 млн",
+      "summary_original": "Центральное командование ВС США (CENTCOM) сообщило об изъятии в 2026 году в координации с госструктурами и коммерческими партнерами иранских криптовалютных активов на сумму около $475 млн.\"Это позволило еще больше ограничить возможности Ирана по финансированию глобального терроризма\", - говорится в сообщении командования.",
+      "url": "https://www.interfax.ru/world/1139994",
+      "published": "2027-01-01T02:55:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Что произошло за день: четверг, 31 декабря",
+      "summary_original": "РФ и Украина провели обмен пленными, погибших от удара ВСУ во Льгове стало больше, \"Тампа\" отстранила хоккеиста Кучерова",
+      "url": "https://www.interfax.ru/russia/1139922",
+      "published": "2027-01-01T02:31:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Ольга Абрамова поздравила жителей Удмуртии с Новым годом",
+      "summary_original": "Ольга Абрамова поздравила жителей Удмуртии с Новым годом Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UdzZvSDlHZjJVdDZ2QXA3QnAwNzJtelZTblY5TkVuLXd6azRFTWxsck41R25scjRKZXJDOXhhZS02R0hsb25kSVZPNHJEUQ?oc=5",
+      "published": "2027-01-01T04:53:46+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "“Ъ” поздравляет вас с Новым годом!",
+      "summary_original": "“Ъ” поздравляет вас с Новым годом! Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIRVNXdENUdTBHSnZJenZJdDI0UnlrWE03LTRZODhfUkNvQTlURVhZcmNtSjY2Y0JGYS16cHhNUi1hMXo0UVdWajhBTk9KZw?oc=5",
+      "published": "2027-01-01T02:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Главные новости за 31 декабря. Кавказ – Коммерсантъ Ставрополь",
+      "summary_original": "Главные новости за 31 декабря. Кавказ – Коммерсантъ Ставрополь Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55eHdiaFhpS28xOEQ3dDE1Y0xaeXFWQ01QYk1TeFVLUlZHZEVLbzg5NXFXZmRidWdoQkRnXzF0QlNoeHhjTU5id0E0eXpNZw?oc=5",
+      "published": "2027-01-01T01:51:40+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Путин созвонился с Котюковым и Файзуллиным для обсуждения ситуации в Дудинке",
+      "summary_original": "Путин созвонился с Котюковым и Файзуллиным для обсуждения ситуации в Дудинке Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwYTFxZjZUaEhVYmRtZEJ2UG1zVk8xVldvS0VqSHpObVE0eGpXUTlzSUdEMXRuOG5LUXZ0UmFrWlZRWkNPc1hlQ3VQa0JyQQ?oc=5",
+      "published": "2027-01-01T01:44:26+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Путин разрешил сотрудникам Центробанка работать за рубежом",
+      "summary_original": "Путин разрешил сотрудникам Центробанка работать за рубежом Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BRzJST1FIR2p5ZXFWaVJEbHhUSmNEdEsya1RDeXpHZklCZ0ZFVVRIa2hqX2JlVHREcDNsajRickNoQ2ZjTnNTbW9MdzViQQ?oc=5",
+      "published": "2027-01-01T01:29:02+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Главные новости за 31 декабря. Кубань, Крым, Адыгея – Коммерсантъ Краснодар",
+      "summary_original": "Главные новости за 31 декабря. Кубань, Крым, Адыгея – Коммерсантъ Краснодар Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBybUpjSFU1cVYtRlh2TTlrSjNkc2JfTk9Edl9fSUl4R3RIcHJBUEVEcWRNd1BpdzVka24zSnpQVE0wM0ZkMU9VYVBrUUVNUQ?oc=5",
+      "published": "2027-01-01T01:22:34+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Путин разрешил «Газпрому» сделки с «дочками» без участия недружественных стран",
+      "summary_original": "Путин разрешил «Газпрому» сделки с «дочками» без участия недружественных стран Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kcTlYM2FITkdGQzg0RVZVcGI2ODhCcUhSMHRJWTVzandWSm5JQWYxdi1fUl94bWZUNHBxZmpBNG56RUxOYk1WbV9mTFVMQQ?oc=5",
+      "published": "2027-01-01T01:18:06+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Из украинского плена вернулись воронежские и белгородские военнослужащие – Коммерсантъ Воронеж",
+      "summary_original": "Из украинского плена вернулись воронежские и белгородские военнослужащие – Коммерсантъ Воронеж Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBicmpOTmFNQ19vZ0NfQUp4WTNJLXRhNHU3QVJObGd1ZGNvcEppN0JheG1ZclhOS09mbUtmNWhOdDRTRWJ5b1ZDbzZEVjFLUQ?oc=5",
+      "published": "2027-01-01T01:17:18+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "WSJ: украинские военные воевали в Судане на стороне повстанцев, которых обвиняют в массовых убийствах",
+      "summary_original": "Украинские военнослужащие воевали в Судане на стороне повстанческой группировки Силы быстрого реагирования, которая противостоит поддерживаемым Россией властям страны. Об этом сообщает The Wall Street Journal со ссылкой на суданских повстанцев и украинских военных.",
+      "url": "https://meduza.io/news/2026/12/31/wsj-ukrainskie-voennye-voevali-v-sudane-na-storone-povstantsev-kotoryh-obvinyayut-v-massovyh-ubiystvah",
+      "published": "2027-01-01T00:01:38+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Телеканалы Украины и стран Балтии отказались от показа новогоднего концерта Венской филармонии из-за участия российского дирижера",
+      "summary_original": "Телекомпании Латвии, Литвы и Эстонии, а также украинский вещатель «Суспільне» не будут транслировать ежегодный концерт Венского филармонического оркестра, который традиционно идет в прямом эфире 1 января.",
+      "url": "https://meduza.io/news/2026/12/31/telekanaly-ukrainy-i-stran-baltii-otkazalis-ot-pokaza-novogodnego-kontserta-venskoy-filarmonii-iz-za-uchastiya-rossiyskogo-dirizhera",
+      "published": "2026-12-31T22:49:20+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Надоели скучные новогодние огоньки? Жми сюда — обещаем музыкальную вечеринку на любой вкус!",
+      "summary_original": "Вас тоже пугает перспектива в новогоднюю ночь включать телевизор и смотреть унылое поздравление президента, а затем жевать салаты под официозные «голубые огоньки»? Понимаем! Мы решили найти альтернативу. Редакторы «Медузы» вспомнили любимые концерты и выбрали музыкальные видео, которые подойдут для праздника. Получилась подборка весьма эклектичная по стилям — зато под любое настроение. Вам обязате",
+      "url": "https://meduza.io/slides/nadoeli-skuchnye-novogodnie-ogonki-zhmi-syuda-obeschaem-muzykalnuyu-vecherinku-na-lyuboy-vkus",
+      "published": "2026-12-31T22:25:56+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Как открыть шампанское и не потерять зрение? Вот как! Распечатайте этот плакат и повесьте на видном месте, чтобы в разгар праздника не пришлось ехать в больницу",
+      "summary_original": "Снова и снова люди травмируют глаза, открывая шампанское. Новогоднее веселье заканчивается разрывом сетчатки, глаукомой, смещением хрусталика и другими повреждениями. Иногда серьезных последствий не возникает (особенно если человек получил нужную медицинскую помощь быстро). Иногда — в результате человек теряет зрение на одном глазу. Даже если бутылку, открывая, направили в стену, но не стали удерж",
+      "url": "https://meduza.io/feature/2026/12/31/kak-otkryt-shampanskoe-i-ne-poteryat-zrenie-vot-kak",
+      "published": "2026-12-31T22:06:20+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "В Екатеринбурге возле МФЦ появился знак «Росстрел». Он провисел меньше суток. Это работа уличного художника Митеньки ПСЛЧ по мотивам мема о расстреле россиян с 1 января",
+      "summary_original": "Екатеринбургский уличный художник Митенька ПСЛЧ в своем телеграм-канале опубликовал фотографии таблички «Росстрел», которую он повесил возле одного из центров «Мои документы». Знак оформлен как название государственного ведомства — под словом «Росстрел» более мелким шрифтом написано: «Региональное отделение социальной службы технического расстрела единиц людей по Свердловской области».",
+      "url": "https://meduza.io/feature/2026/12/31/v-ekaterinburge-vozle-mfts-poyavilsya-znak-rosstrel-znak-provisel-menshe-sutok",
+      "published": "2026-12-31T21:56:55+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Война. 1772-й день. Началось новогоднее перемирие. Накануне ВСУ ударили по Льгову — погибли более 20 человек. Это крупнейшая атака на российский город за три года",
+      "summary_original": "«Медуза» с 24 февраля 2022 года в прямом эфире рассказывает о российско-украинской войне. Мы ежедневно публикуем ваши письма, потому что уверены: о войне нужно продолжать говорить. Поделитесь с нами мыслями о войне. Какие чувства вы испытываете? Как война влияет на вашу жизнь и ваше отношение к миру? Если у вас есть история, связанная с войной, — расскажите ее. Форма для обратной связи — в конце э",
+      "url": "https://meduza.io/feature/2026/12/31/voyna",
+      "published": "2026-12-31T21:32:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Путин выступил с новогодним обращением. Он поблагодарил россиян за «умение отвечать на вызовы времени» и «всенародную поддержку» военных",
+      "summary_original": "Президент России Владимир Путин выступил в Кремле с обращением к россиянам по случаю наступающего 2027 года. Днем 31 декабря по московскому времени его показали в эфире российских телеканалов на Дальнем Востоке. Первыми обращение президента услышали жители Камчатки и Чукотки.",
+      "url": "https://meduza.io/news/2026/12/31/putin-vystupil-s-novogodnim-obrascheniem-on-poblagodaril-rossiyan-za-umenie-otvechat-na-vyzovy-vremeni-i-vsenarodnuyu-podderzhku-voennyh",
+      "published": "2026-12-31T21:14:22+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Этот старый советский мультфильм советуют посмотреть в новогоднюю ночь. Сомнительно, ведь праздничного настроения он вам точно не добавит",
+      "summary_original": "«Если 31 декабря ровно в 23:54:17 включить мультфильм „Будет ласковый дождь“, то в полночь робот поздравит вас с новым 2027 годом». Такие рекомендации стали появляться на днях в соцсетях.",
+      "url": "https://meduza.io/feature/2026/12/31/etot-staryy-sovetskiy-multfilm-sovetuyut-posmotret-v-novogodnyuyu-noch",
+      "published": "2026-12-31T20:39:25+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Путин разрешил «Газпрому» сделки с акциями подконтрольных компаний",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425460-putin-razreshil-gazpromu",
+      "published": "2027-01-01T01:55:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Путин разрешил направлять сотрудников ЦБ в дипмиссии за рубежом",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425459-putin-razreshil-napravlyat",
+      "published": "2027-01-01T01:33:12+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "В Дудинке без отопления остаются семь домов",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/society/news/2026/12/31/1425458-v-dudinke-bez-otopleniya",
+      "published": "2027-01-01T01:14:38+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "«Самокат» опроверг сообщения о массовых жалобах покупателей на красную икру",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/business/news/2026/12/31/1425457-samokat-oproverg",
+      "published": "2027-01-01T00:40:58+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Лантратова сообщила о возвращении из украинского плена более 3600 военных за год",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425455-lantratova-soobschila",
+      "published": "2027-01-01T00:19:02+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Путин объявил 2027-й Годом человека труда",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425456-putin-obyavil",
+      "published": "2027-01-01T00:16:21+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Путин продлил запрет на покупку долей в иностранных компаниях без разрешения ЦБ",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425454-putin-prodlil-zapret",
+      "published": "2026-12-31T23:59:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Дошедшим пешком из Москвы до Владивостока супругам подарили автомобиль",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/society/news/2026/12/31/1425450-suprugam-podarili-avtomobil",
+      "published": "2026-12-31T22:45:23+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "В России вырос МРОТ",
+      "summary_original": "С 1 января МРОТ вырос до 28 935 рублей",
+      "url": "https://www.rbc.ru/rbcfreenews/6b22f3c14a6f65975264bf54",
+      "published": "2027-01-01T06:06:58+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "В ЕС вступил в силу запрет на ввоз СПГ из России",
+      "summary_original": "С начала 2027 года ЕС вводит полный запрет на импорт российского СПГ по долгосрочным контрактам. С сентября запретят поставки трубопроводного газа. Москва предупреждала о последствиях отказа Европы от российских энергоносителей",
+      "url": "https://www.rbc.ru/economics/01/01/2027/6b2631a05194ac3086902a26",
+      "published": "2027-01-01T06:06:39+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Вступил в силу запрет на рекламу в Telegram и Youtube",
+      "summary_original": "ФАС в марте объявила о незаконности рекламы в Telegram, на платформах Meta, в YouTube и VPN-сервисах, однако предоставила рынку переходный период до конца 2026 года. В середине декабря служба сообщила, что не будет его продлевать",
+      "url": "https://www.rbc.ru/technology_and_media/01/01/2027/6b211f0fdf67a9e83271830e",
+      "published": "2027-01-01T06:06:22+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "В России изменились правила расчета НДФЛ",
+      "summary_original": "С 1 января 2027 года вступила в силу единая прогрессивная шкала НДФЛ. Зарплата и пассивные доходы (дивиденды, проценты по вкладам и т.д.) слились в одну налоговую базу со ставками от 13 до 22%",
+      "url": "https://www.rbc.ru/economics/01/01/2027/6b322dcc3c8d38c423186461",
+      "published": "2027-01-01T06:06:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Путин выступил с новогодним обращением",
+      "summary_original": "Президент Владимир Путин поздравил россиян с Новым годом и пожелал семейного благополучия.",
+      "url": "https://www.rbc.ru/politics/01/01/2027/6b36c259f4a8d877ad21054f",
+      "published": "2027-01-01T06:01:40+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Новогоднее обращение Путина к россиянам. Видео",
+      "summary_original": "Президент Владимир Путин обратился к россиянам с традиционным новогодним поздравлением в преддверии наступления 2027 года",
+      "url": "https://www.rbc.ru/society/31/12/2026/6b35147e24c6b7dcf661dd7e",
+      "published": "2027-01-01T05:56:30+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "США рекомендовали украинцам подготовиться к возвращению домой",
+      "summary_original": "Министерство внутренней безопасности США (DHS) продлило действие временного защищенного статуса (Temporary Protected Status, TPS) для граждан Украины до апреля следующего года и рекомендовало им использовать это время «для подготовки к возвращению» на родину на случай, если действие TPS для них не будет продлено снова и если у них не будет иных законных оснований для пребывания в стране, пишет The",
+      "url": "https://www.rbc.ru/politics/31/12/2026/6b36bef15ba2b7d31e0cea82",
+      "published": "2027-01-01T05:49:36+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Овечкин сократил отставание от рекорда Гретцки до шести голов",
+      "summary_original": "Овечкин прервал шестиматчевую серию без заброшенных шайб в игре с «Коламбусом». Заброшенная шайба стала для него 1010-й в НХЛ с учетом плей-офф",
+      "url": "https://www.rbc.ru/sport/31/12/2026/6b367e86a81cdd83cf3ec1ea",
+      "published": "2027-01-01T05:24:05+09:00",
+      "via": "rss",
+      "state_media": false
+    }
+  ],
+  "unavailable_sources": [],
+  "errors": {
+    "Rossiya 24 (Vesti)": [
+      "rss 실패: HTTPError: HTTP Error 404: Not Found"
+    ]
+  }
+}
