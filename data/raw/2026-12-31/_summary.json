@@ -1,11 +1,16 @@
 {
   "us": {
-    "headlines": 88,
-    "unavailable": []
+    "headlines": 72,
+    "unavailable": [
+      "CNN",
+      "Wall Street Journal"
+    ]
   },
   "kr": {
-    "headlines": 108,
-    "unavailable": []
+    "headlines": 100,
+    "unavailable": [
+      "YTN"
+    ]
   },
   "jp": {
     "headlines": 96,
@@ -18,8 +23,10 @@
     "unavailable": []
   },
   "uk": {
-    "headlines": 80,
-    "unavailable": []
+    "headlines": 73,
+    "unavailable": [
+      "ITV News"
+    ]
   },
   "fr": {
     "headlines": 64,

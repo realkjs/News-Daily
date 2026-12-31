@@ -1,8 +1,17 @@
 {
   "team": "de",
   "team_name_ko": "독일팀",
-  "collected_at": "2026-12-31T08:43:47.009274+09:00",
+  "collected_at": "2026-12-31T09:41:07.478581+09:00",
   "headlines": [
+    {
+      "source": "ARD Tagesschau",
+      "title_original": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+      "summary_original": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
+      "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+      "published": "2026-12-31T09:03:17+09:00",
+      "via": "rss",
+      "state_media": false
+    },
     {
       "source": "ARD Tagesschau",
       "title_original": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
@@ -67,11 +76,11 @@
       "state_media": false
     },
     {
-      "source": "ARD Tagesschau",
-      "title_original": "Geplanter Brandanschlag auf Rüstungsfirma: Bundesanwaltschaft übernimmt Ermittlungen",
-      "summary_original": "Geplanter Brandanschlag auf Rüstungsfirma: Bundesanwaltschaft übernimmt Ermittlungen",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708914.html",
-      "published": "2026-12-31T04:30:16+09:00",
+      "source": "ZDF heute",
+      "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "summary_original": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "published": "2026-12-31T09:11:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -90,15 +99,6 @@
       "summary_original": "In Europa sind in den letzten Tagen Behörden und Banken von Hacker-Angriffen betroffen. Auch in Deutschland ist eine Online-Bank betroffen.",
       "url": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html",
       "published": "2026-12-31T07:46:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "ZDF heute",
-      "title_original": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-      "summary_original": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
-      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "published": "2026-12-31T06:17:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -221,6 +221,15 @@
     },
     {
       "source": "n-tv",
+      "title_original": "Arsenal baut Vorsprung aus: Leno zieht an Hamann vorbei - Wirtz glänzt",
+      "summary_original": "Ein historischer Abend für Bernd Leno endet bitter: Platz zwei der deutschen Premier-League-Bestenliste, aber Niederlage mit Fulham gegen Arsenal. Florian Wirtz feiert dagegen mit Liverpool eine spektakuläre Aufholjagd. Der Rekord von Robert Huth rückt langsam näher.",
+      "url": "https://www.n-tv.de/sport/fussball/Leno-zieht-an-Hamann-vorbei-Wirtz-glaenzt-id31691053.html",
+      "published": "2026-12-31T08:53:10+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "n-tv",
       "title_original": "\"Ich kenne Ihre Erwartungen\": Merz bittet Bevölkerung um Geduld und Zuversicht für 2027",
       "summary_original": "Die Weltlage ist schwierig, und auch in Deutschland läuft aus Sicht von Friedrich Merz nicht alles wie gewünscht. Trotzdem will der Kanzler den Blick auf Erfolge lenken und wirbt in seiner Neujahrsansprache für Ausdauer bei den Reformen.",
       "url": "https://www.n-tv.de/politik/Merz-bittet-Bevoelkerung-um-Geduld-und-Zuversicht-fuer-2027-id31690163.html",
@@ -283,11 +292,11 @@
       "state_media": false
     },
     {
-      "source": "n-tv",
-      "title_original": "Kremlchef ruft US-Präsidenten an: Trump sieht Friedenswillen bei Putin - dessen Taten sprechen dagegen",
-      "summary_original": "Wladimir Putin greift zum Hörer, und Donald Trump hat danach das Gefühl, dass der Kremlchef Frieden will. Zur selben Zeit fliegen russische Raketen und Drohnen auf ukrainische Städte. Diplomatisch könnte das Gespräch dennoch ein kleiner Schritt nach vorn sein.",
-      "url": "https://www.n-tv.de/politik/Trump-sieht-Friedenswillen-bei-Putin-dessen-Taten-sprechen-dagegen-id31690810.html",
-      "published": "2026-12-31T03:57:44+09:00",
+      "source": "WELT",
+      "title_original": "Zweite von drei Feuerpausen im Ukraine-Krieg läuft – nach heftigen gegenseitigen Angriffen",
+      "summary_original": "Die zweite Waffenruhe im Ukraine-Krieg ist in Kraft getreten. Zunächst gab es keine Berichte über Luftangriffe. Vor dem Start jedoch kam es zu tödlichen Angriffen auf beiden Seiten.",
+      "url": "https://www.welt.de/politik/ausland/article6b35922ea11b8fcd3184fbf7/silvester-waffenruhe-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft-nach-heftigen-gegenseitigen-angriffen.html",
+      "published": "2026-12-31T08:51:16+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -351,15 +360,6 @@
       "summary_original": "Luke Littler stört sich an einer emotionalen Reaktion von Martin Schindler bei der Darts-WM. Er selbst wäre dafür abgestraft worden. Die Ursache für seinen Post dürfte in der Reaktion des britischen TV-Kommentators gelegen haben.",
       "url": "https://www.welt.de/sport/darts/article6b354983a11b8fcd3184f7fc/darts-wm-wegen-dieser-szene-schiesst-luke-littler-gegen-martin-schindler.html",
       "published": "2026-12-31T04:15:04+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "WELT",
-      "title_original": "„Habe starken Eindruck, dass Putin Frieden möchte“, sagt Trump – Kreml kündigt neue Verhandlungen an",
-      "summary_original": "Der Krieg geht mit russischen Raketen- und Drohnenangriffen weiter, doch Donald Trump sieht Friedenswillen bei Wladimir Putin. Am Donnerstag steht ein Austausch von je 700 Gefangenen bevor.",
-      "url": "https://www.welt.de/politik/article6b35233c05caf6f0d91261fd/ukraine-krieg-kreml-kuendigt-neue-verhandlungen-an-habe-starken-eindruck-dass-putin-frieden-moechte-sagt-trump.html",
-      "published": "2026-12-31T04:10:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -437,6 +437,15 @@
     },
     {
       "source": "Der Spiegel",
+      "title_original": "Nick Park: Macher von »Wallace und Gromit« wird zum Ritter geschlagen",
+      "summary_original": "Seit Jahrzehnten erfreut Nick Park die Zuschauer mit seinen Knet-Animationen. Nun wird er für seine Verdienste mit dem Ritterschlag ausgezeichnet. Gerechnet hatte er damit nach eigenen Angaben nicht.",
+      "url": "https://www.spiegel.de/panorama/nick-park-macher-von-wallace-und-gromit-wird-zum-ritter-geschlagen-a-b366f201-d1bc-492b-8f14-8adf9b6b3713#ref=rss",
+      "published": "2026-12-31T09:06:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Der Spiegel",
       "title_original": "Brasilien: Keine Haftverkürzung für Ex-Präsident Jair Bolsonaro",
       "summary_original": "Kein Rabatt für Jair Bolsonaro: Brasiliens Justiz bleibt bei der vollen Strafe für den Putschversuch im Jahr 2022. Der Ex-Präsident verbringt seine Haft aus gesundheitlichen Gründen im Hausarrest.",
       "url": "https://www.spiegel.de/ausland/brasilien-keine-haftverkuerzung-fuer-ex-praesident-jair-bolsonaro-a-d4500705-964b-4148-9197-a4d7eaeea78a#ref=rss",
@@ -495,15 +504,6 @@
       "summary_original": "Kurz vor einer zweitägigen Waffenruhe beklagt die Ukraine einen großflächigen Angriff Russlands. Viele Bürger der Hauptstadt sitzen im Dunkeln. Präsident Selenskyj richtet deutliche Worte an Donald Trump.",
       "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss",
       "published": "2026-12-31T05:58:00+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Der Spiegel",
-      "title_original": "Brandkatastrophe Crans-Montana: »Ich sehe wieder ein wenig Licht«",
-      "summary_original": "Fünfzig Prozent seiner Haut sind verbrannt. Leonardo überlebte die Brandkatastrophe von Crans-Montana nur knapp, 41 Menschen starben in der Silvesternacht. Im Video spricht er über seinen Weg zurück ins Leben.",
-      "url": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6#ref=rss",
-      "published": "2026-12-31T04:59:00+09:00",
       "via": "rss",
       "state_media": false
     },
@@ -653,6 +653,51 @@
     },
     {
       "source": "Die Zeit",
+      "title_original": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/28/fuenf-dinge-die-man-ueber-kuba-wissen-sollte",
+      "published": "2026-12-31T09:14:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Elektromobilität: Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/31/bilger-mehr-als-800-000-neue-elektroautos-2026-zugelassen",
+      "published": "2026-12-31T09:01:05+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Brände: Kellerbrand in Leipzig: Bewohner aus Wohnblock evakuiert",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/31/kellerbrand-in-leipzig-bewohner-aus-wohnblock-evakuiert",
+      "published": "2026-12-31T08:57:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Heimkosten für Pflegebedürftige: Laumann fordert Wohngeld für Pflegeheimbewohner",
+      "summary_original": "Nordrhein-Westfalens Gesundheitsminister will Bewohner von Pflegeheimen mit Steuergeldern entlasten. Einen SPD-Vorschlag hält er für unbezahlbar.",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/heimkosten-pflegebeduerftige-pflegeversicherung-wohngeld-nrw",
+      "published": "2026-12-31T08:54:22+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
+      "title_original": "Verkehrsunfall: Fußgänger bei Gütersloh von Auto erfasst - Lebensgefahr",
+      "summary_original": "",
+      "url": "https://www.zeit.de/news/2026-12/31/fussgaenger-bei-guetersloh-von-auto-erfasst-lebensgefahr",
+      "published": "2026-12-31T08:47:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Die Zeit",
       "title_original": "Rente: Frührentner müssen mit höheren Abschlägen rechnen",
       "summary_original": "Wer früher aus der Lohnarbeit austritt, muss mit immer höheren Kürzungen leben. Die Linke sieht darin »massive Folgen« für Rentnerinnen und Rentner.",
       "url": "https://www.zeit.de/geld/2026-12/abschlaege-vorzeitiger-renteneintritt-rente-2025-reform",
@@ -675,51 +720,6 @@
       "summary_original": "",
       "url": "https://www.zeit.de/news/2026-12/31/merz-wirbt-fuer-zuversicht-und-zutrauen-in-die-koalition",
       "published": "2026-12-31T08:01:06+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Neujahrsansprache: Söder fordert für 2027 Mut und mehr Tempo bei Reformen",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/31/soeder-fordert-fuer-2027-mut-und-mehr-tempo-bei-reformen",
-      "published": "2026-12-31T08:01:05+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Neujahrsansprache: Woidke setzt auf Zuversicht und Vertrauen in Brandenburg",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/31/woidke-setzt-auf-zuversicht-und-vertrauen-in-brandenburg",
-      "published": "2026-12-31T08:01:05+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Kalenderblatt: Was geschah am 31. Dezember?",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/30/was-geschah-am-31-dezember",
-      "published": "2026-12-31T07:55:04+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Unwetter in Kalifornien: Wintersturm in Kalifornien bringt Überschwemmungen und Stromausfälle",
-      "summary_original": "Die Behörden in Kalifornien haben in mehreren Landkreisen Evakuierungen angeordnet. Der Wetterdienst warnt weiterhin vor starken Windböen.",
-      "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kalifornien-wintersturm-san-francisco-evakuierung-ueberschwemmungen",
-      "published": "2026-12-31T07:40:49+09:00",
-      "via": "rss",
-      "state_media": false
-    },
-    {
-      "source": "Die Zeit",
-      "title_original": "Suche mit Hubschrauber: Mensch bei Auseinandersetzung verletzt – Polizei fahndet",
-      "summary_original": "",
-      "url": "https://www.zeit.de/news/2026-12/30/mensch-bei-auseinandersetzung-verletzt-polizei-fahndet",
-      "published": "2026-12-31T07:34:36+09:00",
       "via": "rss",
       "state_media": false
     }
