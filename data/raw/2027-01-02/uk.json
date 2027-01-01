@@ -1,0 +1,805 @@
+{
+  "team": "uk",
+  "team_name_ko": "영국팀",
+  "collected_at": "2027-01-02T06:12:57.089778+09:00",
+  "headlines": [
+    {
+      "source": "BBC",
+      "title_original": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+      "summary_original": "Ukraine's military says six civilians were killed in Russian attacks during the 48-hour ceasefire, which ended on Friday.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T06:01:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary_original": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T05:52:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Truck explosion in New York City injures eight people",
+      "summary_original": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T05:38:39+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary_original": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T05:09:27+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Nigel Farage marries long-term partner Laure Ferrari",
+      "summary_original": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T04:33:30+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Storm Eric brings snow and ice for parts of the UK",
+      "summary_original": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T04:31:21+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Brazilian footballer dies after suffering head injury in training",
+      "summary_original": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T04:08:26+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "BBC",
+      "title_original": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "summary_original": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T04:08:26+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Murder investigation after man dies in Leeds",
+      "summary_original": "A murder investigation is under way after a man died in Leeds, police say.",
+      "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196",
+      "published": "2027-01-02T03:07:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "UK staff in Iran temporarily withdrawn",
+      "summary_original": "UK staff in Iran have been temporarily withdrawn, the Foreign Office has said.",
+      "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
+      "published": "2027-01-02T01:08:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+      "summary_original": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.",
+      "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+      "published": "2027-01-02T00:20:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Teenager in court charged with murder of boy, 17, found stabbed",
+      "summary_original": "A teenager has appeared in court charged with murdering a 17-year-old boy who was discovered with stab wounds at a London roundabout.",
+      "url": "https://news.sky.com/story/second-murder-arrest-after-boy-17-found-stabbed-in-london-13629079",
+      "published": "2027-01-01T21:59:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Number of migrants arriving in UK after crossing Channel lowest in six years",
+      "summary_original": "The number of migrants who arrived in the UK in 2026 after crossing the English Channel was the lowest annual total for six years, according to Home Office data.",
+      "url": "https://news.sky.com/story/number-of-migrants-arriving-in-uk-after-crossing-english-channel-lowest-in-six-years-13629070",
+      "published": "2027-01-01T20:47:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Lee Rigby killer in court over alleged attack on prison officer",
+      "summary_original": "One of the killers of soldier Lee Rigby has appeared in court charged with attacking a prison officer at a maximum security jail.",
+      "url": "https://news.sky.com/story/lee-rigby-killer-michael-adebolajo-in-court-over-alleged-attack-on-prison-officer-13629057",
+      "published": "2027-01-01T19:11:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+      "summary_original": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
+      "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+      "published": "2027-01-01T16:28:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Sky News",
+      "title_original": "UK mobile and landline calls will now be free in BT phone boxes",
+      "summary_original": "BT has announced that it is making UK mobile and landline calls free from all its phone boxes.",
+      "url": "https://news.sky.com/story/uk-mobile-and-landline-calls-will-now-be-free-in-bt-phone-boxes-13629012",
+      "published": "2027-01-01T13:34:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "The latest headlines - as Storm Eric hits the UK",
+      "summary_original": "The latest headlines - as Storm Eric hits the UK ITVX",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXU4S1pzU0RjWDJHUnhLM1d3cUlEUi1rY3NhaUhIbzZ2N2RRWVJTUjJoZXJCaFBDZ3JCSmVFZW5BWng4cmljS011V2dDTEI5aTBjUjV6b1NCOVlpdElQUmdvdkhKZ21kQnRwSWpVY2YwMDRCQ1JjUENJOXc5RjdGcU1ZcEJhcGFxMzJtWEF3?oc=5",
+      "published": "2027-01-02T05:13:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Reporting History - Series 3 - Episode 5",
+      "summary_original": "Reporting History - Series 3 - Episode 5 ITVX",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9waWhDTGFMeDBKUG1JeVlkckR2QWdaakV0eTA1NC1Sblc1d1RhREcwRVA2cWU3OEZIVFUtNzViSEZWSjVqOUtGd05fdm54SHR5cWhYRUxrR3Z4RUdrQmpQQk55WDJnMzBUT1NIMlFMUWxkZw?oc=5",
+      "published": "2027-01-02T05:09:46+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Foreign Office staff withdrawn from Iran amid fears about security situation | ITV News",
+      "summary_original": "Foreign Office staff withdrawn from Iran amid fears about security situation | ITV News ITVX",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzRYZmFZRVpIVllMc01WX1N1czhuYTU5VGtKcXhVcmZVMzZTTGlXUzFRUTQ5NlluTXpFR3VaZC1ENWVPREVXaktNb3doREk0M19TdmxUT0prbzBMSHlzWk0tczRKN0dtLWotME93dlVfaEdqR1VlV213ZFdYNUVRZ251NGJ0N29SRnR6cHhyWTNHQVVpZ2kteEVnMm1ISHJsci1JLWMtM2RxVEJHbmdwUFdB?oc=5",
+      "published": "2027-01-02T04:55:33+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Governor grants commutation to ‘Making a Murderer’ subject Brendan Dassey | ITV News",
+      "summary_original": "Governor grants commutation to ‘Making a Murderer’ subject Brendan Dassey | ITV News ITVX",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUURkWjV1YTlnVzFkYzgtalhkSlhVeVBJd01DOW9hWkhfTmFzYUtSc3JXZm5EV3o1RHg4Z1dsck9TU1h3MkVQcFBSNWtDdy1OM1h4STA1TVdLOGFsb040Y2lWaFNmQ0hxdTNqaWtEMldoV1J4RTlhTUZfVlR0QWhrR3dRWDhwQk1PcVQ5aThXRWR4YTY4ZXptN25mSERxUk9iY2xrUXIza1hhOVU?oc=5",
+      "published": "2027-01-02T03:57:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Eat, Cook, Move with Davina - Watch Episode",
+      "summary_original": "Eat, Cook, Move with Davina - Watch Episode ITVX",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jdk1sTWsyaWZKbFBGNURXYktITl8xSkkwdHdfZ3lXNC1GZlZESXpEMlBrWEZucGp6R3NmeThfZDBFd1kxSEgyaFJhUFdrbW9iVmlpQWNBbXFJRlZkOTIzdm9IRjExTHczdHJn?oc=5",
+      "published": "2027-01-02T03:35:45+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Mike Waltz takes over as White House press secretary | ITV News",
+      "summary_original": "Mike Waltz takes over as White House press secretary | ITV News ITVX",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREwtbDBkbHVlREVtYTNwTVNqbm5LZng0ekMwam5ISVFsY2g1aVBZb1ZrdUUtc3RDbHI1YnJXTkxnOEE1YmhTcVRqR0pDYS1rbVhxS2RnWkpFeXpaczNHSTlEaDdlbExlenhuUTgxc0JOclZlX0dDNThGWFp5QWUxRHVfSUdQc1kzUjVvOGNLNFVEUQ?oc=5",
+      "published": "2027-01-02T03:14:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "The Chase - Series 19 - Episode 136",
+      "summary_original": "The Chase - Series 19 - Episode 136 ITVX",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPekMybHFSd0JQSEVaVktZSmd5djFHMWs2VG1La21OMkV0clJqb1JySV9kVTNEN2hzVHlrbFhuelE1NkVHNFU0dUVIdGt6czExRFFzNGRKekRreVpqby1SdTFtNUk?oc=5",
+      "published": "2027-01-02T03:13:14+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "ITV News",
+      "title_original": "Weather warning as Storm Eric arrives | ITV News",
+      "summary_original": "Weather warning as Storm Eric arrives | ITV News ITVX",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTlVnOHJBdkRiN05SNGNoMWJNeVJKZFRlTGlFeWE3aUdieDY0NDBnSV9mX1BzRFR2aEVqanBEcFY3QnBqSEg4OFVhODRXdlc4ZVRKSEtERzVYeTZrVG14NkZPTWZ2cWQ5S21zanhpSmt1ZEFSMnF6YWt4cDU5OE5zbGotZ1FnWmFubGJOYnFYNGZWVEU?oc=5",
+      "published": "2027-01-02T02:28:34+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Watch Cruella",
+      "summary_original": "Watch Cruella Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfX1lpZFIyUUhfRDNXYk14Ny1NUlVaakR3R0RlNzlmNW9Lak53N0c1UDhfZVo1OVhmMFdvUVJ1UEF6YVdyT2M3TC1oSkFhV2I4RjhfV3Nn?oc=5",
+      "published": "2027-01-02T03:40:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Black Ops",
+      "summary_original": "Black Ops Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DbDdxN0tiZzlEWVZ0cWRXTHpQMWFib1RqLW54X09HamlPZHZSeElvQW1qNk9VV21fQWxoM3dHcjBmWlU2OUJPZTVnYjkwazBGZ1d6VnVlRngxNnpDNjhESlExTW5iRlpXbXhGMVFfaGEzTEU?oc=5",
+      "published": "2027-01-02T03:37:09+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Friends - The One Where Nana Dies Twice",
+      "summary_original": "Friends - The One Where Nana Dies Twice Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81RDNmRzhwNlRwYXFxWXU4WXkyMWtzelhLZ2ttVm5lWkNPdm0zMmJpWmRqdXZqQVlQdDY3NkRIRXNxTXE5enVZd0NjWFFXMEJfVzc3aFRseWlPdFpjbjdCSldKR25Gd082NjNDTlE1bHg?oc=5",
+      "published": "2027-01-01T23:44:19+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "UK law bans sale of cigarettes and tobacco to under-18s from today",
+      "summary_original": "UK law bans sale of cigarettes and tobacco to under-18s from today Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFJDVjdpcFdtYXpOSnFpVmhlSktPVjExR3lIMF8wSHlPWnBwRkN6aGtDSUpnczZEa2FzZEFyS0tKNEc5ZTFMQjN5WUFiT1RHaFo3X3B6WE13dlRJdnF2SkZ4Y2s4Q1FQamVudmhEczRfNkdTQk9OZjRzTzlVRmRibk1ndDdHc0YtTl94d0tkOFZ2cnAtRzk2RmFBUDI?oc=5",
+      "published": "2027-01-01T22:29:18+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Sauna culture heats up across the UK",
+      "summary_original": "Sauna culture heats up across the UK Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CbzV4WjVrNWJDSWpyT05QWGh4YzRHUkhydS1ZSGFVaHNpX0Q5TjluWjFKVU9HUlpFcFZrMDVFUVFiUlpUd0ctX1gtS0hVLWlGd3BBbjh3WVBxNzNkMWE3eTRhUmxUZTVJbVMweHBxWlJ4UEg0?oc=5",
+      "published": "2027-01-01T22:29:18+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Energy bills rise for millions of Britons",
+      "summary_original": "Energy bills rise for millions of Britons Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05M09YLXZ1TWlWejZWaEwwOG5QWDBMVldaWlVzVTVldERxMkpIWWFiaWtHZUI3bDgtR1FzQk9TM2lYb3B6Zk1PQUFNbERBUl9COTNSZUlTdXpEeHVZbjBmcnV5RGt1clB1R21jV0lvQUItRkItblRJdWF0cw?oc=5",
+      "published": "2027-01-01T22:19:57+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Jane Eyre",
+      "summary_original": "Jane Eyre Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BMTVCNmdyS3FGcU1fWTRoNTVYNFc3UkF1UXh2eU83NVhzS0NqUjJ1Vk9rVU5jTG5rUnRFMG1KVHRxZ0ZrWjFRRkx1c1JVZEZXdnl5R0cxYW14Uy1jbnA2UjVfMFNDZVZHeXNKaXVUZmg0eWc?oc=5",
+      "published": "2027-01-01T19:14:49+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Channel 4 News",
+      "title_original": "Bleak House",
+      "summary_original": "Bleak House Channel 4",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IaVNxcktrNWlISW5iUEtMSy1uWm55OFNzekVCQ1N1SzRqVkR2Y2pTT3hDSGN6U1Y1MzQtUzl6QUtMM0owbzVsYWJOcUtjS01DSnluR3lEYW1sWmJkZ0RPaWpKbTRLUDc4TFAwTEp0VlAxV1ZxcFE?oc=5",
+      "published": "2027-01-01T16:46:44+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "summary_original": "US chip curbs on China set to become law, risking renewed trade tensions Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+      "published": "2027-01-02T05:49:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Historic election gains put new faces in power as Congress convenes",
+      "summary_original": "Historic election gains put new faces in power as Congress convenes Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
+      "published": "2027-01-02T05:32:35+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "OssiamShillerBarclaysCAPEUSSecValTR UCITS ETF 1CU (EUPC.DE) | Stock Price & Latest News",
+      "summary_original": "OssiamShillerBarclaysCAPEUSSecValTR UCITS ETF 1CU (EUPC.DE) | Stock Price & Latest News Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRNWh6SkZnNXduU3pMaDlqcjhfQmpheHozWGd3ck9uSFI1S0VuVDJ5RnFLMDluMS1SSGtXNkx6cUxCWWR6VnhHVEZWbkd2alh1bHEwWFVzS2hRSi1xWkF2R3Awczc?oc=5",
+      "published": "2027-01-02T05:18:11+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Cuba says drones built at bombed military site were strictly for defense",
+      "summary_original": "Cuba says drones built at bombed military site were strictly for defense Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+      "published": "2027-01-02T05:16:02+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+      "summary_original": "Russia, Ukraine accuse each other of thousands of New Year truce violations Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+      "published": "2027-01-02T05:04:45+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "summary_original": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "published": "2027-01-02T04:55:02+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+      "summary_original": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+      "published": "2027-01-02T04:32:25+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Reuters",
+      "title_original": "Winter storm batters California, cuts power as flooding threatens",
+      "summary_original": "Winter storm batters California, cuts power as flooding threatens Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
+      "published": "2027-01-02T04:29:59+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+      "summary_original": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+      "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+      "published": "2027-01-02T03:47:19+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+      "summary_original": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+      "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+      "published": "2027-01-02T03:31:22+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Hakeem Jeffries calls for pause of advanced AI models",
+      "summary_original": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "published": "2027-01-02T00:45:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Trump, Cuba and a recipe for global conflict",
+      "summary_original": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
+      "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+      "published": "2027-01-01T23:19:19+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
+      "summary_original": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
+      "url": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+      "published": "2027-01-01T21:30:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "AI giants must rapidly report safety breaches under US states’ new laws",
+      "summary_original": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+      "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+      "published": "2027-01-01T20:17:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
+      "summary_original": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
+      "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+      "published": "2027-01-01T14:00:19+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Financial Times",
+      "title_original": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+      "summary_original": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
+      "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+      "published": "2027-01-01T14:00:19+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Leeds United v Everton: Premier League – live",
+      "summary_original": "⚽ Premier League updates from the 8pm GMT kick-off ⚽ Live scores | Latest table | Top scorers | Email Barry Championship news: The full-time whistle has just blown at Turf Moor, where Burnley have come from 2-0 down at half-time against Sheffield United to win 4-2 and move out of the bottom three for the first time since October. They move up to the dizzy heights of 19th in the table, while the Bl",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+      "published": "2027-01-02T06:03:15+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "PDC world darts quarter-finals: Luke Littler v Rob Cross, Luke Humphries sweeps past Andrew Gilding – live",
+      "summary_original": "Last eight continues from 7pm GMT at Alexandra Palace Smith surges past Anderson; Joyce into semis | Email Rob Joyce breaks! Soutar 0-1 Joyce (2-3) Joyce takes the first set with a 106 average. He took control of the leg by hitting his second 180 of the match, but Soutar almost pinched it when he missed tops for a 160 finish. Joyce took care of business on double 16. Averages Soutar 94.73, Joyce 1",
+      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+      "published": "2027-01-02T06:01:44+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+      "summary_original": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military action. The diplomatic developments includ",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "published": "2027-01-02T05:35:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+      "summary_original": "Granma site in Havana is used to maintain and store weaponry but has another role repairing kitchen stoves and manufacturing metal goods Eager to show Cuba is no threat to the US, flotilla captain Lazaro Hernandez Gomez of the Revolutionary Navy led a group of journalists through the shattered buildings of the Granma military base on the outskirts of Havana on Friday. He acknowledged drones were m",
+      "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+      "published": "2027-01-02T04:55:31+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Five people rushed to hospital after truck explodes on Manhattan street",
+      "summary_original": "Vehicle extensively damaged in East Village, New York, but authorities say there does not appear to be any criminality Five people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+      "published": "2027-01-02T04:45:45+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "California starts new year drenched by powerful winter storm",
+      "summary_original": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches. After a brief respite following thre",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+      "published": "2027-01-02T04:29:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "summary_original": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas,",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "published": "2027-01-02T03:28:40+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Guardian",
+      "title_original": "The week around the world in 20 pictures",
+      "summary_original": "The new year in Gaza, US airstrikes in Cuba, snow in Kashmir and the Loony Dook swim in Edinburgh – the past seven days as captured by the world’s leading photojournalists Continue reading...",
+      "url": "https://www.theguardian.com/artanddesign/gallery/2027/jan/01/the-week-around-the-world-in-20-pictures",
+      "published": "2027-01-02T03:01:35+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Telegraph crossword",
+      "summary_original": "Telegraph crossword The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3VlaHRndk9JYVF6eGNoS2JvVzN4NWd4RnItUm9TMDBQZnpKV1V6U2g5SGw2aGkzaGhNU1VFN3F1N3gzbW50VHM1OXRFbTdTQk1EMzl1b2VZZTR0RS1mU3VPYmZOMVYyZU1kMmNWZ3kyYUlINF9VOXFSYzhpTlBmZTVHQQ?oc=5",
+      "published": "2027-01-02T05:28:19+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Telegraph crossword",
+      "summary_original": "Telegraph crossword The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjaHlkd0NfUjdieDNPV0NiRzZUcG1FMHVKVnBCYjEtc2Q0X0F5ZDV4QjdWRGRiUGVyT1g5YmlIaGhGWWJTOFdmLWZzdzNDdVpTWTdwNjhSS3lXbFYyLVFRSVJka2hyM1F5NGNEclBVNHI3dEhqNmJsVWJQSmg?oc=5",
+      "published": "2027-01-02T04:52:36+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Telegraph crossword",
+      "summary_original": "Telegraph crossword The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ1R0RkpwSWpZc3NzZDBJakh0cHNqZDBNU3ktdHRFSDNwZWFnZWlwM01OZi1lQ2tpOWFVWDNuR1plMU5LYWlEZUpNUDlJYkJLTl9UN2txelpYem9qSTl1Zl9QUjFDeFFPLTYyWHRRbVduX2pGY1owTGYyZUoyQWIyUTlENlNoVG5a?oc=5",
+      "published": "2027-01-02T04:34:38+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Telegraph crossword",
+      "summary_original": "Telegraph crossword The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaGg5U2Jad19UbHNTUVJ0djF3MGhMM051bDR5ODk3ajQ3OUpKMkdBU0NoOUpNMEJ0Q0UtZDVIWUFyYTlmRjNZWWVXN2REbWhWQTFiNTZETTFVaU9jWWVaNno4dm5DdEljVEFqLTdiZ3Z3Yy1NNE1sdXlXcXBDbFFocGlyWQ?oc=5",
+      "published": "2027-01-02T04:07:57+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Telegraph crossword",
+      "summary_original": "Telegraph crossword The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjRUZFpWMzJuQkJ5TW02dmFPNFllYTBZcUt4RHVXREczMm1IaGItVHhPVTV3Vk9KMFN1dXZGSDF0dlBab2FwbENST1p3eURDN3pRUnl4WjFMTGxEMXZCeWExUF93YzFwWFdXS3VUUHRYXzIwRHBoUGNMc1RLblREalI5TQ?oc=5",
+      "published": "2027-01-02T04:07:57+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "New Year’s Eve wash out as revellers avoid London",
+      "summary_original": "New Year’s Eve wash out as revellers avoid London The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMkNmeDJleS01bmZPVGx1NFA2TVNzZFZ1RmJvbU5nbmYzd1g1dm9sbzY4Q0w5R3l3MWR6MzIzMEpKLWVLZ29JZVc1V2FPYmFUVFFPVzBJbHRhSzlkYUhfcktRN21GNTI1ZDZLQlNtd0pubFNOQlV2Z2xqRXJzNWxTY1pyRF94S3g5OGJiTmJuU01sWnNmQ05jWXhMZTRadw?oc=5",
+      "published": "2027-01-02T04:03:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Peterborough Diary: Brandreth’s brief encounter",
+      "summary_original": "Peterborough Diary: Brandreth’s brief encounter The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmNjMlJrY2t1LXRyYjJHRU5iN1pvU2RVZ3hOakIxUm42aXZ6dzRIaTBoby1Fa3AtNFRhYndNd3pweVgyajJGTWIxQ1R6aTFtNUJ3cXZYVFBMdGdPNmxxbXpmMndTTFVJWjNlc05jcUdacVE4dExUb2NvU3YxY0tDVW1lREFqZW9xNnV2NW9DbGtPZkhYck5WOVNiQQ?oc=5",
+      "published": "2027-01-02T04:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Telegraph",
+      "title_original": "Telegraph crossword",
+      "summary_original": "Telegraph crossword The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjRMX095VDZyVHBNd2M4d2tCVllQR2I3YW5yeTRjNHBNa1pCdm1nMjlyX1h4dWlaa3lUYWpOQ0V2X3NsbFo1Sms5Qlp4eU9kWU5KeXktRTZ1TTE4RXdjZnN4VnhuUUg1bG9vVHRzNUVrSVpXdnVJcWxHT3lOVlR4alRtaVMwUQ?oc=5",
+      "published": "2027-01-02T03:46:26+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Foreign Office pulls staff out of Iran as Trump hints at airstrikes",
+      "summary_original": "Foreign Office pulls staff out of Iran as Trump hints at airstrikes The Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdU9UcGkyTFp4cVRfSEdVWTZSNWhQeGg2VzR2bGJ6SlhodEhsMUFDX2VpZjdpd1o3TG1UQnZUbW1DWlBjU2FHQlFacXFmQ3hVSlVuRUNabjQ0Tk50TWExT1ZSVW1sUDRXN1VHMTg3NVU2LWphOXQ5dzlnY01pUWpYZGp5dlF6ei1Wb1lsb084RkxaeEh4TTZaZDdVbGxhZw?oc=5",
+      "published": "2027-01-02T05:10:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "No phone ban, no Ofsted — and the best exam results in Europe",
+      "summary_original": "No phone ban, no Ofsted — and the best exam results in Europe The Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWszRzI2VE9KR1ROUDAtZGdGclM0UjFZVWFrcG5ETWRoczdlYlpqTTQyY3lEQVZ2UmF0d24tc1JQZFdvcFBxeS1LVWg1cHJVNUNVWmVkZ0tmRzViNmdPZDBXR1RpbDExeGZJcnJMelZYaFZJN3NnMFduUHhzYWpySk5QZjllc0hrZUZoNzFYZFlrejN4?oc=5",
+      "published": "2027-01-02T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Joe Wicks: Get strong in six weeks — my guide",
+      "summary_original": "Joe Wicks: Get strong in six weeks — my guide The Times",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPemUxWkZGRkNRRkExSWFlZFE2T3c3N3Z4Rm1Kb2VkWW9fLXBkTGNQSTF4MGQ1ZVhfcm5fb1BHNXFiRG05OUxOVnBpVlVkS1ZXaGEzWDNYY2tTLTZFcnB2S0ZPRG1QTnlsM0ZreU55QnRnZ01ZWDJNM0daSGowaWdlT0RFQ3ZlYVBaMDhjNzI5Z2NzdGNrV3ZFdVBZd1RpaWpQYVFEUkhvd3NsamN2WUl5cA?oc=5",
+      "published": "2027-01-02T05:00:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Andy Burnham’s Ukraine rhetoric requires new year resolve",
+      "summary_original": "Andy Burnham’s Ukraine rhetoric requires new year resolve The Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkJSdS1hclI1a1RtbUQ3ZkJlV1FkQW1MN09KU05FWTktYUVxb1AyeDZuMmJuT0JHV2xXWHF0RWg5eExWSDRRM2o0ZGtBMS1wcHlaNm9LdWhDbVVKQnc3MlBQcDZFb2x4ZkM1X0toWGszZUQ1WXNoRzRMdDZZYkhqNnJSdDFmRzhHOV9DZ2JEcXhEVnM?oc=5",
+      "published": "2027-01-02T04:43:05+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Arsonist behind Starmer attack living freely in Hungary",
+      "summary_original": "Arsonist behind Starmer attack living freely in Hungary The Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2JlbldWTnJGUEN5UjBYdURlNzd1bHlYMkVTRlpNQmN3Rm1ZbWNPcGpiNGw5dUhaN0U5c3JxMkVCdUdDV0pqRERxVVRoZXZFYTVhejJRZ3RJZDA4QkJ2YzNaelU2Z1pSdEtGbTJVcUw2OF9ZaENqQ1Y1eHpUUm5GOFA3MWlNbDdDc1BnUjhPNzFNN255anJxd29pZzNuMEhjT2hHcnRqVzctaHZF?oc=5",
+      "published": "2027-01-02T04:40:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "TV & Radio",
+      "summary_original": "TV & Radio The Times",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrcFA5QXNJTHhMUTgxZ3NwZWxpWkVDWkl5Vm5iU1hoN1RzVm5JVmd3aW16elEzamlPNTZ2SGgwa0tpR0hXSy1iOE1QVFJrQVlzbHU4?oc=5",
+      "published": "2027-01-02T04:36:55+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Subscription & Billing - Manage account - The Times",
+      "summary_original": "Subscription & Billing - Manage account - The Times The Times",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zR0hoaGt6SlVQdi1WZXU1TEZiTVg2U21XYjkzcmkyU3REblRRQlBpdDdQVllnQ3RiRmZveXg3ODNaUU5vbDBPMXlWZFJWS21sNThhSDNOSVUwUkw3aTRB?oc=5",
+      "published": "2027-01-02T04:35:56+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Times",
+      "title_original": "Corrections and clarifications",
+      "summary_original": "Corrections and clarifications The Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnhIZ2RfX2RhSE9OMWVSbGl0V3VmZlZzdkljdWltMTA0bG83TC1PUEd0eVcxWHJBbFFzT21RY1B0eks5aDBHQ3E4ZEFuNVpOaE4wMTNOckp3ZVZRR0lES3hrVTRUdElySktLUnJXQ2kxdkF5eUlJVnFzT2dXYm1HbWVwSVQ5ajFpY1kyOTliSmhJMEtJZWRST18ybXdHR0FibHc?oc=5",
+      "published": "2027-01-02T04:32:58+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Trump whisperer Laura Loomer claims another MAGA scalp after State Department official fired",
+      "summary_original": "Trump whisperer Laura Loomer claims another MAGA scalp after State Department official fired The Independent",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSXpSbFpDWkV6NG9Ca0UycWZHaHJBSkdpbnJBOV9McEhqOE44TEpmUW9lMHRvcENGX0xNTHN1Zzh4bUlicVM2aHdRdS02YTNMUE5LYkpHMXpPR2l3SXFQeHdNM2RWbktKQ0pNUWxIeVZQRTlFb0l6c0hnQkkwRlQwS2VyZTI1VFZsYVRIYmh2SXgxNUk3Z3pBQl85cFpDenFoODRFbkZHMU1YRVRhR0JXeTlTNmtubFdGUWtwRmRB?oc=5",
+      "published": "2027-01-02T04:46:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Trump kicks off new year with odd ‘rock and roll’ message — and cautioning to Congress",
+      "summary_original": "Trump kicks off new year with odd ‘rock and roll’ message — and cautioning to Congress The Independent",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdm0xR282Zlk1alFHWDUxMkVJWGVaTWI2UDJvclpSRERrNTRjVWloY2J1Y0ZpNDEwcHpETERiMEhnbjd1TGxYSmlwdjNqaEEtNlJYc1dBbkpLclAtX3p4WjdWMEVNV29YX0VFMnFaQk9JVy1ZWHlIZmlVeDBaaWNrNXNQODVFb2k3ZnZubWU0UDNQbTJlcV84WmE0TjRfZElDVTFMZk1MY1pxT01ESi1QZTR3?oc=5",
+      "published": "2027-01-02T04:11:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "From Angola to Girona - the 15 go-to destinations for 2027 picked by the experts",
+      "summary_original": "From Angola to Girona - the 15 go-to destinations for 2027 picked by the experts The Independent",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemtRQjFmS0FSU01jTElvcDJXSkhqbnowc2JpdXg5UmwxTTFhZGZXbTlOd1FyV1dhMFgwRlpBOEZoc3JCU2NkanRZaDh3cFJlazRPVXQ0SElpdG5GZEtjUTNrV1UxczNxWTdSQURVU3p3amZFTUJRaE5PMU9TY090QkF3elpONzc1US1tb0RuSGxhMUFfZDRxdllSUm83WWhweTA5bGpGQ051Vlo5WjEzWQ?oc=5",
+      "published": "2027-01-02T03:53:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "What to know about MERS after China reports first cases in over a decade",
+      "summary_original": "What to know about MERS after China reports first cases in over a decade The Independent",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVldRRFZ5bl9XT09pS25TS0t5VkozOGRqM1NWa04zN1VueEkxdWVYREQ0VU9ZRl9adTdwcGxBOWxKZm5JcUFXWjZXcHJybHA2QU4zSHJ3OE5PTWFRTF9zRDY2NzdpUjA5SnRkWE5ZbnZiSXI5MUdhTk1mM1lQeE9WcjdkcmdwQVE?oc=5",
+      "published": "2027-01-02T03:27:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Harry Potter fans spot actor’s flub in first episode",
+      "summary_original": "Harry Potter fans spot actor’s flub in first episode The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaFRIaFVhSk94MEtXNEMyVE9CNVNNZWduQWFkYVBHcFZIMWI3amdYcUdGclNKQUF5LUVBS1Z2SHJnUDZwbXFERXU2WGFaUjV0Uk5LSUM3WHkxLUJheHFVNVp3WEhwUUY5NWtLWjVzenVPaExHZG9qOWxSRmVkTFpwMXBhVm9RRW1Dbm5lWWNNcXlwSW1seTFDSmh1YWtVOEhNMUdGa3h2SEFQZw?oc=5",
+      "published": "2027-01-02T03:21:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Alice Kettle earns OBE as embroidery takes centre stage in New Year’s honours list",
+      "summary_original": "Alice Kettle earns OBE as embroidery takes centre stage in New Year’s honours list The Independent",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkhPSWVZRGpiN09udlpVdXlFeDhJSHZrYTVUYUUxTFJDMmdwazZTcGJGVUk0ejBRLVR0a2Q3QUUwNGM4VU1LRlJxZzV3OUQxTEppTFdscFJqaHRuT0FudkRqNE1UYmdxUnVnTWhySUlvV25IbDRTcFpyMUVGcDBHbFBxVjU1cDRLM2pQSGRkZEhhbzNNVUFpVkxHV1Jpdw?oc=5",
+      "published": "2027-01-02T03:14:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Celebratory gunfire leaves multiple people dead or wounded across US on New Year’s",
+      "summary_original": "Celebratory gunfire leaves multiple people dead or wounded across US on New Year’s The Independent",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFFDMFJwakJaWVBuV0hxTXFlN1A0T1pibEt2OXpSRE9yT0pVT2VSMXRjaUNFNFRmcUp4U011Z1EyanY5X3NaVHg1cHlheWtFTk5vQ3VXcjVxakh2VWpTd3piSlRTeTBDcWVNR2tLSUNYRXg5b242NTVkQ09WbEhtSU1OQ3UxRjdxcmxhYnN0eE5Qenc4dlFDM3cwaGRadFZLd0xHY2IwdWNKbll5WG5kVkp5LUdTd0JpR1FXVk1qRGNVOUtu?oc=5",
+      "published": "2027-01-02T03:14:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Independent",
+      "title_original": "Hackers are using AI to try and break into hundreds of millions of iPhones, security experts warn",
+      "summary_original": "Hackers are using AI to try and break into hundreds of millions of iPhones, security experts warn The Independent",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmtyZG5jR3NaWHNpZkhDQVZ2NXZSU2lhTFd1c0Y0bm5rc0tDdmF4ZmVScG9jNEZSX1BJTEVMN0RMSlpEU1BTdXJldkFwcTNwYmVmYWY0VlVEY2pZQ1RQM2FWUm84eHVtVkJhazR3WUlhMDFCSVpIQXZSMndXRUlSTHMtNWI1QURrdU1QVXktS1JDUjA0cVlacGttZw?oc=5",
+      "published": "2027-01-02T03:11:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Today’s revolutionary | January 2nd 2027",
+      "summary_original": "Today’s revolutionary | January 2nd 2027 The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QTFZmZjJCVUJ4QS1rZUE3YzFPNXhmVHNwaVNGaGhIdWswWTl2QmNpcHU4WlZUb01MbWtfTnBjVHZlSi1ucFJUM0lMTEItUlV6OTlKSTAwMHVaV19McFZj?oc=5",
+      "published": "2027-01-02T05:36:29+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Culture",
+      "summary_original": "Culture The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbEJrZHJtQ1lNTFpwWk1qcHE0N013ak1DYWc0ZF9menJVU0FNcDhPRnpmSDhheVhWWGw1S09kcGNwa1pFSjB5Q1p4TW0wU01IbDhCOFZZVGxTeEZDR1V1SHVCM1RkMHhoQ0xpTXNHdjlVOTFtRjZqcUlVQkxyRHBEanNHeEhYLWczZjlz?oc=5",
+      "published": "2027-01-02T03:57:54+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Feed - The Economist",
+      "summary_original": "Feed - The Economist The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MeTZucGE3dF9VV3kzdDh2N2U0a2hNLXFTTTdCY3BKWFZfSUlnXzVhcVRvS0dTdngxNGR1U0Y2QUdOYlJ6dGgyOUpLOXNHS2M?oc=5",
+      "published": "2027-01-02T02:53:41+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "The “Checks and Balance” mailbag",
+      "summary_original": "The “Checks and Balance” mailbag The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFhTbmlsYTBQLVRfb244WUhUWTNOZ3d3T1NSU202QU5paUhVdWlFUTNFVmI4SlRSdktmcFNrR1FuWXphYlh3enhQSGtiN19oTzNSVmtUeFRKdG5UOFpCelc1d3JJOGdOZ2FEMjhOelRnbVBwb0tsLXIwbWYzcDhpbG9B?oc=5",
+      "published": "2027-01-02T01:15:00+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Brazil election results: Lula is re-elected",
+      "summary_original": "Brazil election results: Lula is re-elected The Economist",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93TVNtRWNPQ0tkSzk3VkUzVlU0ejE2RUxTM1IzVHd6eWJDUDk1dlZlWnlicmtLNWFPS3F2RmwzMGNlVkxfWkcxQ2NVb0dqejhzR3lTRzVQNHNzaEtCenpZM0UzcF9Xd1BpTS1uUVRtRWlhSEVp?oc=5",
+      "published": "2027-01-02T00:22:02+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Technology",
+      "summary_original": "Technology The Economist",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMW5ZajBHd2xhNFJKbnpCMUNxa2Z0QlVySkJiNV9faXZMeXd0LUNNZ1hOZHppaGFnaTE2MjlsQVhVUnhubk5JblpUR1dmUHZpbzlNRVpDSVYxNjFRclRma0RMakhLRGRhQUVFMUE0b1ZGQ0VFTklaTUU3czdsRG1nclpJU0dCX0J2U3dXWEYxNA?oc=5",
+      "published": "2027-01-01T22:43:22+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "The world this week",
+      "summary_original": "The world this week The Economist",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGh2Rkgyb0k0bUtJajV5TmVqU21Db2xxMmZFQ1ZzUl9ESXFncGJieGhwcERySmRyS2NEUlF5UVBxOUdZZVZqdUZHMlVPeDVSTHYyRGJrOXp5ZEJsbEN3T1Z0S1ZySXExMFRGTDJrTWszSVVZYVVmWUZwcTRoOTF1OGdnR1ZRdEZtOUllRVZ1bjctTWxYUzRQTGtHUQ?oc=5",
+      "published": "2027-01-01T21:53:12+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "The Economist",
+      "title_original": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none",
+      "summary_original": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none The Economist",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU3JhTnFIRDJFbXVaSVZhbWFhWERtQlEyMnJyQ1VfNjJVbGM0NDFnU3pJcmh4WXB6eDRlSXgzZzM5WEJHc1o0d3dRWFFKNjl3WE1VS0NRckt2YThhQVZVNWlYcWtmM3hQdUhFbE1yZWRFNFg4MmhuYk9HS2pJeXFPRTlXc1dfTTBOTWVrc2dDVC1Ob21DanhzeER5MV9wSUxRUkt1T1BrMm5OTWlwWjVsM21rdFNvN0ZxNGtQYVhSdmVZeWg2LXJoaUhYNzMzYXc?oc=5",
+      "published": "2027-01-01T21:49:54+09:00",
+      "via": "google_news",
+      "state_media": false
+    }
+  ],
+  "unavailable_sources": [],
+  "errors": {
+    "The Independent": [
+      "rss 실패: ParseError: not well-formed (invalid token): line 1, column 0"
+    ]
+  }
+}

@@ -1,0 +1,661 @@
+{
+  "team": "ru",
+  "team_name_ko": "러시아팀",
+  "collected_at": "2027-01-02T06:12:57.089778+09:00",
+  "headlines": [
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Концерт «Наш Новый год». Анонс",
+      "summary_original": "Концерт «Наш Новый год». Анонс 1tv.Ru",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pb3FpTGZmdjFCaWdvX0JmSkxkTGNKUzdVZUg4eDV2RThrbFhmNVRRdWRQQXZ1RXk3WW1SQjk3djg5aFBQOVZrQURwR0JHWGhCN2NhNE5RbERJdWRwaUpWREcwZ1JzN3RZQTlxb1FYRDJhUWlnb2RYS04xSHlLMms?oc=5",
+      "published": "2027-01-02T04:10:51+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "День второй. Экспертная студия. Чемпионат России по фигурному катанию 2027",
+      "summary_original": "День второй. Экспертная студия. Чемпионат России по фигурному катанию 2027 1tv.Ru",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbjNISm9qdDUyWDZCSkowMlB0Ry1DSGVGTEsxVS1yU3VoX0x2RmRqWWlIdC1reEhIRHlCWEJSVV9lbTYzejdJMTlUa2lCUVZHbGIyLTM5dER1UTNaeVhJWVpyc3UzaTM2ODF1OFdFTm5DTmxrbGlFQVNPTjNqcVlJNVFSM2h6US1uMzhubHZ3YzBxdkRHM3BqMXh2RUJLa1VmOUpKQWdpWVNuSkdncHNTTW0tMW54M3V6Wkw1YjBJRkxvUFpGZnk5Mi1kbHpMSUg3bDNGZ3NGMEVJUk9rVHJ5ZVZkb0MxaHRTRXpOWU9ad3NVWWJTU1E?oc=5",
+      "published": "2027-01-02T04:09:28+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "«Выходи за меня замуж!» Москва слезам не верит. Все только начинается. Анонс",
+      "summary_original": "«Выходи за меня замуж!» Москва слезам не верит. Все только начинается. Анонс 1tv.Ru",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWW13VGdBZzhCMXZCWG81YmJIZEJvYkFDN0FQVFJ0bzNXSDJtNmVjcEtqN0tNckVLVU1TMVhuYUlmeXZONUdsbEh0d2d5NWV5dmlJYXdUQTNuRzR3X05Hbkloc2ZSQml2SHNSVFB3RGpqNDBWMHNhVDNPbDFSUFdwMk1fSUliSURCNXNDVFlGWHM4TDZBcG5mZ2VCRnNRQ1B3TFJZTVJ2X0h1WmJPWE1jNUd1TWhjNzN3M2VIQVlMSDlmR1hn?oc=5",
+      "published": "2027-01-02T04:03:05+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Выпуск программы «Время» в 21:00 от 01.01.2027",
+      "summary_original": "Выпуск программы «Время» в 21:00 от 01.01.2027 1tv.Ru",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90OUxWVU1kc2x3X3FmZDZ3RFM3TDY1a1pqbTE5eEpkd0lxWm5kdXVyQmNtMFlFMUNfbzdwVkNERG8ycXNNZ0hPRVJKOTNQSmFiNk5pXy1OUF9lQQ?oc=5",
+      "published": "2027-01-02T03:36:45+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Выпуск программы «Время» от 01.01.2027",
+      "summary_original": "Выпуск программы «Время» от 01.01.2027 1tv.Ru",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZTzJ1Yi1KOGJaYTAxNFd5aGVvX0p2b2gzVDJZb2VadXJrOV9SNVp0cXI3c2xiQjJhMTRpQ2FzalNnaUFhYkZ1aExaY1kwSF9HX09V?oc=5",
+      "published": "2027-01-02T03:30:00+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "В НИУ ВШЭ разработали активный экзоскелет",
+      "summary_original": "В НИУ ВШЭ разработали активный экзоскелет 1tv.Ru",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFRadU50TUF2NUM0Z25nTDVubzNGTm9SR2RTUHoyanV6UU92S1RXZHY5NXRyZjRJQkF0blFYcHZlMmN3UFhaVGxCN2d2aHJwSGE0SDhzS3FJZTVFanhEc2JSem91eVNxOW5zclVmOHFMbU5HTGtXdmtBSXNrSXFTdnBxekgtWU93dFE?oc=5",
+      "published": "2027-01-02T03:23:38+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "Аудитория Национальной системы пространственных данных выросла почти в 50 раз",
+      "summary_original": "Аудитория Национальной системы пространственных данных выросла почти в 50 раз 1tv.Ru",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTk9WYzRDelQzOEVuQ1pIbVFpZzhYQ280ZEN6Mmk0c29YMUdqd0JzN1hNQm9HcDI4Tng1M1pLOTVFTjFmczZaZ2R1ZDIwbmRTSmlMMy1iLXdoQUp0RXQtcENIbGl5TThQd3VuUGs2WG9nb2luSWhGd2s2QVhuU250LUtzX0ltVmRHbV9TY0plbUg1Q0YxemtISEhuRmZxcEM0QzJmOGlSRjhkYmRMT2h4SnVmbDhWTnB0cVE?oc=5",
+      "published": "2027-01-02T03:22:03+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Channel One (1tv)",
+      "title_original": "На экраны страны вышел новый семейный фильм «Хоттабыч»",
+      "summary_original": "На экраны страны вышел новый семейный фильм «Хоттабыч» 1tv.Ru",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yZURrb2tTRnhzZjJoOHJmWkZlOGhYeGxwNmJHVVZlZEJzRDIzNTN1WUpxVE1nTEFaUTB4OFF1MGRxNnBlQlA1ZkZDSENBWkpkUFdv?oc=5",
+      "published": "2027-01-02T03:22:00+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Боец MMA Марцин Ружальский найден мертвым в своем доме в Польше",
+      "summary_original": "Боец MMA Марцин Ружальский найден мертвым в своем доме в Польше vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb213ZGZsZGw0M0lCOURVaGdfOWpoaW9VazhmQ0NzME5CLVNWS2VzTnFYTVNXeDNXWGZZYzlUc1JGY1h0Q1BHalRieVEyME16aEpDa3R4TVBydDNET3pFTXhoMHF5U3EtZlFyOFRKMkZqc0t6alJTcE1ydjloUnJpV3d0V2ZGQlJtaFJVcXNEeW8?oc=5",
+      "published": "2027-01-02T04:54:47+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Нижегородский СК возбудил дело после взрыва петарды в руке ребенка",
+      "summary_original": "Нижегородский СК возбудил дело после взрыва петарды в руке ребенка vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU05pQmtlY0NPcFB6Q3RySC1XVDFETUxtbzA0NW5Ec1Jrd2dNVllOcDFHU0VKTkdDQ3M2b1diOEN0dU9IcnJNWFBLZjYxeGxUbUFBdXR6TjZCVF9jM0stVVVJUngwVTVWN0VMcUE1a1owMFBXSmR0VXNsZU0yd2lfYXZWN0JmcnNKczZfNmc1eFVOM3NKQWc?oc=5",
+      "published": "2027-01-02T04:52:46+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Во Франции за одну ночь сожгли более 800 автомобилей",
+      "summary_original": "Во Франции за одну ночь сожгли более 800 автомобилей vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckVOdDZ0OE9FTUNqbW1zTU5ibnpZem94c0FFNXZoVUwwczdYcUc1dVJuQXBuRnBRdXRRaEpBa3JNeUZiRFpfTzRtMEo2VU9ld3RCVVlfZmNxU2R3aDJDVGhPYmh2ZUdVU295WUxwMzV3N005ZjNTN1hMQzh3WkV0ODU5NA?oc=5",
+      "published": "2027-01-02T04:47:56+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Французский Michelin пожаловался на проблемы с кибербезопасностью",
+      "summary_original": "Французский Michelin пожаловался на проблемы с кибербезопасностью vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSlUwYUl1ckZ3VEQ0cDlKU0NjaFNtOEFweEUyb1VSYTY3ZnQtS2JXZXdBYUhKX295c1ZYT2E4cVRqRXpwUk1zRlJRX3lnQ09DWml0R3BvS3E3d1hxOEd5Wksta2Zpel82TFNwUDQ4NldRTjRzeF9VOFdLajVNUEJrOTNJRTh0UGZSRGs3R2lIQ3E4SnJWRkE?oc=5",
+      "published": "2027-01-02T03:44:46+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "МОК призвал допускать спортсменов к Олимпиаде вне зависимости от гражданства",
+      "summary_original": "МОК призвал допускать спортсменов к Олимпиаде вне зависимости от гражданства vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVEp4NWM0MTdyUXUzcWd2ajdLYlpucE9LdjIyQWJLeEVLdnpBVDRPQW1lZHNhSVhfU09MRmYycVpITUcwMWJSWU80cHhIQmtyemJXdWJ6OVQ5ajhEOHp0ZkpIUEhIMkNkNWtCNjNHWnNsRExKb3B5REVFMkt0MmVPNkhpd0trdTQ1NUZzQkRkalBJOTRBcE9XTHFaRjFCVldHLXc?oc=5",
+      "published": "2027-01-02T03:28:44+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "В Ленобласти произошло смертельное ДТП с участием BMW и Nissan, один погибший",
+      "summary_original": "В Ленобласти произошло смертельное ДТП с участием BMW и Nissan, один погибший vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR0lLcWR6UDFOR3FoYUVaNXBmMVNTQVU4YldiMjFxak13UXpGUnJ6QjVjYTh1MTRTY283eUNmM2h0aDJsQ19tMHdxQlFZMjRRanFvMGQxM0RpTlU0RUxYQk1RY3B1eVJpV3FINjBxUjNwdTI0X0pmVzVBQjNySm1rUUstMi1rLVBxbGxmaGM3Yk9JTm1fSHVJRTRhLUlISUNldllEeQ?oc=5",
+      "published": "2027-01-02T03:25:54+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "\"Из того, что было\": на Украине высмеяли новый памятник Бандере",
+      "summary_original": "\"Из того, что было\": на Украине высмеяли новый памятник Бандере vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaTcwaXlRMXo1emZoSzNNanlxYU4tU3dwR0xWZkh5MWxIYjhPQklFbkEyMGM2YnhxRXFkNTV1am41Y1pzX2JMQ3lidkZhT1phSm1aRDdpQkVFVGp6RjBNM19SSlNqUDFEUUowUTJpS0tjTnZrWW1HOHF2TlFtWmxBOUpJbkotYzJDNVdORzhFeUNKaTRWUHJrVFZCSmhJU0ZlVXBxZk53?oc=5",
+      "published": "2027-01-02T03:25:25+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "Rossiya 24 (Vesti)",
+      "title_original": "Тело девушки нашли под окнами высотки после боя курантов в Тюмени",
+      "summary_original": "Тело девушки нашли под окнами высотки после боя курантов в Тюмени vesti.ru",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGdycm8xYTVTM2Z3SXQwM2puVlpoZ2tncWhUMlFQT0p2MjJfMUFmRVB1U3phUDJidXc3dUVWQTQ5eng2b1NYanBsTEFQYjA5YVprTm5oZzdPUEVURWMwNmcwWmNTR0dNMFFxclIxR3FUT2lXN21lajhVcTVNYW51Zkx4U05jbC1saEQ5NE5JYXBCVWV6d3ozVg?oc=5",
+      "published": "2027-01-02T03:17:31+09:00",
+      "via": "google_news",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Поезд Деда Мороза прибудет в Москву на два дня",
+      "summary_original": "",
+      "url": "https://tass.ru/obschestvo/28471291",
+      "published": "2027-01-02T06:08:21+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Захарова на примере памятника Бандере оценила итоги \"декоммунизации\" на Украине",
+      "summary_original": "Монумент представляет собой бюст лидера запрещенной в РФ Организации украинских националистов с непропорционально толстой шеей",
+      "url": "https://tass.ru/politika/28471289",
+      "published": "2027-01-02T06:05:34+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Три станции салатовой ветки московского метро закрыли до 18 января",
+      "summary_original": "Временно не будут работать станции \"Кожуховская\", \"Печатники\" и \"Волжская\"",
+      "url": "https://tass.ru/obschestvo/28471279",
+      "published": "2027-01-02T06:04:08+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Завершился введенный на время Нового года режим прекращения огня",
+      "summary_original": "",
+      "url": "https://tass.ru/armiya-i-opk/28471285",
+      "published": "2027-01-02T06:03:25+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Сержант Егоров обезвредил четыре боеприпаса ВСУ, установленных с БПЛА",
+      "summary_original": "",
+      "url": "https://tass.ru/armiya-i-opk/28471287",
+      "published": "2027-01-02T06:02:47+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "В Москве изменились тарифы на проезд в городском транспорте",
+      "summary_original": "",
+      "url": "https://tass.ru/obschestvo/28471281",
+      "published": "2027-01-02T06:02:11+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Военная операция на Украине. Онлайн",
+      "summary_original": "",
+      "url": "https://tass.ru/armiya-i-opk/28470723",
+      "published": "2027-01-02T06:02:00+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "TASS",
+      "title_original": "Кожемяко поздравил Сахалинскую область с 80-летием со дня образования",
+      "summary_original": "",
+      "url": "https://tass.ru/obschestvo/28471277",
+      "published": "2027-01-02T06:00:59+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "В Москве изменились тарифы на проезд в городском транспорте",
+      "summary_original": "",
+      "url": "https://ria.ru/20270102/moskva-2142865063.html",
+      "published": "2027-01-02T06:12:08+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "UBS рассказал, что миллиардеры считают главным двигателем роста богатства",
+      "summary_original": "",
+      "url": "https://ria.ru/20270102/bogatstvo-2142864873.html",
+      "published": "2027-01-02T06:08:56+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Педиатр рассказала об опасностях для детей в новогодние праздники",
+      "summary_original": "",
+      "url": "https://ria.ru/20270102/deti-2142864656.html",
+      "published": "2027-01-02T06:07:38+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Малкин не сыграет в матче НХЛ из-за пропуска собрания команды",
+      "summary_original": "",
+      "url": "https://ria.ru/20270102/khokkey-2142864421.html",
+      "published": "2027-01-02T06:05:39+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Перемирие в зоне СВО завершилось",
+      "summary_original": "",
+      "url": "https://ria.ru/20270102/peremirie-2142864183.html",
+      "published": "2027-01-02T06:02:49+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Клуб НХЛ \"Сан-Хосе\" вывел из списка травмированных россиянина Аскарова",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/khokkey-2142864026.html",
+      "published": "2027-01-02T05:57:19+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "Бразильский футболист \"Мамелоди Сандаунз\" Салес умер после травмы головы",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/futbol-2142863864.html",
+      "published": "2027-01-02T05:49:50+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "RIA Novosti",
+      "title_original": "В МЧС Подмосковья предупредили о снеге, гололедице и ветре в субботу",
+      "summary_original": "",
+      "url": "https://ria.ru/20270101/podmoskove-2142863695.html",
+      "published": "2027-01-02T05:49:19+09:00",
+      "via": "rss",
+      "state_media": true
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Завершен режим прекращения огня, введенный Россией на Новый год в зоне СВО",
+      "summary_original": "Завершен режим прекращения огня, который был введен Россией в зоне спецоперации на Украине с 00:01 31 декабря до 00:01 мск 2 января.",
+      "url": "https://www.interfax.ru/russia/1140075",
+      "published": "2027-01-02T06:06:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Снег, усиление ветра с порывами до 15 м/с и гололедица ожидаются в Москве и области",
+      "summary_original": "Осадки по большей части в виде снега, усиление ветра с южного и юго-восточного направления с порывами до 15 м/с, гололедица на дорогах и снежный накат ожидаются в Московской области 2 января, предупреждает МЧС в пятницу.\"Осадки преимущественно в виде снега, усиление южного, юго-восточного ветра с порывами до 15 м/с, на дорогах гололедица, снежный накат в Московской области ожидаются в течение суто",
+      "url": "https://www.interfax.ru/moscow/1140074",
+      "published": "2027-01-02T05:45:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Трамп вновь обсудит ситуацию в Иране с советниками по нацбезопасности",
+      "summary_original": "Президент США Дональд Трамп в пятницу проведет очередное совещание с командой по нацбезопасности по поводу Ирана, сообщает портал Axios со ссылкой на источники. \"Ожидается, что в пятницу Трамп созовет еще одно совещание по поводу Ирана с руководителями своей команды по нацбезопасности\", - говорится в статье.",
+      "url": "https://www.interfax.ru/world/1140073",
+      "published": "2027-01-02T04:00:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Лондон отозвал дипломатов из Ирана из соображений безопасности",
+      "summary_original": "Британское правительство в качестве меры предосторожности временно отозвало дипломатов из Ирана, сообщает в пятницу МИД Великобритании.\"С учетом нынешней ситуации в сфере безопасности, мы в рамках мер предосторожности временно отозвали сотрудников из Ирана.",
+      "url": "https://www.interfax.ru/world/1140072",
+      "published": "2027-01-02T03:47:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Бразильский футболист Артур Салес скончался после травмы на тренировке",
+      "summary_original": "Бразильский нападающий южноафриканского клуба \"Мамелоди Сандаунз\" Артур Салес скончался в возрасте 24 лет.",
+      "url": "https://www.sport-interfax.ru/1140071",
+      "published": "2027-01-02T02:45:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Что произошло за день: пятница, 1 января",
+      "summary_original": "Нарушения режима прекращения огня, призыв на службу в РФ, рост МРОТ, Трамп о Кубе, гонка Овечкина за абсолютным рекордом",
+      "url": "https://www.interfax.ru/russia/1140065",
+      "published": "2027-01-02T02:30:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Два человека пострадали при атаке БПЛА на Белгородскую область",
+      "summary_original": "В результате атаки беспилотников на населенные пункты Белгородской области получили ранения два мирных жителя, сообщили в региональном оперштабе в пятницу.\"В городе Шебекино в результате атаки дрона на автомобиль пострадал мужчина, (...) после осмотра врачей он отказался от госпитализации, продолжает лечение амбулаторно.",
+      "url": "https://www.interfax.ru/russia/1140070",
+      "published": "2027-01-02T02:02:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Interfax",
+      "title_original": "Финляндия присоединилась к интегрированной системе противовоздушной и противоракетной обороны НАТО",
+      "summary_original": "Финляндия присоединилась к Интегрированной системе противовоздушной и противоракетной обороны НАТО (IAMD), сообщил в пятницу телерадиовещателю Yle министр обороны Антти Хяккянен.\"С 1 января Финляндия интегрирована в структуру командования НАТО по противовоздушной обороне.",
+      "url": "https://www.interfax.ru/world/1140069",
+      "published": "2027-01-02T01:27:00+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "В Черноземье 3 января ожидается холодная и пасмурная погода, до –3°C – Коммерсантъ Воронеж",
+      "summary_original": "В Черноземье 3 января ожидается холодная и пасмурная погода, до –3°C – Коммерсантъ Воронеж Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tR3lMLTNtOHJwRHFaMEtZeWFiVzZnTUtUaGVNYU4wQW16aGZKSGFIR1BtTzJ0UC1fbG5UdlJFZjdncXlxVU5uY1Zjb2ZBQQ?oc=5",
+      "published": "2027-01-02T06:00:48+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Axios: Трамп проведет совещание по ситуации вокруг Ирана",
+      "summary_original": "Axios: Трамп проведет совещание по ситуации вокруг Ирана Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kT3U0SUkwTWJJeF9md3NxbVJJckswWjVSRTlNcHBzYy1RMGIyVHk0T21qekFTOEhieTRZT2YwX3czZDFSekhidzJudUd0dw?oc=5",
+      "published": "2027-01-02T05:58:54+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Более 1 тыс. иностранцев оказались в полиции по итогам рейда в центре Петербурга",
+      "summary_original": "Более 1 тыс. иностранцев оказались в полиции по итогам рейда в центре Петербурга Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51SHJ2VzNYMGRyRFo2SUVxdGdlTWFfQ1NJYXN3SG1MN18wVUFsWWNzTVItNDlkdVFSVmtpSUVjZkhZYWFnV0pINDJMR1didw?oc=5",
+      "published": "2027-01-02T04:56:42+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Хакеры взломали внутреннюю платформу партии Мерца и призвали к его отставке",
+      "summary_original": "Хакеры взломали внутреннюю платформу партии Мерца и призвали к его отставке Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpV1ZDVkxEbzEyUWd1aHFyOWtBQlcxYnBDWlhfelk5eDc3U2lJcE5QMXNWSWhSU0VWQU1xYnUyV3ZTM1lwelQ0cUZZZTZZZw?oc=5",
+      "published": "2027-01-02T04:38:24+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Число погибших при сходе лавин на севере Индии достигло 73",
+      "summary_original": "Число погибших при сходе лавин на севере Индии достигло 73 Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ndTFFaV9lcDZqTWhtMk5iNmpLRXlSaUZxWnZJaVJJX2d5OUxsZElicGs3dzJ1dTdhcFhaWUlYOGZiaFhZV01STTZELWN3QQ?oc=5",
+      "published": "2027-01-02T04:03:32+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Великобритания отозвала сотрудников посольства из Ирана",
+      "summary_original": "Великобритания отозвала сотрудников посольства из Ирана Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qZjJKODF3R1NaempLdDFjVDFoVXdESHRnUVY0X0NnWUxOMy0wTzdoczZfanF6eEg0bHhHYktfekZ5VkFsZUFQbHJnQzdGdw?oc=5",
+      "published": "2027-01-02T03:40:11+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Лидер венесуэльской оппозиции призвала к протестам с требованием провести выборы",
+      "summary_original": "Лидер венесуэльской оппозиции призвала к протестам с требованием провести выборы Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52WFZhOVg5d1QtNWVWVWVQcm1tTGVjM1dlejlTYzROZW5PUVlzbHNNWklPdVpMbFh3WGlHZjV4ZUZ5Q0I4dl9CTDUtd0tYQQ?oc=5",
+      "published": "2027-01-02T03:15:46+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Kommersant",
+      "title_original": "Еще два человека пострадали при атаках ВСУ на Белгородскую область в перемирие – Коммерсантъ Воронеж",
+      "summary_original": "Еще два человека пострадали при атаках ВСУ на Белгородскую область в перемирие – Коммерсантъ Воронеж Kommersant",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xWmZBR0RVMW5qaWlDaHJFanlNMUx0bGtLYjA4VWl2TTQxSmROdEZWSWt0YUduM2h2ZlF5MFBuUV9GREJxMmdDY0pTYUYzQQ?oc=5",
+      "published": "2027-01-02T02:17:56+09:00",
+      "via": "google_news",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "В Великобритании людям, родившимся после 2008 года, пожизненно запретили покупать сигареты",
+      "summary_original": "В Великобритании вступил в силу запрет на пожизненную продажу сигарет людям, родившимся начиная с 1 января 2009 года.",
+      "url": "https://meduza.io/news/2027/01/01/v-velikobritanii-lyudyam-rodivshimsya-posle-2008-goda-pozhiznenno-zapretili-pokupat-sigarety",
+      "published": "2027-01-01T23:28:12+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Пельмени, хинкали, равиоли — что было раньше? О первенстве спорят во всем мире! Но вот что обо всем этом думают ученые",
+      "summary_original": "У новогодних пельменей есть множество родственников в разных частях Евразии: от итальянских равиоли до японских гёдза. Историки давно спорят о происхождении этих блюд, но теперь к дискуссии подключились биологи, физики и математики. Научный журналист и автор телеграм-канала «Лайфлонг муки» Илья Кабанов рассказывает, как ученые составляют генеалогические древа блюд и реконструируют историю национал",
+      "url": "https://meduza.io/feature/2027/01/01/pelmeni-hinkali-ravioli-chto-bylo-ranshe-o-pervenstve-sporyat-vo-vsem-mire",
+      "published": "2027-01-01T22:35:25+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Каждый новый год мы разбираем какой-нибудь по-настоящему важный вопрос. Пришло время щекотки! Почему от нее смеешься, даже если тебе неприятно? Как щекотать правильно? Почему не получается пощекотать себя? И нравится ли щекотка вашим кошкам и собакам?",
+      "summary_original": "За последние годы вышло сразу несколько важных научных статей, посвященных щекотке. Последняя — в августе 2026 года. Мы решили, что в новогодние каникулы вам просто необходимо узнать о достижениях современной науки в области щекотки. И воспользоваться ими, чтобы щекотать максимально эффективно.",
+      "url": "https://meduza.io/cards/kazhdyy-novyy-god-my-razbiraem-kakoy-nibud-po-nastoyaschemu-vazhnyy-vopros-prishlo-vremya-schekotki-pochemu-ot-nee-smeeshsya-dazhe-esli-tebe-nepriyatno-kak-schekotat-pravilno",
+      "published": "2027-01-01T22:35:14+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Дональд Трамп не исключил наземное вторжение на Кубу",
+      "summary_original": "Президент США Дональд Трамп отказался исключить возможность отправки сухопутных войск на Кубу, сообщает CNN.",
+      "url": "https://meduza.io/news/2027/01/01/donald-tramp-ne-isklyuchil-nazemnoe-vtorzhenie-na-kubu",
+      "published": "2027-01-01T22:34:52+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "На «Кинопоиске» произошел сбой за несколько минут до Нового года. Из-за него пользователи сервиса не увидели бой курантов",
+      "summary_original": "В работе онлайн-кинотеатра «Кинопоиск» за несколько минут до полуночи произошел масштабный сбой.",
+      "url": "https://meduza.io/news/2027/01/01/na-kinopoiske-proizoshel-sboy-za-neskolko-minut-do-novogo-goda-iz-za-nego-polzovateli-servisa-ne-uvideli-boy-kurantov",
+      "published": "2027-01-01T22:01:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Война. 1773-й день. Генштаб ВСУ заявил, что от ударов России во время новогоднего перемирия погибли шесть мирных жителей",
+      "summary_original": "Это ежедневная хроника российско-украинской войны. «Медуза» ведет ее с 24 февраля 2022 года. Мы не только рассказываем о событиях, но и публикуем ваши письма.",
+      "url": "https://meduza.io/feature/2027/01/01/voyna",
+      "published": "2027-01-01T20:57:09+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "Сборник текстов Антона Долина о его любимом кино «50» наконец появился в нашем приложении. Теперь книгу можно прочесть бесплатно",
+      "summary_original": "Два вечных вопроса, которыми многие задаются на затянувшихся каникулах: что бы почитать и что бы посмотреть. Мы дарим вам подарок, способный ответить на оба, — книгу кинокритика Антона Долина «50». Теперь вы сможете прочесть ее в приложении «Медузы» бесплатно.",
+      "url": "https://meduza.io/feature/2027/01/01/sbornik-tekstov-antona-dolina-o-ego-lyubimom-kino-50-nakonets-poyavilsya-v-nashem-prilozhenii-teper-knigu-mozhno-prochest-besplatno",
+      "published": "2027-01-01T19:20:23+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Meduza (독립·망명)",
+      "title_original": "«Мечтаю, что побегу на улицу, а там куча других счастливых людей — и мы будем обниматься и плакать вместе». Когда-нибудь война закончится. Вот что в этот день будут делать читатели «Медузы»",
+      "summary_original": "Новый год — всегда время особых надежд. И больше всего мы надеемся, что в 2027-м война наконец завершится. Недавно мы попросили вас, наших читателей, рассказать о том, что вы сделаете в первый день, когда закончится война. Мы получили сотни писем — вот некоторые из них. Если вы тоже хотите поделиться своими мыслями, воспользуйтесь формой в конце этого материала.",
+      "url": "https://meduza.io/feature/2027/01/01/mechtayu-chto-pobegu-na-ulitsu-a-tam-kucha-drugih-schastlivyh-lyudey-i-my-budem-obnimatsya-i-plakat-vmeste",
+      "published": "2027-01-01T19:03:12+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Финляндия присоединилась к системе наблюдения НАТО за небом",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425539-finlyandiya-sisteme",
+      "published": "2027-01-02T04:59:44+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Министр спорта ФРГ заявил, что 11 сборных откажутся играть с РФ на ЧМ по хоккею",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/lifestyle/news/2027/01/01/1425538-ministr-sporta-frg",
+      "published": "2027-01-02T04:45:59+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "В Индии из-за лавины погибло 72 человека, спасатели пробивают 4 метра снега",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425537-indii-lavini",
+      "published": "2027-01-02T04:20:33+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Первый водородный поезд тестово запустят в 2027 году на Сахалине",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/business/news/2027/01/01/1425536-vodorodnii-poezd",
+      "published": "2027-01-02T04:00:26+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Британия временно отозвала сотрудников посольства из Ирана",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425535-britaniya-vremenno-otozvala",
+      "published": "2027-01-02T03:39:13+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Путин уточнил сроки страховых выплат добровольцам и их семьям",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425534-sroki-viplat-dobrovoltsam",
+      "published": "2027-01-02T03:31:11+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Tesla показала роботов Optimus, играющих в футбол без оператора",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/technology/news/2027/01/01/1425533-tesla-optimus",
+      "published": "2027-01-02T03:03:54+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "Vedomosti",
+      "title_original": "Москву накроет гололедица и метель в ночь на 2 января",
+      "summary_original": "",
+      "url": "https://www.vedomosti.ru/society/news/2027/01/01/1425532-moskvu-gololeditsa-metel",
+      "published": "2027-01-02T02:39:21+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "CNN рассказал, как Нетаньяху пытается «свергнуть новое правительство»",
+      "summary_original": "Бывший премьер-министр Израиля Биньямин Нетаньяху приступил к плану против нового правительства Гади Айзенкота, используя уличные протесты, политические маневры и риторику «угрозы нации», чтобы вернуть власть, пишет CNN.",
+      "url": "https://www.rbc.ru/politics/01/01/2027/6b38127e1610ab1819a73080",
+      "published": "2027-01-02T06:07:08+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Завершилось новогоднее перемирие между Россией и Украиной",
+      "summary_original": "За двое суток новогоднего перемирия Минобороны России зафиксировало более 4 тыс. нарушений со стороны ВСУ. Следующий режим прекращения огня начнет действовать с 6 января",
+      "url": "https://www.rbc.ru/politics/02/01/2027/6b37a973be6df900f45e9d1b",
+      "published": "2027-01-02T06:01:16+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Будущий спикер палаты представителей США призвал «приостановить» ИИ",
+      "summary_original": "Разработку передовых моделей искусственного интеллекта (ИИ) необходимо приостановить, пока не будет гарантий их безопасности, заявил будущий председатель палаты представителей США от Демократической партии Хаким Джеффрис.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b3808eba29ae4df1a699d25",
+      "published": "2027-01-02T05:42:04+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Одиннадцать стран отказались играть с Россией на ЧМ по хоккею",
+      "summary_original": "Большинство национальных федераций (11 из 16) отказались играть против России на ЧМ по хоккею 2027 года, сообщил министр спорта ФРГ Рональд Рауэ. Он также не исключил запрет на выдачу виз российским спортсменам",
+      "url": "https://www.rbc.ru/politics/01/01/2027/6b3809311610ab1819a7307c",
+      "published": "2027-01-02T05:15:25+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Более 1 тыс. иностранцев доставили в полицию после рейда в Петербурге",
+      "summary_original": "Более 1 тыс. иностранцев доставили в отделы полиции Санкт-Петербурга после рейда в историческом центре города по выявлению граждан, проживающих в России с нарушением миграционного законодательства.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b3804a5767d534e4aef83a3",
+      "published": "2027-01-02T05:05:37+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Полмиллиона домов во Франции остались без света из-за шторма «Эрик»",
+      "summary_original": "После шторма «Эрик» во Франции 550 тыс.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b37fc0d1610ab1819a73076",
+      "published": "2027-01-02T04:47:59+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Дирижер из России провел Венский новогодний концерт. Видео",
+      "summary_original": "Российский дирижер Туган Сохиев впервые провел Новогодний концерт Венского филармонического оркестра. Программа была посвящена юбилею Йозефа Штрауса. В своем обращении маэстро пожелал «мира всему миру»",
+      "url": "https://www.rbc.ru/society/01/01/2027/6b37ffc421c3c43a5dab2d1a",
+      "published": "2027-01-02T04:33:13+09:00",
+      "via": "rss",
+      "state_media": false
+    },
+    {
+      "source": "RBC",
+      "title_original": "Путин уточнил порядок выплат компенсаций добровольцам и их родным",
+      "summary_original": "Президент России Владимир Путин подписал указ о внесении изменений в порядок выплаты страховых компенсаций участникам добровольческих отрядов, а также их родственникам или близким.",
+      "url": "https://www.rbc.ru/rbcfreenews/6b37f23ccafb646b38961842",
+      "published": "2027-01-02T04:15:57+09:00",
+      "via": "rss",
+      "state_media": false
+    }
+  ],
+  "unavailable_sources": [],
+  "errors": {
+    "Rossiya 24 (Vesti)": [
+      "rss 실패: HTTPError: HTTP Error 404: Not Found"
+    ]
+  }
+}
